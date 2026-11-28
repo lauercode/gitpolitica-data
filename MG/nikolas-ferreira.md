@@ -143,3 +143,6 @@
 - **[2026-11-26 16:04 UTC]** A ofensiva de Nikolas Ferreira contra o Ministério do Idoso — antes mesmo de sua criação
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/cartaexpressa/a-ofensiva-de-nikolas-ferreira-contra-o-ministerio-do-idoso-antes-mesmo-de-sua-criacao/)_
 
+- **[2026-11-28 16:14 UTC]** A ofensiva de Nikolas Ferreira para proibir ministros do STF em voos da FAB
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/cartaexpressa/a-ofensiva-de-nikolas-ferreira-para-proibir-ministros-do-stf-em-voos-da-fab/)_
+
