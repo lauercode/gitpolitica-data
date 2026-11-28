@@ -32,3 +32,6 @@
 - **[2026-11-12 10:00 UTC]** COP31: Filha de Chico Mendes cobra proteção a mulheres que defendem a Amazônia
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/11/12/cop31-filha-de-chico-mendes-cobra-protecao-a-mulheres-que-defendem-a-amazonia.ghtml)_
 
+- **[2026-11-28 15:35 UTC]** Estradas sem controle turbinam devastação e crime organizado na Amazônia, diz filha de Chico Mendes
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/estradas-sem-controle-turbinam-devastacao-e-crime-organizado-na-amazonia-diz-filha-de-chico-mendes.shtml)_
+
