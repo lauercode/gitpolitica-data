@@ -134,3 +134,6 @@
 - **[2026-11-25 20:00 UTC]** Câmara avalia medidas para proteger mandato de Marcel van Hattem após voto do STF
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/camara-avalia-medidas-para-proteger-mandato-de-marcel-van-hattem-apos-voto-do-stf/)_
 
+- **[2026-11-28 12:31 UTC]** Resumo da semana: Câmara desafia STF para salvar mandato e imunidade de Van Hattem
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/resumo-da-semana-camara-desafia-stf-para-salvar-mandato-e-imunidade-de-van-hattem/)_
+
