@@ -275,3 +275,6 @@
 - **[2026-11-26 22:00 UTC]** Mourão diz que Cleitinho é pragmático ao se aproximar de Lula, mas que sua posição não é a do Republicanos
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/mourao-diz-que-cleitinho-e-pragmatico-ao-se-aproximar-de-lula-mas-que-sua-posicao-nao-e-a-do-republicanos.shtml)_
 
+- **[2026-11-28 12:57 UTC]** Cleitinho é 'figura especial' e 'fenômeno na política' de MG, diz Lula
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/cleitinho-e-figura-especial-e-fenomeno-na-politica-de-mg-diz-lula.shtml)_
+
