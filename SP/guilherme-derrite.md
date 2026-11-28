@@ -116,3 +116,6 @@
 - **[2026-11-07 15:00 UTC]** Derrite critica disputa por gabinetes no Senado e diz que ela só ajuda Alcolumbre
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/derrite-critica-disputa-por-gabinetes-no-senado-e-diz-que-ela-so-ajuda-alcolumbre.shtml)_
 
+- **[2026-11-28 17:41 UTC]** TRE-SP e Ministério Público recomendam rejeição das contas de campanha de Derrite
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/28/tre-sp-e-ministerio-publico-recomendam-rejeicao-das-contas-de-campanha-de-derrite.ghtml)_
+
