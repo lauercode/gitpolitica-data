@@ -2834,3 +2834,6 @@
 - **[2026-11-28 01:19 UTC]** Fundação FHC lamenta fala de Lula que chamou ex-presidente de 'morto-vivo'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/fundacao-fhc-lamenta-fala-de-lula-que-chamou-ex-presidente-de-morto-vivo.shtml)_
 
+- **[2026-11-28 19:06 UTC]** Presidente do PL diz que vai se reunir com Lula na terça-feira
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/28/encontro-presidente-pl-valdemar-lula.ghtml)_
+
