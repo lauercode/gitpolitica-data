@@ -23,3 +23,6 @@
 - **[2026-11-26 18:46 UTC]** Em Dia de Ação de Graças, Trump agradece a assassinos e estupradores que deportou
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/em-dia-de-acao-de-gracas-trump-agradece-a-assassinos-e-estupradores-que-deportou.shtml)_
 
+- **[2026-11-28 13:56 UTC]** Pela 1ª vez, desfile do Dia de Ação de Graças de Nova York ocorre fora da data
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/pela-1a-vez-desfile-do-dia-de-acao-de-gracas-de-nova-york-ocorre-fora-da-data.shtml)_
+
