@@ -38,3 +38,6 @@
 - **[2026-11-26 20:06 UTC]** Cabo de guerra entre Black Friday e El Niño segura IPCA-15 em novembro, mas não muda perspectiva, dizem economistas
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/11/26/cabo-de-guerra-entre-black-friday-e-el-nio-segura-ipca-15-em-novembro-mas-no-muda-perspectiva-dizem-economistas.ghtml)_
 
+- **[2026-11-28 20:10 UTC]** Cabo da PM passou por duas cirurgias após ser diagnosticado com Síndrome de Fournier; morreu após infarto
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/11/28/pm-morreu-infarto.ghtml)_
+
