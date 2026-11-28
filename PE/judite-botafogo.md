@@ -83,3 +83,6 @@
 - **[2026-11-27 20:27 UTC]** Torcida do Botafogo promete casa cheia em partida contra o Bahia pelo Brasileirão
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/torcida-do-botafogo-promete-casa-cheia-em-partida-contra-o-bahia-pelo-brasileirao/)_
 
+- **[2026-11-28 10:00 UTC]** Jogando para escapar de um possível rebaixamento, Botafogo recebe o Bahia pelo Brasileirão
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/jogando-para-escapar-de-um-possivel-rebaixamento-botafogo-recebe-o-bahia-pelo-brasileirao/)_
+
