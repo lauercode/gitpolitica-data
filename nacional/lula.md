@@ -2837,3 +2837,6 @@
 - **[2026-11-28 19:06 UTC]** Presidente do PL diz que vai se reunir com Lula na terça-feira
   _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/28/encontro-presidente-pl-valdemar-lula.ghtml)_
 
+- **[2026-11-28 14:53 UTC]** Lula pede desculpas à família de FHC após chamar ex-presidente de ‘morto-vivo’
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/28/lula-pede-desculpas-famlia-de-fhc-aps-chamar-ex-presidente-de-morto-vivo.ghtml)_
+
