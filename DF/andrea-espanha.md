@@ -347,3 +347,6 @@
 - **[2026-11-28 06:00 UTC]** Polícia encontra plantação de maconha subterrânea embaixo de parquinho infantil na Espanha
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/policia-encontra-plantacao-de-maconha-subterranea-embaixo-de-parquinho-infantil-na-espanha.shtml)_
 
+- **[2026-11-28 18:01 UTC]** Eleição na Espanha: o que muda para brasileiros se direita radical entrar no governo pela primeira vez?
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cm894ejjld27o?at_medium=RSS&at_campaign=rss)_
+
