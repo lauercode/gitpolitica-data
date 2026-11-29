@@ -365,3 +365,6 @@
 - **[2026-11-29 09:28 UTC]** O que está em jogo para brasileiros na eleição da Espanha
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/o-que-esta-em-jogo-para-brasileiros-na-eleicao-da-espanha.shtml)_
 
+- **[2026-11-29 12:31 UTC]** 'Últimos na fila' da moradia: os brasileiros afetados pela crise habitacional que levou às eleições antecipadas na Espanha
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cqly46kx24j4o?at_medium=RSS&at_campaign=rss)_
+
