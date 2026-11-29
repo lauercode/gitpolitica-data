@@ -359,3 +359,6 @@
 - **[2026-11-29 10:15 UTC]** Espanha vai às urnas sob disputa entre visões opostas de país
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cqwy4wm4n377o?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-11-29 09:15 UTC]** Espanha vai às urnas; moradia e migração estão no centro da disputa
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/internacional/audio/2026-11/espanha-vai-urnas-moradia-e-migracao-estao-no-centro-da-disputa)_
+
