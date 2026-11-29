@@ -203,3 +203,6 @@
 - **[2026-11-28 22:00 UTC]** Novo tarifaço de Trump revela um presidente acuado
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/11/novo-tarifaco-de-trump-revela-um-presidente-acuado.shtml)_
 
+- **[2026-11-28 17:12 UTC]** Novo ativismo digital de esquerda agita a política alemã
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/mundo/novo-ativismo-digital-de-esquerda-agita-a-politica-alema/)_
+
