@@ -89,3 +89,6 @@
 - **[2026-11-29 02:05 UTC]** Botafogo sofre gol no fim, perde para o Bahia e segue ameaçado pelo rebaixamento
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/botafogo-sofre-gol-no-fim-perde-para-o-bahia-e-segue-ameacado-pelo-rebaixamento/)_
 
+- **[2026-11-29 02:04 UTC]** Apesar da derrota, Botafogo pode garantir permanência na Série A neste domingo; entenda o cenário
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/apesar-da-derrota-botafogo-pode-garantir-permanencia-na-serie-a-neste-domingo-entenda-o-cenario/)_
+
