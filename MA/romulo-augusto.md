@@ -17,3 +17,6 @@
 - **[2026-11-28 23:01 UTC]** Quem é Augusto Lima, ex-sócio de Vorcaro preso em nova fase da Compliance Zero
   _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/11/28/quem-augusto-lima-ex-scio-de-vorcaro-preso-em-nova-fase-da-compliance-zero.ghtml)_
 
+- **[2026-11-28 22:00 UTC]** PF prende Augusto Lima, ex-sócio de Vorcaro, em nova fase da Operação Compliance Zero
+  _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/11/28/pf-prende-augusto-lima-ex-scio-de-vorcaro-em-nova-fase-da-operao-compliance-zero.ghtml)_
+
