@@ -215,3 +215,6 @@
 - **[2026-11-29 16:47 UTC]** Homem de 57 anos é encontrado morto com lesões no rosto em Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/11/29/homem-de-57-anos-e-encontrado-morto-com-lesoes-no-rosto-em-rio-branco.ghtml)_
 
+- **[2026-11-29 16:05 UTC]** Você viu? Rio Branco seco, apagão, PCC domina Roraima, operação contra o garimpo ilegal e mais
+  _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2026/11/29/voce-viu-rio-branco-seco-apagao-pcc-domina-roraima-operacao-contra-o-garimpo-ilegal-e-mais.ghtml)_
+
