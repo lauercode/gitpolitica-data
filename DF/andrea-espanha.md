@@ -371,3 +371,6 @@
 - **[2026-11-29 13:40 UTC]** Comparecimento de eleitores na Espanha chega a 45,5% até agora, acima da eleição de 2023
   _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/11/29/comparecimento-de-eleitores-na-espanha-chega-a-455-pontos-percentuais-at-agora-acima-da-eleio-de-2023.ghtml)_
 
+- **[2026-11-29 10:10 UTC]** Espanha vai às urnas em eleição legislativa que pode fortalecer a guinada à direita na Europa
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/mundo/espanha-vai-as-urnas-em-eleicao-legislativa-que-pode-fortalecer-a-guinada-a-direita-na-europa/)_
+
