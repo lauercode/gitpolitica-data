@@ -146,3 +146,6 @@
 - **[2026-11-29 18:13 UTC]** PL enfrenta obstáculos para desafiar favoritismo de Hugo Motta na Câmara
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/pl-enfrenta-obstaculos-para-desafiar-favoritismo-de-hugo-motta-na-camara/)_
 
+- **[2026-11-29 14:12 UTC]** O que impede o PL de lançar uma candidatura competitiva contra Hugo Motta
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/o-que-impede-o-pl-de-lancar-uma-candidatura-competitiva-contra-hugo-motta/)_
+
