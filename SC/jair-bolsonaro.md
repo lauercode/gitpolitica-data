@@ -224,3 +224,6 @@
 - **[2026-11-23 20:38 UTC]** Jair Bolsonaro com pneumonia na UTI: entenda o que aconteceu com a saúde do ex-presidente
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/23/jair-bolsonaro-na-uti-entenda-o-que-aconteceu-com-a-saude-do-ex-presidente.ghtml)_
 
+- **[2026-11-29 00:25 UTC]** Jair Bolsonaro segue em melhora clínica, mas sem previsão de alta, aponta boletim médico
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/28/jair-bolsonaro-segue-em-melhora-clnica-mas-sem-previso-de-alta-aponta-boletim-mdico.ghtml)_
+
