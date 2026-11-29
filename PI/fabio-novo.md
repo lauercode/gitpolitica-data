@@ -200,3 +200,6 @@
 - **[2026-11-26 15:10 UTC]** Novo acordo entre TIM Brasil e SBA deve proporcionar ganhos de eficiência em arrendamentos, diz Jefferies
   _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/11/26/novo-acordo-entre-tim-brasil-e-sba-deve-proporcionar-ganhos-de-eficincia-em-arrendamentos-diz-jefferies.ghtml)_
 
+- **[2026-11-28 22:00 UTC]** Novo tarifaço de Trump revela um presidente acuado
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/11/novo-tarifaco-de-trump-revela-um-presidente-acuado.shtml)_
+
