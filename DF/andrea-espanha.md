@@ -356,3 +356,6 @@
 - **[2026-11-29 07:00 UTC]** Eleições na Espanha: entenda o que está em jogo e quem pode vencer
   _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/11/29/eleicoes-na-espanha-entenda-o-que-esta-em-jogo-e-quem-pode-vencer.ghtml)_
 
+- **[2026-11-29 10:15 UTC]** Espanha vai às urnas sob disputa entre visões opostas de país
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cqwy4wm4n377o?at_medium=RSS&at_campaign=rss)_
+
