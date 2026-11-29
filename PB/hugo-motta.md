@@ -143,3 +143,6 @@
 - **[2026-11-26 20:47 UTC]** PL decide ficar fora de bloco de apoio a Hugo Motta e pode perder poder na Câmara
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/26/pl-decide-ficar-fora-de-bloco-de-apoio-a-hugo-motta-e-pode-perder-poder-na-camara.ghtml)_
 
+- **[2026-11-29 18:13 UTC]** PL enfrenta obstáculos para desafiar favoritismo de Hugo Motta na Câmara
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/pl-enfrenta-obstaculos-para-desafiar-favoritismo-de-hugo-motta-na-camara/)_
+
