@@ -20,3 +20,6 @@
 - **[2026-11-28 00:10 UTC]** Tripulante cai no mar, Hungria se recupera e vence regata na Copa do Mundo da Vela no Rio
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/tripulante-cai-no-mar-hungria-se-recupera-e-vence-regata-na-copa-do-mundo-da-vela-no-rio/)_
 
+- **[2026-11-29 11:04 UTC]** Chile e Peru vencem na Copa do Mundo da Vela, Uruguai segue na disputa e Hungria perto de classificação
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/chile-e-peru-vencem-na-copa-do-mundo-da-vela-uruguai-segue-na-disputa-e-hungria-perto-de-classificacao/)_
+
