@@ -206,3 +206,6 @@
 - **[2026-11-27 18:19 UTC]** Acusados de matar primo de ex candidato à Prefeitura de Rio Branco são condenados
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/11/27/seis-acusados-de-matar-primo-de-ex-candidato-a-prefeitura-de-rio-branco-vao-a-juri-no-ac.ghtml)_
 
+- **[2026-11-29 11:00 UTC]** Com caminhões iluminados, Caravana de Natal da Coca-Cola passa por cinco pontos de Rio Branco; veja trajeto
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/11/29/com-caminhoes-iluminados-caravana-de-natal-da-coca-cola-passa-por-cinco-pontos-de-rio-branco-veja-trajeto.ghtml)_
+
