@@ -80,3 +80,6 @@
 - **[2026-11-26 16:00 UTC]** André do Prado pressiona bancada do PL a apoiar novato para presidir a Alesp
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/andre-do-prado-pressiona-bancada-do-pl-a-apoiar-novato-para-presidir-a-alesp.shtml)_
 
+- **[2026-11-29 14:37 UTC]** Deputados do PL resgatam registros de favorito de André do Prado para presidir Alesp com Lula
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/deputados-do-pl-resgatam-registros-de-favorito-de-andre-do-prado-para-presidir-alesp-com-lula.shtml)_
+
