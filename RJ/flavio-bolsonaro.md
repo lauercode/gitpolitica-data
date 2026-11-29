@@ -11230,3 +11230,6 @@
 - **[2026-11-28 08:13 UTC]** Em fuga nos EUA, Flávio Bolsonaro ataca Dino por suspender suas emendas
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/em-fuga-nos-eua-flavio-bolsonaro-ataca-dino-por-suspender-suas-emendas/)_
 
+- **[2026-11-28 20:30 UTC]** 'Nunca foi líder e jamais será', diz leitor sobre Flávio Bolsonaro tentando ditar ritmo da direita
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2026/11/nunca-foi-lider-e-jamais-sera-diz-leitor-sobre-flavio-bolsonaro-tentando-ditar-ritmo-da-direita.shtml)_
+
