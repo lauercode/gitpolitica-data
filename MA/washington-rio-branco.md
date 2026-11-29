@@ -209,3 +209,6 @@
 - **[2026-11-29 11:00 UTC]** Com caminhões iluminados, Caravana de Natal da Coca-Cola passa por cinco pontos de Rio Branco; veja trajeto
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/11/29/com-caminhoes-iluminados-caravana-de-natal-da-coca-cola-passa-por-cinco-pontos-de-rio-branco-veja-trajeto.ghtml)_
 
+- **[2026-11-29 17:59 UTC]** Policial militar morre aos 29 anos em Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/11/29/policial-militar-morre-aos-29-anos-em-rio-branco.ghtml)_
+
