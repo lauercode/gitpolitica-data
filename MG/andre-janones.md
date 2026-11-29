@@ -374,3 +374,6 @@
 - **[2026-11-28 13:32 UTC]** Em live com Janones, Lula defende Trabuco: ‘Terão muito orgulho’
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/em-live-com-janones-lula-defende-trabuco-terao-muito-orgulho/)_
 
+- **[2026-11-29 10:03 UTC]** Lula participa de corrida do MEC ao lado de Janja, ministros e Janones
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/lula-participa-de-corrida-do-mec-ao-lado-de-janja-ministros-e-janones.shtml)_
+
