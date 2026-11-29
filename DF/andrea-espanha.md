@@ -362,3 +362,6 @@
 - **[2026-11-29 09:15 UTC]** Espanha vai às urnas; moradia e migração estão no centro da disputa
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/internacional/audio/2026-11/espanha-vai-urnas-moradia-e-migracao-estao-no-centro-da-disputa)_
 
+- **[2026-11-29 09:28 UTC]** O que está em jogo para brasileiros na eleição da Espanha
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/o-que-esta-em-jogo-para-brasileiros-na-eleicao-da-espanha.shtml)_
+
