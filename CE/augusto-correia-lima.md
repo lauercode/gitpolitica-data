@@ -17,3 +17,6 @@
 - **[2026-11-29 00:03 UTC]** Fachin enviará ao plenário decisão que autorizou operação da PF contra Augusto Lima, ex-sócio de Vorcaro
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/28/fachin-enviara-ao-plenario-decisao-que-autorizou-operacao-da-pf-contra-augusto-lima-ex-socio-de-vorcaro.ghtml)_
 
+- **[2026-11-28 23:01 UTC]** Quem é Augusto Lima, ex-sócio de Vorcaro preso em nova fase da Compliance Zero
+  _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/11/28/quem-augusto-lima-ex-scio-de-vorcaro-preso-em-nova-fase-da-compliance-zero.ghtml)_
+
