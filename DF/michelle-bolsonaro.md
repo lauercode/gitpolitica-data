@@ -83,3 +83,6 @@
 - **[2026-11-27 17:05 UTC]** Bolsonaro melhora e tem 'funcionamento intestinal espontâneo', diz DF Star
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/bolsonaro-melhora-e-tem-funcionamento-intestinal-espontaneo-diz-df-star.shtml)_
 
+- **[2026-11-29 03:32 UTC]** Michelle Bolsonaro define rumos da direita na disputa pela presidência do Senado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/michelle-bolsonaro-define-rumos-da-direita-na-disputa-pela-presidencia-do-senado/)_
+
