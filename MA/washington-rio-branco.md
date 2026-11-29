@@ -212,3 +212,6 @@
 - **[2026-11-29 17:59 UTC]** Policial militar morre aos 29 anos em Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/11/29/policial-militar-morre-aos-29-anos-em-rio-branco.ghtml)_
 
+- **[2026-11-29 16:47 UTC]** Homem de 57 anos é encontrado morto com lesões no rosto em Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/11/29/homem-de-57-anos-e-encontrado-morto-com-lesoes-no-rosto-em-rio-branco.ghtml)_
+
