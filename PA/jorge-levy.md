@@ -23,3 +23,6 @@
 - **[2026-11-27 20:00 UTC]** PT teme “efeito Levy” enquanto Lula tenta reeditar política econômica do 1º mandato
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/economia/trabuco-pt-teme-efeito-levy-lula-tenta-reeditar-politica-economica-1-mandato/)_
 
+- **[2026-11-28 23:00 UTC]** Diferente de Levy, Trabuco é uma pessoa jeitosa, mas tem muito a aprender com antecessor
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/11/diferente-de-levy-trabuco-e-uma-pessoa-jeitosa-mas-tem-muito-a-aprender-com-antecessor.shtml)_
+
