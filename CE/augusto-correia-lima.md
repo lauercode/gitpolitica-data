@@ -11,3 +11,6 @@
 - **[2026-11-28 22:58 UTC]** Augusto Lima, que voltou a ser preso pela PF, é ligado a petistas da Bahia
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/11/28/augusto-lima-que-voltou-a-ser-preso-pela-pf-e-ligado-a-petistas-da-bahia.ghtml)_
 
+- **[2026-11-28 18:47 UTC]** PF prende Augusto Lima, ex-sócio de Daniel Vorcaro no Banco Master
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/pf-prende-augusto-lima-ex-socio-de-daniel-vorcaro-no-banco-master.shtml)_
+
