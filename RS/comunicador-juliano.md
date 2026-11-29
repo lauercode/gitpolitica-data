@@ -35,3 +35,6 @@
 - **[2026-11-11 13:16 UTC]** Juliano, da dupla com Henrique, faz revisão em helicóptero e brinca: 'canto por vaidade'
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/11/11/juliano-da-dupla-com-henrique-faz-revisao-em-helicoptero-e-brinca-canto-por-vaidade.ghtml)_
 
+- **[2026-11-29 13:25 UTC]** Henrique, da dupla com Juliano, ganha patch de Gustavo Gómez após título do Palmeiras na Libertadores; VÍDEO
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/11/29/sertanejo-henrique-ganha-patch-da-libertadores-de-gustavo-gomez-e-celebra-titulo-do-palmeiras-video.ghtml)_
+
