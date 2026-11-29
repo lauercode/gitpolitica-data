@@ -29,3 +29,6 @@
 - **[2026-11-26 19:29 UTC]** Sobrinho de Brilhante Ustra assumirá vaga de deputado na Câmara pelo RS
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/eleicoes/2026/noticia/2026/11/26/sobrinho-brilhante-ustra-vaga-deputado-camara.ghtml)_
 
+- **[2026-11-29 16:13 UTC]** Sobrinho que assumiu banca de milho após tio perder parte da visão no PI também pode ter problemas de vista sem óculos de proteção: 'tá quebrado'
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/11/29/sobrinho-banca-de-milho-tio-teresina.ghtml)_
+
