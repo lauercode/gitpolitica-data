@@ -14,3 +14,6 @@
 - **[2026-11-20 10:49 UTC]** Alcione ganhará longa-metragem sobre sua vida; Gaby Amarantos será a protagonista
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/11/alcione-ganhara-longa-metragem-sobre-sua-vida-gaby-amarantos-sera-a-protagonista.shtml)_
 
+- **[2026-11-29 10:24 UTC]** Recordar TV festeja os 79 anos da sambista Alcione neste domingo
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/recordar-tv-festeja-os-79-anos-da-sambista-alcione-neste-domingo)_
+
