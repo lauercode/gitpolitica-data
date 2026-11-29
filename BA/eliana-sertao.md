@@ -86,3 +86,6 @@
 - **[2026-11-26 17:57 UTC]** Acidente entre duas motos deixa dois mortos na PB-386, no Sertão da Paraíba
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/11/26/acidente-entre-duas-motos-deixa-dois-mortos-na-pb-386-no-sertao-da-paraiba.ghtml)_
 
+- **[2026-11-29 14:29 UTC]** Homem é preso suspeito de tentar estrangular e agredir namorada no Sertão da Paraíba
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/11/29/homem-e-preso-suspeito-de-tentar-estrangular-e-agredir-namorada-no-sertao-da-paraiba.ghtml)_
+
