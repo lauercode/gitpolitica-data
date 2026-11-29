@@ -368,3 +368,6 @@
 - **[2026-11-29 12:31 UTC]** 'Últimos na fila' da moradia: os brasileiros afetados pela crise habitacional que levou às eleições antecipadas na Espanha
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cqly46kx24j4o?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-11-29 13:40 UTC]** Comparecimento de eleitores na Espanha chega a 45,5% até agora, acima da eleição de 2023
+  _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/11/29/comparecimento-de-eleitores-na-espanha-chega-a-455-pontos-percentuais-at-agora-acima-da-eleio-de-2023.ghtml)_
+
