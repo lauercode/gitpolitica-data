@@ -2840,3 +2840,6 @@
 - **[2026-11-28 14:53 UTC]** Lula pede desculpas à família de FHC após chamar ex-presidente de ‘morto-vivo’
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/28/lula-pede-desculpas-famlia-de-fhc-aps-chamar-ex-presidente-de-morto-vivo.ghtml)_
 
+- **[2026-11-29 12:47 UTC]** Não aceitamos anistia a quem planejou golpe, diz presidente do PT antes de reunião de Lula com PL
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/nao-aceitamos-anistia-a-quem-planejou-golpe-diz-presidente-do-pt-antes-de-reuniao-de-lula-com-pl.shtml)_
+
