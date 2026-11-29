@@ -11233,3 +11233,6 @@
 - **[2026-11-28 20:30 UTC]** 'Nunca foi líder e jamais será', diz leitor sobre Flávio Bolsonaro tentando ditar ritmo da direita
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2026/11/nunca-foi-lider-e-jamais-sera-diz-leitor-sobre-flavio-bolsonaro-tentando-ditar-ritmo-da-direita.shtml)_
 
+- **[2026-11-28 21:29 UTC]** Flávio acusa Dino de “malandragem jurídica” por suspender suas emendas
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/emendas-de-flavio-bolsonaro-dino/)_
+
