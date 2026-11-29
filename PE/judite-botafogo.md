@@ -86,3 +86,6 @@
 - **[2026-11-28 10:00 UTC]** Jogando para escapar de um possível rebaixamento, Botafogo recebe o Bahia pelo Brasileirão
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/jogando-para-escapar-de-um-possivel-rebaixamento-botafogo-recebe-o-bahia-pelo-brasileirao/)_
 
+- **[2026-11-29 02:05 UTC]** Botafogo sofre gol no fim, perde para o Bahia e segue ameaçado pelo rebaixamento
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/botafogo-sofre-gol-no-fim-perde-para-o-bahia-e-segue-ameacado-pelo-rebaixamento/)_
+
