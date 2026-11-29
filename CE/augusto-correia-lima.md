@@ -14,3 +14,6 @@
 - **[2026-11-28 18:47 UTC]** PF prende Augusto Lima, ex-sócio de Daniel Vorcaro no Banco Master
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/pf-prende-augusto-lima-ex-socio-de-daniel-vorcaro-no-banco-master.shtml)_
 
+- **[2026-11-29 00:03 UTC]** Fachin enviará ao plenário decisão que autorizou operação da PF contra Augusto Lima, ex-sócio de Vorcaro
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/28/fachin-enviara-ao-plenario-decisao-que-autorizou-operacao-da-pf-contra-augusto-lima-ex-socio-de-vorcaro.ghtml)_
+
