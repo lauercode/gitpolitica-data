@@ -260,3 +260,6 @@
 - **[2026-11-11 21:00 UTC]** Ministério Público Eleitoral pede inelegibilidade de Roberto Cidade por suspeita de uso de órgão público em campanha no AM
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/11/11/ministerio-publico-eleitoral-pede-inelegibilidade-de-roberto-cidade-por-suspeita-de-uso-de-orgao-publico-em-campanha-no-am.ghtml)_
 
+- **[2026-11-28 22:49 UTC]** MPAM investiga contratos de R$ 54,3 milhões entre Segurança Pública e empresa ligada à família do governador Roberto Cidade
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/11/28/mpam-investiga-contratos-de-r-543-milhoes-entre-seguranca-publica-e-empresa-ligada-a-familia-do-governador-roberto-cidade.ghtml)_
+
