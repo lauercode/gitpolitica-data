@@ -353,3 +353,6 @@
 - **[2026-11-28 23:00 UTC]** Espanha vai às urnas com direita à frente, esquerda buscando virada e ultradireita à espreita
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/espanha-vai-as-urnas-com-direita-a-frente-esquerda-buscando-virada-e-ultradireita-a-espreita.shtml)_
 
+- **[2026-11-29 07:00 UTC]** Eleições na Espanha: entenda o que está em jogo e quem pode vencer
+  _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/11/29/eleicoes-na-espanha-entenda-o-que-esta-em-jogo-e-quem-pode-vencer.ghtml)_
+
