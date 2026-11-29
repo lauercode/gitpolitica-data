@@ -23,3 +23,6 @@
 - **[2026-11-28 22:00 UTC]** PF prende Augusto Lima, ex-sócio de Vorcaro, em nova fase da Operação Compliance Zero
   _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/11/28/pf-prende-augusto-lima-ex-scio-de-vorcaro-em-nova-fase-da-operao-compliance-zero.ghtml)_
 
+- **[2026-11-28 19:35 UTC]** Caso Master: PF prende Augusto Lima, ex-sócio de Vorcaro
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/pf-prende-augusto-lima-ex-socio-de-vorcaro/)_
+
