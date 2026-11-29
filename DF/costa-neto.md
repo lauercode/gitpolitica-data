@@ -44,3 +44,6 @@
 - **[2026-11-16 15:44 UTC]** Moraes rejeita pedido de Bolsonaro para receber visitas de Costa Neto, Marinho e Tereza Cristina
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/16/moraes-rejeita-pedido-de-bolsonaro-para-receber-visitas-de-costa-neto-marinho-e-tereza-cristina.ghtml)_
 
+- **[2026-11-29 10:02 UTC]** Valdemar da Costa Neto afirma que vai se reunir com Lula para discutir anistia a golpistas
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/valdemar-da-costa-neto-afirma-que-vai-se-reunir-com-lula-para-discutir-anistia-a-golpistas/)_
+
