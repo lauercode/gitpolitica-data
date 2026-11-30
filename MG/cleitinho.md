@@ -281,3 +281,6 @@
 - **[2026-11-30 00:21 UTC]** Decisão de Zanin sobre Cleitinho é precedente que pode salvar Van Hattem no STF
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/precedente-zanin-cleitinho-pode-livrar-van-hattem-processo-caso-shor/)_
 
+- **[2026-11-30 04:22 UTC]** Decisão do STF sobre Cleitinho abre caminho para defesa de Van Hattem
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/decisao-do-stf-sobre-cleitinho-abre-caminho-para-defesa-de-van-hattem/)_
+
