@@ -23,3 +23,6 @@
 - **[2026-11-30 08:21 UTC]** ‘Articulador’, ‘muito respeitado’: líderes políticos lamentam a morte de Eunício Oliveira
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/articulador-muito-respeitado-lideres-politicos-lamentam-a-morte-de-eunicio-oliveira/)_
 
+- **[2026-11-30 11:46 UTC]** Lula lamenta morte de Eunício Oliveira: “Diálogo sempre respeitoso”
+  _fonte: [Agência Brasil - Política](https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-lamenta-morte-de-eunicio-oliveira-dialogo-sempre-respeitoso)_
+
