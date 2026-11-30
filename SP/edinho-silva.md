@@ -26,3 +26,6 @@
 - **[2026-11-03 18:16 UTC]** Edinho Silva descarta impeachment de ministros e novos impostos no governo Lula
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/edinho-silva-descarta-impeachment-de-ministros-e-novos-impostos-no-governo-lula/)_
 
+- **[2026-11-29 18:20 UTC]** Carlos Bolsonaro reage a Edinho Silva e critica veto do PT à anistia
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/carlos-bolsonaro-reage-edinho-silva-critica-veto-pt-anistia/)_
+
