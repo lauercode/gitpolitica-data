@@ -56,3 +56,6 @@
 - **[2026-10-28 14:17 UTC]** Carlos Bolsonaro visita Jair e diz que pai ainda tenta 'assimilar' últimos acontecimentos
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/carlos-bolsonaro-visita-jair-e-diz-que-pai-ainda-tenta-assimilar-ultimos-acontecimentos.shtml)_
 
+- **[2026-11-29 18:20 UTC]** Carlos Bolsonaro reage a Edinho Silva e critica veto do PT à anistia
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/carlos-bolsonaro-reage-edinho-silva-critica-veto-pt-anistia/)_
+
