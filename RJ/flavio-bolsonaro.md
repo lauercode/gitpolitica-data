@@ -11248,3 +11248,6 @@
 - **[2026-11-30 19:14 UTC]** Primeira Turma do STF mantém suspensão de passaporte de Flávio Bolsonaro
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/primeira-turma-do-stf-mantem-suspensao-de-passaporte-de-flavio-bolsonaro.shtml)_
 
+- **[2026-11-30 22:05 UTC]** Por unanimidade, STF mantém passaportes de Flávio Bolsonaro cancelados
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/stf-tem-maioria-para-manter-passaportes-de-flavio-bolsonaro-cancelados/)_
+
