@@ -203,3 +203,6 @@
 - **[2026-11-30 08:10 UTC]** Saúde inova para se adaptar às mudanças climáticas
   _fonte: [Valor Econômico](https://valor.globo.com/publicacoes/especiais/revista-inovacao/noticia/2026/11/30/saude-inova-para-se-adaptar-as-mudancas-climaticas.ghtml)_
 
+- **[2026-11-30 10:37 UTC]** Saúde indígena no AM perde 85% das embarcações em três anos; MPF aciona a Justiça contra a União
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/11/30/saude-indigena-no-am-perde-85percent-das-embarcacoes-em-tres-anos-mpf-aciona-a-justica-contra-a-uniao.ghtml)_
+
