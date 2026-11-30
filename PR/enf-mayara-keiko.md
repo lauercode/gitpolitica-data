@@ -17,3 +17,6 @@
 - **[2026-11-16 11:05 UTC]** Keiko deixa Peru em meio a visita de Leão 14 e reaviva críticas de papa a Fujimori
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/keiko-deixa-peru-em-meio-a-visita-de-leao-14-e-reaviva-criticas-de-papa-a-fujimori.shtml)_
 
+- **[2026-11-30 11:59 UTC]** Em Callao, guerra de Keiko contra o crime choca-se com realidade de insegurança
+  _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/11/30/em-callao-guerra-de-keiko-contra-o-crime-choca-se-com-realidade-de-inseguranca.ghtml)_
+
