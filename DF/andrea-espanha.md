@@ -425,3 +425,6 @@
 - **[2026-11-30 18:27 UTC]** Direita vence na Espanha e Duterte é julgado em Haia
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/internacional/audio/2026-11/direita-vence-na-espanha-e-duterte-e-julgado-em-haia)_
 
+- **[2026-11-30 14:47 UTC]** Após derrota de Sánchez, Lula parabeniza presidente do PP, de centro-direita, por vitória na Espanha
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/11/30/apos-derrota-de-sanchez-lula-parabeniza-futuro-premie-de-direita-da-espanha.ghtml)_
+
