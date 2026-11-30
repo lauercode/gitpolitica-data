@@ -200,3 +200,6 @@
 - **[2026-11-27 17:09 UTC]** Músico é baleado e morto em tentativa de roubo na Vila da Saúde, zona sul de São Paulo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/11/musico-e-baleado-e-morto-em-tentativa-de-roubo-na-vila-da-saude-zona-sul-de-sao-paulo.shtml)_
 
+- **[2026-11-30 08:10 UTC]** Saúde inova para se adaptar às mudanças climáticas
+  _fonte: [Valor Econômico](https://valor.globo.com/publicacoes/especiais/revista-inovacao/noticia/2026/11/30/saude-inova-para-se-adaptar-as-mudancas-climaticas.ghtml)_
+
