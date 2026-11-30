@@ -221,3 +221,6 @@
 - **[2026-11-30 20:47 UTC]** Vila Natalina 2026: Mais de 50 vagas são abertas para credenciamento de empreendedores em Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/11/30/vila-natalina-2026-mais-de-50-vagas-sao-abertas-para-credenciamento-de-empreendedores-em-rio-branco.ghtml)_
 
+- **[2026-11-30 14:15 UTC]** Prefeito exonera coordenador da Defesa Civil e troca comando de mais dois órgãos em Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/11/30/prefeito-troca-comando-de-mais-tres-orgaos-em-rio-branco.ghtml)_
+
