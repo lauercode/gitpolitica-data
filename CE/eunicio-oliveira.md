@@ -14,3 +14,6 @@
 - **[2026-11-30 08:00 UTC]** Eunício Oliveira, deputado e ex-presidente do Senado, morre aos 74 anos
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/30/eunicio-oliveira-deputado-e-ex-presidente-do-senado-morre-aos-74-anos.ghtml)_
 
+- **[2026-11-30 09:20 UTC]** Morre Eunício Oliveira, deputado federal e ex-presidente do Senado
+  _fonte: [Agência Brasil - Política](https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/morre-eunicio-oliveira-deputado-federal-e-ex-presidente-do-senado)_
+
