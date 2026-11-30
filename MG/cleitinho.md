@@ -278,3 +278,6 @@
 - **[2026-11-28 12:57 UTC]** Cleitinho é 'figura especial' e 'fenômeno na política' de MG, diz Lula
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/cleitinho-e-figura-especial-e-fenomeno-na-politica-de-mg-diz-lula.shtml)_
 
+- **[2026-11-30 00:21 UTC]** Decisão de Zanin sobre Cleitinho é precedente que pode salvar Van Hattem no STF
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/precedente-zanin-cleitinho-pode-livrar-van-hattem-processo-caso-shor/)_
+
