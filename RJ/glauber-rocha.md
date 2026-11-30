@@ -8,3 +8,6 @@
 - **[2026-10-09 14:34 UTC]** Filme de Glauber Rocha ressurge após ostracismo com restauro em 6K
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/10/filme-de-glauber-rocha-ressurge-apos-ostracismo-com-restauro-em-6k.shtml)_
 
+- **[2026-11-30 08:24 UTC]** SP: Cinemateca Brasileira exibe filmes restaurados de Glauber Rocha
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/cultura/audio/2026-11/sp-cinemateca-brasileira-exibe-filmes-restaurados-de-glauber-rocha)_
+
