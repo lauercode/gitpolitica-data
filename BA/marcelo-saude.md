@@ -206,3 +206,6 @@
 - **[2026-11-30 10:37 UTC]** Saúde indígena no AM perde 85% das embarcações em três anos; MPF aciona a Justiça contra a União
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/11/30/saude-indigena-no-am-perde-85percent-das-embarcacoes-em-tres-anos-mpf-aciona-a-justica-contra-a-uniao.ghtml)_
 
+- **[2026-11-30 19:25 UTC]** Saúde lança sistema para prever poluição em terras indígenas
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/meio-ambiente/audio/2026-11/saude-lanca-sistema-para-prever-poluicao-em-terras-indigenas)_
+
