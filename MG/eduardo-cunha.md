@@ -23,3 +23,6 @@
 - **[2026-11-09 10:14 UTC]** Eduardo Cunha culpa Nikolas Ferreira por derrota de Flávio
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/eduardo-cunha-culpa-nikolas-ferreira-por-derrota-de-flavio/)_
 
+- **[2026-11-30 16:15 UTC]** STF mantém livro publicado sob o pseudônimo 'Eduardo Cunha' fora de circulação
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/11/stf-mantem-livro-publicado-sob-o-pseudonimo-eduardo-cunha-fora-de-circulacao.shtml)_
+
