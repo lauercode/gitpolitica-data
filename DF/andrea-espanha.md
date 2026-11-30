@@ -422,3 +422,6 @@
 - **[2026-11-30 14:18 UTC]** Lula reconhece vitória da direita na Espanha: "vontade do povo"
   _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-11/lula-reconhece-vitoria-da-direita-na-espanha-vontade-do-povo)_
 
+- **[2026-11-30 18:27 UTC]** Direita vence na Espanha e Duterte é julgado em Haia
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/internacional/audio/2026-11/direita-vence-na-espanha-e-duterte-e-julgado-em-haia)_
+
