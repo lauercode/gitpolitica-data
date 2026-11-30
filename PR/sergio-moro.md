@@ -185,3 +185,6 @@
 - **[2026-11-27 13:16 UTC]** Sergio Moro anuncia nomes para a Casa Civil e a Procuradoria-Geral do Estado do Paraná
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/11/27/moro-anuncio-casa-civil-procuradoria-geral-parana.ghtml)_
 
+- **[2026-11-30 19:05 UTC]** Sergio Moro, governador eleito, entrega proposta para que Paraná passe de 24 para 20 secretarias; veja mudanças
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/11/30/sergio-moro-reduz-secretarias-parana-mudancas.ghtml)_
+
