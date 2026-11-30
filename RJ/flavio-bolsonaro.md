@@ -11236,3 +11236,6 @@
 - **[2026-11-28 21:29 UTC]** Flávio acusa Dino de “malandragem jurídica” por suspender suas emendas
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/emendas-de-flavio-bolsonaro-dino/)_
 
+- **[2026-11-29 23:00 UTC]** Advogado cedeu casa e bancou parte da festa de Flávio Bolsonaro na apuração do segundo turno
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/advogado-cedeu-casa-e-bancou-parte-da-festa-de-flavio-bolsonaro-na-apuracao-do-segundo-turno.shtml)_
+
