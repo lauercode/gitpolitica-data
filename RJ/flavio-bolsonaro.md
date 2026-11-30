@@ -11239,3 +11239,6 @@
 - **[2026-11-29 23:00 UTC]** Advogado cedeu casa e bancou parte da festa de Flávio Bolsonaro na apuração do segundo turno
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/advogado-cedeu-casa-e-bancou-parte-da-festa-de-flavio-bolsonaro-na-apuracao-do-segundo-turno.shtml)_
 
+- **[2026-11-30 16:25 UTC]** Dino segue Moraes e vota por manter passaportes de Flávio suspensos
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-segue-moraes-e-vota-por-manter-passaportes-de-flavio-suspensos)_
+
