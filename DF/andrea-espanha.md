@@ -380,3 +380,6 @@
 - **[2026-11-29 17:44 UTC]** Espanha se encaminha para ter o maior comparecimento às urnas em 30 anos
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/espanha-se-encaminha-para-ter-o-maior-comparecimento-as-urnas-em-30-anos.shtml)_
 
+- **[2026-11-29 17:15 UTC]** Direita vence eleição na Espanha e poderá governar com ultradireita fortalecida
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/boca-de-urna-na-espanha-indica-vitoria-da-direita-que-pode-governar-com-a-ultradireita.shtml)_
+
