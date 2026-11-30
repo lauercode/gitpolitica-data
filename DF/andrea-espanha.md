@@ -383,3 +383,6 @@
 - **[2026-11-29 17:15 UTC]** Direita vence eleição na Espanha e poderá governar com ultradireita fortalecida
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/boca-de-urna-na-espanha-indica-vitoria-da-direita-que-pode-governar-com-a-ultradireita.shtml)_
 
+- **[2026-11-30 00:08 UTC]** Conservadores vencem na Espanha e podem governar com direita radical pela primeira vez
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss)_
+
