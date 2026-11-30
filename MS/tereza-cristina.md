@@ -98,3 +98,6 @@
 - **[2026-11-27 14:15 UTC]** Encontro de Tereza Cristina com Alcolumbre acende alerta no PL sobre disputa no Senado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/encontro-de-tereza-cristina-com-alcolumbre-acende-alerta-no-pl-sobre-disputa-no-senado/)_
 
+- **[2026-11-30 00:23 UTC]** Do que a senadora Tereza Cristina ainda não seu conta
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/vozes/alexandre-garcia/alexandre-garcia-critica-fala-de-tereza-cristina-sobre-ruptura/)_
+
