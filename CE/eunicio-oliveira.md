@@ -20,3 +20,6 @@
 - **[2026-11-30 12:56 UTC]** Ex-senador Eunício Oliveira morre aos 74 anos
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/ex-senador-eunicio-oliveira-morre-74-anos/)_
 
+- **[2026-11-30 08:21 UTC]** ‘Articulador’, ‘muito respeitado’: líderes políticos lamentam a morte de Eunício Oliveira
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/articulador-muito-respeitado-lideres-politicos-lamentam-a-morte-de-eunicio-oliveira/)_
+
