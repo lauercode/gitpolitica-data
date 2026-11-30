@@ -908,3 +908,6 @@
 - **[2026-11-28 09:36 UTC]** Lula vai se reunir com ministros do STF e Alcolumbre, que indica Salomão para a corte
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/11/lula-vai-se-reunir-com-ministros-do-stf-e-alcolumbre-que-indica-salomao-para-a-corte.shtml)_
 
+- **[2026-11-30 22:25 UTC]** Alcolumbre e ministros sugerem presidente do STJ para vaga no Supremo
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/30/alcolumbre-e-ministros-sugerem-presidente-do-stj-para-vaga-no-supremo.ghtml)_
+
