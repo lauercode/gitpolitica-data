@@ -11,3 +11,6 @@
 - **[2026-09-23 11:57 UTC]** Zanin nega pedido de Alessandro Vieira para obrigar Senado a instalar CPI do Master
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/09/23/zanin-nega-pedido-de-alessandro-vieira-para-obrigar-alcolumbre-a-instalar-cpi-do-master.ghtml)_
 
+- **[2026-11-30 17:42 UTC]** Alessandro Vieira critica atuação do presidente do Senado no caso Master: 'Com Alcolumbre, não teremos apuração de nada'
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/alessandro-vieira-entrevista-estudio-i.ghtml)_
+
