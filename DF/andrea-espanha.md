@@ -419,3 +419,6 @@
 - **[2026-11-30 06:34 UTC]** Quem é Alberto Núñez Feijoó, que se prepara para suceder Sánchez na Espanha
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/mundo/quem-e-alberto-nunez-feijoo-que-se-prepara-para-suceder-sanchez-na-espanha/)_
 
+- **[2026-11-30 14:18 UTC]** Lula reconhece vitória da direita na Espanha: "vontade do povo"
+  _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-11/lula-reconhece-vitoria-da-direita-na-espanha-vontade-do-povo)_
+
