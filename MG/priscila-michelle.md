@@ -122,3 +122,6 @@
 - **[2026-11-28 23:31 UTC]** Michelle será decisiva na escolha de candidatura da direita à chefia do Senado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/michelle-sera-decisiva-na-escolha-de-candidatura-da-direita-a-chefia-do-senado/)_
 
+- **[2026-11-30 14:31 UTC]** Médicos de Bolsonaro defendem Michelle após críticas à alimentação do ex-presidente
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/medicos-bolsonaro-defendem-michelle-criticas-alimentacao-ex-presidente/)_
+
