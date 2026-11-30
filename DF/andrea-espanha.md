@@ -395,3 +395,6 @@
 - **[2026-11-29 14:53 UTC]** Espanha tem maior participação nas eleições em 40 anos
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/mundo/espanha-tem-maior-participacao-nas-eleicoes-em-40-anos/)_
 
+- **[2026-11-29 21:48 UTC]** Macron, Trump e Milei parabenizam Feijóo após vitória do Partido Popular na eleição da Espanha
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/macron-milei-e-espriella-parabenizam-feijoo-apos-vitoria-do-partido-popular-na-eleicao-da-espanha.shtml)_
+
