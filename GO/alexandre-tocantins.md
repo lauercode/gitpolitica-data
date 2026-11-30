@@ -428,3 +428,6 @@
 - **[2026-11-30 12:41 UTC]** Veja concursos abertos e previstos no Tocantins com salários de até R$ 21,9 mil
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/11/30/veja-concursos-abertos-e-previstos-no-tocantins-com-salarios-de-ate-r-219-mil.ghtml)_
 
+- **[2026-11-30 21:49 UTC]** STF dá 15 dias para Tocantins informar plano contra desmatamento e queimadas
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/11/30/stf-da-15-dias-para-tocantins-informar-plano-contra-desmatamento-e-queimadas.ghtml)_
+
