@@ -425,3 +425,6 @@
 - **[2026-11-27 23:48 UTC]** Polícia encontra 27 kg de cocaína enterrados em área de mata no interior do Tocantins
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/11/27/policia-encontra-27-kg-de-cocaina-enterrados-em-area-de-mata-no-interior-do-tocantins.ghtml)_
 
+- **[2026-11-30 12:41 UTC]** Veja concursos abertos e previstos no Tocantins com salários de até R$ 21,9 mil
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/11/30/veja-concursos-abertos-e-previstos-no-tocantins-com-salarios-de-ate-r-219-mil.ghtml)_
+
