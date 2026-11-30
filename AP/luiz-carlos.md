@@ -56,3 +56,6 @@
 - **[2026-11-28 07:02 UTC]** Luiz Carlos da Vila recebe homenagem no Cena Musical, da TV Brasil
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/luiz-carlos-da-vila-recebe-homenagem-no-cena-musical-da-tv-brasil)_
 
+- **[2026-11-30 03:30 UTC]** Luiz Carlos Trabuco: o que pensa o escolhido de Lula para comandar a economia - O Assunto #1855
+  _fonte: [G1 - Política:](https://g1.globo.com/podcast/o-assunto/noticia/2026/11/30/luiz-carlos-trabuco-o-que-pensa-o-escolhido-de-lula-para-comandar-a-economia-o-assunto-1855.ghtml)_
+
