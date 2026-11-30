@@ -431,3 +431,6 @@
 - **[2026-11-30 17:35 UTC]** Vox, de extrema direita, exige deportações para formar governo na Espanha
   _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/11/30/partido-de-extrema-direita-da-espanha-exige-deportaes-antes-de-formar-coalizo-com-o-pp-vencedor-da-eleio.ghtml)_
 
+- **[2026-11-30 17:11 UTC]** Bolsas na Europa perdem fôlego e ficam estáveis apesar de recuperação em techs e otimismo com eleições na Espanha
+  _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/11/30/bolsas-na-europa-perdem-folego-e-ficam-estaveis-apesar-de-recuperacao-em-techs-e-otimismo-com-eleicoes-na-espanha.ghtml)_
+
