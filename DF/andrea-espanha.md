@@ -416,3 +416,6 @@
 - **[2026-11-30 11:24 UTC]** Sánchez renuncia à liderança do Partido Socialista da Espanha após derrota eleitoral
   _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/11/30/snchez-renuncia-liderana-do-partido-socialista-da-espanha-aps-derrota-eleitoral.ghtml)_
 
+- **[2026-11-30 06:34 UTC]** Quem é Alberto Núñez Feijoó, que se prepara para suceder Sánchez na Espanha
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/mundo/quem-e-alberto-nunez-feijoo-que-se-prepara-para-suceder-sanchez-na-espanha/)_
+
