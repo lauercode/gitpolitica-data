@@ -2843,3 +2843,6 @@
 - **[2026-11-29 12:47 UTC]** Não aceitamos anistia a quem planejou golpe, diz presidente do PT antes de reunião de Lula com PL
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/nao-aceitamos-anistia-a-quem-planejou-golpe-diz-presidente-do-pt-antes-de-reuniao-de-lula-com-pl.shtml)_
 
+- **[2026-11-30 14:47 UTC]** Após derrota de Sánchez, Lula parabeniza presidente do PP, de centro-direita, por vitória na Espanha
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/11/30/apos-derrota-de-sanchez-lula-parabeniza-futuro-premie-de-direita-da-espanha.ghtml)_
+
