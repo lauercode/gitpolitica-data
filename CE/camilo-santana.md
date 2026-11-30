@@ -38,3 +38,6 @@
 - **[2026-11-27 12:52 UTC]** Lula define Camilo Santana para comandar Casa Civil, dizem aliados
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/lula-define-camilo-santana-para-comandar-casa-civil-dizem-aliados.shtml)_
 
+- **[2026-11-30 11:12 UTC]** STJ barra recurso de vereador condenado por dizer que veria Camilo Santana algemado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/stj-barra-recurso-de-vereador-condenado-por-dizer-que-veria-camilo-santana-algemado/)_
+
