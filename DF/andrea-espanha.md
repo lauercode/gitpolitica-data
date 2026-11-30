@@ -374,3 +374,6 @@
 - **[2026-11-29 10:10 UTC]** Espanha vai às urnas em eleição legislativa que pode fortalecer a guinada à direita na Europa
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/mundo/espanha-vai-as-urnas-em-eleicao-legislativa-que-pode-fortalecer-a-guinada-a-direita-na-europa/)_
 
+- **[2026-11-29 21:07 UTC]** Fantasma autoritário se aproxima do poder em uma Espanha que se coloriu na democracia
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/fantasma-autoritario-se-aproxima-do-poder-em-uma-espanha-que-se-coloriu-na-democracia.shtml)_
+
