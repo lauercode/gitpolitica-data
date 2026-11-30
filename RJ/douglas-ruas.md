@@ -194,3 +194,6 @@
 - **[2026-11-25 16:35 UTC]** Assembleia do RJ articula aumento de salário para Douglas Ruas e secretários
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/assembleia-do-rj-articula-aumento-de-salario-para-douglas-ruas-e-secretarios.shtml)_
 
+- **[2026-11-30 18:41 UTC]** Governador eleito do Rio, Douglas Ruas anuncia cinco secretários
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/30/governador-eleito-do-rio-douglas-ruas-anuncia-cinco-secretarios.ghtml)_
+
