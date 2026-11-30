@@ -11245,3 +11245,6 @@
 - **[2026-11-30 21:58 UTC]** Primeira Turma do STF tem maioria para manter medidas cautelares impostas a Flávio Bolsonaro
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/11/30/primeira-turma-do-stf-tem-maioria-para-manter-medidas-cautelares-impostas-a-flavio-bolsonaro.ghtml)_
 
+- **[2026-11-30 19:14 UTC]** Primeira Turma do STF mantém suspensão de passaporte de Flávio Bolsonaro
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/primeira-turma-do-stf-mantem-suspensao-de-passaporte-de-flavio-bolsonaro.shtml)_
+
