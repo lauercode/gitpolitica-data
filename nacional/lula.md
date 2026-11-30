@@ -2846,3 +2846,6 @@
 - **[2026-11-30 14:47 UTC]** Após derrota de Sánchez, Lula parabeniza presidente do PP, de centro-direita, por vitória na Espanha
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/11/30/apos-derrota-de-sanchez-lula-parabeniza-futuro-premie-de-direita-da-espanha.ghtml)_
 
+- **[2026-11-30 18:55 UTC]** Valdemar diz que teve aval de Bolsonaro para encontrar Lula e deixa em aberto chance de nova reunião
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/30/valdemar-diz-que-teve-aval-de-bolsonaro-para-encontrar-lula-e-deixa-em-aberto-chance-de-nova-reuniao.ghtml)_
+
