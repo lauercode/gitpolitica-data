@@ -11251,3 +11251,6 @@
 - **[2026-11-30 22:05 UTC]** Por unanimidade, STF mantém passaportes de Flávio Bolsonaro cancelados
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/stf-tem-maioria-para-manter-passaportes-de-flavio-bolsonaro-cancelados/)_
 
+- **[2026-11-30 22:22 UTC]** Por unanimidade, 1ª Turma do STF mantém passaportes de Flávio Bolsonaro cancelados
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/30/por-unanimidade-1a-turma-do-stf-mantem-passaportes-de-flavio-bolsonaro-cancelados.ghtml)_
+
