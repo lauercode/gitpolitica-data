@@ -11242,3 +11242,6 @@
 - **[2026-11-30 16:25 UTC]** Dino segue Moraes e vota por manter passaportes de Flávio suspensos
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-segue-moraes-e-vota-por-manter-passaportes-de-flavio-suspensos)_
 
+- **[2026-11-30 21:58 UTC]** Primeira Turma do STF tem maioria para manter medidas cautelares impostas a Flávio Bolsonaro
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/11/30/primeira-turma-do-stf-tem-maioria-para-manter-medidas-cautelares-impostas-a-flavio-bolsonaro.ghtml)_
+
