@@ -35,3 +35,6 @@
 - **[2026-11-30 18:22 UTC]** Café diário pode alterar funcionamento do intestino, aponta estudo
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/cartalab/cafe-diario-pode-alterar-funcionamento-do-intestino-aponta-estudo/)_
 
+- **[2026-11-30 16:02 UTC]** Café com açúcar, adoçante ou puro: qual é a melhor opção para a saúde?
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/bem-estar/cafe-com-acucar-adocante-ou-puro-qual-e-a-melhor-opcao-para-a-saude/)_
+
