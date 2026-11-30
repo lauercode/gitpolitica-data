@@ -32,3 +32,6 @@
 - **[2026-10-24 20:04 UTC]** Ana Maria Braga faz apelo para que brasileiros votem no segundo turno
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/10/ana-maria-braga-faz-apelo-para-que-brasileiros-votem-no-segundo-turno.shtml)_
 
+- **[2026-11-30 16:11 UTC]** Ana Maria Braga comemora título do Palmeiras na Libertadores durante o Mais Você
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/11/ana-maria-braga-comemora-titulo-do-palmeiras-na-libertadores-durante-o-mais-voce.shtml)_
+
