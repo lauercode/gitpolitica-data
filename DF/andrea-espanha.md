@@ -404,3 +404,6 @@
 - **[2026-11-30 08:18 UTC]** Pedro Sánchez deixa comando do PSOE após derrota eleitoral na Espanha
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/pedro-sanchez-deixa-comando-do-psoe-apos-derrota-eleitoral-na-espanha.shtml)_
 
+- **[2026-11-30 12:40 UTC]** As razões para a vitória da direita na Espanha — e o que pode mudar se a direita radical entrar no governo
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cmq8l3vqyl4zo?at_medium=RSS&at_campaign=rss)_
+
