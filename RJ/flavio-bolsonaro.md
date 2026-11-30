@@ -11254,3 +11254,6 @@
 - **[2026-11-30 22:22 UTC]** Por unanimidade, 1ª Turma do STF mantém passaportes de Flávio Bolsonaro cancelados
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/30/por-unanimidade-1a-turma-do-stf-mantem-passaportes-de-flavio-bolsonaro-cancelados.ghtml)_
 
+- **[2026-11-30 18:55 UTC]** Valdemar diz que teve aval de Bolsonaro para encontrar Lula e deixa em aberto chance de nova reunião
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/30/valdemar-diz-que-teve-aval-de-bolsonaro-para-encontrar-lula-e-deixa-em-aberto-chance-de-nova-reuniao.ghtml)_
+
