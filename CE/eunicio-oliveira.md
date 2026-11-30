@@ -26,3 +26,6 @@
 - **[2026-11-30 11:46 UTC]** Lula lamenta morte de Eunício Oliveira: “Diálogo sempre respeitoso”
   _fonte: [Agência Brasil - Política](https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-lamenta-morte-de-eunicio-oliveira-dialogo-sempre-respeitoso)_
 
+- **[2026-11-30 16:09 UTC]** Relatorias em temas econômicos marcam trajetória parlamentar de Eunício Oliveira
+  _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1324083-relatorias-em-temas-economicos-marcam-trajetoria-parlamentar-de-eunicio-oliveira)_
+
