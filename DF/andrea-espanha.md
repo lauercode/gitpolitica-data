@@ -392,3 +392,6 @@
 - **[2026-11-29 19:47 UTC]** Sánchez reconhece a derrota na Espanha: ‘É uma noite triste para o nosso país’
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/mundo/sanchez-reconhece-derrota-na-espanha-e-uma-noite-triste-para-o-nosso-pais/)_
 
+- **[2026-11-29 14:53 UTC]** Espanha tem maior participação nas eleições em 40 anos
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/mundo/espanha-tem-maior-participacao-nas-eleicoes-em-40-anos/)_
+
