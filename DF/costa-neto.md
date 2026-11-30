@@ -47,3 +47,6 @@
 - **[2026-11-29 10:02 UTC]** Valdemar da Costa Neto afirma que vai se reunir com Lula para discutir anistia a golpistas
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/valdemar-da-costa-neto-afirma-que-vai-se-reunir-com-lula-para-discutir-anistia-a-golpistas/)_
 
+- **[2026-11-30 17:13 UTC]** Valdemar Costa Neto diz que pode remarcar encontro com Lula e elogia escolha de Trabuco para Fazenda
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/valdemar-costa-neto-entevista-estudioi.ghtml)_
+
