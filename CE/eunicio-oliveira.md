@@ -8,3 +8,6 @@
 - **[2026-11-30 03:15 UTC]** Morre aos 74 anos o deputado Eunício Oliveira, ex-senador e ex-presidente do Congresso Nacional
   _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1323916-morre-aos-74-anos-o-deputado-eunicio-oliveira-ex-senador-e-ex-presidente-do-congresso-nacional)_
 
+- **[2026-11-29 21:59 UTC]** Morre o deputado Eunício Oliveira, que presidiu o Senado e foi ministro de Lula
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/morre-o-deputado-eunicio-oliveira-que-presidiu-o-senado-e-foi-ministro-de-lula.shtml)_
+
