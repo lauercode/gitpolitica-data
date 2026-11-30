@@ -86,3 +86,6 @@
 - **[2026-11-29 03:32 UTC]** Michelle Bolsonaro define rumos da direita na disputa pela presidência do Senado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/michelle-bolsonaro-define-rumos-da-direita-na-disputa-pela-presidencia-do-senado/)_
 
+- **[2026-11-30 13:44 UTC]** Procuradoria Eleitoral pede rejeição de contas da chapa de Michelle Bolsonaro ao Senado
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/11/30/mp-eleitoral-pede-rejeicao-das-contas-de-michelle-bolsonaro-por-irregularidades.ghtml)_
+
