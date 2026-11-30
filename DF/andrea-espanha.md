@@ -386,3 +386,6 @@
 - **[2026-11-30 00:08 UTC]** Conservadores vencem na Espanha e podem governar com direita radical pela primeira vez
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-11-29 19:59 UTC]** Espanha vira para a direita após 8 anos de governo socialista
+  _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/11/29/direita-lidera-boca-de-urna-na-espanha-e-fica-perto-de-maioria-no-parlamento.ghtml)_
+
