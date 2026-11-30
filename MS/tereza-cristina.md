@@ -101,3 +101,6 @@
 - **[2026-11-30 00:23 UTC]** Do que a senadora Tereza Cristina ainda não seu conta
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/vozes/alexandre-garcia/alexandre-garcia-critica-fala-de-tereza-cristina-sobre-ruptura/)_
 
+- **[2026-11-30 00:23 UTC]** Do que a senadora Tereza Cristina ainda não se deu conta
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/vozes/alexandre-garcia/alexandre-garcia-critica-fala-de-tereza-cristina-sobre-ruptura/)_
+
