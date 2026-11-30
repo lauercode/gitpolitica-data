@@ -89,3 +89,6 @@
 - **[2026-11-30 13:44 UTC]** Procuradoria Eleitoral pede rejeição de contas da chapa de Michelle Bolsonaro ao Senado
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/11/30/mp-eleitoral-pede-rejeicao-das-contas-de-michelle-bolsonaro-por-irregularidades.ghtml)_
 
+- **[2026-11-30 16:57 UTC]** Ministério Público Eleitoral defende rejeição de contas de Michelle Bolsonaro ao Senado
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/ministerio-publico-eleitoral-defende-rejeicao-de-contas-de-michelle-bolsonaro-ao-senado.shtml)_
+
