@@ -92,3 +92,6 @@
 - **[2026-11-30 11:00 UTC]** Homem é preso suspeito de agredir mulher, no Sertão da Paraíba
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/11/30/homem-e-preso-suspeito-de-agredir-mulher-no-sertao-da-paraiba.ghtml)_
 
+- **[2026-11-30 18:14 UTC]** Homem morre após ser baleado em ação policial no Sertão da PB
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/11/30/homem-morre-apos-ser-baleado-em-acao-policial-no-sertao-da-pb.ghtml)_
+
