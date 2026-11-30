@@ -413,3 +413,6 @@
 - **[2026-11-30 12:10 UTC]** Vitória conservadora e avanço do Vox na Espanha impulsionam extrema direita na Europa
   _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/11/30/vitria-conservadora-e-avano-do-vox-na-espanha-impulsionam-extrema-direita-na-europa.ghtml)_
 
+- **[2026-11-30 11:24 UTC]** Sánchez renuncia à liderança do Partido Socialista da Espanha após derrota eleitoral
+  _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/11/30/snchez-renuncia-liderana-do-partido-socialista-da-espanha-aps-derrota-eleitoral.ghtml)_
+
