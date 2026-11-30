@@ -401,3 +401,6 @@
 - **[2026-11-30 08:00 UTC]** Bloco da direita vence na Espanha
   _fonte: [Valor Econômico](https://valor.globo.com/impresso/noticia/2026/11/30/bloco-da-direita-vence-na-espanha.ghtml)_
 
+- **[2026-11-30 08:18 UTC]** Pedro Sánchez deixa comando do PSOE após derrota eleitoral na Espanha
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/pedro-sanchez-deixa-comando-do-psoe-apos-derrota-eleitoral-na-espanha.shtml)_
+
