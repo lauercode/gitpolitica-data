@@ -137,3 +137,6 @@
 - **[2026-11-28 12:31 UTC]** Resumo da semana: Câmara desafia STF para salvar mandato e imunidade de Van Hattem
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/resumo-da-semana-camara-desafia-stf-para-salvar-mandato-e-imunidade-de-van-hattem/)_
 
+- **[2026-11-30 00:21 UTC]** Decisão de Zanin sobre Cleitinho é precedente que pode salvar Van Hattem no STF
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/precedente-zanin-cleitinho-pode-livrar-van-hattem-processo-caso-shor/)_
+
