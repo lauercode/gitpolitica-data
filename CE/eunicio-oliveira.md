@@ -29,3 +29,6 @@
 - **[2026-11-30 16:09 UTC]** Relatorias em temas econômicos marcam trajetória parlamentar de Eunício Oliveira
   _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1324083-relatorias-em-temas-economicos-marcam-trajetoria-parlamentar-de-eunicio-oliveira)_
 
+- **[2026-11-30 12:57 UTC]** Lula lamenta morte do ex-ministro e deputado Eunício Oliveira
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/11/30/lula-lamenta-morte-do-ex-ministro-e-deputado-eunicio-oliveira.ghtml)_
+
