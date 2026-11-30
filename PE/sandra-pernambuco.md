@@ -92,3 +92,6 @@
 - **[2026-11-26 18:50 UTC]** 'Não teve motivação', diz médica paraibana que foi agredida por homem com barra de ferro em unidade de saúde de Pernambuco
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/11/26/nao-teve-motivacao-diz-medica-paraibana-que-foi-agredida-por-homem-com-barra-de-ferro-em-unidade-de-saude-de-pernambuco.ghtml)_
 
+- **[2026-11-30 06:00 UTC]** Pesquisadores tentam retomar estudos após incêndio na Universidade Federal de Pernambuco
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ciencia/2026/11/pesquisadores-tentam-retomar-estudos-apos-incendio-na-universidade-federal-de-pernambuco.shtml)_
+
