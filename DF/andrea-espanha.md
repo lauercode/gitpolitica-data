@@ -377,3 +377,6 @@
 - **[2026-11-29 21:07 UTC]** Fantasma autoritário se aproxima do poder em uma Espanha que se coloriu na democracia
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/fantasma-autoritario-se-aproxima-do-poder-em-uma-espanha-que-se-coloriu-na-democracia.shtml)_
 
+- **[2026-11-29 17:44 UTC]** Espanha se encaminha para ter o maior comparecimento às urnas em 30 anos
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/espanha-se-encaminha-para-ter-o-maior-comparecimento-as-urnas-em-30-anos.shtml)_
+
