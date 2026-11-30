@@ -389,3 +389,6 @@
 - **[2026-11-29 19:59 UTC]** Espanha vira para a direita após 8 anos de governo socialista
   _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/11/29/direita-lidera-boca-de-urna-na-espanha-e-fica-perto-de-maioria-no-parlamento.ghtml)_
 
+- **[2026-11-29 19:47 UTC]** Sánchez reconhece a derrota na Espanha: ‘É uma noite triste para o nosso país’
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/mundo/sanchez-reconhece-derrota-na-espanha-e-uma-noite-triste-para-o-nosso-pais/)_
+
