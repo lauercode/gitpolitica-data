@@ -50,3 +50,6 @@
 - **[2026-11-17 19:14 UTC]** PF indicia 17 por fraude em compra de respiradores na pandemia; Rui Costa fica fora
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/17/pf-indicia-17-pessoas-por-fraude-em-compra-de-respiradores-na-pandemia-mas-poupa-rui-costa.ghtml)_
 
+- **[2026-11-30 14:02 UTC]** Rui Costa articula, mas Minas e Energia pode seguir com Silveira
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/11/rui-costa-articula-mas-minas-e-energia-pode-seguir-com-silveira.shtml)_
+
