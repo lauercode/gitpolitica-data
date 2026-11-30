@@ -23,3 +23,6 @@
 - **[2026-11-29 11:04 UTC]** Chile e Peru vencem na Copa do Mundo da Vela, Uruguai segue na disputa e Hungria perto de classificação
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/chile-e-peru-vencem-na-copa-do-mundo-da-vela-uruguai-segue-na-disputa-e-hungria-perto-de-classificacao/)_
 
+- **[2026-11-30 02:10 UTC]** Brasil enfrentará Ucrânia, Malásia e Polônia nas oitavas da Copa do Mundo da Vela
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/brasil-enfrentara-ucrania-malasia-e-polonia-nas-oitavas-da-copa-do-mundo-da-vela/)_
+
