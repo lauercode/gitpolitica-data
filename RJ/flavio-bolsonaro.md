@@ -11257,3 +11257,6 @@
 - **[2026-11-30 18:55 UTC]** Valdemar diz que teve aval de Bolsonaro para encontrar Lula e deixa em aberto chance de nova reunião
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/30/valdemar-diz-que-teve-aval-de-bolsonaro-para-encontrar-lula-e-deixa-em-aberto-chance-de-nova-reuniao.ghtml)_
 
+- **[2026-11-30 17:23 UTC]** STF forma maioria para manter passaportes de Flávio Bolsonaro cancelados
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/dino-acompanha-moraes-e-vota-para-manter-restricao-de-passaportes-de-flavio-bolsonaro/)_
+
