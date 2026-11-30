@@ -428,3 +428,6 @@
 - **[2026-11-30 14:47 UTC]** Após derrota de Sánchez, Lula parabeniza presidente do PP, de centro-direita, por vitória na Espanha
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/11/30/apos-derrota-de-sanchez-lula-parabeniza-futuro-premie-de-direita-da-espanha.ghtml)_
 
+- **[2026-11-30 17:35 UTC]** Vox, de extrema direita, exige deportações para formar governo na Espanha
+  _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/11/30/partido-de-extrema-direita-da-espanha-exige-deportaes-antes-de-formar-coalizo-com-o-pp-vencedor-da-eleio.ghtml)_
+
