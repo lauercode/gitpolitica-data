@@ -407,3 +407,6 @@
 - **[2026-11-30 12:40 UTC]** As razões para a vitória da direita na Espanha — e o que pode mudar se a direita radical entrar no governo
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cmq8l3vqyl4zo?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-11-30 12:45 UTC]** Veja próximos passos para formação do novo governo da Espanha após eleições
+  _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/11/30/veja-prximos-passos-para-formao-do-novo-governo-da-espanha-aps-eleies.ghtml)_
+
