@@ -932,3 +932,6 @@
 - **[2026-12-01 17:10 UTC]** Consórcio entre Moraes, Zanin e Alcolumbre impulsiona nome de Luís Felipe Salomão para STF
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/consorcio-entre-moraes-zanin-e-alcolumbre-impulsiona-nome-de-luis-felipe-salomao-para-stf/)_
 
+- **[2026-12-01 19:11 UTC]** Alcolumbre marca promulgação da PEC da Segurança para quinta-feira
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/01/alcolumbre-marca-promulgacao-da-pec-da-seguranca-para-quinta-feira.ghtml)_
+
