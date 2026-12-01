@@ -163,3 +163,6 @@
 - **[2026-11-19 21:18 UTC]** Tereza Cristina admite possibilidade de deixar disputa pelo Senado para apoiar Rogério Marinho
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/tereza-cristina-admite-deixar-disputa-pelo-senado-para-apoiar-rogerio-marinho/)_
 
+- **[2026-12-01 00:25 UTC]** Alcolumbre infla apoio no Senado para simular favoritismo contra Rogério Marinho
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/alcolumbre-infla-apoio-no-senado-para-simular-favoritismo-contra-rogerio-marinho/)_
+
