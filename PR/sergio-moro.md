@@ -188,3 +188,6 @@
 - **[2026-11-30 19:05 UTC]** Sergio Moro, governador eleito, entrega proposta para que Paraná passe de 24 para 20 secretarias; veja mudanças
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/11/30/sergio-moro-reduz-secretarias-parana-mudancas.ghtml)_
 
+- **[2026-12-01 15:22 UTC]** Por que Cármen Lúcia rejeitou a absolvição sumária de Sergio Moro em processo no STF
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/por-que-carmen-lucia-rejeitou-a-absolvicao-sumaria-de-sergio-moro-em-processo-no-stf/)_
+
