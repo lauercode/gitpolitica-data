@@ -926,3 +926,6 @@
 - **[2026-12-01 18:47 UTC]** Após Lula anunciar Alckmin como ministro, Alcolumbre marca para quinta promulgação da PEC da Segurança Pública
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/01/apos-lula-escolher-alckmin-como-ministro-alcolumbre-marca-promulgacao-da-pec-da-seguranca-publica.ghtml)_
 
+- **[2026-12-01 16:17 UTC]** Alcolumbre marca promulgação de PEC da Segurança Pública; Alckmin chefiará ministério
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/alcolumbre-marca-promulgacao-de-pec-da-seguranca-publica-alckmin-chefiara-ministerio.shtml)_
+
