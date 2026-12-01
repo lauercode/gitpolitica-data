@@ -32,3 +32,6 @@
 - **[2026-11-30 12:57 UTC]** Lula lamenta morte do ex-ministro e deputado Eunício Oliveira
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/11/30/lula-lamenta-morte-do-ex-ministro-e-deputado-eunicio-oliveira.ghtml)_
 
+- **[2026-12-01 12:23 UTC]** Lula vai ao velório do ex-presidente do Senado Eunício Oliveira
+  _fonte: [Agência Brasil - Política](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-vai-velorio-do-ex-presidente-do-senado-eunicio-oliveira)_
+
