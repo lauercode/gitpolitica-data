@@ -95,3 +95,6 @@
 - **[2026-11-30 21:19 UTC]** MP Eleitoral pede rejeição de contas de Michelle Bolsonaro; defesa aponta valor irrisório
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/mp-eleitoral-pede-rejeicao-de-contas-de-michelle-bolsonaro-defesa-aponta-valor-irrisorio/)_
 
+- **[2026-11-30 19:49 UTC]** MPE pede desaprovação das contas de campanha de Michelle Bolsonaro
+  _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-11/mpe-pede-desaprovacao-das-contas-de-campanha-de-michelle-bolsonaro)_
+
