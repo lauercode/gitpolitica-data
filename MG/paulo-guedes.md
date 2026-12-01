@@ -29,3 +29,6 @@
 - **[2026-11-27 07:00 UTC]** Paulo Guedes, Haddad e Durigan: quem foram os últimos ministros da Fazenda do Brasil antes da escolha de Trabuco
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/11/27/paulo-guedes-haddad-e-durigan-quem-foram-os-ultimos-ministros-da-fazenda-do-brasil-antes-da-escolha-de-trabuco.ghtml)_
 
+- **[2026-12-01 19:48 UTC]** Delegado diz que há 'indícios concretos da participação e coautoria' de Paulo Guedes na oferta irregular de criptoativos em esquema bilionário
+  _fonte: [G1 - Política:](https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/01/delegado-diz-que-ha-indicios-concretos-da-participacao-e-coautoria-de-paulo-guedes-na-oferta-irregular-de-criptoativos-em-esquema-bilionario.ghtml)_
+
