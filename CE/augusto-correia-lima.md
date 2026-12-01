@@ -26,3 +26,6 @@
 - **[2026-11-28 19:35 UTC]** Caso Master: PF prende Augusto Lima, ex-sócio de Vorcaro
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/pf-prende-augusto-lima-ex-socio-de-vorcaro/)_
 
+- **[2026-12-01 20:16 UTC]** Ex-CEO do Master, Augusto Lima comandava seis empresas mesmo após proibição, aponta PF
+  _fonte: [G1 - Política:](https://g1.globo.com/df/distrito-federal/noticia/2026/12/01/ex-ceo-do-master-augusto-lima-comandava-seis-empresas-mesmo-apos-proibicao-aponta-pf.ghtml)_
+
