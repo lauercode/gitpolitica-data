@@ -209,3 +209,6 @@
 - **[2026-11-30 19:25 UTC]** Saúde lança sistema para prever poluição em terras indígenas
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/meio-ambiente/audio/2026-11/saude-lanca-sistema-para-prever-poluicao-em-terras-indigenas)_
 
+- **[2026-12-01 15:07 UTC]** Cadu Xavier anuncia Alexandre Motta para comandar a Saúde no RN
+  _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/01/cadu-xavier-anuncia-alexandre-motta-para-comandar-a-saude-no-rn.ghtml)_
+
