@@ -11266,3 +11266,6 @@
 - **[2026-12-01 08:00 UTC]** 1ª Turma do STF mantém passaportes de Flávio cancelados
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/01/1a-turma-do-stf-mantem-passaportes-de-flavio-cancelados.ghtml)_
 
+- **[2026-12-01 14:16 UTC]** Os 6 meses da censura imposta por Nunes Marques a pesquisa negativa para Flávio Bolsonaro
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/os-6-meses-da-censura-imposta-por-nunes-marques-a-pesquisa-negativa-para-flavio-bolsonaro/)_
+
