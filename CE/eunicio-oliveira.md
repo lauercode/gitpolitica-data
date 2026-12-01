@@ -38,3 +38,6 @@
 - **[2026-12-01 15:35 UTC]** Deputados destacam atuação de Eunício Oliveira em defesa do Ceará
   _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1324513-deputados-destacam-atuacao-de-eunicio-oliveira-em-defesa-do-ceara)_
 
+- **[2026-12-01 14:16 UTC]** Autoridades destacam capacidade de diálogo de Eunício Oliveira
+  _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1324441-autoridades-destacam-capacidade-de-dialogo-de-eunicio-oliveira)_
+
