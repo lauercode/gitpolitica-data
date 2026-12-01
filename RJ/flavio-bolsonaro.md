@@ -11260,3 +11260,6 @@
 - **[2026-11-30 17:23 UTC]** STF forma maioria para manter passaportes de Flávio Bolsonaro cancelados
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/dino-acompanha-moraes-e-vota-para-manter-restricao-de-passaportes-de-flavio-bolsonaro/)_
 
+- **[2026-11-30 20:47 UTC]** STF mantém cancelamento dos passaportes de Flávio Bolsonaro
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-11/stf-mantem-cancelamento-dos-passaportes-de-flavio-bolsonaro)_
+
