@@ -446,3 +446,6 @@
 - **[2026-12-01 10:27 UTC]** O que é a remigração, polêmica proposta de partido de direita radical na Espanha que avança na Europa
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cr78218w1d95o?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-11-30 08:03 UTC]** O que muda para os brasileiros na Espanha se direita radical entrar no governo?
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cm894ejjld27o?at_medium=RSS&at_campaign=rss)_
+
