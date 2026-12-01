@@ -95,3 +95,6 @@
 - **[2026-11-29 14:06 UTC]** Pais suspeitos de manter filha em cárcere privado e sob tortura por 15 anos são soltos pela Justiça, na PB
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/11/29/pais-suspeitos-de-manter-filha-em-carcere-privado-e-sob-tortura-por-15-anos-sao-soltos-pela-justica-na-pb.ghtml)_
 
+- **[2026-12-01 17:14 UTC]** Pais de crianças mortas em incêndio dizem que deixaram filhos sozinhos para socorrer parente
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/01/mortos-em-incendio-pais-deixaram-filhos-sozinhos-para-supostamente-socorrer-um-familiar-diz-policia.ghtml)_
+
