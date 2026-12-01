@@ -443,3 +443,6 @@
 - **[2026-11-30 22:00 UTC]** As direitas vencedoras na Espanha
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/11/as-direitas-vencedoras-na-espanha.shtml)_
 
+- **[2026-12-01 10:27 UTC]** O que é a remigração, polêmica proposta de partido de direita radical na Espanha que avança na Europa
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cr78218w1d95o?at_medium=RSS&at_campaign=rss)_
+
