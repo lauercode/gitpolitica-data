@@ -50,3 +50,6 @@
 - **[2026-11-30 17:13 UTC]** Valdemar Costa Neto diz que pode remarcar encontro com Lula e elogia escolha de Trabuco para Fazenda
   _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/valdemar-costa-neto-entevista-estudioi.ghtml)_
 
+- **[2026-11-30 20:12 UTC]** Líder do PL na Câmara defende reunião entre Lula e Valdemar Costa Neto
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/lider-do-pl-na-camara-defende-reuniao-entre-lula-e-valdemar-costa-neto/)_
+
