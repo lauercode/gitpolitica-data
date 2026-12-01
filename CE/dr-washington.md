@@ -32,3 +32,6 @@
 - **[2026-11-26 04:00 UTC]** Governo Trump recebe US$ 300 milhões sem origem revelada para obras faraônicas em Washington
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/governo-trump-recebe-us-300-milhoes-sem-origem-revelada-para-obras-faraonicas-em-washington.shtml)_
 
+- **[2026-12-01 08:00 UTC]** CEO da Nvidia será interrogado em Washington
+  _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/01/ceo-da-nvidia-sera-interrogado-em-washington.ghtml)_
+
