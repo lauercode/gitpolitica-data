@@ -35,3 +35,6 @@
 - **[2026-12-01 14:15 UTC]** Paulo Guedes é alvo de quebra de sigilo telefônico em operação contra esquema bilionário de fraude em criptoativos
   _fonte: [G1 - Política:](https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/01/paulo-guedes-e-alvo-de-quebra-de-sigilo-telefonico.ghtml)_
 
+- **[2026-12-01 16:08 UTC]** Entenda como funciona esquema de fraude bilionária com criptomoedas que tem Paulo Guedes apontado como investigado
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/01/como-funciona-esquema-fraude-bilionaria-criptomoedas-paulo-guedes.ghtml)_
+
