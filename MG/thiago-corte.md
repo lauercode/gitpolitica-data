@@ -110,3 +110,6 @@
 - **[2026-11-27 08:00 UTC]** Lula enfrenta cobranças por ministra negra na Corte
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/27/lula-enfrenta-cobrancas-por-ministra-negra-na-corte.ghtml)_
 
+- **[2026-12-01 08:00 UTC]** Corte decidirá sobre relatoria do Master
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/01/corte-decidira-sobre-relatoria-do-master.ghtml)_
+
