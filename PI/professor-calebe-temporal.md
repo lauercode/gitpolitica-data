@@ -38,3 +38,6 @@
 - **[2026-11-20 16:28 UTC]** Temporal no RS: governo envia equipes da Defesa Civil para Tupanciretã
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-11/temporal-no-rs-governo-envia-equipes-da-defesa-civil-para-tupancireta)_
 
+- **[2026-12-01 04:00 UTC]** Temporal avança pelo RS com previsão de rajadas de até 100 km/h e granizo nesta terça-feira; confira
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/01/temporal-previsao-rajadas-granizo-terca-feira-confira.ghtml)_
+
