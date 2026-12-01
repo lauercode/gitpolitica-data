@@ -35,3 +35,6 @@
 - **[2026-12-01 12:23 UTC]** Lula vai ao velório do ex-presidente do Senado Eunício Oliveira
   _fonte: [Agência Brasil - Política](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-vai-velorio-do-ex-presidente-do-senado-eunicio-oliveira)_
 
+- **[2026-12-01 15:35 UTC]** Deputados destacam atuação de Eunício Oliveira em defesa do Ceará
+  _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1324513-deputados-destacam-atuacao-de-eunicio-oliveira-em-defesa-do-ceara)_
+
