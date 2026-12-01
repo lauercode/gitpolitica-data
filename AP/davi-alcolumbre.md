@@ -929,3 +929,6 @@
 - **[2026-12-01 16:17 UTC]** Alcolumbre marca promulgação de PEC da Segurança Pública; Alckmin chefiará ministério
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/alcolumbre-marca-promulgacao-de-pec-da-seguranca-publica-alckmin-chefiara-ministerio.shtml)_
 
+- **[2026-12-01 17:10 UTC]** Consórcio entre Moraes, Zanin e Alcolumbre impulsiona nome de Luís Felipe Salomão para STF
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/consorcio-entre-moraes-zanin-e-alcolumbre-impulsiona-nome-de-luis-felipe-salomao-para-stf/)_
+
