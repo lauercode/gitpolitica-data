@@ -449,3 +449,6 @@
 - **[2026-11-30 08:03 UTC]** O que muda para os brasileiros na Espanha se direita radical entrar no governo?
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cm894ejjld27o?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-01 08:00 UTC]** O político mais sem graça da Espanha e o avanço da extrema direita
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/coluna/o-politico-mais-sem-graca-da-espanha-e-o-avanco-da-extrema-direita.ghtml)_
+
