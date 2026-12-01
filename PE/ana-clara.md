@@ -47,3 +47,6 @@
 - **[2026-11-17 14:28 UTC]** Sem programa na TV aberta em 2027, Ana Clara Lima vai apresentar Show da Virada na Globo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/11/sem-programa-na-tv-aberta-em-2027-ana-clara-lima-vai-apresentar-show-da-virada-na-globo.shtml)_
 
+- **[2026-12-01 11:27 UTC]** Globo muda Show da Virada e Kenya Sade substitui Ana Clara em programa de Réveillon
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/globo-muda-show-da-virada-e-kenya-sade-substitui-ana-clara-em-programa-de-reveillon.shtml)_
+
