@@ -455,3 +455,6 @@
 - **[2026-12-01 15:15 UTC]** Imigrantes temem perder autorizações de trabalho após vitória da direita na Espanha
   _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/01/imigrantes-temem-perder-autorizaes-de-trabalho-aps-vitria-da-direita-na-espanha.ghtml)_
 
+- **[2026-12-01 14:52 UTC]** Provável premiê da Espanha diz que proteger fronteiras da imigração é prioridade
+  _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/01/provvel-premi-da-espanha-diz-que-proteger-fronteiras-da-imigrao-prioridade.ghtml)_
+
