@@ -44,3 +44,6 @@
 - **[2026-12-01 11:22 UTC]** Lula comparece a velório do ex-presidente do Senado Eunício Oliveira
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/lula-comparece-a-velorio-do-ex-presidente-do-senado-eunicio-oliveira.shtml)_
 
+- **[2026-12-01 12:00 UTC]** Congresso cancela votações importantes após morte de Eunício Oliveira
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/congresso-cancela-votacoes-importantes-morte-eunicio-oliveira/)_
+
