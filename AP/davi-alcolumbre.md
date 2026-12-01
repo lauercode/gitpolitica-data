@@ -911,3 +911,6 @@
 - **[2026-11-30 22:25 UTC]** Alcolumbre e ministros sugerem presidente do STJ para vaga no Supremo
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/30/alcolumbre-e-ministros-sugerem-presidente-do-stj-para-vaga-no-supremo.ghtml)_
 
+- **[2026-11-30 23:36 UTC]** Alcolumbre parabeniza Geraldo Alckmin após vice-presidente ser indicado a ministro da Segurança Pública
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/11/30/alcolumbre-parabeniza-geraldo-alckmin-apos-vice-presidente-ser-indicado-a-ministro-da-seguranca-publica.ghtml)_
+
