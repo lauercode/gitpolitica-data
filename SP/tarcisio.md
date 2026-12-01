@@ -227,3 +227,6 @@
 - **[2026-11-19 23:18 UTC]** Em encontro com Tarcísio em SP, Cleitinho defende união entre Estados
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/19/em-encontro-com-tarcisio-em-sp-cleitinho-defende-uniao-entre-estados.ghtml)_
 
+- **[2026-12-01 20:18 UTC]** Após nomeação de Alckmin, Tarcísio diz que SP superou era em que facção desafiava o Estado
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/01/apos-nomeacao-de-alckmin-tarcisio-diz-que-sp-superou-era-em-que-faccao-desafiava-o-estado.ghtml)_
+
