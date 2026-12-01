@@ -62,3 +62,6 @@
 - **[2026-12-01 00:32 UTC]** Luiz Carlos Trabuco assume Ministério da Fazenda para liderar ajuste fiscal
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/luiz-carlos-trabuco-assume-ministerio-da-fazenda-para-liderar-ajuste-fiscal/)_
 
+- **[2026-12-01 14:50 UTC]** Leia íntegra do primeiro discurso de Luiz Carlos Trabuco após escolha como ministro da Fazenda
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/leia-integra-do-primeiro-discurso-de-luiz-carlos-trabuico-apos-nomeacao-como-ministro-da-fazenda.shtml)_
+
