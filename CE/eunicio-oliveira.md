@@ -47,3 +47,6 @@
 - **[2026-12-01 12:00 UTC]** Congresso cancela votações importantes após morte de Eunício Oliveira
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/congresso-cancela-votacoes-importantes-morte-eunicio-oliveira/)_
 
+- **[2026-12-01 16:29 UTC]** Lula se despede de Eunício Oliveira em velório no Congresso
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/lula-se-despede-de-eunicio-oliveira-em-velorio-no-congresso/)_
+
