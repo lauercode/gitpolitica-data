@@ -41,3 +41,6 @@
 - **[2026-12-01 19:33 UTC]** Investigado pela PF, ex-ministro Paulo Guedes tem sigilo telemático quebrado em operação que prendeu dono da OnilX
   _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/01/investigado-pela-pf-ex-ministro-paulo-guedes-tem-sigilo-telemtico-quebrado-em-operao-que-prendeu-dono-da-onilx.ghtml)_
 
+- **[2026-12-01 15:31 UTC]** PF pediu buscas contra ex-ministro Paulo Guedes em operação sobre suposta pirâmide financeira com criptomoedas
+  _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/01/pf-pediu-buscas-contra-ex-ministro-paulo-guedes-em-operao-contra-suposta-pirmide-financeira-com-criptomoedas.ghtml)_
+
