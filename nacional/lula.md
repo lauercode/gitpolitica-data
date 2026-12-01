@@ -2852,3 +2852,6 @@
 - **[2026-11-30 16:35 UTC]** Após resultado negativo, Lula convoca Durigan e presidente do BB para debater dívida do agro
   _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/11/30/aps-resultado-negativo-lula-convoca-durigan-e-presidente-do-bb-para-debater-dvida-do-agro.ghtml)_
 
+- **[2026-12-01 12:23 UTC]** Lula vai ao velório do ex-presidente do Senado Eunício Oliveira
+  _fonte: [Agência Brasil - Política](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-vai-velorio-do-ex-presidente-do-senado-eunicio-oliveira)_
+
