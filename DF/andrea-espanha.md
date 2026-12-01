@@ -437,3 +437,6 @@
 - **[2026-12-01 06:00 UTC]** 'Homem de ação', Abascal pode levar a ultradireita de volta ao poder na Espanha
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/homem-de-acao-abascal-pode-levar-a-ultradireita-de-volta-ao-poder-na-espanha.shtml)_
 
+- **[2026-12-01 04:00 UTC]** Reservado e sem carisma, Alberto Feijóo aposta no pragmatismo para se tornar próximo premiê da Espanha
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/reservado-e-sem-carisma-alberto-feijoo-aposta-no-pragmatismo-para-se-tornar-proximo-premie-da-espanha.shtml)_
+
