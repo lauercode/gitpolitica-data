@@ -434,3 +434,6 @@
 - **[2026-11-30 17:11 UTC]** Bolsas na Europa perdem fôlego e ficam estáveis apesar de recuperação em techs e otimismo com eleições na Espanha
   _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/11/30/bolsas-na-europa-perdem-folego-e-ficam-estaveis-apesar-de-recuperacao-em-techs-e-otimismo-com-eleicoes-na-espanha.ghtml)_
 
+- **[2026-12-01 06:00 UTC]** 'Homem de ação', Abascal pode levar a ultradireita de volta ao poder na Espanha
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/homem-de-acao-abascal-pode-levar-a-ultradireita-de-volta-ao-poder-na-espanha.shtml)_
+
