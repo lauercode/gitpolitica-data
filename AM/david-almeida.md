@@ -86,3 +86,6 @@
 - **[2026-11-27 22:32 UTC]** PF indicia genro de David Almeida por suspeita de compra de votos em 2024; ex-prefeito não foi indiciado
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/11/27/pf-indicia-genro-de-david-almeida-por-suspeita-de-compra-de-votos-em-2024-ex-prefeito-nao-foi-indiciado.ghtml)_
 
+- **[2026-12-01 17:29 UTC]** TCE recomenda aprovação das contas de David Almeida mesmo com gasto em educação abaixo do limite e R$ 67 milhões sem contrato
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/01/tce-recomenda-aprovacao-das-contas-de-david-almeida-mesmo-com-gasto-em-educacao-abaixo-do-limite-e-r-67-milhoes-sem-contrato.ghtml)_
+
