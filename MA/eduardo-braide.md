@@ -80,3 +80,6 @@
 - **[2026-10-26 14:30 UTC]** Governador eleito do MA, Braide parabeniza Lula pela reeleição e diz que buscará relação produtiva com o governo federal
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/eleicoes/2026/noticia/2026/10/26/governador-eleito-do-ma-braide-parabeniza-lula-pela-reeleicao-e-diz-que-buscara-relacao-produtiva-com-o-governo-federal.ghtml)_
 
+- **[2026-12-01 14:46 UTC]** Eduardo Braide anuncia três mulheres para os primeiros cargos do governo do Maranhão
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/01/eduardo-braide-anuncia-tres-mulheres-para-os-primeiros-cargos-do-governo-do-maranhao.ghtml)_
+
