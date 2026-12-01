@@ -923,3 +923,6 @@
 - **[2026-12-01 08:00 UTC]** Alcolumbre tenta emplacar presidente do STJ para STF
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/01/alcolumbre-tenta-emplacar-presidente-do-stj-para-stf.ghtml)_
 
+- **[2026-12-01 18:47 UTC]** Após Lula anunciar Alckmin como ministro, Alcolumbre marca para quinta promulgação da PEC da Segurança Pública
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/01/apos-lula-escolher-alckmin-como-ministro-alcolumbre-marca-promulgacao-da-pec-da-seguranca-publica.ghtml)_
+
