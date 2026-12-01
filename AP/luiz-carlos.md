@@ -59,3 +59,6 @@
 - **[2026-11-30 03:30 UTC]** Luiz Carlos Trabuco: o que pensa o escolhido de Lula para comandar a economia - O Assunto #1855
   _fonte: [G1 - Política:](https://g1.globo.com/podcast/o-assunto/noticia/2026/11/30/luiz-carlos-trabuco-o-que-pensa-o-escolhido-de-lula-para-comandar-a-economia-o-assunto-1855.ghtml)_
 
+- **[2026-12-01 00:32 UTC]** Luiz Carlos Trabuco assume Ministério da Fazenda para liderar ajuste fiscal
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/luiz-carlos-trabuco-assume-ministerio-da-fazenda-para-liderar-ajuste-fiscal/)_
+
