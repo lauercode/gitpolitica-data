@@ -98,3 +98,6 @@
 - **[2026-11-30 22:43 UTC]** Dois homens morrem em confronto com a PM durante abordagem no Sertão da Paraíba
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/11/30/dois-homens-morrem-em-confronto-com-a-pm-durante-abordagem-no-sertao-da-paraiba.ghtml)_
 
+- **[2026-12-01 13:51 UTC]** Homem é preso suspeito de ameaçar casal de idosos com foice no Sertão da PB
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/01/homem-e-preso-suspeito-de-ameacar-casal-de-idosos-com-foice-no-sertao-da-pb.ghtml)_
+
