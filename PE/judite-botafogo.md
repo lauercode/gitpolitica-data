@@ -95,3 +95,6 @@
 - **[2026-11-29 17:29 UTC]** Derrota para o Bahia deixa cicatriz no Botafogo e frusta nono investidor
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/derrota-para-o-bahia-deixa-cicatriz-no-botafogo-e-frusta-nono-investidor/)_
 
+- **[2026-12-01 13:34 UTC]** Botafogo recorre ao STJD para ter Marçal na última rodada
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/botafogo-recorre-ao-stjd-para-ter-marcal-na-ultima-rodada/)_
+
