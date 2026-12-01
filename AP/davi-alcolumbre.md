@@ -914,3 +914,6 @@
 - **[2026-11-30 23:36 UTC]** Alcolumbre parabeniza Geraldo Alckmin após vice-presidente ser indicado a ministro da Segurança Pública
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/11/30/alcolumbre-parabeniza-geraldo-alckmin-apos-vice-presidente-ser-indicado-a-ministro-da-seguranca-publica.ghtml)_
 
+- **[2026-12-01 04:26 UTC]** Aliados de Alcolumbre usam táticas psicológicas para projetar favoritismo no Senado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/aliados-de-alcolumbre-usam-taticas-psicologicas-para-projetar-favoritismo-no-senado/)_
+
