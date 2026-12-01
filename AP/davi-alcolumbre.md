@@ -935,3 +935,6 @@
 - **[2026-12-01 19:11 UTC]** Alcolumbre marca promulgação da PEC da Segurança para quinta-feira
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/01/alcolumbre-marca-promulgacao-da-pec-da-seguranca-para-quinta-feira.ghtml)_
 
+- **[2026-12-01 16:19 UTC]** Após indicação de Alckmin, Alcolumbre marca promulgação da PEC da Segurança
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/apos-indicacao-de-alckmin-alcolumbre-marca-promulgacao-da-pec-da-seguranca/)_
+
