@@ -35,3 +35,6 @@
 - **[2026-10-12 17:50 UTC]** Gilmar Mendes lamenta derrota de Esperidião Amin ao Senado e cita 'irracionalidade' de movimentos populares
   _fonte: [G1 - Política:](https://g1.globo.com/sc/santa-catarina/eleicoes/2026/noticia/2026/10/12/gilmar-mendes-lamenta-derrota-de-esperidiao-amin-ao-senado.ghtml)_
 
+- **[2026-12-01 08:00 UTC]** De despedida do Senado, Esperidião Amin projeto futuro da direita e diz que 'ciclo de polarização vai acabar'
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/01/o-ciclo-de-polarizacao-vai-acabar-vamos-oxigenar-esse-modelo.ghtml)_
+
