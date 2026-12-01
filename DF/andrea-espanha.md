@@ -452,3 +452,6 @@
 - **[2026-12-01 08:00 UTC]** O político mais sem graça da Espanha e o avanço da extrema direita
   _fonte: [Valor Econômico](https://valor.globo.com/politica/coluna/o-politico-mais-sem-graca-da-espanha-e-o-avanco-da-extrema-direita.ghtml)_
 
+- **[2026-12-01 15:15 UTC]** Imigrantes temem perder autorizações de trabalho após vitória da direita na Espanha
+  _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/01/imigrantes-temem-perder-autorizaes-de-trabalho-aps-vitria-da-direita-na-espanha.ghtml)_
+
