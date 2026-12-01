@@ -62,3 +62,6 @@
 - **[2026-12-01 11:11 UTC]** Chacina em Natal: oito pessoas são mortas a tiros em Felipe Camarão
   _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/01/chacina-em-natal-oito-pessoas-sao-mortas-a-tiros-em-felipe-camarao.ghtml)_
 
+- **[2026-12-01 11:11 UTC]** Chacina em Natal: oito pessoas são mortas a tiros no bairro Felipe Camarão
+  _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/01/chacina-em-natal-oito-pessoas-sao-mortas-a-tiros-em-felipe-camarao.ghtml)_
+
