@@ -38,3 +38,6 @@
 - **[2026-12-01 16:08 UTC]** Entenda como funciona esquema de fraude bilionária com criptomoedas que tem Paulo Guedes apontado como investigado
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/01/como-funciona-esquema-fraude-bilionaria-criptomoedas-paulo-guedes.ghtml)_
 
+- **[2026-12-01 19:33 UTC]** Investigado pela PF, ex-ministro Paulo Guedes tem sigilo telemático quebrado em operação que prendeu dono da OnilX
+  _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/01/investigado-pela-pf-ex-ministro-paulo-guedes-tem-sigilo-telemtico-quebrado-em-operao-que-prendeu-dono-da-onilx.ghtml)_
+
