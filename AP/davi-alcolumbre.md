@@ -920,3 +920,6 @@
 - **[2026-12-01 00:25 UTC]** Alcolumbre infla apoio no Senado para simular favoritismo contra Rogério Marinho
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/alcolumbre-infla-apoio-no-senado-para-simular-favoritismo-contra-rogerio-marinho/)_
 
+- **[2026-12-01 08:00 UTC]** Alcolumbre tenta emplacar presidente do STJ para STF
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/01/alcolumbre-tenta-emplacar-presidente-do-stj-para-stf.ghtml)_
+
