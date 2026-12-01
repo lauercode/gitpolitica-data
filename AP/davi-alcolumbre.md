@@ -917,3 +917,6 @@
 - **[2026-12-01 04:26 UTC]** Aliados de Alcolumbre usam táticas psicológicas para projetar favoritismo no Senado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/aliados-de-alcolumbre-usam-taticas-psicologicas-para-projetar-favoritismo-no-senado/)_
 
+- **[2026-12-01 00:25 UTC]** Alcolumbre infla apoio no Senado para simular favoritismo contra Rogério Marinho
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/alcolumbre-infla-apoio-no-senado-para-simular-favoritismo-contra-rogerio-marinho/)_
+
