@@ -38,3 +38,6 @@
 - **[2026-11-30 16:02 UTC]** Café com açúcar, adoçante ou puro: qual é a melhor opção para a saúde?
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/bem-estar/cafe-com-acucar-adocante-ou-puro-qual-e-a-melhor-opcao-para-a-saude/)_
 
+- **[2026-11-30 23:21 UTC]** Café de Rondônia bate recorde de preço e é vendido por US$ 21 mil em leilão internacional
+  _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/11/30/cafe-de-rondonia-e-vendido-em-leilao-internacional.ghtml)_
+
