@@ -41,3 +41,6 @@
 - **[2026-12-01 14:16 UTC]** Autoridades destacam capacidade de diálogo de Eunício Oliveira
   _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1324441-autoridades-destacam-capacidade-de-dialogo-de-eunicio-oliveira)_
 
+- **[2026-12-01 11:22 UTC]** Lula comparece a velório do ex-presidente do Senado Eunício Oliveira
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/lula-comparece-a-velorio-do-ex-presidente-do-senado-eunicio-oliveira.shtml)_
+
