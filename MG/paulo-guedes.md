@@ -44,3 +44,6 @@
 - **[2026-12-01 15:31 UTC]** PF pediu buscas contra ex-ministro Paulo Guedes em operação sobre suposta pirâmide financeira com criptomoedas
   _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/01/pf-pediu-buscas-contra-ex-ministro-paulo-guedes-em-operao-contra-suposta-pirmide-financeira-com-criptomoedas.ghtml)_
 
+- **[2026-12-01 14:28 UTC]** Justiça autoriza quebra de sigilos de Paulo Guedes em investigação sobre possível esquema de pirâmide
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/justica-autoriza-quebra-de-sigilos-de-paulo-guedes-em-investigacao-sobre-possivel-esquema-de-piramide/)_
+
