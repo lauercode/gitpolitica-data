@@ -11263,3 +11263,6 @@
 - **[2026-11-30 20:47 UTC]** STF mantém cancelamento dos passaportes de Flávio Bolsonaro
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-11/stf-mantem-cancelamento-dos-passaportes-de-flavio-bolsonaro)_
 
+- **[2026-12-01 08:00 UTC]** 1ª Turma do STF mantém passaportes de Flávio cancelados
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/01/1a-turma-do-stf-mantem-passaportes-de-flavio-cancelados.ghtml)_
+
