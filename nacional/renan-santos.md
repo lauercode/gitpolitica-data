@@ -467,3 +467,6 @@
 - **[2026-11-25 07:57 UTC]** MBL promove festival com sabatina de Renan Santos e debate sobre psicoativos
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/mbl-promove-festival-com-sabatina-de-renan-santos-e-debate-sobre-psicoativos.shtml)_
 
+- **[2026-12-01 23:09 UTC]** Republicanos indica presidente do Porto de Santos para Ministério dos Portos e aliado de Motta para Pesca
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/01/republicanos-indica-presidente-do-porto-de-santos-para-ministrio-dos-portos-e-aliado-de-motta-para-pesca.ghtml)_
+
