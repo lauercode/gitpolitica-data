@@ -38,3 +38,6 @@
 - **[2026-11-27 12:55 UTC]** Arismar do Espírito Santo celebra 70 anos com 'Vim da Linda'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/musica-em-letras/2026/11/arismar-do-espirito-santo-celebra-70-anos-com-vim-da-linda.shtml)_
 
+- **[2026-12-01 20:20 UTC]** Polícia apura se jogador do Vasco financiou assassinato no Espírito Santo
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/policia-apura-se-jogador-do-vasco-financiou-assassinato-no-espirito-santo.shtml)_
+
