@@ -2858,3 +2858,6 @@
 - **[2026-12-01 11:22 UTC]** Lula comparece a velório do ex-presidente do Senado Eunício Oliveira
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/lula-comparece-a-velorio-do-ex-presidente-do-senado-eunicio-oliveira.shtml)_
 
+- **[2026-12-01 20:02 UTC]** TSE retoma julgamento de ação de Flávio Bolsonaro contra Lula por fala sobre Justiça Eleitoral
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/tse-retoma-julgamento-de-acao-de-flavio-bolsonaro-contra-lula-por-fala-sobre-justica-eleitoral/)_
+
