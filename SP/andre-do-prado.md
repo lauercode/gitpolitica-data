@@ -83,3 +83,6 @@
 - **[2026-11-29 14:37 UTC]** Deputados do PL resgatam registros de favorito de André do Prado para presidir Alesp com Lula
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/deputados-do-pl-resgatam-registros-de-favorito-de-andre-do-prado-para-presidir-alesp-com-lula.shtml)_
 
+- **[2026-12-01 19:05 UTC]** TRE aprova com ressalvas contas de campanha de André do Prado
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/tre-aprova-com-ressalvas-contas-de-campanha-de-andre-do-prado.shtml)_
+
