@@ -11272,3 +11272,6 @@
 - **[2026-12-01 23:39 UTC]** Caso das rachadinhas: TRF-1 julga pedido de Flávio Bolsonaro para acessar registros sobre ele na Receita Federal e no Serpro
   _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/octavio-guedes/post/2026/12/01/caso-das-rachadinhas-trf-1-julga-pedido-de-flavio-bolsonaro-para-acessar-registros.ghtml)_
 
+- **[2026-12-01 20:02 UTC]** TSE retoma julgamento de ação de Flávio Bolsonaro contra Lula por fala sobre Justiça Eleitoral
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/tse-retoma-julgamento-de-acao-de-flavio-bolsonaro-contra-lula-por-fala-sobre-justica-eleitoral/)_
+
