@@ -11,3 +11,6 @@
 - **[2026-11-30 08:24 UTC]** SP: Cinemateca Brasileira exibe filmes restaurados de Glauber Rocha
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/cultura/audio/2026-11/sp-cinemateca-brasileira-exibe-filmes-restaurados-de-glauber-rocha)_
 
+- **[2026-12-01 23:00 UTC]** Jornada Glauber Rocha vai exibir uma série de raridades restauradas
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/jornada-glauber-rocha-vai-exibir-uma-serie-de-raridades-restauradas.shtml)_
+
