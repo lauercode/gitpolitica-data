@@ -50,3 +50,6 @@
 - **[2026-11-20 17:00 UTC]** 1926: Papa Pio 11 fala de perseguições do governo do México à Igreja
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/banco-de-dados/2026/11/1926-papa-pio-11-fala-de-perseguicoes-do-governo-do-mexico-a-igreja.shtml)_
 
+- **[2026-12-02 04:00 UTC]** VÍDEO: Igreja destruída por supercélula realiza culto entre ruínas em Tupanciretã, no RS
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/02/video-igreja-destruida-supercelula-culto-tupancireta-rs.ghtml)_
+
