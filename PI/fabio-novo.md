@@ -209,3 +209,6 @@
 - **[2026-12-02 00:35 UTC]** Novo indiciamento de Vorcaro aponta para tentativa de poupar ministros e autoridades
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/novo-indiciamento-de-vorcaro-aponta-para-tentativa-de-poupar-ministros-e-autoridades/)_
 
+- **[2026-12-02 01:03 UTC]** Novo acesso entre avenidas Djalma Batista e Constantino Nery começa a funcionar nesta quarta-feira (2); entenda o que muda
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/01/novo-acesso-entre-avenidas-djalma-batista-e-constantino-nery-comeca-a-funcionar-nesta-quarta-feira-2-entenda-o-que-muda.ghtml)_
+
