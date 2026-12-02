@@ -23,3 +23,6 @@
 - **[2026-11-19 13:34 UTC]** Oswaldo Eustáquio apela a Moraes para se livrar de processo no STF
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/oswaldo-eustaquio-apela-a-moraes-para-se-livrar-de-processo-no-stf/)_
 
+- **[2026-12-01 23:22 UTC]** Moraes manda devolver passaportes da filha e de Oswaldo Eustáquio
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/moraes-manda-devolver-passaportes-da-filha-e-de-oswaldo-eustaquio/)_
+
