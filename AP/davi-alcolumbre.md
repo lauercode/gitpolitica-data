@@ -941,3 +941,6 @@
 - **[2026-12-01 20:01 UTC]** As privatizações de Lula e Alcolumbre
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/as-privatizacoes-de-lula-e-alcolumbre.shtml)_
 
+- **[2026-12-01 21:55 UTC]** Alcolumbre marca promulgação da PEC da Segurança para quinta (3)
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/alcolumbre-marca-promulgacao-da-pec-da-seguranca-para-quinta-3/)_
+
