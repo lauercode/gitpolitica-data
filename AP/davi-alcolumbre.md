@@ -938,3 +938,6 @@
 - **[2026-12-01 16:19 UTC]** Após indicação de Alckmin, Alcolumbre marca promulgação da PEC da Segurança
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/apos-indicacao-de-alckmin-alcolumbre-marca-promulgacao-da-pec-da-seguranca/)_
 
+- **[2026-12-01 20:01 UTC]** As privatizações de Lula e Alcolumbre
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/as-privatizacoes-de-lula-e-alcolumbre.shtml)_
+
