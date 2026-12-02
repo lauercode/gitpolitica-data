@@ -458,3 +458,6 @@
 - **[2026-12-01 14:52 UTC]** Provável premiê da Espanha diz que proteger fronteiras da imigração é prioridade
   _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/01/provvel-premi-da-espanha-diz-que-proteger-fronteiras-da-imigrao-prioridade.ghtml)_
 
+- **[2026-12-01 23:00 UTC]** Sem Sánchez na Espanha, Europa perde freio em políticas contra imigração
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/sem-sanchez-na-espanha-europa-perde-freio-em-politicas-contra-imigracao.shtml)_
+
