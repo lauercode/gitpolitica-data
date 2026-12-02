@@ -431,3 +431,6 @@
 - **[2026-11-30 21:49 UTC]** STF dá 15 dias para Tocantins informar plano contra desmatamento e queimadas
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/11/30/stf-da-15-dias-para-tocantins-informar-plano-contra-desmatamento-e-queimadas.ghtml)_
 
+- **[2026-12-02 09:00 UTC]** Irmãs realizam sonho de infância e se casam juntas no Tocantins; VÍDEO
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/02/irmas-realizam-sonho-de-infancia-e-se-casam-juntas-no-tocantins-video.ghtml)_
+
