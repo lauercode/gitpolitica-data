@@ -944,3 +944,6 @@
 - **[2026-12-01 21:55 UTC]** Alcolumbre marca promulgação da PEC da Segurança para quinta (3)
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/alcolumbre-marca-promulgacao-da-pec-da-seguranca-para-quinta-3/)_
 
+- **[2026-12-01 20:58 UTC]** Motta segue Alcolumbre e elogia escolha de Alckmin para a Segurança Pública
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/motta-segue-alcolumbre-e-elogia-escolha-de-alckmin-para-a-seguranca-publica/)_
+
