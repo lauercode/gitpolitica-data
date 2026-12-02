@@ -11269,3 +11269,6 @@
 - **[2026-12-01 14:16 UTC]** Os 6 meses da censura imposta por Nunes Marques a pesquisa negativa para Flávio Bolsonaro
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/os-6-meses-da-censura-imposta-por-nunes-marques-a-pesquisa-negativa-para-flavio-bolsonaro/)_
 
+- **[2026-12-01 23:39 UTC]** Caso das rachadinhas: TRF-1 julga pedido de Flávio Bolsonaro para acessar registros sobre ele na Receita Federal e no Serpro
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/octavio-guedes/post/2026/12/01/caso-das-rachadinhas-trf-1-julga-pedido-de-flavio-bolsonaro-para-acessar-registros.ghtml)_
+
