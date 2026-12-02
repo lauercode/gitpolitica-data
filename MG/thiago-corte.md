@@ -113,3 +113,6 @@
 - **[2026-12-01 08:00 UTC]** Corte decidirá sobre relatoria do Master
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/01/corte-decidira-sobre-relatoria-do-master.ghtml)_
 
+- **[2026-12-01 21:49 UTC]** Racha na Corte: próxima indicação de Lula pode dividir STF
+  _fonte: [Gazeta do Povo - Congresso Nacional](https://www.gazetadopovo.com.br/ultima-analise/racha-na-corte-proxima-indicacao-de-lula-pode-dividir-stf/)_
+
