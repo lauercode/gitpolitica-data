@@ -26,3 +26,6 @@
 - **[2026-11-30 02:10 UTC]** Brasil enfrentará Ucrânia, Malásia e Polônia nas oitavas da Copa do Mundo da Vela
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/brasil-enfrentara-ucrania-malasia-e-polonia-nas-oitavas-da-copa-do-mundo-da-vela/)_
 
+- **[2026-12-01 20:47 UTC]** Ao som do samba-reggae, Brasil apresenta equipe para estreia na Copa do Mundo da Vela no Rio
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/ao-som-do-samba-reggae-brasil-apresenta-equipe-para-estreia-na-copa-do-mundo-da-vela-no-rio/)_
+
