@@ -191,3 +191,6 @@
 - **[2026-12-01 15:22 UTC]** Por que Cármen Lúcia rejeitou a absolvição sumária de Sergio Moro em processo no STF
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/por-que-carmen-lucia-rejeitou-a-absolvicao-sumaria-de-sergio-moro-em-processo-no-stf/)_
 
+- **[2026-12-02 00:22 UTC]** Cármen Lúcia agenda depoimento de Sergio Moro em processo sobre Gilmar Mendes
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/carmen-lucia-agenda-depoimento-de-sergio-moro-em-processo-sobre-gilmar-mendes/)_
+
