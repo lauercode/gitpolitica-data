@@ -50,3 +50,6 @@
 - **[2026-12-01 20:49 UTC]** Defesa diz que empresa de Paulo Guedes atuou com 'rigorosos critérios de compliance', após ex-ministro ser alvo de operação contra fraude bilionária com criptomoedas
   _fonte: [G1 - Política:](https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/01/defesa-paulo-guedes-fraude-bilionaria-criptomoedas-pgea.ghtml)_
 
+- **[2026-12-01 22:40 UTC]** ‘Fui pela confiança que eu tinha no Paulo Guedes’, diz cliente vítima de esquema bilionário de fraude em criptoativos
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/01/fui-pela-confianca-que-eu-tinha-no-paulo-guedes-diz-cliente-vitima-de-esquema-bilionario-de-fraude-em-criptoativos.ghtml)_
+
