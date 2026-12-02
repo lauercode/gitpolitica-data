@@ -206,3 +206,6 @@
 - **[2026-11-28 17:12 UTC]** Novo ativismo digital de esquerda agita a política alemã
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/mundo/novo-ativismo-digital-de-esquerda-agita-a-politica-alema/)_
 
+- **[2026-12-02 00:35 UTC]** Novo indiciamento de Vorcaro aponta para tentativa de poupar ministros e autoridades
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/novo-indiciamento-de-vorcaro-aponta-para-tentativa-de-poupar-ministros-e-autoridades/)_
+
