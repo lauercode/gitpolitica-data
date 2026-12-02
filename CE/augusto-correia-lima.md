@@ -29,3 +29,6 @@
 - **[2026-12-01 20:16 UTC]** Ex-CEO do Master, Augusto Lima comandava seis empresas mesmo após proibição, aponta PF
   _fonte: [G1 - Política:](https://g1.globo.com/df/distrito-federal/noticia/2026/12/01/ex-ceo-do-master-augusto-lima-comandava-seis-empresas-mesmo-apos-proibicao-aponta-pf.ghtml)_
 
+- **[2026-12-01 22:05 UTC]** Augusto Lima, ex-CEO do Master, mantinha 'milícia privada' com PMs da Bahia para intimidar desafetos, diz PF
+  _fonte: [G1 - Política:](https://g1.globo.com/df/distrito-federal/noticia/2026/12/01/augusto-lima-ex-ceo-do-master-mantinha-milicia-privada-com-pms-da-bahia-para-intimidar-desafetos-diz-pf.ghtml)_
+
