@@ -47,3 +47,6 @@
 - **[2026-12-01 14:28 UTC]** Justiça autoriza quebra de sigilos de Paulo Guedes em investigação sobre possível esquema de pirâmide
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/justica-autoriza-quebra-de-sigilos-de-paulo-guedes-em-investigacao-sobre-possivel-esquema-de-piramide/)_
 
+- **[2026-12-01 20:49 UTC]** Defesa diz que empresa de Paulo Guedes atuou com 'rigorosos critérios de compliance', após ex-ministro ser alvo de operação contra fraude bilionária com criptomoedas
+  _fonte: [G1 - Política:](https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/01/defesa-paulo-guedes-fraude-bilionaria-criptomoedas-pgea.ghtml)_
+
