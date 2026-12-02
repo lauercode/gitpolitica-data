@@ -206,3 +206,6 @@
 - **[2026-11-27 15:02 UTC]** Força-tarefa internacional da PF identifica 112 crianças vítimas de abuso sexual virtual a partir de ação em SE
   _fonte: [G1 - Regiões: Sergipe](https://g1.globo.com/se/sergipe/noticia/2026/11/27/forca-tarefa-pf-se-abuso-sexual.ghtml)_
 
+- **[2026-12-01 20:34 UTC]** Força-tarefa da Interpol vai atuar nos 12 países da América do Sul
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/forca-tarefa-da-interpol-vai-atuar-nos-12-paises-da-america-do-sul)_
+
