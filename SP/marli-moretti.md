@@ -188,3 +188,6 @@
 - **[2026-11-27 13:42 UTC]** Com presença incerta no Lula 4, Moretti classifica como 'excelente' indicação de Trabuco para Fazenda
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/11/27/com-presenca-incerta-no-lula-4-moretti-classifica-como-excelente-indicacao-de-trabuco-para-a-fazenda.ghtml)_
 
+- **[2026-12-01 19:05 UTC]** Líder do PT diz que levará a Moretti proposta de ajuste fiscal de R$ 1 tri, sem detalhar medidas
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lider-do-pt-diz-que-levara-a-moretti-proposta-de-ajuste-fiscal-de-r-1-tri-sem-detalhar-medidas.shtml)_
+
