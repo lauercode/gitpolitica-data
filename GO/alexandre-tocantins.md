@@ -434,3 +434,6 @@
 - **[2026-12-02 09:00 UTC]** Irmãs realizam sonho de infância e se casam juntas no Tocantins; VÍDEO
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/02/irmas-realizam-sonho-de-infancia-e-se-casam-juntas-no-tocantins-video.ghtml)_
 
+- **[2026-12-01 22:51 UTC]** Suspeito de matar ex-prefeito no Tocantins é preso em Goiás após ficar foragido por 10 anos
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/01/suspeito-de-matar-ex-prefeito-no-to-e-preso-em-goias-10-anos-apos-crime.ghtml)_
+
