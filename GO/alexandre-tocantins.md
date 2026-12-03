@@ -443,3 +443,6 @@
 - **[2026-12-02 12:43 UTC]** Tocantins registra 314 novos casos de HIV em 2026; veja onde fazer teste gratuito em Palmas
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/02/tocantins-registra-314-novos-casos-de-hiv-em-2026-veja-onde-fazer-teste-gratuito-em-palmas.ghtml)_
 
+- **[2026-12-03 11:00 UTC]** Tocantins lidera expansão de facções criminosas na Amazônia Legal, aponta levantamento
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/03/tocantins-lidera-expansao-de-faccoes-criminosas-na-amazonia-legal-aponta-levantamento.ghtml)_
+
