@@ -962,3 +962,6 @@
 - **[2026-12-02 20:03 UTC]** Lula adia indicação ao STF para 2027 após reunião com Alcolumbre
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-adia-indicacao-stf-2027-apos-reuniao-alcolumbre/)_
 
+- **[2026-12-02 20:38 UTC]** Motta convoca esforço concentrado até o fim do ano e se reunirá com Lula e Alcolumbre para discutir pacote fiscal
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/02/motta-convoca-esforco-concentrado-ate-o-fim-do-ano-e-se-reunira-com-lula-e-alcolumbre-para-discutir-pacote-fiscal.ghtml)_
+
