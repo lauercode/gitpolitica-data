@@ -968,3 +968,6 @@
 - **[2026-12-02 20:06 UTC]** Alcolumbre diz que Lula concordou em deixar indicação ao STF para 2027
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/02/alcolumbre-diz-que-lula-concordou-em-deixar-indicacao-ao-stf-para-2027.ghtml)_
 
+- **[2026-12-02 19:36 UTC]** Lula se reúne com Motta, Alcolumbre e líderes do governo para debater medidas fiscais
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/lula-se-reune-com-motta-alcolumbre-e-lideres-do-governo-para-debater-medidas-fiscais/)_
+
