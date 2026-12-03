@@ -197,3 +197,6 @@
 - **[2026-12-02 22:27 UTC]** Médico escolhido por Sergio Moro para assumir Secretaria de Saúde é sócio de empresas com contratos de até R$110 milhões com o Governo do Paraná
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/02/medico-escolhido-por-sergio-moro-para-assumir-secretaria-de-saude-e-socio-de-empresas-com-contratos-de-ate-r110-milhoes-com-o-governo-do-parana.ghtml)_
 
+- **[2026-12-02 13:56 UTC]** Sergio Moro, governador eleito, diz que corte de secretarias vai gerar economia para o Paraná, mas ainda não tem ‘estimativa segura’ dos valores
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/02/sergio-moro-corte-secretarias-economia-estimativa-parana.ghtml)_
+
