@@ -53,3 +53,6 @@
 - **[2026-11-30 14:02 UTC]** Rui Costa articula, mas Minas e Energia pode seguir com Silveira
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/11/rui-costa-articula-mas-minas-e-energia-pode-seguir-com-silveira.shtml)_
 
+- **[2026-12-02 17:59 UTC]** Lula escolhe Rui Costa para Minas e Energia após pressão do PT da Bahia
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-escolhe-rui-costa-para-minas-e-energia-apos-pressao-do-pt-da-bahia.shtml)_
+
