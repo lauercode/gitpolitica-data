@@ -17,3 +17,6 @@
 - **[2026-12-01 19:50 UTC]** PSOL confirma saída de Guilherme Boulos e da deputada eleita Natália Boulos
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/01/psol-confirma-saida-de-guilherme-boulos-e-da-deputada-eleita-natalia-boulos.ghtml)_
 
+- **[2026-12-02 13:21 UTC]** Como arredondamento do TSE em favor do PSOL afeta a possível saída de Natália Boulos
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/como-arredondamento-do-tse-em-favor-do-psol-afeta-a-possivel-saida-de-natalia-boulos/)_
+
