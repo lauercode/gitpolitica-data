@@ -194,3 +194,6 @@
 - **[2026-12-02 00:22 UTC]** Cármen Lúcia agenda depoimento de Sergio Moro em processo sobre Gilmar Mendes
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/carmen-lucia-agenda-depoimento-de-sergio-moro-em-processo-sobre-gilmar-mendes/)_
 
+- **[2026-12-02 22:27 UTC]** Médico escolhido por Sergio Moro para assumir Secretaria de Saúde é sócio de empresas com contratos de até R$110 milhões com o Governo do Paraná
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/02/medico-escolhido-por-sergio-moro-para-assumir-secretaria-de-saude-e-socio-de-empresas-com-contratos-de-ate-r110-milhoes-com-o-governo-do-parana.ghtml)_
+
