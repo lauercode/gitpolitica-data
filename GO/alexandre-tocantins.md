@@ -440,3 +440,6 @@
 - **[2026-12-02 19:24 UTC]** Conheça game online ambientado em cidade do Tocantins; veja como jogar
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/02/conheca-jogo-online-ambientado-em-cidade-do-tocantins-veja-como-jogar.ghtml)_
 
+- **[2026-12-02 12:43 UTC]** Tocantins registra 314 novos casos de HIV em 2026; veja onde fazer teste gratuito em Palmas
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/02/tocantins-registra-314-novos-casos-de-hiv-em-2026-veja-onde-fazer-teste-gratuito-em-palmas.ghtml)_
+
