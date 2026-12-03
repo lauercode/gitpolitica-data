@@ -56,3 +56,6 @@
 - **[2026-10-15 14:27 UTC]** Coligação de Ciro Gomes pede cassação da chapa de Elmano e novas eleições no Ceará
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/eleicoes/2026/ceara/coligacao-de-ciro-gomes-pede-cassacao-de-elmano-e-novas-eleicoes-no-ceara/)_
 
+- **[2026-12-02 18:00 UTC]** Moraes rejeita pedido de Ciro Gomes para derrubar condenação por violência política de gênero
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/moraes-rejeita-pedido-de-ciro-gomes-para-derrubar-condenacao-por-violencia-politica-de-genero/)_
+
