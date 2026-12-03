@@ -212,3 +212,6 @@
 - **[2026-12-01 15:07 UTC]** Cadu Xavier anuncia Alexandre Motta para comandar a Saúde no RN
   _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/01/cadu-xavier-anuncia-alexandre-motta-para-comandar-a-saude-no-rn.ghtml)_
 
+- **[2026-12-02 17:04 UTC]** Governo do Amazonas suspende novas licitações não essenciais até janeiro de 2027; Saúde e Educação ficam fora da medida
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/02/governo-do-amazonas-suspende-novas-licitacoes-nao-essenciais-ate-janeiro-de-2027-saude-e-educacao-ficam-fora-da-medida.ghtml)_
+
