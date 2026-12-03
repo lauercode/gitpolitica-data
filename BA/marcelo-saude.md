@@ -224,3 +224,6 @@
 - **[2026-12-02 22:27 UTC]** Médico escolhido por Sergio Moro para assumir Secretaria de Saúde é sócio de empresas com contratos de até R$110 milhões com o Governo do Paraná
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/02/medico-escolhido-por-sergio-moro-para-assumir-secretaria-de-saude-e-socio-de-empresas-com-contratos-de-ate-r110-milhoes-com-o-governo-do-parana.ghtml)_
 
+- **[2026-12-02 12:44 UTC]** PF faz operação contra desvios de emendas parlamentares para a Saúde no RS; dois são presos
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/02/operacao-pf-investigacao-desvios-verba-saude-rs.ghtml)_
+
