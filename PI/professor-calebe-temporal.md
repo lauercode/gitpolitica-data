@@ -41,3 +41,6 @@
 - **[2026-12-01 04:00 UTC]** Temporal avança pelo RS com previsão de rajadas de até 100 km/h e granizo nesta terça-feira; confira
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/01/temporal-previsao-rajadas-granizo-terca-feira-confira.ghtml)_
 
+- **[2026-12-02 18:35 UTC]** Temporal provoca alagamentos e afeta transporte público no RJ
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/temporal-provoca-alagamentos-e-afeta-transporte-publico-no-rj.shtml)_
+
