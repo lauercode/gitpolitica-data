@@ -974,3 +974,6 @@
 - **[2026-12-02 18:46 UTC]** Alcolumbre nega resistência a nome de ministra no STF: ‘é o cúmulo do absurdo’
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/alcolumbre-nega-resistencia-a-nome-de-ministra-no-stf-e-o-cumulo-do-absurdo/)_
 
+- **[2026-12-03 06:00 UTC]** Governo Lula define novos membros do Conselho Nacional de Educação, e Alcolumbre emplaca indicado
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/educacao/2026/12/governo-lula-define-novos-membros-do-conselho-nacional-de-educacao-e-alcolumbre-emplaca-indicado.shtml)_
+
