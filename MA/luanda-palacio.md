@@ -50,3 +50,6 @@
 - **[2026-11-21 18:00 UTC]** Secretário de Tarcísio troca Palácio dos Bandeirantes por salas de Oxford por uma semana
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/secretario-de-tarcisio-troca-palacio-dos-bandeirantes-por-salas-de-oxford-por-uma-semana.shtml)_
 
+- **[2026-12-02 18:42 UTC]** Suspeito de operar esquema de desvio de emendas disse que estava '100% em casa' no Palácio do Planalto
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/02/suspeito-de-operar-esquema-de-desvio-de-emendas-disse-que-estava-100percent-em-casa-no-palacio-do-planalto.ghtml)_
+
