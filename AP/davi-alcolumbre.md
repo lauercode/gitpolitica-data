@@ -980,3 +980,6 @@
 - **[2026-12-03 08:00 UTC]** Lula dá um baile em Alcolumbre e Moraes ao adiar indicação para STF
   _fonte: [Valor Econômico](https://valor.globo.com/politica/coluna/lula-da-um-baile-em-alcolumbre-e-moraes.ghtml)_
 
+- **[2026-12-03 08:00 UTC]** Ao adiar escolha para STF, Lula sinaliza limites a Alcolumbre
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/03/ao-adiar-escolha-para-corte-presidente-sinaliza-limites-a-alcolumbre.ghtml)_
+
