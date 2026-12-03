@@ -14,3 +14,6 @@
 - **[2026-11-16 09:37 UTC]** Na Semana da Música, Viva Maria homenageia Leci Brandão
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-11/na-semana-da-musica-viva-maria-homenageia-leci-brandao)_
 
+- **[2026-12-02 20:01 UTC]** "É coisa de orixá", diz Leci Brandão sobre carreira e vida política
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/e-coisa-de-orixa-diz-leci-brandao-sobre-carreira-e-vida-na-politica)_
+
