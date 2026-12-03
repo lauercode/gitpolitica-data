@@ -59,3 +59,6 @@
 - **[2026-12-02 18:26 UTC]** Lula escolhe Rui Costa para Ministério de Minas e Energia, dizem fontes
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/02/lula-indicara-rui-costa-para-ministerio-de-minas-e-energia-dizem-fontes.ghtml)_
 
+- **[2026-12-03 08:00 UTC]** Lula escolhe Rui Costa para comandar Minas e Energia
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/03/lula-escolhe-rui-costa-para-comandar-minas-e-energia.ghtml)_
+
