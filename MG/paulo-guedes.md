@@ -53,3 +53,6 @@
 - **[2026-12-01 22:40 UTC]** ‘Fui pela confiança que eu tinha no Paulo Guedes’, diz cliente vítima de esquema bilionário de fraude em criptoativos
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/01/fui-pela-confianca-que-eu-tinha-no-paulo-guedes-diz-cliente-vitima-de-esquema-bilionario-de-fraude-em-criptoativos.ghtml)_
 
+- **[2026-12-02 12:03 UTC]** Entenda diferenças entre pirâmide financeira e 'esquema ponzi', usado em fraude bilionária com criptomoedas que investiga Paulo Guedes
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/02/diferencas-piramide-financeira-esquema-ponzi-fraude-bilionaria-criptomoedas-paulo-guedes.ghtml)_
+
