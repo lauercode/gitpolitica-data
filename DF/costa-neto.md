@@ -53,3 +53,6 @@
 - **[2026-11-30 20:12 UTC]** Líder do PL na Câmara defende reunião entre Lula e Valdemar Costa Neto
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/lider-do-pl-na-camara-defende-reuniao-entre-lula-e-valdemar-costa-neto/)_
 
+- **[2026-12-02 18:36 UTC]** Valdemar Costa Neto articula reaproximação do PL com o governo federal
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/valdemar-costa-neto-articula-reaproximacao-do-pl-com-o-governo-federal/)_
+
