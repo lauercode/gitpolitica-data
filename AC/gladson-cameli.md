@@ -26,3 +26,6 @@
 - **[2026-10-09 10:00 UTC]** Pela 1ª vez em 20 anos, ex-governador Gladson Camelí fica sem mandato eletivo no Acre; VEJA histórico
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/eleicoes/2026/noticia/2026/10/09/pela-1a-vez-em-20-anos-ex-governador-gladson-cameli-fica-sem-mandato-eletivo-no-acre-veja-historico.ghtml)_
 
+- **[2026-12-02 16:49 UTC]** STJ nega recurso de Gladson Camelí e mantém condenação a 25 anos e 9 meses de prisão
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/02/stj-nega-recurso-de-gladson-cameli-e-mantem-condenacao-a-25-anos-e-9-meses-de-prisao.ghtml)_
+
