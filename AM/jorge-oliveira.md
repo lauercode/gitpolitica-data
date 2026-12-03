@@ -8,3 +8,6 @@
 - **[2026-12-02 20:12 UTC]** Jorge Oliveira é eleito presidente do Tribunal de Contas da União
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/02/jorge-oliveira-e-eleito-presidente-do-tribunal-de-contas-da-uniao.ghtml)_
 
+- **[2026-12-02 18:18 UTC]** Ministro Jorge Oliveira é eleito por unanimidade e será o presidente do TCU em 2027
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/02/ministro-jorge-oliveira-e-eleito-por-unanimidade-e-sera-o-presidente-do-tcu-em-2027.ghtml)_
+
