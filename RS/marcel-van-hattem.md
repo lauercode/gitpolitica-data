@@ -143,3 +143,6 @@
 - **[2026-11-30 04:22 UTC]** Decisão do STF sobre Cleitinho abre caminho para defesa de Van Hattem
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/decisao-do-stf-sobre-cleitinho-abre-caminho-para-defesa-de-van-hattem/)_
 
+- **[2026-12-03 11:00 UTC]** O caso Marcel van Hattem e a Constituição brasileira: Judiciário não pode calar a voz do parlamentar
+  _fonte: [Gazeta do Povo - Congresso Nacional](https://www.gazetadopovo.com.br/opiniao/artigos/o-caso-marcel-van-hattem-e-a-constituicao-brasileira-judiciario-nao-pode-calar-a-voz-do-parlamentar/)_
+
