@@ -11275,3 +11275,6 @@
 - **[2026-12-01 20:02 UTC]** TSE retoma julgamento de ação de Flávio Bolsonaro contra Lula por fala sobre Justiça Eleitoral
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/tse-retoma-julgamento-de-acao-de-flavio-bolsonaro-contra-lula-por-fala-sobre-justica-eleitoral/)_
 
+- **[2026-12-02 14:35 UTC]** Valdemar testa retorno do PL ao Centrão com isolamento de Bolsonaro, Flávio e Eduardo
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/valdemar-testa-retorno-do-pl-ao-centrao-com-isolamento-de-bolsonaro-flavio-e-eduardo/)_
+
