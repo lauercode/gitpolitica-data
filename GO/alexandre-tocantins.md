@@ -437,3 +437,6 @@
 - **[2026-12-01 22:51 UTC]** Suspeito de matar ex-prefeito no Tocantins é preso em Goiás após ficar foragido por 10 anos
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/01/suspeito-de-matar-ex-prefeito-no-to-e-preso-em-goias-10-anos-apos-crime.ghtml)_
 
+- **[2026-12-02 19:24 UTC]** Conheça game online ambientado em cidade do Tocantins; veja como jogar
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/02/conheca-jogo-online-ambientado-em-cidade-do-tocantins-veja-como-jogar.ghtml)_
+
