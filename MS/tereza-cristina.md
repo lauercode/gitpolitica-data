@@ -104,3 +104,6 @@
 - **[2026-11-30 00:23 UTC]** Do que a senadora Tereza Cristina ainda não se deu conta
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/vozes/alexandre-garcia/alexandre-garcia-critica-fala-de-tereza-cristina-sobre-ruptura/)_
 
+- **[2026-12-03 11:21 UTC]** Senado aprova Estatuto do Aprendiz com alteração de Tereza Cristina que reduz multas
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/senado-aprova-estatuto-do-aprendiz-com-alteracao-de-tereza-cristina-que-reduz-multas/)_
+
