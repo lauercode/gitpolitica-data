@@ -8,3 +8,6 @@
 - **[2026-10-27 13:46 UTC]** Sylvester Stallone e Samuel L. Jackson vêm ao Brasil em dezembro para a CCXP
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/10/sylvester-stallone-e-samuel-l-jackson-vem-ao-brasil-em-dezembro-para-a-ccxp.shtml)_
 
+- **[2026-12-03 10:49 UTC]** Fest Aruanda tem show de Alceu Valença e tributo a Jackson do Pandeiro nesta quinta-feira (3)
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/03/fest-aruanda-tem-show-de-alceu-valenca-e-tributo-a-jackson-do-pandeiro-nesta-quinta-feira-3.ghtml)_
+
