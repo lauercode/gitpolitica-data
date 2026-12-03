@@ -56,3 +56,6 @@
 - **[2026-12-02 17:59 UTC]** Lula escolhe Rui Costa para Minas e Energia após pressão do PT da Bahia
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-escolhe-rui-costa-para-minas-e-energia-apos-pressao-do-pt-da-bahia.shtml)_
 
+- **[2026-12-02 18:26 UTC]** Lula escolhe Rui Costa para Ministério de Minas e Energia, dizem fontes
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/02/lula-indicara-rui-costa-para-ministerio-de-minas-e-energia-dizem-fontes.ghtml)_
+
