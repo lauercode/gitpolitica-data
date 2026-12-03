@@ -947,3 +947,6 @@
 - **[2026-12-01 20:58 UTC]** Motta segue Alcolumbre e elogia escolha de Alckmin para a Segurança Pública
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/motta-segue-alcolumbre-e-elogia-escolha-de-alckmin-para-a-seguranca-publica/)_
 
+- **[2026-12-02 20:40 UTC]** Lula se reúne nesta quarta com Alcolumbre, Motta e líderes do governo para tratar de novas medidas de ajuste fiscal
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/02/lula-se-reune-nesta-quarta-com-alcolumbre-motta-e-lideres-do-governo-para-tratar-de-novas-medidas-de-ajuste-fiscal.ghtml)_
+
