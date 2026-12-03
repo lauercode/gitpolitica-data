@@ -209,3 +209,6 @@
 - **[2026-12-01 20:34 UTC]** Força-tarefa da Interpol vai atuar nos 12 países da América do Sul
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/forca-tarefa-da-interpol-vai-atuar-nos-12-paises-da-america-do-sul)_
 
+- **[2026-12-02 20:17 UTC]** Força-tarefa resgata 25 argentinos em condições análogas à escravidão em SC
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/sociedade/forca-tarefa-resgata-25-argentinos-em-condicoes-analogas-a-escravidao-em-sc/)_
+
