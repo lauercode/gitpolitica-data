@@ -971,3 +971,6 @@
 - **[2026-12-02 19:36 UTC]** Lula se reúne com Motta, Alcolumbre e líderes do governo para debater medidas fiscais
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/lula-se-reune-com-motta-alcolumbre-e-lideres-do-governo-para-debater-medidas-fiscais/)_
 
+- **[2026-12-02 18:46 UTC]** Alcolumbre nega resistência a nome de ministra no STF: ‘é o cúmulo do absurdo’
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/alcolumbre-nega-resistencia-a-nome-de-ministra-no-stf-e-o-cumulo-do-absurdo/)_
+
