@@ -98,3 +98,6 @@
 - **[2026-12-01 17:14 UTC]** Pais de crianças mortas em incêndio dizem que deixaram filhos sozinhos para socorrer parente
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/01/mortos-em-incendio-pais-deixaram-filhos-sozinhos-para-supostamente-socorrer-um-familiar-diz-policia.ghtml)_
 
+- **[2026-12-02 20:06 UTC]** Pais de crianças mortas em incêndio em Maceió são presos por abandono de incapaz; defesa nega fuga e fala em acidente
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/02/pais-de-criancas-mortas-em-incendio-em-maceio-sao-presos-por-abandono-de-incapaz.ghtml)_
+
