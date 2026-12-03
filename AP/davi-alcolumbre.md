@@ -977,3 +977,6 @@
 - **[2026-12-03 06:00 UTC]** Governo Lula define novos membros do Conselho Nacional de Educação, e Alcolumbre emplaca indicado
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/educacao/2026/12/governo-lula-define-novos-membros-do-conselho-nacional-de-educacao-e-alcolumbre-emplaca-indicado.shtml)_
 
+- **[2026-12-03 08:00 UTC]** Lula dá um baile em Alcolumbre e Moraes ao adiar indicação para STF
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/coluna/lula-da-um-baile-em-alcolumbre-e-moraes.ghtml)_
+
