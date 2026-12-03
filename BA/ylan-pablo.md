@@ -11,3 +11,6 @@
 - **[2026-11-24 20:00 UTC]** Paulo Vieira diz que 'Pablo & Luisão' volta para 2ª temporada 'mais emocionante, bonita e humana'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/11/paulo-vieira-diz-que-pablo-luisao-volta-para-2a-temporada-mais-emocionante-bonita-e-humana.shtml)_
 
+- **[2026-12-03 08:00 UTC]** Otavio Muller e Ailton Graça celebram parceria em 'Pablo e Luisão': 'A gente só não é casado'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/cinema-e-series/2026/12/otavio-muller-e-ailton-graca-celebram-parceria-em-pablo-e-luisao-a-gente-so-nao-e-casado.shtml)_
+
