@@ -11,3 +11,6 @@
 - **[2026-10-30 08:05 UTC]** Kaio Jorge e Wesley protagonizam provocações após vitória sobre o Atlético-MG
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/kaio-jorge-e-wesley-protagonizam-provocacoes-apos-vitoria-sobre-o-atletico-mg/)_
 
+- **[2026-12-03 00:02 UTC]** Kaio Jorge celebra recuperação de lesão e termina temporada em alto nível pelo Cruzeiro: “Foi muito difícil”
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/kaio-jorge-celebra-recuperacao-de-lesao-e-termina-temporada-em-alto-nivel-pelo-cruzeiro-foi-muito-dificil/)_
+
