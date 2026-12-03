@@ -227,3 +227,6 @@
 - **[2026-12-02 12:44 UTC]** PF faz operação contra desvios de emendas parlamentares para a Saúde no RS; dois são presos
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/02/operacao-pf-investigacao-desvios-verba-saude-rs.ghtml)_
 
+- **[2026-12-02 20:43 UTC]** TCU aprova cautelar por supostas irregularidades em contrato entre Fiocruz e Ministério da Saúde
+  _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/02/tcu-aprova-cautelar-por-supostas-irregularidades-em-contrato-entre-fiocruz-e-ministerio-da-saude.ghtml)_
+
