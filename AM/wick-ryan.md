@@ -20,3 +20,6 @@
 - **[2026-11-24 08:05 UTC]** PF faz operação contra lavagem de dinheiro com criptomoedas e R$ 4 bi são bloqueados; MC Ryan SP é alvo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/pf-faz-operacao-contra-suspeitos-de-movimentarem-r-4-bi-em-esquema-com-golpes-e-criptomoedas.shtml)_
 
+- **[2026-12-03 08:41 UTC]** Anitta critica sucesso de MC Ryan no streaming após acusações de agressão contra mulher
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/anitta-critica-sucesso-de-mc-ryan-no-streaming-apos-acusacoes-de-agressao-contra-mulher.shtml)_
+
