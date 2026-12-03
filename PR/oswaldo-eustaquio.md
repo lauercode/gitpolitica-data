@@ -26,3 +26,6 @@
 - **[2026-12-01 23:22 UTC]** Moraes manda devolver passaportes da filha e de Oswaldo Eustáquio
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/moraes-manda-devolver-passaportes-da-filha-e-de-oswaldo-eustaquio/)_
 
+- **[2026-12-02 16:21 UTC]** Moraes manda devolver passaportes da filha e de ex-mulher de Oswaldo Eustáquio
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/moraes-manda-devolver-passaportes-da-filha-e-de-oswaldo-eustaquio/)_
+
