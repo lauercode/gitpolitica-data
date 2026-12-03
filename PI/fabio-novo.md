@@ -218,3 +218,6 @@
 - **[2026-12-03 10:52 UTC]** ‘Homem-Aranha: Um (Novo) Novo Dia’ e ‘O Nascimento de Cristo: Zero D.C.’ estreiam nos cinemas da Paraíba
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/03/homem-aranha-um-novo-novo-dia-e-o-nascimento-de-cristo-zero-dc-estreiam-nos-cinemas-da-paraiba.ghtml)_
 
+- **[2026-12-03 11:41 UTC]** Novo pacote fiscal e dados de atividade concentram atenções dos investidores
+  _fonte: [Valor Econômico](https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml)_
+
