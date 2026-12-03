@@ -218,3 +218,6 @@
 - **[2026-12-02 21:36 UTC]** Viradão da Saúde oferece 400 consultas gratuitas no Curió-Utinga, em Belém
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/02/viradao-da-saude-oferece-400-consultas-gratuitas-no-curio-utinga-em-belem.ghtml)_
 
+- **[2026-12-02 18:09 UTC]** Belém tem a maior taxa de detecção de Aids entre capitais, diz Ministério da Saúde
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/02/belem-tem-a-maior-taxa-de-deteccao-de-aids-entre-capitais-diz-ministerio-da-saude.ghtml)_
+
