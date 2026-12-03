@@ -107,3 +107,6 @@
 - **[2026-12-02 23:35 UTC]** Internacional e Botafogo são rebaixados à Série B do Campeonato Brasileiro
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/internacional-e-botafogo-sao-rebaixados-a-serie-b-do-campeonato-brasileiro.shtml)_
 
+- **[2026-12-03 02:30 UTC]** Santos repete feito sobre o Botafogo na Vila Belmiro após 12 anos; saiba qual
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/santos-repete-feito-sobre-o-botafogo-na-vila-belmiro-apos-12-anos-saiba-qual/)_
+
