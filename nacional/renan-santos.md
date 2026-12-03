@@ -470,3 +470,6 @@
 - **[2026-12-01 23:09 UTC]** Republicanos indica presidente do Porto de Santos para Ministério dos Portos e aliado de Motta para Pesca
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/01/republicanos-indica-presidente-do-porto-de-santos-para-ministrio-dos-portos-e-aliado-de-motta-para-pesca.ghtml)_
 
+- **[2026-12-03 03:19 UTC]** Presidente do Porto de Santos será ministro de Portos e Aeroportos, e Aguinaldo Ribeiro pode assumir o Mdic, dizem fontes
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/03/presidente-do-porto-de-santos-ser-ministro-de-portos-e-aeroportos-e-aguinaldo-ribeiro-pode-assumir-o-mdic-dizem-fontes.ghtml)_
+
