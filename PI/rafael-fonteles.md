@@ -107,3 +107,6 @@
 - **[2026-11-27 14:31 UTC]** Rafael Fonteles anuncia mais três nomes para o próximo mandato; veja
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/11/27/rafael-fonteles-mais-nomes.ghtml)_
 
+- **[2026-12-02 12:04 UTC]** Rafael Fonteles anuncia redução gradativa de alíquota do ICMS a partir de 2028
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/02/reducao-aliquota-icms.ghtml)_
+
