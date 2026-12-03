@@ -959,3 +959,6 @@
 - **[2026-12-02 17:48 UTC]** Entre mulher negra no STF e Alcolumbre, Lula vai de pizza
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/marcosaugustogoncalves/2026/12/entre-mulher-negra-no-stf-e-alcolumbre-lula-vai-de-pizza.shtml)_
 
+- **[2026-12-02 20:03 UTC]** Lula adia indicação ao STF para 2027 após reunião com Alcolumbre
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-adia-indicacao-stf-2027-apos-reuniao-alcolumbre/)_
+
