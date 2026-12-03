@@ -224,3 +224,6 @@
 - **[2026-11-30 14:15 UTC]** Prefeito exonera coordenador da Defesa Civil e troca comando de mais dois órgãos em Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/11/30/prefeito-troca-comando-de-mais-tres-orgaos-em-rio-branco.ghtml)_
 
+- **[2026-12-02 22:00 UTC]** Filme brasileiro cotado para o Oscar 2027 é exibido no Cine Teatro Recreio em Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/02/filme-brasileiro-cotado-para-o-oscar-2027-e-exibido-no-cine-teatro-recreio-em-rio-branco.ghtml)_
+
