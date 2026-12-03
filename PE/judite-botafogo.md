@@ -110,3 +110,6 @@
 - **[2026-12-03 02:30 UTC]** Santos repete feito sobre o Botafogo na Vila Belmiro após 12 anos; saiba qual
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/santos-repete-feito-sobre-o-botafogo-na-vila-belmiro-apos-12-anos-saiba-qual/)_
 
+- **[2026-12-03 00:47 UTC]** Torcedor ilustre do Botafogo desabafa nas redes sociais após rebaixamento: “maior vergonha da história”
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/torcedor-ilustre-do-botafogo-desabafa-nas-redes-sociais-apos-rebaixamento-maior-vergonha-da-historia/)_
+
