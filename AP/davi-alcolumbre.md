@@ -956,3 +956,6 @@
 - **[2026-12-02 15:28 UTC]** Lula manda avisar Alcolumbre e ministros do STF que deixará indicação para o tribunal para 2027
   _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/02/lula-manda-avisar-alcolumbre-e-ministros-do-stf-que-deixara-indicacao-para-o-tribunal-para-2027.ghtml)_
 
+- **[2026-12-02 17:48 UTC]** Entre mulher negra no STF e Alcolumbre, Lula vai de pizza
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/marcosaugustogoncalves/2026/12/entre-mulher-negra-no-stf-e-alcolumbre-lula-vai-de-pizza.shtml)_
+
