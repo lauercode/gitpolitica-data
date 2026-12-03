@@ -212,3 +212,6 @@
 - **[2026-12-02 20:17 UTC]** Força-tarefa resgata 25 argentinos em condições análogas à escravidão em SC
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/sociedade/forca-tarefa-resgata-25-argentinos-em-condicoes-analogas-a-escravidao-em-sc/)_
 
+- **[2026-12-03 05:33 UTC]** Força da economia dos EUA faz iene desvalorizar-se para nível mais fraco desde julho
+  _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/03/fora-da-economia-dos-eua-faz-iene-desvalorizar-se-para-nvel-mais-fraco-desde-julho.ghtml)_
+
