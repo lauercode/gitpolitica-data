@@ -965,3 +965,6 @@
 - **[2026-12-02 20:38 UTC]** Motta convoca esforço concentrado até o fim do ano e se reunirá com Lula e Alcolumbre para discutir pacote fiscal
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/02/motta-convoca-esforco-concentrado-ate-o-fim-do-ano-e-se-reunira-com-lula-e-alcolumbre-para-discutir-pacote-fiscal.ghtml)_
 
+- **[2026-12-02 20:06 UTC]** Alcolumbre diz que Lula concordou em deixar indicação ao STF para 2027
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/02/alcolumbre-diz-que-lula-concordou-em-deixar-indicacao-ao-stf-para-2027.ghtml)_
+
