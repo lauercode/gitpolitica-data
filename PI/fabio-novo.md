@@ -215,3 +215,6 @@
 - **[2026-12-02 21:12 UTC]** Novo parecer do PL das big techs limita alcance de fiscalização
   _fonte: [Agência Brasil - Política](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/novo-parecer-do-pl-das-big-techs-limita-alcance-de-fiscalizacao)_
 
+- **[2026-12-03 10:52 UTC]** ‘Homem-Aranha: Um (Novo) Novo Dia’ e ‘O Nascimento de Cristo: Zero D.C.’ estreiam nos cinemas da Paraíba
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/03/homem-aranha-um-novo-novo-dia-e-o-nascimento-de-cristo-zero-dc-estreiam-nos-cinemas-da-paraiba.ghtml)_
+
