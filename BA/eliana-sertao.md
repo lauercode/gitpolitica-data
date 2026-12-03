@@ -101,3 +101,6 @@
 - **[2026-12-01 13:51 UTC]** Homem é preso suspeito de ameaçar casal de idosos com foice no Sertão da PB
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/01/homem-e-preso-suspeito-de-ameacar-casal-de-idosos-com-foice-no-sertao-da-pb.ghtml)_
 
+- **[2026-12-02 11:22 UTC]** Homem é preso por tentativa de homicídio após ataque a tiros e facadas no Sertão da PB
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/02/homem-e-preso-por-tentativa-de-homicidio-apos-ataque-a-tiros-e-facadas-no-sertao-da-pb.ghtml)_
+
