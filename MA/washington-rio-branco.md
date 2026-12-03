@@ -227,3 +227,6 @@
 - **[2026-12-02 22:00 UTC]** Filme brasileiro cotado para o Oscar 2027 é exibido no Cine Teatro Recreio em Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/02/filme-brasileiro-cotado-para-o-oscar-2027-e-exibido-no-cine-teatro-recreio-em-rio-branco.ghtml)_
 
+- **[2026-12-02 17:48 UTC]** Acender das luzes de Natal deve ocorrer no sábado (5) em Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/02/acender-das-luzes-de-natal-deve-ocorrer-no-sabado-5-em-rio-branco.ghtml)_
+
