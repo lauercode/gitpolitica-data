@@ -950,3 +950,6 @@
 - **[2026-12-02 20:40 UTC]** Lula se reúne nesta quarta com Alcolumbre, Motta e líderes do governo para tratar de novas medidas de ajuste fiscal
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/02/lula-se-reune-nesta-quarta-com-alcolumbre-motta-e-lideres-do-governo-para-tratar-de-novas-medidas-de-ajuste-fiscal.ghtml)_
 
+- **[2026-12-02 19:25 UTC]** Alcolumbre diz ter feito acordo com Lula e nomeação para STF ficará para 2027
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/02/alcolumbre-diz-ter-feito-acordo-com-lula-e-nomeacao-para-stf-ficara-para-2027.ghtml)_
+
