@@ -191,3 +191,6 @@
 - **[2026-12-01 19:05 UTC]** Líder do PT diz que levará a Moretti proposta de ajuste fiscal de R$ 1 tri, sem detalhar medidas
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lider-do-pt-diz-que-levara-a-moretti-proposta-de-ajuste-fiscal-de-r-1-tri-sem-detalhar-medidas.shtml)_
 
+- **[2026-12-03 00:41 UTC]** Moretti diz que expectativa no governo é fechar novas medidas de ajuste fiscal nesta quinta-feira
+  _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/02/moretti-diz-que-expectativa-no-governo-fechar-novas-medidas-de-ajuste-fiscal-nesta-quinta-feira.ghtml)_
+
