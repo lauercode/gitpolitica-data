@@ -221,3 +221,6 @@
 - **[2026-12-02 18:09 UTC]** Belém tem a maior taxa de detecção de Aids entre capitais, diz Ministério da Saúde
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/02/belem-tem-a-maior-taxa-de-deteccao-de-aids-entre-capitais-diz-ministerio-da-saude.ghtml)_
 
+- **[2026-12-02 22:27 UTC]** Médico escolhido por Sergio Moro para assumir Secretaria de Saúde é sócio de empresas com contratos de até R$110 milhões com o Governo do Paraná
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/02/medico-escolhido-por-sergio-moro-para-assumir-secretaria-de-saude-e-socio-de-empresas-com-contratos-de-ate-r110-milhoes-com-o-governo-do-parana.ghtml)_
+
