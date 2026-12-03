@@ -98,3 +98,6 @@
 - **[2026-12-01 13:34 UTC]** Botafogo recorre ao STJD para ter Marçal na última rodada
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/botafogo-recorre-ao-stjd-para-ter-marcal-na-ultima-rodada/)_
 
+- **[2026-12-03 00:24 UTC]** Brasileirão: Inter é rebaixado e Botafogo cai pela quarta vez
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/inter-e-rebaixado-e-botafogo-cai-pela-4-vez)_
+
