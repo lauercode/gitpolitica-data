@@ -215,3 +215,6 @@
 - **[2026-12-02 17:04 UTC]** Governo do Amazonas suspende novas licitações não essenciais até janeiro de 2027; Saúde e Educação ficam fora da medida
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/02/governo-do-amazonas-suspende-novas-licitacoes-nao-essenciais-ate-janeiro-de-2027-saude-e-educacao-ficam-fora-da-medida.ghtml)_
 
+- **[2026-12-02 21:36 UTC]** Viradão da Saúde oferece 400 consultas gratuitas no Curió-Utinga, em Belém
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/02/viradao-da-saude-oferece-400-consultas-gratuitas-no-curio-utinga-em-belem.ghtml)_
+
