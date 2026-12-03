@@ -35,3 +35,6 @@
 - **[2026-12-01 08:00 UTC]** CEO da Nvidia será interrogado em Washington
   _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/01/ceo-da-nvidia-sera-interrogado-em-washington.ghtml)_
 
+- **[2026-12-02 20:00 UTC]** Jensen Huang promete 'manter segurança nacional em mente' após interrogatório em Washington
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/jensen-huang-promete-manter-seguranca-nacional-em-mente-apos-interrogatorio-em-washington.shtml)_
+
