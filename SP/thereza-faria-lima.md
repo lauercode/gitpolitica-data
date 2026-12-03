@@ -71,3 +71,6 @@
 - **[2026-11-28 11:00 UTC]** O que é a Faria Lima? Conheça por que avenida virou sinônimo do mercado financeiro brasileiro
   _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/11/28/o-que-e-a-faria-lima-conheca-por-que-avenida-virou-sinonimo-do-mercado-financeiro-brasileiro.ghtml)_
 
+- **[2026-12-02 23:00 UTC]** Trabuco cogita nomes do Bradesco para Fazenda, mas quer limitar peso da Faria Lima no ministério
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trabuco-cogita-nomes-do-bradesco-para-fazenda-mas-quer-limitar-peso-da-faria-lima-no-ministerio.shtml)_
+
