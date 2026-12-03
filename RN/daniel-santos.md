@@ -29,3 +29,6 @@
 - **[2026-10-26 19:58 UTC]** Governador eleito do Pará, Daniel Santos parabeniza Lula e Alckmin por reeleição
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/eleicoes/2026/noticia/2026/10/26/governador-eleito-do-para-daniel-santos-parabeniza-lula-e-alckmin-por-reeleicao.ghtml)_
 
+- **[2026-12-02 13:46 UTC]** Governador eleito no PA, Daniel Santos anuncia comitê emergencial para combater incêndios florestais
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/02/governador-eleito-no-pa-daniel-santos-anuncia-comite-emergencial-para-combater-incendios-florestais.ghtml)_
+
