@@ -11,3 +11,6 @@
 - **[2026-11-19 11:53 UTC]** Trinta países aderiram à Declaração de Combate ao Racismo Ambiental
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/trinta-paises-aderiram-%C3%A0-declaracao-de-combate-ao-racismo-ambiental)_
 
+- **[2026-12-02 10:41 UTC]** Trinta anos após matar ex-mulher na frente dos filhos, homem confessa assassinato de atual companheira no RS
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/02/homem-mata-companheira-girua-rs.ghtml)_
+
