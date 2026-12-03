@@ -593,3 +593,6 @@
 - **[2026-11-15 12:20 UTC]** Renner volta aos palcos com tributo a Rick, no dia em que o parceiro faria aniversário
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/11/renner-volta-aos-palcos-com-tributo-a-rick-no-dia-em-que-o-parceiro-faria-aniversario.shtml)_
 
+- **[2026-12-03 02:23 UTC]** ‘Nós tentamos até o último minuto’, desabafa Alan Patrick após rebaixamento do Inter
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/nos-tentamos-ate-o-ultimo-minuto-desabafa-alan-patrick-apos-rebaixamento-do-inter/)_
+
