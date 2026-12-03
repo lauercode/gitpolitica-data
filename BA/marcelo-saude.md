@@ -230,3 +230,6 @@
 - **[2026-12-02 20:43 UTC]** TCU aprova cautelar por supostas irregularidades em contrato entre Fiocruz e Ministério da Saúde
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/02/tcu-aprova-cautelar-por-supostas-irregularidades-em-contrato-entre-fiocruz-e-ministerio-da-saude.ghtml)_
 
+- **[2026-12-03 11:15 UTC]** Orçamento da Saúde para 2027 tem R$ 26,3 bilhões em emendas parlamentares
+  _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1325383-orcamento-da-saude-para-2027-tem-r-263-bilhoes-em-emendas-parlamentares)_
+
