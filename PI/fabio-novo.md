@@ -212,3 +212,6 @@
 - **[2026-12-02 01:03 UTC]** Novo acesso entre avenidas Djalma Batista e Constantino Nery começa a funcionar nesta quarta-feira (2); entenda o que muda
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/01/novo-acesso-entre-avenidas-djalma-batista-e-constantino-nery-comeca-a-funcionar-nesta-quarta-feira-2-entenda-o-que-muda.ghtml)_
 
+- **[2026-12-02 21:12 UTC]** Novo parecer do PL das big techs limita alcance de fiscalização
+  _fonte: [Agência Brasil - Política](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/novo-parecer-do-pl-das-big-techs-limita-alcance-de-fiscalizacao)_
+
