@@ -98,3 +98,6 @@
 - **[2026-10-05 08:00 UTC]** Ex-prefeito de Maceió desbanca Renan Filho em Alagoas
   _fonte: [Valor Econômico](https://valor.globo.com/politica/eleicoes-2026/noticia/2026/10/05/ex-prefeito-de-maceio-desbanca-renan-filho-em-alagoas.ghtml)_
 
+- **[2026-12-02 22:28 UTC]** Bancada do MDB no Senado fecha apoio unânime a Renan Filho para Ministério dos Transportes
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/12/02/bancada-do-mdb-no-senado-fecha-apoio-unanime-a-renan-filho-para-ministerio-dos-transportes.ghtml)_
+
