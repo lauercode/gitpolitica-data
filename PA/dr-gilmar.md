@@ -215,3 +215,6 @@
 - **[2026-12-04 20:05 UTC]** Gilmar defende condenação de Bolsonaro durante evento sobre Mercosul na Europa
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/mundo/gilmar-defende-condenacao-de-bolsonaro-durante-evento-sobre-mercosul-na-europa/)_
 
+- **[2026-12-04 18:05 UTC]** Gilmar diz que indicação ao STF tem “conotação política” porque ministros “inspiram confiança”
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-diz-que-indicacao-ao-stf-tem-conotacao-politica-porque-ministros-inspiram-confianca/)_
+
