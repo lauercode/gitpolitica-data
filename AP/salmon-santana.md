@@ -92,3 +92,6 @@
 - **[2026-10-26 11:58 UTC]** E.M. Professora Maria Ilnah de Souza, 6ª zona eleitoral: resultado da votação em Santana (AP) no 2º turno
   _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/eleicoes/2026/noticia/2026/10/26/e-m-professora-maria-ilnah-de-souza-6a-zona-eleitoral-resultado-da-votacao-em-santana-ap-no-2o-turno.ghtml)_
 
+- **[2026-12-04 13:17 UTC]** Incêndio de grandes proporções destrói madeireira e atinge casas em Santana, no AP; VÍDEO
+  _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/noticia/2026/12/04/incendio-atinge-madeireira-e-casas-e-mobiliza-tres-quarteis-em-santana-no-ap-video.ghtml)_
+
