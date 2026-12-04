@@ -200,3 +200,6 @@
 - **[2026-12-03 23:00 UTC]** STF discute 2º turno no RJ pela última vez antes da posse de Douglas Ruas
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/stf-discute-2o-turno-no-rj-pela-ultima-vez-antes-da-posse-de-douglas-ruas.shtml)_
 
+- **[2026-12-04 15:42 UTC]** Ex-secretário de Zema é escolhido por Douglas Ruas para comandar Fazenda do Rio, dizem fontes
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/04/ex-secretrio-de-zema-escolhido-por-douglas-ruas-para-comandar-fazenda-do-rio-dizem-fontes.ghtml)_
+
