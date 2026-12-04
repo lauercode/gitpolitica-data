@@ -2879,3 +2879,6 @@
 - **[2026-12-04 20:18 UTC]** Em reunião com presidente da Bolívia no Mercosul, Lula trata do corredor amazônico
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/04/em-reuniao-com-presidente-da-bolivia-no-mercosul-lula-trata-do-corredor-amazonico.ghtml)_
 
+- **[2026-12-04 16:53 UTC]** Lula se reúne com novo presidente paraguaio, trata de Itaipu e defende integração sul-americana
+  _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/04/lula-se-reune-com-novo-presidente-paraguaio-trata-de-itaipu-e-defende-integracao-sul-americana.ghtml)_
+
