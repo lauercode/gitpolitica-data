@@ -224,3 +224,6 @@
 - **[2026-12-04 14:21 UTC]** Novo ajuste fiscal deve ser enviado ao Congresso na próxima semana
   _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/novo-ajuste-fiscal-deve-ser-enviado-ao-congresso-na-proxima-semana)_
 
+- **[2026-12-04 19:20 UTC]** Novo app da Caixa ajuda clientes a encontrar dinheiro em contas esquecidas; veja como consultar
+  _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/04/novo-app-da-caixa-ajuda-clientes-a-encontrar-dinheiro-em-contas-esquecidas-veja-como-consultar.ghtml)_
+
