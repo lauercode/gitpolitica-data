@@ -209,3 +209,6 @@
 - **[2026-12-01 20:21 UTC]** Cármen Lúcia marca interrogatório de Moro por suposta calúnia contra Gilmar
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/carmen-lucia-marca-interrogatorio-de-moro-por-suposta-calunia-contra-gilmar/)_
 
+- **[2026-12-04 03:00 UTC]** Moraes vota para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro; Toffoli, Gilmar e Zanin acompanham relator
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/04/suspensa-ha-seis-meses-lei-da-dosimetria-comeca-a-ser-julgada-pelo-stf.ghtml)_
+
