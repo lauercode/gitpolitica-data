@@ -203,3 +203,6 @@
 - **[2026-12-04 15:42 UTC]** Ex-secretário de Zema é escolhido por Douglas Ruas para comandar Fazenda do Rio, dizem fontes
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/04/ex-secretrio-de-zema-escolhido-por-douglas-ruas-para-comandar-fazenda-do-rio-dizem-fontes.ghtml)_
 
+- **[2026-12-04 13:49 UTC]** Douglas Ruas anuncia secretários da Saúde, Ciência e Defesa Civil
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/04/douglas-ruas-anuncia-secretrios-da-sade-cincia-e-defesa-civil.ghtml)_
+
