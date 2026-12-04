@@ -104,3 +104,6 @@
 - **[2026-12-02 11:22 UTC]** Homem é preso por tentativa de homicídio após ataque a tiros e facadas no Sertão da PB
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/02/homem-e-preso-por-tentativa-de-homicidio-apos-ataque-a-tiros-e-facadas-no-sertao-da-pb.ghtml)_
 
+- **[2026-12-03 14:33 UTC]** Operação prende nove suspeitos de tráfico de drogas e porte ilegal de armas no Sertão de Alagoas
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/03/operacao-prende-nove-suspeitos-de-trafico-de-drogas-e-porte-ilegal-de-armas-no-sertao-de-alagoas.ghtml)_
+
