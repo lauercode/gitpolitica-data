@@ -65,3 +65,6 @@
 - **[2026-12-03 16:40 UTC]** Grupos ligados a Rui Costa e Alexandre Silveira disputam comando do Ministério de Minas e Energia
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/grupos-ligados-a-rui-costa-e-alexandre-silveira-disputam-comando-do-ministerio-de-minas-e-energia.shtml)_
 
+- **[2026-12-03 19:48 UTC]** Proposta de ‘reestatização parcial’ da Eletrobras será levada a Rui Costa
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/proposta-de-reestatizacao-parcial-da-eletrobras-sera-levada-a-rui-costa/)_
+
