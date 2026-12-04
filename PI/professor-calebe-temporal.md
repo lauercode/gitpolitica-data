@@ -50,3 +50,6 @@
 - **[2026-12-04 21:53 UTC]** Temporal com granizo danifica seis leitos de abrigo de idosos beneficiado pelo Prato Cheio no PI
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/04/abrigo-de-idosos-beneficiado-pelo-prato-cheio.ghtml)_
 
+- **[2026-12-04 19:56 UTC]** VÍDEO: Temporal com granizo registra rajadas de vento de quase 80 km/h no PI
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/04/temporal-granizo-vento-picos.ghtml)_
+
