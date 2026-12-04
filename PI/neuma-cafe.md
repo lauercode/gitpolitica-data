@@ -41,3 +41,6 @@
 - **[2026-11-30 23:21 UTC]** Café de Rondônia bate recorde de preço e é vendido por US$ 21 mil em leilão internacional
   _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/11/30/cafe-de-rondonia-e-vendido-em-leilao-internacional.ghtml)_
 
+- **[2026-12-04 19:02 UTC]** Café em jejum faz mal? Entenda o que acontece no organismo
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/bem-estar/cafe-em-jejum-faz-mal-entenda-o-que-acontece-no-organismo/)_
+
