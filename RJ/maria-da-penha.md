@@ -44,3 +44,6 @@
 - **[2026-11-25 20:23 UTC]** Patrulha Maria da Penha tem falhas estruturais e falta de efetivo no Acre, aponta CGU
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/11/25/patrulha-maria-da-penha-tem-falhas-estruturais-e-falta-de-efetivo-no-acre-aponta-cgu.ghtml)_
 
+- **[2026-12-04 18:21 UTC]** Dino adia audiência sobre alienação parental após STF divulgar participação de homem réu por atacar Maria da Penha
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/dino-adia-audiencia-sobre-alienacao-parental-apos-stf-divulgar-participacao-de-homem-reu-por-atacar-maria-da-penha.shtml)_
+
