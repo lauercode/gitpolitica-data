@@ -53,3 +53,6 @@
 - **[2026-12-02 18:42 UTC]** Suspeito de operar esquema de desvio de emendas disse que estava '100% em casa' no Palácio do Planalto
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/02/suspeito-de-operar-esquema-de-desvio-de-emendas-disse-que-estava-100percent-em-casa-no-palacio-do-planalto.ghtml)_
 
+- **[2026-12-03 20:47 UTC]** Prefeitura de SP lança nova central do Smart Sampa no Palácio dos Correios, no centro
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/prefeitura-de-sp-lanca-nova-central-do-smart-sampa-no-palacio-dos-correios-no-centro.shtml)_
+
