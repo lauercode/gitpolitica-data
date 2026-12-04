@@ -11278,3 +11278,6 @@
 - **[2026-12-02 14:35 UTC]** Valdemar testa retorno do PL ao Centrão com isolamento de Bolsonaro, Flávio e Eduardo
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/valdemar-testa-retorno-do-pl-ao-centrao-com-isolamento-de-bolsonaro-flavio-e-eduardo/)_
 
+- **[2026-12-04 03:14 UTC]** Flávio Bolsonaro desautoriza Valdemar e rejeita negociação do PL com Lula
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-desautoriza-valdemar-e-rejeita-negociacao-do-pl-com-lula/)_
+
