@@ -1568,3 +1568,6 @@ direitos
 - **[2026-10-16 20:40 UTC]** Esmênia veta integralmente nova Lei de Zoneamento de São Luís aprovada pela Câmara
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/10/16/esmenia-veta-integralmente-nova-lei-de-zoneamento-de-sao-luis-aprovada-pela-camara.ghtml)_
 
+- **[2026-12-04 20:48 UTC]** MPE pede cassação de Comandante Dan e Silas Câmara por suspeita de uso de dinheiro público em agendas eleitorais no AM
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/04/mpe-pede-cassacao-de-comandante-dan-e-silas-camara-por-suspeita-de-uso-de-dinheiro-publico-em-agendas-eleitorais-no-am.ghtml)_
+
