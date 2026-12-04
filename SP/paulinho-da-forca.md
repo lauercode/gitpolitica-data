@@ -215,3 +215,6 @@
 - **[2026-12-03 05:33 UTC]** Força da economia dos EUA faz iene desvalorizar-se para nível mais fraco desde julho
   _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/03/fora-da-economia-dos-eua-faz-iene-desvalorizar-se-para-nvel-mais-fraco-desde-julho.ghtml)_
 
+- **[2026-12-03 17:23 UTC]** Força de paz apoiada pelos EUA entrará em Gaza dentro de 60 dias, diz comandante
+  _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/03/fora-de-paz-apoiada-pelos-eua-entrar-em-gaza-dentro-de-60-dias-diz-comandante.ghtml)_
+
