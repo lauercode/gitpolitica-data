@@ -56,3 +56,6 @@
 - **[2026-12-03 20:33 UTC]** Igreja tem 15 dias para comprovar oferta de vagas em abrigos após usar máquinas públicas para asfaltar estacionamento em RO
   _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/03/igreja-deve-comprovar-oferta-de-vagas-em-abrigos-apos-usar-maquinas-publicas-para-asfaltar-estacionamento-em-ro.ghtml)_
 
+- **[2026-12-04 08:09 UTC]** A nova punição do Vaticano contra os lefebvrianos, grupo ultraconservador presente no Brasil: 'Grave ferida na unidade da Igreja'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/a-nova-punicao-do-vaticano-contra-os-lefebvrianos-grupo-ultraconservador-presente-no-brasil-grave-ferida-na-unidade-da-igreja.shtml)_
+
