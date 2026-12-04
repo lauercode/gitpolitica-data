@@ -2873,3 +2873,6 @@
 - **[2026-12-04 17:24 UTC]** Trump questiona vitória de Lula sobre Flávio: “Não foi uma eleição justa”
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/mundo/trump-questiona-vitoria-lula-sobre-flavio-nao-foi-uma-eleicao-justa/)_
 
+- **[2026-12-04 23:00 UTC]** Em encontro com presidente do Uruguai, Lula promete construir nova ponte entre os países
+  _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/04/em-encontro-com-presidente-do-uruguai-lula-promete-construir-nova-ponte-entre-os-paises.ghtml)_
+
