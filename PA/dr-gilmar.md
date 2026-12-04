@@ -212,3 +212,6 @@
 - **[2026-12-04 03:00 UTC]** Moraes vota para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro; Toffoli, Gilmar e Zanin acompanham relator
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/04/suspensa-ha-seis-meses-lei-da-dosimetria-comeca-a-ser-julgada-pelo-stf.ghtml)_
 
+- **[2026-12-04 20:05 UTC]** Gilmar defende condenação de Bolsonaro durante evento sobre Mercosul na Europa
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/mundo/gilmar-defende-condenacao-de-bolsonaro-durante-evento-sobre-mercosul-na-europa/)_
+
