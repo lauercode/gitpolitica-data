@@ -2870,3 +2870,6 @@
 - **[2026-12-04 14:07 UTC]** Em reunião em Montevidéu, novo presidente do Paraguai cobra Lula sobre devolver canhão
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/mundo/reuniao-montevideu-novo-presidente-paraguai-cobra-lula-devolver-canhao/)_
 
+- **[2026-12-04 17:24 UTC]** Trump questiona vitória de Lula sobre Flávio: “Não foi uma eleição justa”
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/mundo/trump-questiona-vitoria-lula-sobre-flavio-nao-foi-uma-eleicao-justa/)_
+
