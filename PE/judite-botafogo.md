@@ -119,3 +119,6 @@
 - **[2026-12-03 23:00 UTC]** Botafogo e Tite se unem em queda abrupta para a Série B do Campeonato Brasileiro
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/botafogo-e-tite-se-unem-em-queda-abrupta-para-a-serie-b-do-campeonato-brasileiro.shtml)_
 
+- **[2026-12-03 17:04 UTC]** Ao vivo, apresentadora do RJTV faz desabafo sobre rebaixamento do Botafogo
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/televisao/2026/12/ao-vivo-apresentadora-do-rjtv-faz-desabafo-sobre-rebaixamento-do-botafogo.shtml)_
+
