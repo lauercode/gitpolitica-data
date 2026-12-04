@@ -131,3 +131,6 @@
 - **[2026-12-04 17:14 UTC]** RJ: Árvore de Natal da Enseada de Botafogo é inaugurada neste domingo
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/rj-arvore-de-natal-da-enseada-de-botafogo-e-inaugurada-neste-domingo)_
 
+- **[2026-12-04 19:26 UTC]** Botafogo demite técnico Tite após rebaixamento no Campeonato Brasileiro
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/botafogo-demite-tecnico-tite-apos-rebaixamento-no-campeonato-brasileiro.shtml)_
+
