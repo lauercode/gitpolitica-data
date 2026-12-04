@@ -59,3 +59,6 @@
 - **[2026-12-04 08:09 UTC]** A nova punição do Vaticano contra os lefebvrianos, grupo ultraconservador presente no Brasil: 'Grave ferida na unidade da Igreja'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/a-nova-punicao-do-vaticano-contra-os-lefebvrianos-grupo-ultraconservador-presente-no-brasil-grave-ferida-na-unidade-da-igreja.shtml)_
 
+- **[2026-12-04 11:09 UTC]** A nova punição do Vaticano a grupo ultraconservador presente no Brasil: 'Grave ferida na unidade da Igreja'
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/c6y4jg0zgnl3o?at_medium=RSS&at_campaign=rss)_
+
