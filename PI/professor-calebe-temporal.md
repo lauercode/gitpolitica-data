@@ -44,3 +44,6 @@
 - **[2026-12-02 18:35 UTC]** Temporal provoca alagamentos e afeta transporte público no RJ
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/temporal-provoca-alagamentos-e-afeta-transporte-publico-no-rj.shtml)_
 
+- **[2026-12-04 10:25 UTC]** Temporal com ventos intensos causa destruição de comércios e embarcação em Picos
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/04/temporal-destruicao-picos.ghtml)_
+
