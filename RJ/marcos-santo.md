@@ -41,3 +41,6 @@
 - **[2026-12-01 20:20 UTC]** Polícia apura se jogador do Vasco financiou assassinato no Espírito Santo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/policia-apura-se-jogador-do-vasco-financiou-assassinato-no-espirito-santo.shtml)_
 
+- **[2026-12-04 16:12 UTC]** Cigarros apreendidos pela Receita vão virar fertilizante no Espírito Santo
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/cigarros-apreendidos-pela-receita-vao-virar-fertilizante-no-espirito-santo.shtml)_
+
