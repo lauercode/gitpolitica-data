@@ -38,3 +38,6 @@
 - **[2026-12-03 16:20 UTC]** Pintor de 64 anos viraliza ao cantar Elton John em rua de Teresina e diz sonhar com a casa própria
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/03/pintor-viraliza-ao-cantar-elton-john-teresina.ghtml)_
 
+- **[2026-12-04 09:42 UTC]** Pintor de 64 anos que viralizou ao cantar Elton John em Teresina aprendeu inglês sozinho: 'Vida me ensinou'
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/04/pintor-viralizou-cantar-elton-john.ghtml)_
+
