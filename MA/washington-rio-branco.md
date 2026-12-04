@@ -239,3 +239,6 @@
 - **[2026-12-04 04:01 UTC]** Previsão do tempo hoje para Rio Branco (AC): tempo chuvoso de manhã; aberturas de sol à tarde e pancadas de chuva que vão até a noite
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/previsao-do-tempo/noticia/2026/12/04/previsao-do-tempo-hoje-para-rio-branco-ac-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
 
+- **[2026-12-04 17:02 UTC]** Natal 2026: Praça da Revolução recebe últimos ajustes para acender das luzes em Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/04/natal-2026-praca-da-revolucao-recebe-ultimos-ajustes-para-acender-das-luzes-em-rio-branco.ghtml)_
+
