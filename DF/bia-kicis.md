@@ -56,3 +56,6 @@
 - **[2026-11-27 22:56 UTC]** Bia Kicis defende comando do Senado para blindar pautas conservadoras
   _fonte: [Gazeta do Povo - Congresso Nacional](https://www.gazetadopovo.com.br/vida-e-cidadania/bia-kicis-defende-comando-do-senado-para-blindar-pautas-conservadoras/)_
 
+- **[2026-12-04 20:27 UTC]** Bia Kicis reforça apoio a Marinho e diz que PL tem “toda condição” de vencer no Senado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/bia-kicis-reforca-apoio-a-marinho-e-diz-que-pl-tem-toda-condicao-de-vencer-no-senado/)_
+
