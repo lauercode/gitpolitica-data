@@ -446,3 +446,6 @@
 - **[2026-12-03 11:00 UTC]** Tocantins lidera expansão de facções criminosas na Amazônia Legal, aponta levantamento
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/03/tocantins-lidera-expansao-de-faccoes-criminosas-na-amazonia-legal-aponta-levantamento.ghtml)_
 
+- **[2026-12-03 15:38 UTC]** Corpo é encontrado em represa no interior do Tocantins
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/03/corpo-e-encontrado-em-represa-no-interior-do-tocantins.ghtml)_
+
