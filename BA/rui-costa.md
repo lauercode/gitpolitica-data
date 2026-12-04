@@ -62,3 +62,6 @@
 - **[2026-12-03 08:00 UTC]** Lula escolhe Rui Costa para comandar Minas e Energia
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/03/lula-escolhe-rui-costa-para-comandar-minas-e-energia.ghtml)_
 
+- **[2026-12-03 16:40 UTC]** Grupos ligados a Rui Costa e Alexandre Silveira disputam comando do Ministério de Minas e Energia
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/grupos-ligados-a-rui-costa-e-alexandre-silveira-disputam-comando-do-ministerio-de-minas-e-energia.shtml)_
+
