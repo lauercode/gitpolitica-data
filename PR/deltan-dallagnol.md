@@ -137,3 +137,6 @@
 - **[2026-11-25 04:00 UTC]** Partidos defendem que TSE julgue caso de Deltan Dallagnol antes da diplomação
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/partidos-defendem-que-tse-julgue-caso-de-deltan-dallagnol-antes-da-diplomacao.shtml)_
 
+- **[2026-12-03 13:59 UTC]** TSE mantém caso Deltan Dallagnol sem definição às vésperas da diplomação ao Senado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/parana/tse-deltan-dallagnol-sem-definicao-as-vesperas-diplomacao-senado/)_
+
