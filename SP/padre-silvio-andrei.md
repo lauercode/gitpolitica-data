@@ -104,3 +104,6 @@
 - **[2026-11-26 01:41 UTC]** PGR pode usar provas não incluídas em relatórios contra ministros do STF, diz Andrei
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/pgr-pode-usar-provas-nao-incluidas-em-relatorios-contra-ministros-do-stf-diz-andrei/)_
 
+- **[2026-12-04 14:11 UTC]** Edson Fachin critica atuação da PF e impõe limite a Andrei Rodrigues
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/edson-fachin-critica-atuacao-da-pf-e-impoe-limite-a-andrei-rodrigues/)_
+
