@@ -23,3 +23,6 @@
 - **[2026-11-26 17:01 UTC]** Cleitinho encontra Lula, pede renegociação da dívida de MG e critica Zema
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/26/cleitinho-encontra-lula-pede-renegociao-da-dvida-de-mg-e-critica-zema.ghtml)_
 
+- **[2026-12-04 15:42 UTC]** Ex-secretário de Zema é escolhido por Douglas Ruas para comandar Fazenda do Rio, dizem fontes
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/04/ex-secretrio-de-zema-escolhido-por-douglas-ruas-para-comandar-fazenda-do-rio-dizem-fontes.ghtml)_
+
