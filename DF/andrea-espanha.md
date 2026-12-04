@@ -461,3 +461,6 @@
 - **[2026-12-01 23:00 UTC]** Sem Sánchez na Espanha, Europa perde freio em políticas contra imigração
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/sem-sanchez-na-espanha-europa-perde-freio-em-politicas-contra-imigracao.shtml)_
 
+- **[2026-12-03 18:59 UTC]** Mulher foragida por morte de advogado em RO é presa na Espanha
+  _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/03/suspeita-de-participacao-na-morte-de-advogado-em-ro-e-presa-na-espanha.ghtml)_
+
