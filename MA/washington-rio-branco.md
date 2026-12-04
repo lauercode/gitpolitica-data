@@ -230,3 +230,6 @@
 - **[2026-12-02 17:48 UTC]** Acender das luzes de Natal deve ocorrer no sábado (5) em Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/02/acender-das-luzes-de-natal-deve-ocorrer-no-sabado-5-em-rio-branco.ghtml)_
 
+- **[2026-12-03 13:00 UTC]** Em meio à confusão, moradores fecham rodovia e cobram melhorias em ramais de Rio Branco; VÍDEO
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/03/moradores-fecham-rodovia-e-cobram-melhorias-em-ramais-de-rio-branco.ghtml)_
+
