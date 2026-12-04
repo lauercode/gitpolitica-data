@@ -47,3 +47,6 @@
 - **[2026-12-04 10:25 UTC]** Temporal com ventos intensos causa destruição de comércios e embarcação em Picos
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/04/temporal-destruicao-picos.ghtml)_
 
+- **[2026-12-04 21:53 UTC]** Temporal com granizo danifica seis leitos de abrigo de idosos beneficiado pelo Prato Cheio no PI
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/04/abrigo-de-idosos-beneficiado-pelo-prato-cheio.ghtml)_
+
