@@ -449,3 +449,6 @@
 - **[2026-12-03 15:38 UTC]** Corpo é encontrado em represa no interior do Tocantins
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/03/corpo-e-encontrado-em-represa-no-interior-do-tocantins.ghtml)_
 
+- **[2026-12-04 13:04 UTC]** Cidades do Tocantins terão Dia D de vacinação; confira os locais de atendimento
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/04/palmas-gurupi-araguaina-e-porto-nacional-terao-dia-d-de-vacinacao-neste-sabado-5-veja-onde-se-vacinar.ghtml)_
+
