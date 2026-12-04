@@ -2876,3 +2876,6 @@
 - **[2026-12-04 23:00 UTC]** Em encontro com presidente do Uruguai, Lula promete construir nova ponte entre os países
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/04/em-encontro-com-presidente-do-uruguai-lula-promete-construir-nova-ponte-entre-os-paises.ghtml)_
 
+- **[2026-12-04 20:18 UTC]** Em reunião com presidente da Bolívia no Mercosul, Lula trata do corredor amazônico
+  _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/04/em-reuniao-com-presidente-da-bolivia-no-mercosul-lula-trata-do-corredor-amazonico.ghtml)_
+
