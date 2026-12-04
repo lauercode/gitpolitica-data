@@ -107,3 +107,6 @@
 - **[2026-12-04 14:11 UTC]** Edson Fachin critica atuação da PF e impõe limite a Andrei Rodrigues
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/edson-fachin-critica-atuacao-da-pf-e-impoe-limite-a-andrei-rodrigues/)_
 
+- **[2026-12-04 18:48 UTC]** Em indireta a Andrei, presidente da Associação dos Delegados diz que ordem para detalhar relatórios do caso Master é um 'presente'
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/04/em-indireta-a-andrei-presidente-da-associacao-dos-delegados-diz-que-ordem-para-detalhar-relatorios-do-caso-master-e-um-presente.ghtml)_
+
