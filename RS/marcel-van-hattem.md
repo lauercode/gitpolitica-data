@@ -146,3 +146,6 @@
 - **[2026-12-03 11:00 UTC]** O caso Marcel van Hattem e a Constituição brasileira: Judiciário não pode calar a voz do parlamentar
   _fonte: [Gazeta do Povo - Congresso Nacional](https://www.gazetadopovo.com.br/opiniao/artigos/o-caso-marcel-van-hattem-e-a-constituicao-brasileira-judiciario-nao-pode-calar-a-voz-do-parlamentar/)_
 
+- **[2026-12-04 22:28 UTC]** “Só a direita não pode falar o que pensa”, diz Van Hattem em desabafo na tribuna; assista
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/so-a-direita-nao-pode-falar-o-que-pensa-diz-van-hattem-em-desabafo-na-tribuna-assista/)_
+
