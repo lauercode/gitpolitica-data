@@ -53,3 +53,6 @@
 - **[2026-12-02 04:00 UTC]** VÍDEO: Igreja destruída por supercélula realiza culto entre ruínas em Tupanciretã, no RS
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/02/video-igreja-destruida-supercelula-culto-tupancireta-rs.ghtml)_
 
+- **[2026-12-03 20:33 UTC]** Igreja tem 15 dias para comprovar oferta de vagas em abrigos após usar máquinas públicas para asfaltar estacionamento em RO
+  _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/03/igreja-deve-comprovar-oferta-de-vagas-em-abrigos-apos-usar-maquinas-publicas-para-asfaltar-estacionamento-em-ro.ghtml)_
+
