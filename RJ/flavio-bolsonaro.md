@@ -11281,3 +11281,6 @@
 - **[2026-12-04 03:14 UTC]** Flávio Bolsonaro desautoriza Valdemar e rejeita negociação do PL com Lula
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-desautoriza-valdemar-e-rejeita-negociacao-do-pl-com-lula/)_
 
+- **[2026-12-04 17:24 UTC]** Trump questiona vitória de Lula sobre Flávio: “Não foi uma eleição justa”
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/mundo/trump-questiona-vitoria-lula-sobre-flavio-nao-foi-uma-eleicao-justa/)_
+
