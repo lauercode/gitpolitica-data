@@ -140,3 +140,6 @@
 - **[2026-11-23 15:24 UTC]** Menino realiza sonho de comemorar aniversário com garis no TO: 'Amo eles pelo trabalho que fazem'
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/11/23/menino-realiza-sonho-de-comemorar-aniversario-com-garis-no-to-amo-eles-pelo-trabalho-que-fazem.ghtml)_
 
+- **[2026-12-04 13:43 UTC]** Menino de 12 anos desmaia após beber álcool com energético em escola de SP
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/menino-de-12-anos-desmaia-apos-beber-alcool-com-energetico-em-escola-de-sp.shtml)_
+
