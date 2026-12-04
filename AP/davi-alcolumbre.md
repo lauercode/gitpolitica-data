@@ -983,3 +983,6 @@
 - **[2026-12-03 08:00 UTC]** Ao adiar escolha para STF, Lula sinaliza limites a Alcolumbre
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/03/ao-adiar-escolha-para-corte-presidente-sinaliza-limites-a-alcolumbre.ghtml)_
 
+- **[2026-12-03 15:45 UTC]** Lula acerta com Alcolumbre e Motta apresentação de medidas fiscais nesta sexta-feira
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/03/lula-acerta-com-alcolumbre-e-motta-apresentacao-de-medidas-fiscais-nesta-sexta-feira.ghtml)_
+
