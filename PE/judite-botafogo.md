@@ -125,3 +125,6 @@
 - **[2026-12-03 19:38 UTC]** Tite é o rosto do rebaixamento do Botafogo, que não competiu e foi omisso em campo
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/tite-e-o-rosto-do-rebaixamento-do-botafogo-que-nao-competiu-e-foi-omisso-em-campo/)_
 
+- **[2026-12-03 19:17 UTC]** Botafogo deve vender ativos mais valiosos e contar com saída de jogadores após rebaixamento; saiba quais
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/botafogo-deve-vender-ativos-mais-valiosos-e-contar-com-saida-de-jogadores-apos-rebaixamento-saiba-quais/)_
+
