@@ -2861,3 +2861,6 @@
 - **[2026-12-01 20:02 UTC]** TSE retoma julgamento de ação de Flávio Bolsonaro contra Lula por fala sobre Justiça Eleitoral
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/tse-retoma-julgamento-de-acao-de-flavio-bolsonaro-contra-lula-por-fala-sobre-justica-eleitoral/)_
 
+- **[2026-12-04 03:14 UTC]** Flávio Bolsonaro desautoriza Valdemar e rejeita negociação do PL com Lula
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-desautoriza-valdemar-e-rejeita-negociacao-do-pl-com-lula/)_
+
