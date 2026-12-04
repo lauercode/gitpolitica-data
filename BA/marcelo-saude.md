@@ -233,3 +233,6 @@
 - **[2026-12-03 11:15 UTC]** Orçamento da Saúde para 2027 tem R$ 26,3 bilhões em emendas parlamentares
   _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1325383-orcamento-da-saude-para-2027-tem-r-263-bilhoes-em-emendas-parlamentares)_
 
+- **[2026-12-04 09:16 UTC]** Em meio a queimadas, Saúde entrega fábrica de oxigênio em Manaus
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/em-meio-queimadas-saude-entrega-fabrica-de-oxigenio-em-manaus)_
+
