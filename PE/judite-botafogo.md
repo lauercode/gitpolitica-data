@@ -122,3 +122,6 @@
 - **[2026-12-03 17:04 UTC]** Ao vivo, apresentadora do RJTV faz desabafo sobre rebaixamento do Botafogo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/televisao/2026/12/ao-vivo-apresentadora-do-rjtv-faz-desabafo-sobre-rebaixamento-do-botafogo.shtml)_
 
+- **[2026-12-03 19:38 UTC]** Tite é o rosto do rebaixamento do Botafogo, que não competiu e foi omisso em campo
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/tite-e-o-rosto-do-rebaixamento-do-botafogo-que-nao-competiu-e-foi-omisso-em-campo/)_
+
