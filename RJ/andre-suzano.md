@@ -26,3 +26,6 @@
 - **[2026-11-24 13:58 UTC]** BTG Pactual eleva preço-alvo para Suzano de R$ 65 para R$ 70 e mantém recomendação de compra
   _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/11/24/btg-pactual-eleva-preo-alvo-para-suzano-de-r-65-para-r-70-e-mantm-recomendao-de-compra.ghtml)_
 
+- **[2026-12-04 11:07 UTC]** Agenda de empresas: Prio divulga produção de novembro; Suzano aprova R$ 1,1 bi em proventos
+  _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/04/agenda-de-empresas-prio-divulga-producao-de-novembro-suzano-aprova-r-11-em-proventos.ghtml)_
+
