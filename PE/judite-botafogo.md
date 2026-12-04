@@ -113,3 +113,6 @@
 - **[2026-12-03 00:47 UTC]** Torcedor ilustre do Botafogo desabafa nas redes sociais após rebaixamento: “maior vergonha da história”
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/torcedor-ilustre-do-botafogo-desabafa-nas-redes-sociais-apos-rebaixamento-maior-vergonha-da-historia/)_
 
+- **[2026-12-03 20:20 UTC]** MPSP investiga morte após briga entre torcidas de Santos e Botafogo
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/seguranca/audio/2026-12/mpsp-investiga-morte-apos-briga-entre-torcidas-de-santos-e-botafogo)_
+
