@@ -1924,17 +1924,6 @@
     "camara_id": 204482
   },
   {
-    "slug": "eunicio-oliveira",
-    "name": "Eunício Oliveira",
-    "role": "Deputado(a) Federal (CE)",
-    "party": "MDB",
-    "aliases": [
-      "Eunício Oliveira",
-      "Oliveira"
-    ],
-    "camara_id": 74454
-  },
-  {
     "slug": "evair-vieira-de-melo",
     "name": "Evair Vieira de Melo",
     "role": "Deputado(a) Federal (ES)",
@@ -4012,6 +4001,17 @@
       "Bonavides"
     ],
     "camara_id": 204453
+  },
+  {
+    "slug": "nelinho-freitas",
+    "name": "Nelinho Freitas",
+    "role": "Deputado(a) Federal (CE)",
+    "party": "MDB",
+    "aliases": [
+      "Nelinho Freitas",
+      "Freitas"
+    ],
+    "camara_id": 233218
   },
   {
     "slug": "nelson-barbudo",
