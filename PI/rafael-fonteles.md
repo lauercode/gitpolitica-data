@@ -110,3 +110,6 @@
 - **[2026-12-02 12:04 UTC]** Rafael Fonteles anuncia redução gradativa de alíquota do ICMS a partir de 2028
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/02/reducao-aliquota-icms.ghtml)_
 
+- **[2026-12-04 20:54 UTC]** Rafael Fonteles confirma permanência de gestores de quatro órgãos estaduais no próximo mandato
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/04/rafael-fonteles-gestores-orgaos-estaduais.ghtml)_
+
