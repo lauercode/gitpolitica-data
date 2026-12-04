@@ -107,3 +107,6 @@
 - **[2026-12-03 14:33 UTC]** Operação prende nove suspeitos de tráfico de drogas e porte ilegal de armas no Sertão de Alagoas
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/03/operacao-prende-nove-suspeitos-de-trafico-de-drogas-e-porte-ilegal-de-armas-no-sertao-de-alagoas.ghtml)_
 
+- **[2026-12-03 22:20 UTC]** Pai é preso suspeito de ameaçar a filha com foice por não aceitar orientação sexual, no Sertão da Paraíba
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/03/pai-e-preso-suspeito-de-ameacar-a-filha-com-foice-por-nao-aceitar-orientacao-sexual-no-sertao-da-paraiba.ghtml)_
+
