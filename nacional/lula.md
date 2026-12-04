@@ -2867,3 +2867,6 @@
 - **[2026-12-04 16:03 UTC]** Presidente do MDB diz que se reunirá com Lula na próxima semana
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/04/presidente-do-mdb-diz-que-se-reunira-com-lula-na-proxima-semana.ghtml)_
 
+- **[2026-12-04 14:07 UTC]** Em reunião em Montevidéu, novo presidente do Paraguai cobra Lula sobre devolver canhão
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/mundo/reuniao-montevideu-novo-presidente-paraguai-cobra-lula-devolver-canhao/)_
+
