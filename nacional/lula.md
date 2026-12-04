@@ -2864,3 +2864,6 @@
 - **[2026-12-04 03:14 UTC]** Flávio Bolsonaro desautoriza Valdemar e rejeita negociação do PL com Lula
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-desautoriza-valdemar-e-rejeita-negociacao-do-pl-com-lula/)_
 
+- **[2026-12-04 16:03 UTC]** Presidente do MDB diz que se reunirá com Lula na próxima semana
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/04/presidente-do-mdb-diz-que-se-reunira-com-lula-na-proxima-semana.ghtml)_
+
