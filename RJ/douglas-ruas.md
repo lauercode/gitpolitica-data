@@ -197,3 +197,6 @@
 - **[2026-11-30 18:41 UTC]** Governador eleito do Rio, Douglas Ruas anuncia cinco secretários
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/30/governador-eleito-do-rio-douglas-ruas-anuncia-cinco-secretarios.ghtml)_
 
+- **[2026-12-03 23:00 UTC]** STF discute 2º turno no RJ pela última vez antes da posse de Douglas Ruas
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/stf-discute-2o-turno-no-rj-pela-ultima-vez-antes-da-posse-de-douglas-ruas.shtml)_
+
