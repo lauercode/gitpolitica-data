@@ -128,3 +128,6 @@
 - **[2026-12-03 19:17 UTC]** Botafogo deve vender ativos mais valiosos e contar com saída de jogadores após rebaixamento; saiba quais
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/botafogo-deve-vender-ativos-mais-valiosos-e-contar-com-saida-de-jogadores-apos-rebaixamento-saiba-quais/)_
 
+- **[2026-12-04 17:14 UTC]** RJ: Árvore de Natal da Enseada de Botafogo é inaugurada neste domingo
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/rj-arvore-de-natal-da-enseada-de-botafogo-e-inaugurada-neste-domingo)_
+
