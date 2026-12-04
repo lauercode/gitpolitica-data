@@ -218,3 +218,6 @@
 - **[2026-12-04 18:05 UTC]** Gilmar diz que indicação ao STF tem “conotação política” porque ministros “inspiram confiança”
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-diz-que-indicacao-ao-stf-tem-conotacao-politica-porque-ministros-inspiram-confianca/)_
 
+- **[2026-12-04 20:06 UTC]** Moraes vota para validar lei da dosimetria; Toffoli, Gilmar e Zanin acompanham
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/moraes-vota-na-lei-da-dosimetria/)_
+
