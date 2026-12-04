@@ -101,3 +101,6 @@
 - **[2026-12-02 22:28 UTC]** Bancada do MDB no Senado fecha apoio unânime a Renan Filho para Ministério dos Transportes
   _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/12/02/bancada-do-mdb-no-senado-fecha-apoio-unanime-a-renan-filho-para-ministerio-dos-transportes.ghtml)_
 
+- **[2026-12-03 19:37 UTC]** MDB indicou Renan Filho para voltar à pasta, diz ministro dos Transportes
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/03/mdb-indicou-renan-filho-para-voltar-pasta-diz-ministro-dos-transportes.ghtml)_
+
