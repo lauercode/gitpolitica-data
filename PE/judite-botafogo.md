@@ -116,3 +116,6 @@
 - **[2026-12-03 20:20 UTC]** MPSP investiga morte após briga entre torcidas de Santos e Botafogo
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/seguranca/audio/2026-12/mpsp-investiga-morte-apos-briga-entre-torcidas-de-santos-e-botafogo)_
 
+- **[2026-12-03 23:00 UTC]** Botafogo e Tite se unem em queda abrupta para a Série B do Campeonato Brasileiro
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/botafogo-e-tite-se-unem-em-queda-abrupta-para-a-serie-b-do-campeonato-brasileiro.shtml)_
+
