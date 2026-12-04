@@ -221,3 +221,6 @@
 - **[2026-12-03 11:41 UTC]** Novo pacote fiscal e dados de atividade concentram atenções dos investidores
   _fonte: [Valor Econômico](https://valor.globo.com/financas/ao-vivo/2023/06/16/dolar-avanca-e-ibovespa-recua-em-dia-de-correcao-siga-os-mercados.ghtml)_
 
+- **[2026-12-04 14:21 UTC]** Novo ajuste fiscal deve ser enviado ao Congresso na próxima semana
+  _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/novo-ajuste-fiscal-deve-ser-enviado-ao-congresso-na-proxima-semana)_
+
