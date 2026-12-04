@@ -26,3 +26,6 @@
 - **[2026-11-12 18:39 UTC]** 'Por Você': Vanessa se irrita ao tomar conhecimento do projeto de medicina conduzido por Vitor
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://aovivo.folha.uol.com.br/f5/2026/08/10/6557-por-voce-acompanhe-aqui-todos-os-resumos-da-novela.shtml#post468047)_
 
+- **[2026-12-03 20:00 UTC]** 'Por Você': Vanessa conta a Sílvia sobre segredo de Iracema
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://aovivo.folha.uol.com.br/f5/2026/08/10/6557-por-voce-acompanhe-aqui-todos-os-resumos-da-novela.shtml#post468090)_
+
