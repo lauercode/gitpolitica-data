@@ -203,3 +203,6 @@
 - **[2026-11-24 15:32 UTC]** Lula irá ao velório do jurista Fábio Konder Comparato em SP
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/11/24/lula-ir-ao-velrio-do-jurista-fbio-konder-comparato-em-sp.ghtml)_
 
+- **[2026-12-05 00:15 UTC]** Lula, Alckmin e Janones participam de jantar do Prerrogativas em SP
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/04/lula-e-alckmin-participam-de-jantar-do-prerrogativas-em-sp.ghtml)_
+
