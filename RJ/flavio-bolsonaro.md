@@ -11284,3 +11284,6 @@
 - **[2026-12-04 17:24 UTC]** Trump questiona vitória de Lula sobre Flávio: “Não foi uma eleição justa”
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/mundo/trump-questiona-vitoria-lula-sobre-flavio-nao-foi-uma-eleicao-justa/)_
 
+- **[2026-12-05 08:01 UTC]** Flávio Bolsonaro quer ditar os rumos do PL e bate de frente com pragmatismo de Valdemar
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/flavio-bolsonaro-quer-ditar-os-rumos-do-pl-e-bate-de-frente-com-pragmatismo-de-valdemar/)_
+
