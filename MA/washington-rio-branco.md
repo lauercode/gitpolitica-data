@@ -248,3 +248,6 @@
 - **[2026-12-05 12:00 UTC]** Licitação do Viaduto da Corrente, em Rio Branco, é retomada após quase três meses de suspensão
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/05/licitacao-do-viaduto-da-corrente-em-rio-branco-e-retomada-apos-quase-tres-meses-de-suspensao.ghtml)_
 
+- **[2026-12-05 12:00 UTC]** Licitação do Viaduto da Corrente é retomada após quase três meses de suspensão em Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/05/licitacao-do-viaduto-da-corrente-em-rio-branco-e-retomada-apos-quase-tres-meses-de-suspensao.ghtml)_
+
