@@ -29,3 +29,6 @@
 - **[2026-12-01 20:47 UTC]** Ao som do samba-reggae, Brasil apresenta equipe para estreia na Copa do Mundo da Vela no Rio
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/ao-som-do-samba-reggae-brasil-apresenta-equipe-para-estreia-na-copa-do-mundo-da-vela-no-rio/)_
 
+- **[2026-12-05 15:22 UTC]** Brasil supera pressão da Polônia e avança às quartas da Copa do Mundo da Vela com Robert Scheidt
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/brasil-supera-pressao-da-polonia-e-avanca-as-quartas-da-copa-do-mundo-da-vela-com-robert-scheidt/)_
+
