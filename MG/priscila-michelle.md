@@ -128,3 +128,6 @@
 - **[2026-12-05 14:33 UTC]** Bolsonaro deve deixar hospital neste sábado, diz Michelle
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/bolsonaro-deve-deixar-hospital-neste-sabado-diz-michelle.shtml)_
 
+- **[2026-12-05 15:30 UTC]** Michelle diz que Bolsonaro está bem e deixará o hospital neste sábado
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/05/michelle-diz-que-bolsonaro-est-bem-e-deixar-o-hospital-neste-sbado.ghtml)_
+
