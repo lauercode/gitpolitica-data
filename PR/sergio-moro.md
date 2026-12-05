@@ -203,3 +203,6 @@
 - **[2026-12-04 15:14 UTC]** Sergio Moro anuncia deputado federal Pedro Lupion para secretaria que funde Agricultura e Meio Ambiente do Paraná
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/04/moro-anuncia-pedro-lupion-secretaria-agricultura-meio-ambiente-parana.ghtml)_
 
+- **[2026-12-04 15:14 UTC]** Sergio Moro anuncia deputado federal Pedro Lupion para secretaria que funde Agricultura e Meio Ambiente no Paraná
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/04/moro-anuncia-pedro-lupion-secretaria-agricultura-meio-ambiente-parana.ghtml)_
+
