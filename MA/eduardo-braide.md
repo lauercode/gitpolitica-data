@@ -86,3 +86,6 @@
 - **[2026-12-02 14:54 UTC]** Eduardo Braide anuncia mais três nomes para o governo do Maranhão; veja quem são
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/02/eduardo-braide-anuncia-mais-tres-nomes-para-o-governo-do-maranhao-veja-quem-sao.ghtml)_
 
+- **[2026-12-05 11:53 UTC]** Eduardo Braide anuncia mais dois nomes para o governo do Maranhão; veja os oito escolhidos
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/05/braide-anuncia-mais-dois-nomes-governo-maranhao.ghtml)_
+
