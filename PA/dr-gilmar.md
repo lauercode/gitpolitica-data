@@ -221,3 +221,6 @@
 - **[2026-12-04 20:06 UTC]** Moraes vota para validar lei da dosimetria; Toffoli, Gilmar e Zanin acompanham
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/moraes-vota-na-lei-da-dosimetria/)_
 
+- **[2026-12-04 03:00 UTC]** Moraes vota para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro; Toffoli, Gilmar, Zanin e Nunes Marques acompanham relator
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/04/suspensa-ha-seis-meses-lei-da-dosimetria-comeca-a-ser-julgada-pelo-stf.ghtml)_
+
