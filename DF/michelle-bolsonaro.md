@@ -98,3 +98,6 @@
 - **[2026-11-30 19:49 UTC]** MPE pede desaprovação das contas de campanha de Michelle Bolsonaro
   _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-11/mpe-pede-desaprovacao-das-contas-de-campanha-de-michelle-bolsonaro)_
 
+- **[2026-12-05 15:16 UTC]** Nas redes sociais, Michelle Bolsonaro indica que Jair terá alta neste sábado (5)
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/nas-redes-sociais-michelle-bolsonaro-indica-que-jair-tera-alta-neste-sabado-5/)_
+
