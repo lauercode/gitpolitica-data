@@ -104,3 +104,6 @@
 - **[2026-12-05 10:27 UTC]** Pais de quatro crianças morrem em acidente com motorista embriagado ao voltar de passeio em Gramado
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/05/casal-morre-acidente-motorista-embriagado-gramado-rs.ghtml)_
 
+- **[2026-12-05 10:27 UTC]** Pais de quatro crianças morrem em colisão com motorista embriagado ao voltar de passeio em Gramado
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/05/casal-morre-acidente-motorista-embriagado-gramado-rs.ghtml)_
+
