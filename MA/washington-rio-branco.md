@@ -245,3 +245,6 @@
 - **[2026-12-05 04:01 UTC]** Previsão do tempo hoje para Rio Branco (AC): sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-rio-branco-ac-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
 
+- **[2026-12-05 12:00 UTC]** Licitação do Viaduto da Corrente, em Rio Branco, é retomada após quase três meses de suspensão
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/05/licitacao-do-viaduto-da-corrente-em-rio-branco-e-retomada-apos-quase-tres-meses-de-suspensao.ghtml)_
+
