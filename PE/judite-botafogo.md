@@ -137,3 +137,6 @@
 - **[2026-12-04 20:49 UTC]** Palmeiras promete investida em três pilares do atual elenco do Botafogo rebaixado
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/palmeiras-promete-investida-em-tres-pilares-do-atual-elenco-do-botafogo-rebaixado/)_
 
+- **[2026-12-04 19:01 UTC]** Tite é demitido após rebaixamento do Botafogo para a Série B
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/tite-e-demitido-apos-rebaixamento-do-botafogo-para-a-serie-b/)_
+
