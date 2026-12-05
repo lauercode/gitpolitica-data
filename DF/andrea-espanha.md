@@ -467,3 +467,6 @@
 - **[2026-12-05 13:15 UTC]** Vitória da direita na Espanha terá impacto contraditório na América Latina
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/sylvia-colombo/2026/12/vitoria-da-direita-na-espanha-tera-impacto-contraditorio-na-america-latina.shtml)_
 
+- **[2026-12-05 15:48 UTC]** Andorra x Tenerife: confronto marcado por morte de atacante voltará a acontecer na Espanha
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/andorra-x-tenerife-confronto-marcado-por-morte-de-atacante-voltara-a-acontecer-na-espanha/)_
+
