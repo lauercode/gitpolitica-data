@@ -41,3 +41,6 @@
 - **[2026-11-30 11:12 UTC]** STJ barra recurso de vereador condenado por dizer que veria Camilo Santana algemado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/stj-barra-recurso-de-vereador-condenado-por-dizer-que-veria-camilo-santana-algemado/)_
 
+- **[2026-12-05 16:41 UTC]** Camilo Santana vai relatar nova PEC do ajuste fiscal no Senado
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camilo-santana-vai-relatar-nova-pec-do-ajuste-fiscal-no-senado.shtml)_
+
