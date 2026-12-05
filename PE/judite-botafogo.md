@@ -134,3 +134,6 @@
 - **[2026-12-04 19:26 UTC]** Botafogo demite técnico Tite após rebaixamento no Campeonato Brasileiro
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/botafogo-demite-tecnico-tite-apos-rebaixamento-no-campeonato-brasileiro.shtml)_
 
+- **[2026-12-04 20:49 UTC]** Palmeiras promete investida em três pilares do atual elenco do Botafogo rebaixado
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/palmeiras-promete-investida-em-tres-pilares-do-atual-elenco-do-botafogo-rebaixado/)_
+
