@@ -56,3 +56,6 @@
 - **[2026-11-10 19:43 UTC]** Arthur Elias convoca Seleção Brasileira Feminina sem Marta e Kerolin
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/arthur-elias-convoca-selecao-brasileira-feminina-sem-marta-e-kerolin/)_
 
+- **[2026-12-05 11:01 UTC]** Arthur Elias admite falhas do Brasil contra o Japão e projeta preparação para a Copa do Mundo
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/arthur-elias-admite-falhas-do-brasil-contra-o-japao-e-projeta-preparacao-para-a-copa-do-mundo/)_
+
