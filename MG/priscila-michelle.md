@@ -125,3 +125,6 @@
 - **[2026-11-30 14:31 UTC]** Médicos de Bolsonaro defendem Michelle após críticas à alimentação do ex-presidente
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/medicos-bolsonaro-defendem-michelle-criticas-alimentacao-ex-presidente/)_
 
+- **[2026-12-05 14:33 UTC]** Bolsonaro deve deixar hospital neste sábado, diz Michelle
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/bolsonaro-deve-deixar-hospital-neste-sabado-diz-michelle.shtml)_
+
