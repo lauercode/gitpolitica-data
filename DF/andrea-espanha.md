@@ -464,3 +464,6 @@
 - **[2026-12-03 18:59 UTC]** Mulher foragida por morte de advogado em RO é presa na Espanha
   _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/03/suspeita-de-participacao-na-morte-de-advogado-em-ro-e-presa-na-espanha.ghtml)_
 
+- **[2026-12-05 13:15 UTC]** Vitória da direita na Espanha terá impacto contraditório na América Latina
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/sylvia-colombo/2026/12/vitoria-da-direita-na-espanha-tera-impacto-contraditorio-na-america-latina.shtml)_
+
