@@ -380,3 +380,6 @@
 - **[2026-12-03 19:01 UTC]** Janones falta a votação do PL das big techs após fazer campanha em favor do projeto nas redes
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/janones-falta-a-votacao-do-pl-das-big-techs-apos-fazer-campanha-em-favor-do-projeto-nas-redes.shtml)_
 
+- **[2026-12-05 01:58 UTC]** Lula, Alckmin e Janones participam de jantar do grupo Prerrogativas em São Paulo
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/04/lula-alckmin-janones-prerrogativas.ghtml)_
+
