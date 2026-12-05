@@ -131,3 +131,6 @@
 - **[2026-12-05 15:30 UTC]** Michelle diz que Bolsonaro está bem e deixará o hospital neste sábado
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/05/michelle-diz-que-bolsonaro-est-bem-e-deixar-o-hospital-neste-sbado.ghtml)_
 
+- **[2026-12-05 12:43 UTC]** Michelle anuncia que Bolsonaro deve receber alta neste sábado
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/michelle-anuncia-que-bolsonaro-deve-receber-alta-neste-sabado/)_
+
