@@ -386,3 +386,6 @@
 - **[2026-12-04 22:28 UTC]** Janones é recebido com gritos de general e homenageado em festa do Prerrogativas com a presença de Lula
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/janones-e-recebido-com-gritos-de-general-e-homenageado-em-festa-do-prerrogativas-com-a-presenca-de-lula.shtml)_
 
+- **[2026-12-05 03:01 UTC]** Lula participa de jantar do Prerrogativas com homenagem a Janones
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-participa-de-jantar-do-prerrogativas-com-homenagem-a-janones/)_
+
