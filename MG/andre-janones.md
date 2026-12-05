@@ -383,3 +383,6 @@
 - **[2026-12-05 01:58 UTC]** Lula, Alckmin e Janones participam de jantar do grupo Prerrogativas em São Paulo
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/04/lula-alckmin-janones-prerrogativas.ghtml)_
 
+- **[2026-12-04 22:28 UTC]** Janones é recebido com gritos de general e homenageado em festa do Prerrogativas com a presença de Lula
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/janones-e-recebido-com-gritos-de-general-e-homenageado-em-festa-do-prerrogativas-com-a-presenca-de-lula.shtml)_
+
