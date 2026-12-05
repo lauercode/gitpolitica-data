@@ -389,3 +389,6 @@
 - **[2026-12-05 03:01 UTC]** Lula participa de jantar do Prerrogativas com homenagem a Janones
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-participa-de-jantar-do-prerrogativas-com-homenagem-a-janones/)_
 
+- **[2026-12-05 00:15 UTC]** Lula, Alckmin e Janones participam de jantar do Prerrogativas em SP
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/04/lula-e-alckmin-participam-de-jantar-do-prerrogativas-em-sp.ghtml)_
+
