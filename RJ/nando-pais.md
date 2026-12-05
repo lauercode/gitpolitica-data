@@ -101,3 +101,6 @@
 - **[2026-12-02 20:06 UTC]** Pais de crianças mortas em incêndio em Maceió são presos por abandono de incapaz; defesa nega fuga e fala em acidente
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/02/pais-de-criancas-mortas-em-incendio-em-maceio-sao-presos-por-abandono-de-incapaz.ghtml)_
 
+- **[2026-12-05 10:27 UTC]** Pais de quatro crianças morrem em acidente com motorista embriagado ao voltar de passeio em Gramado
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/05/casal-morre-acidente-motorista-embriagado-gramado-rs.ghtml)_
+
