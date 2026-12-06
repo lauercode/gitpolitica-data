@@ -239,3 +239,6 @@
 - **[2026-12-04 13:49 UTC]** Douglas Ruas anuncia secretários da Saúde, Ciência e Defesa Civil
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/04/douglas-ruas-anuncia-secretrios-da-sade-cincia-e-defesa-civil.ghtml)_
 
+- **[2026-12-06 19:02 UTC]** Unidades Móveis de Saúde da Mulher atendem em novos endereços em Manaus; confira os locais
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/utilidade-publica/noticia/2026/12/06/unidades-moveis-de-saude-da-mulher-atendem-em-novos-enderecos-em-manaus-confira-os-locais.ghtml)_
+
