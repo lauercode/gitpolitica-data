@@ -95,3 +95,6 @@
 - **[2026-11-30 06:00 UTC]** Pesquisadores tentam retomar estudos após incêndio na Universidade Federal de Pernambuco
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ciencia/2026/11/pesquisadores-tentam-retomar-estudos-apos-incendio-na-universidade-federal-de-pernambuco.shtml)_
 
+- **[2026-12-06 15:37 UTC]** Shows de MC Poze do Rodo são cancelados em Pernambuco após ameaças atribuídas ao PCC
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/shows-de-mc-poze-do-rodo-sao-cancelados-em-pernambuco-apos-ameacas-atribuidas-ao-pcc.shtml)_
+
