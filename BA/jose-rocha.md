@@ -14,3 +14,6 @@
 - **[2026-12-06 01:50 UTC]** Deputado federal José Rocha desaparece durante trilha no oeste da Bahia, diz assessoria
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/05/deputado-federal-jose-rocha-se-perde-na-bahia-diz-assessoria.ghtml)_
 
+- **[2026-12-06 02:53 UTC]** Deputado federal José Rocha é encontrado após desaparecer em trilha
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/05/deputado-federal-jose-rocha-e-encontrado-apos-desaparecer-em-trilha.ghtml)_
+
