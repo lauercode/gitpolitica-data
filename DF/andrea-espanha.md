@@ -476,3 +476,6 @@
 - **[2026-12-06 16:13 UTC]** Após as eleições na Espanha, um momento de incerteza para o boom da energia limpa
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/apos-as-eleicoes-na-espanha-um-momento-de-incerteza-para-o-boom-da-energia-limpa.shtml)_
 
+- **[2026-12-06 12:50 UTC]** Líder conservador da Espanha defende governo de coalizão com a ultradireita
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lider-conservador-da-espanha-defende-governo-de-coalizao-com-a-ultradireita.shtml)_
+
