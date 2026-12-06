@@ -32,3 +32,6 @@
 - **[2026-12-01 22:05 UTC]** Augusto Lima, ex-CEO do Master, mantinha 'milícia privada' com PMs da Bahia para intimidar desafetos, diz PF
   _fonte: [G1 - Política:](https://g1.globo.com/df/distrito-federal/noticia/2026/12/01/augusto-lima-ex-ceo-do-master-mantinha-milicia-privada-com-pms-da-bahia-para-intimidar-desafetos-diz-pf.ghtml)_
 
+- **[2026-12-06 03:01 UTC]** Prisão de Augusto Lima expõe conexão entre Banco Master e o PT da Bahia
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/prisao-de-augusto-lima-expoe-conexao-entre-banco-master-e-o-pt-da-bahia/)_
+
