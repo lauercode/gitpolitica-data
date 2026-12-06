@@ -32,3 +32,6 @@
 - **[2026-10-30 13:21 UTC]** Escola de 1º e 2º Graus João Paulo Ii, 51ª zona eleitoral: resultado da votação em São José da Tapera (AL) no 1º turno
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/eleicoes/2026/noticia/2026/10/30/escola-de-1o-e-2o-graus-joao-paulo-ii-51a-zona-eleitoral-resultado-da-votacao-em-sao-jose-da-tapera-al-no-1o-turno.ghtml)_
 
+- **[2026-12-06 17:54 UTC]** João Paulo Faria reage a rumores de saída do Garantido e faz desabafo: 'estão tentando me tirar'
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/06/joao-paulo-faria-reage-a-rumores-de-saida-do-garantido-e-faz-desabafo-estao-tentando-me-tirar.ghtml)_
+
