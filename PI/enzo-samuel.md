@@ -17,3 +17,6 @@
 - **[2026-10-27 13:46 UTC]** Sylvester Stallone e Samuel L. Jackson vêm ao Brasil em dezembro para a CCXP
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/10/sylvester-stallone-e-samuel-l-jackson-vem-ao-brasil-em-dezembro-para-a-ccxp.shtml)_
 
+- **[2026-12-05 21:36 UTC]** 'Todo mundo tem uma camiseta com alguma frase minha', diz Samuel L. Jackson na CCXP
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/todo-mundo-tem-uma-camiseta-com-alguma-frase-minha-diz-samuel-l-jackson-na-ccxp.shtml)_
+
