@@ -392,3 +392,6 @@
 - **[2026-12-05 00:15 UTC]** Lula, Alckmin e Janones participam de jantar do Prerrogativas em SP
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/04/lula-e-alckmin-participam-de-jantar-do-prerrogativas-em-sp.ghtml)_
 
+- **[2026-12-06 14:05 UTC]** Janones usa camisa com anúncio de bet em live enquanto Lula critica apostas
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/janones-usa-camisa-com-anuncio-de-bet-em-live-enquanto-lula-critica-apostas.shtml)_
+
