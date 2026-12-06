@@ -116,3 +116,6 @@
 - **[2026-12-01 21:49 UTC]** Racha na Corte: próxima indicação de Lula pode dividir STF
   _fonte: [Gazeta do Povo - Congresso Nacional](https://www.gazetadopovo.com.br/ultima-analise/racha-na-corte-proxima-indicacao-de-lula-pode-dividir-stf/)_
 
+- **[2026-12-06 13:19 UTC]** Paulo Vieira critica saída de Míriam Leitão da Globo: 'Corte na qualidade e na credibilidade'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/voceviu/2026/12/paulo-vieira-critica-saida-de-miriam-leitao-da-globo-corte-na-qualidade-e-na-credibilidade.shtml)_
+
