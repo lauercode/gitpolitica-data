@@ -452,3 +452,6 @@
 - **[2026-12-04 13:04 UTC]** Cidades do Tocantins terão Dia D de vacinação; confira os locais de atendimento
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/04/palmas-gurupi-araguaina-e-porto-nacional-terao-dia-d-de-vacinacao-neste-sabado-5-veja-onde-se-vacinar.ghtml)_
 
+- **[2026-12-06 09:00 UTC]** Crise nas contas públicas leva prefeituras do Tocantins a exonerar servidores para cortar gastos
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/06/crise-nas-contas-publicas-leva-prefeituras-do-tocantins-a-exonerar-servidores-para-cortar-gastos.ghtml)_
+
