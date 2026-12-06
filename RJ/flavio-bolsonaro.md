@@ -11290,3 +11290,6 @@
 - **[2026-12-06 18:52 UTC]** Itamaraty impõe sigilo a telegramas sobre viagem de Flávio aos EUA, diz jornal
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/itamaraty-impoe-sigilo-a-telegramas-sobre-viagem-de-flavio-aos-eua-diz-jornal/)_
 
+- **[2026-12-06 14:06 UTC]** Flávio critica “traíras” e manda recado a quem abandona o bolsonarismo
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-recado-aliados-abandonam-bolsonarismo-copiar/)_
+
