@@ -473,3 +473,6 @@
 - **[2026-12-05 23:00 UTC]** Eleição na Espanha mostra que a extrema direita não é punida por evocar ditadores, diz autor
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrissima/2026/12/eleicao-na-espanha-mostra-que-a-extrema-direita-nao-e-punida-por-evocar-ditadores-diz-autor.shtml)_
 
+- **[2026-12-06 16:13 UTC]** Após as eleições na Espanha, um momento de incerteza para o boom da energia limpa
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/apos-as-eleicoes-na-espanha-um-momento-de-incerteza-para-o-boom-da-energia-limpa.shtml)_
+
