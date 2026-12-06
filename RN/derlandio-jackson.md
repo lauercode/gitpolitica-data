@@ -14,3 +14,6 @@
 - **[2026-12-05 22:35 UTC]** Ator Samuel L. Jackson vai à CCXP e distribui notas de dólar com o seu rosto
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/ator-samuel-l-jackson-vai-a-ccxp-e-distribui-notas-de-dolar-com-o-seu-rosto.shtml)_
 
+- **[2026-12-05 21:36 UTC]** 'Todo mundo tem uma camiseta com alguma frase minha', diz Samuel L. Jackson na CCXP
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/todo-mundo-tem-uma-camiseta-com-alguma-frase-minha-diz-samuel-l-jackson-na-ccxp.shtml)_
+
