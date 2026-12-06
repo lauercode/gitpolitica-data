@@ -227,3 +227,6 @@
 - **[2026-11-29 00:25 UTC]** Jair Bolsonaro segue em melhora clínica, mas sem previsão de alta, aponta boletim médico
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/28/jair-bolsonaro-segue-em-melhora-clnica-mas-sem-previso-de-alta-aponta-boletim-mdico.ghtml)_
 
+- **[2026-12-05 22:59 UTC]** Jair Bolsonaro recebe alta após 16 dias internado em Brasília
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml)_
+
