@@ -59,3 +59,6 @@
 - **[2026-12-02 18:00 UTC]** Moraes rejeita pedido de Ciro Gomes para derrubar condenação por violência política de gênero
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/moraes-rejeita-pedido-de-ciro-gomes-para-derrubar-condenacao-por-violencia-politica-de-genero/)_
 
+- **[2026-12-05 19:54 UTC]** TRE mantém condenação de Ciro Gomes por violência política de gênero e o torna inelegível; cabe recurso
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tre-mantem-condenacao-de-ciro-gomes-por-violencia-politica-de-genero-e-o-torna-inelegivel-cabe-recurso.shtml)_
+
