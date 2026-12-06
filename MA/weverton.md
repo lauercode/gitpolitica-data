@@ -14,3 +14,6 @@
 - **[2026-11-08 07:33 UTC]** Palmeiras ou Vasco? Weverton revela quem prefere enfrentar na decisão
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/palmeiras-ou-vasco-weverton-revela-quem-prefere-enfrentar-na-decisao/)_
 
+- **[2026-12-05 19:16 UTC]** É Weverton, não Renato, o super-homem do Grêmio
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/tostao/2026/12/e-weverton-nao-renato-o-super-homem-do-gremio.shtml)_
+
