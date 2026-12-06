@@ -470,3 +470,6 @@
 - **[2026-12-05 15:48 UTC]** Andorra x Tenerife: confronto marcado por morte de atacante voltará a acontecer na Espanha
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/andorra-x-tenerife-confronto-marcado-por-morte-de-atacante-voltara-a-acontecer-na-espanha/)_
 
+- **[2026-12-05 23:00 UTC]** Eleição na Espanha mostra que a extrema direita não é punida por evocar ditadores, diz autor
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrissima/2026/12/eleicao-na-espanha-mostra-que-a-extrema-direita-nao-e-punida-por-evocar-ditadores-diz-autor.shtml)_
+
