@@ -230,3 +230,6 @@
 - **[2026-12-05 22:59 UTC]** Jair Bolsonaro recebe alta após 16 dias internado em Brasília
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/05/jair-bolsonaro-recebe-alta-apos-dias-internado-em-brasilia.ghtml)_
 
+- **[2026-12-06 11:03 UTC]** Jair Bolsonaro recebe alta hospitalar e volta à prisão domiciliar
+  _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/jair-bolsonaro-recebe-alta-hospitalar-e-volta-prisao-domiciliar)_
+
