@@ -251,3 +251,6 @@
 - **[2026-12-05 12:00 UTC]** Licitação do Viaduto da Corrente é retomada após quase três meses de suspensão em Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/05/licitacao-do-viaduto-da-corrente-em-rio-branco-e-retomada-apos-quase-tres-meses-de-suspensao.ghtml)_
 
+- **[2026-12-06 15:07 UTC]** Acender das luzes natalinas reúne multidão no Centro de Rio Branco; VÍDEO
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/06/acender-das-luzes-natalinas-reune-multidao-no-centro-de-rio-branco-video.ghtml)_
+
