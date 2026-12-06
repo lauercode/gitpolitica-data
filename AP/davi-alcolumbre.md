@@ -986,3 +986,6 @@
 - **[2026-12-03 15:45 UTC]** Lula acerta com Alcolumbre e Motta apresentação de medidas fiscais nesta sexta-feira
   _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/03/lula-acerta-com-alcolumbre-e-motta-apresentacao-de-medidas-fiscais-nesta-sexta-feira.ghtml)_
 
+- **[2026-12-05 18:30 UTC]** Vejam o show do incrível Alcolumbre e das mágicas que comandam o poder de fato
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/vejam-o-show-do-incrivel-alcolumbre-e-das-magicas-que-comandam-o-poder-de-fato.shtml)_
+
