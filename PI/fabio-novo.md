@@ -227,3 +227,6 @@
 - **[2026-12-04 19:20 UTC]** Novo app da Caixa ajuda clientes a encontrar dinheiro em contas esquecidas; veja como consultar
   _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/04/novo-app-da-caixa-ajuda-clientes-a-encontrar-dinheiro-em-contas-esquecidas-veja-como-consultar.ghtml)_
 
+- **[2026-12-06 17:15 UTC]** Novo rompimento na Adutora do Semiárido afeta fornecimento de água para 10 municípios de Sergipe
+  _fonte: [G1 - Regiões: Sergipe](https://g1.globo.com/se/sergipe/noticia/2026/12/06/novo-rompimento-adutora-semiarido.ghtml)_
+
