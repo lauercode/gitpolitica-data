@@ -224,3 +224,6 @@
 - **[2026-12-04 03:00 UTC]** Moraes vota para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro; Toffoli, Gilmar, Zanin e Nunes Marques acompanham relator
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/04/suspensa-ha-seis-meses-lei-da-dosimetria-comeca-a-ser-julgada-pelo-stf.ghtml)_
 
+- **[2026-12-06 12:09 UTC]** Gilmar propõe mudança no regimento que pode levar Caso Master ao plenário do STF
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/06/gilmar-propoe-mudanca-no-regimento-que-pode-levar-caso-master-ao-plenario-do-stf.ghtml)_
+
