@@ -230,3 +230,6 @@
 - **[2026-12-06 09:52 UTC]** Gilmar propõe nova regra no STF que abre caminho para levar caso Master ao plenário
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gilmar-propoe-nova-regra-no-stf-que-abre-caminho-para-levar-caso-master-ao-plenario.shtml)_
 
+- **[2026-12-06 16:42 UTC]** Gilmar propõe mudança nas regras do STF que deve afetar os rumos do caso Master
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-mendes-mudanca-regimento-stf-caso-master-plenario/)_
+
