@@ -596,3 +596,6 @@
 - **[2026-12-03 02:23 UTC]** ‘Nós tentamos até o último minuto’, desabafa Alan Patrick após rebaixamento do Inter
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/nos-tentamos-ate-o-ultimo-minuto-desabafa-alan-patrick-apos-rebaixamento-do-inter/)_
 
+- **[2026-12-06 03:38 UTC]** Renner se emociona e reforça legado em primeira apresentação sem Rick
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/renner-se-emociona-e-reforca-legado-em-primeira-apresentacao-sem-rick.shtml)_
+
