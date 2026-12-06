@@ -110,3 +110,6 @@
 - **[2026-12-03 22:20 UTC]** Pai é preso suspeito de ameaçar a filha com foice por não aceitar orientação sexual, no Sertão da Paraíba
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/03/pai-e-preso-suspeito-de-ameacar-a-filha-com-foice-por-nao-aceitar-orientacao-sexual-no-sertao-da-paraiba.ghtml)_
 
+- **[2026-12-05 23:53 UTC]** Pesquisa identifica mais de 500 pinturas rupestres em sítios arqueológicos no Sertão da Paraíba
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/05/pesquisa-identifica-mais-de-500-pinturas-rupestres-em-sitios-arqueologicos-no-sertao-da-paraiba.ghtml)_
+
