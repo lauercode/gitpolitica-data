@@ -11293,3 +11293,6 @@
 - **[2026-12-06 14:06 UTC]** Flávio critica “traíras” e manda recado a quem abandona o bolsonarismo
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-recado-aliados-abandonam-bolsonarismo-copiar/)_
 
+- **[2026-12-06 17:00 UTC]** Flávio posta 'textão enigmático' com indiretas: 'Traíras acabam morrendo pela boca'
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/06/flvio-posta-texto-enigmtico-com-indiretas-traras-acabam-morrendo-pela-boca.ghtml)_
+
