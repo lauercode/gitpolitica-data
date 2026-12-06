@@ -44,3 +44,6 @@
 - **[2026-12-05 16:41 UTC]** Camilo Santana vai relatar nova PEC do ajuste fiscal no Senado
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camilo-santana-vai-relatar-nova-pec-do-ajuste-fiscal-no-senado.shtml)_
 
+- **[2026-12-05 23:08 UTC]** Camilo Santana será relator no Senado da PEC de ajuste fiscal
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/05/camilo-santana-ser-relator-no-senado-da-pec-de-ajuste-fiscal.ghtml)_
+
