@@ -17,3 +17,6 @@
 - **[2026-11-10 15:00 UTC]** Ex-boxeador que espancou vendedor até a morte em SC representou Brasil em Mundial e recebeu moção de aplausos
   _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/11/10/ex-boxeador-espancou-vendedor-ate-a-morte-representou-brasil-em-mundial.ghtml)_
 
+- **[2026-12-06 03:00 UTC]** Maior alargamento de praia do Brasil forma 'lagoas' na areia, e Ibama exige adequações em SC
+  _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/06/maior-alargamento-de-praia-do-brasil-lagoas-areia-ibama-exige-adequacoes.ghtml)_
+
