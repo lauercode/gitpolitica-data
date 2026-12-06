@@ -206,3 +206,6 @@
 - **[2026-12-05 00:15 UTC]** Lula, Alckmin e Janones participam de jantar do Prerrogativas em SP
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/04/lula-e-alckmin-participam-de-jantar-do-prerrogativas-em-sp.ghtml)_
 
+- **[2026-12-05 19:05 UTC]** Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP
+  _fonte: [Agência Brasil - Política](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp)_
+
