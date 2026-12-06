@@ -11,3 +11,6 @@
 - **[2026-12-03 10:49 UTC]** Fest Aruanda tem show de Alceu Valença e tributo a Jackson do Pandeiro nesta quinta-feira (3)
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/03/fest-aruanda-tem-show-de-alceu-valenca-e-tributo-a-jackson-do-pandeiro-nesta-quinta-feira-3.ghtml)_
 
+- **[2026-12-05 22:35 UTC]** Ator Samuel L. Jackson vai à CCXP e distribui notas de dólar com o seu rosto
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/ator-samuel-l-jackson-vai-a-ccxp-e-distribui-notas-de-dolar-com-o-seu-rosto.shtml)_
+
