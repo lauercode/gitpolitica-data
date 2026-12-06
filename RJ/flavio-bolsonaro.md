@@ -11287,3 +11287,6 @@
 - **[2026-12-05 08:01 UTC]** Flávio Bolsonaro quer ditar os rumos do PL e bate de frente com pragmatismo de Valdemar
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/flavio-bolsonaro-quer-ditar-os-rumos-do-pl-e-bate-de-frente-com-pragmatismo-de-valdemar/)_
 
+- **[2026-12-06 18:52 UTC]** Itamaraty impõe sigilo a telegramas sobre viagem de Flávio aos EUA, diz jornal
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/itamaraty-impoe-sigilo-a-telegramas-sobre-viagem-de-flavio-aos-eua-diz-jornal/)_
+
