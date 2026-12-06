@@ -11,3 +11,6 @@
 - **[2026-11-11 20:38 UTC]** Câmara homenageia ex-constituinte e ex-governador paranaense José Richa
   _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1318572-camara-homenageia-ex-constituinte-e-ex-governador-paranaense-jose-richa)_
 
+- **[2026-12-06 01:50 UTC]** Deputado federal José Rocha desaparece durante trilha no oeste da Bahia, diz assessoria
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/05/deputado-federal-jose-rocha-se-perde-na-bahia-diz-assessoria.ghtml)_
+
