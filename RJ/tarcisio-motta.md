@@ -32,3 +32,6 @@
 - **[2026-11-27 04:06 UTC]** Governo Tarcísio corre para pagar emendas após insatisfação da base na Assembleia
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/governo-tarcisio-corre-para-pagar-emendas-apos-insatisfacao-da-base-na-assembleia.shtml)_
 
+- **[2026-12-06 15:00 UTC]** Governo Tarcísio repassou R$ 3,86 bilhões a municípios durante o mandato
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-tarcisio-repassou-r-386-bilhoes-a-municipios-durante-o-mandato.shtml)_
+
