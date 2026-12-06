@@ -32,3 +32,6 @@
 - **[2026-12-05 15:22 UTC]** Brasil supera pressão da Polônia e avança às quartas da Copa do Mundo da Vela com Robert Scheidt
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/brasil-supera-pressao-da-polonia-e-avanca-as-quartas-da-copa-do-mundo-da-vela-com-robert-scheidt/)_
 
+- **[2026-12-05 20:33 UTC]** Com Robert Scheidt, Brasil vai às quartas do Mundial de Vela no RJ
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/com-robert-scheidt-brasil-vai-quartas-do-mundial-de-vela-no-rj)_
+
