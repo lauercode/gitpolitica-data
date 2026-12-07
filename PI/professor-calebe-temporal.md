@@ -53,3 +53,6 @@
 - **[2026-12-04 19:56 UTC]** VÍDEO: Temporal com granizo registra rajadas de vento de quase 80 km/h no PI
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/04/temporal-granizo-vento-picos.ghtml)_
 
+- **[2026-12-06 21:34 UTC]** Temporal com ventos de quase 80 km/h derrubou mais de 10 postes e deixou casas interditadas em Picos
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/06/temporal-picos.ghtml)_
+
