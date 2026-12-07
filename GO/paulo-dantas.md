@@ -35,3 +35,6 @@
 - **[2026-12-07 20:50 UTC]** Paulo Dantas é indicado ao Tribunal de Contas de Alagoas um dia após deixar governo
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/07/paulo-dantas-e-indicado-ao-tribunal-de-contas-de-alagoas-um-dia-apos-deixar-governo.ghtml)_
 
+- **[2026-12-07 18:23 UTC]** PSDB aciona STF para tentar barrar eventual indicação de Paulo Dantas ao Tribunal de Contas de Alagoas
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/07/psdb-aciona-stf-para-tentar-barrar-eventual-indicacao-de-paulo-dantas-ao-tce-al.ghtml)_
+
