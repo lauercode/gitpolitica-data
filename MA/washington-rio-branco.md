@@ -254,3 +254,6 @@
 - **[2026-12-06 15:07 UTC]** Acender das luzes natalinas reúne multidão no Centro de Rio Branco; VÍDEO
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/06/acender-das-luzes-natalinas-reune-multidao-no-centro-de-rio-branco-video.ghtml)_
 
+- **[2026-12-07 23:43 UTC]** Moradores se unem para pintar quadra esportiva em bairro de Rio Branco: 'Vidas transformadas'
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/07/jovens-se-unem-para-pintar-quadra-esportiva-em-bairro-na-capital-do-acre.ghtml)_
+
