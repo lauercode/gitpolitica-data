@@ -455,3 +455,6 @@
 - **[2026-12-06 09:00 UTC]** Crise nas contas públicas leva prefeituras do Tocantins a exonerar servidores para cortar gastos
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/06/crise-nas-contas-publicas-leva-prefeituras-do-tocantins-a-exonerar-servidores-para-cortar-gastos.ghtml)_
 
+- **[2026-12-06 23:34 UTC]** Homem é morto a facadas durante discussão no interior do Tocantins
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/06/homem-e-morto-a-facadas-durante-discussao-no-interior-do-tocantins.ghtml)_
+
