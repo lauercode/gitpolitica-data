@@ -26,3 +26,6 @@
 - **[2026-11-20 16:02 UTC]** Cortes na pele: veja erros comuns que podem dificultar a recuperação
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/bem-estar/cortes-na-pele-veja-erros-comuns-que-podem-dificultar-a-recuperacao/)_
 
+- **[2026-12-07 08:00 UTC]** Cortes na saúde ameaçam projetos da indústria farmacêutica na Alemanha
+  _fonte: [Valor Econômico](https://valor.globo.com/publicacoes/especiais/industria-farmaceutica/noticia/2026/12/07/cortes-na-saude-ameacam-projetos-da-industria-farmaceutica-na-alemanha.ghtml)_
+
