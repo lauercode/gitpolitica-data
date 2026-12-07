@@ -47,3 +47,6 @@
 - **[2026-12-07 21:20 UTC]** Após renunciar ao governo de Alagoas, Paulo Dantas é aprovado para vaga no Tribunal de Contas do Estado
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/07/aps-renunciar-ao-governo-de-alagoas-paulo-dantas-indicado-ao-tribunal-de-contas-do-estado.ghtml)_
 
+- **[2026-12-07 19:34 UTC]** Em sessão relâmpago, Assembleia Legislativa de Alagoas aprova Paulo Dantas para o TCE
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/em-sessao-relampago-assembleia-legislativa-de-alagoas-aprova-paulo-dantas-para-o-tce/)_
+
