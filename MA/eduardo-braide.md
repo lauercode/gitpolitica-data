@@ -92,3 +92,6 @@
 - **[2026-12-07 14:57 UTC]** Eduardo Braide anuncia secretários da Fazenda, do Planejamento e de Ciência e Tecnologia no MA
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/07/braide-define-nomes-para-fazenda-planejamento-e-ciencia-e-tecnologia.ghtml)_
 
+- **[2026-12-07 12:47 UTC]** Eduardo Braide define nomes para nova secretaria de desenvolvimento econômico e Iprev no MA
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/07/eduardo-braide-define-nomes-desenvolvimento-economico-iprev-ma.ghtml)_
+
