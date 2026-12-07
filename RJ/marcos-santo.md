@@ -44,3 +44,6 @@
 - **[2026-12-04 16:12 UTC]** Cigarros apreendidos pela Receita vão virar fertilizante no Espírito Santo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/cigarros-apreendidos-pela-receita-vao-virar-fertilizante-no-espirito-santo.shtml)_
 
+- **[2026-12-07 22:55 UTC]** Corpos de irmãos que morreram afogados no Rio Paraíba são sepultados em Cruz do Espírito Santo
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/07/corpos-de-irmaos-que-morreram-afogados-no-rio-paraiba-sao-sepultados-em-cruz-do-espirito-santo.ghtml)_
+
