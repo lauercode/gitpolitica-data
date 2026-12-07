@@ -35,3 +35,6 @@
 - **[2026-11-08 17:06 UTC]** Neymar erra sobrenome de Bortoleto ao palpitar sobre pódio da F1
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/voceviu/2026/11/neymar-erra-sobrenome-de-bortoleto-ao-palpitar-sobre-podio-da-f1.shtml)_
 
+- **[2026-12-06 22:45 UTC]** Verstappen passa Piastri na penúltima volta e vence GP de Abu Dhabi; Bortoleto abandona e Câmara é 15º
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/verstappen-passa-piastri-na-penultima-volta-e-vence-gp-de-abu-dhabi-bortoleto-abandona-e-camara-e-15o/)_
+
