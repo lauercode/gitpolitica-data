@@ -32,3 +32,6 @@
 - **[2026-12-07 21:39 UTC]** Um dia após renunciar, Paulo Dantas é nomeado para cargo vitalício de R$ 41,8 mil no Tribunal de Contas
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/07/um-dia-apos-renunciar-paulo-dantas-e-aprovado-para-cargo-vitalicio-de-r-418-mil-no-tribunal-de-contas.ghtml)_
 
+- **[2026-12-07 20:50 UTC]** Paulo Dantas é indicado ao Tribunal de Contas de Alagoas um dia após deixar governo
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/07/paulo-dantas-e-indicado-ao-tribunal-de-contas-de-alagoas-um-dia-apos-deixar-governo.ghtml)_
+
