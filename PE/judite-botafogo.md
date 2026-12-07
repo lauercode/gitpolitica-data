@@ -143,3 +143,6 @@
 - **[2026-12-07 17:23 UTC]** Botafogo prepara primeira saída em reformulação para 2027
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/botafogo-prepara-primeira-saida-em-reformulacao-para-2027/)_
 
+- **[2026-12-07 16:53 UTC]** Botafogo toma decisão sobre Matheus Martins após negociação frustrada com clube russo
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/botafogo-toma-decisao-sobre-matheus-martins-apos-negociacao-frustrada-com-clube-russo/)_
+
