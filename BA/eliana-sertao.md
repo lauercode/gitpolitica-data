@@ -113,3 +113,6 @@
 - **[2026-12-05 23:53 UTC]** Pesquisa identifica mais de 500 pinturas rupestres em sítios arqueológicos no Sertão da Paraíba
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/05/pesquisa-identifica-mais-de-500-pinturas-rupestres-em-sitios-arqueologicos-no-sertao-da-paraiba.ghtml)_
 
+- **[2026-12-06 21:15 UTC]** Capotamento deixa uma pessoa morta e outras feridas na BR-230, no Sertão da PB
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/06/capotamento-deixa-uma-pessoa-morta-e-outras-feridas-na-br-230-no-sertao-da-pb.ghtml)_
+
