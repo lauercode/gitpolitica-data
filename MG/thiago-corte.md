@@ -119,3 +119,6 @@
 - **[2026-12-06 13:19 UTC]** Paulo Vieira critica saída de Míriam Leitão da Globo: 'Corte na qualidade e na credibilidade'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/voceviu/2026/12/paulo-vieira-critica-saida-de-miriam-leitao-da-globo-corte-na-qualidade-e-na-credibilidade.shtml)_
 
+- **[2026-12-07 20:44 UTC]** Corte de emendas, freio nos gastos e aumento de impostos: entenda o novo pacote fiscal do governo
+  _fonte: [G1 - Política:](https://g1.globo.com/economia/noticia/2026/12/07/entenda-o-novo-pacote-fiscal-do-governo.ghtml)_
+
