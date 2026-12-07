@@ -44,3 +44,6 @@
 - **[2026-10-26 10:23 UTC]** Paulo Ramos (MA): resultado do local de votação por zonas eleitorais no 2º turno
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/eleicoes/2026/noticia/2026/10/26/paulo-ramos-ma-resultado-do-local-de-votacao-por-zonas-eleitorais-no-2o-turno.ghtml)_
 
+- **[2026-12-06 14:18 UTC]** Sergio Ramos pode reforçar clube sul-americano que passará por eleições; entenda
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/sergio-ramos-pode-reforcar-clube-sul-americano-que-passara-por-eleicoes-entenda/)_
+
