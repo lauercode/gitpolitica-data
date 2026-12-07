@@ -23,3 +23,6 @@
 - **[2026-11-22 15:03 UTC]** Lancha avaliada em mais de meio milhão de reais e 22 pneus são apreendidos durante fiscalização no Pará
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/11/22/lancha-avaliada-em-mais-de-meio-milhao-de-reais-e-22-pneus-sao-apreendidos-durante-fiscalizacao-no-para.ghtml)_
 
+- **[2026-12-07 13:28 UTC]** Lancha pega fogo e explode em Barreirinhas, no MA; seis pessoas ficam feridas
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/07/lancha-pega-fogo-e-explode-deixa-feridos-em-barreirinhas-no-ma.ghtml)_
+
