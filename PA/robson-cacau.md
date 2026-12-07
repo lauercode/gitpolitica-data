@@ -11,3 +11,6 @@
 - **[2026-11-19 13:50 UTC]** Cacau inspira rituais de spa e skincare com apelo de luxo
   _fonte: [Valor Econômico](https://valor.globo.com/patrocinado/dino/noticia/2026/11/19/cacau-inspira-rituais-de-spa-e-skincare-com-apelo-de-luxo-1.ghtml)_
 
+- **[2026-12-07 18:16 UTC]** Baixo nível do rio Tocantins faz Praia do Cacau reaparecer em Imperatriz
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/regiao-tocantina/noticia/2026/12/07/baixo-nivel-do-rio-tocantins-faz-praia-do-cacau-reaparecer-em-imperatriz.ghtml)_
+
