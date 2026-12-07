@@ -59,3 +59,6 @@
 - **[2026-12-07 16:48 UTC]** Morre Antonio Wanderley, ex-pianista de Roberto Carlos, aos 85 anos
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/morre-antonio-wanderley-ex-pianista-de-roberto-carlos-aos-85-anos.shtml)_
 
+- **[2026-12-07 14:32 UTC]** Roberto Carlos derrapa com calhambeque azul ao chegar a cruzeiro em Santos
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/roberto-carlos-derrapa-com-calhambeque-azul-ao-chegar-a-cruzeiro-em-santos.shtml)_
+
