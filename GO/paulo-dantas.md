@@ -26,3 +26,6 @@
 - **[2026-12-06 22:39 UTC]** Paulo Dantas renuncia ao Governo de Alagoas para assumir vaga no TCE
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/paulo-dantas-renuncia-ao-governo-de-alagoas-para-assumir-vaga-no-tce.shtml)_
 
+- **[2026-12-07 12:12 UTC]** Por que Paulo Dantas renunciou ao governo de Alagoas? Entenda a movimentação
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/07/por-que-paulo-dantas-renunciou-ao-governo-de-alagoas-entenda-a-movimentacao.ghtml)_
+
