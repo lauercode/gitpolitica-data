@@ -11299,3 +11299,6 @@
 - **[2026-12-07 08:00 UTC]** No RS, Zucco dá sobrevida a projeto econômico de Flávio
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/07/no-rs-zucco-da-sobrevida-a-projeto-economico-de-flavio.ghtml)_
 
+- **[2026-12-07 08:00 UTC]** Zucco convoca Sachsida e Daniela Marques para emplacar 'tesouraço' de Flávio Bolsonaro no RS
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/07/no-rs-zucco-da-sobrevida-a-projeto-economico-de-flavio.ghtml)_
+
