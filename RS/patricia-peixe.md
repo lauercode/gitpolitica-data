@@ -29,3 +29,6 @@
 - **[2026-11-17 03:47 UTC]** Peixe-boi Perpétua viaja 537 km e começa reabilitação na Ilha do Marajó
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/11/peixe-boi-perpetua-viaja-537-km-e-comeca-reabilitacao-na-ilha-do-marajo.shtml)_
 
+- **[2026-12-07 05:00 UTC]** Peixe-leão expõe diferenças na contaminação de ambientes marinhos e ameaça fauna
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/peixe-leao-expoe-diferencas-na-contaminacao-de-ambientes-marinhos-e-ameaca-fauna.shtml)_
+
