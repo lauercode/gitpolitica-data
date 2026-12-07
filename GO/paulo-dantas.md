@@ -29,3 +29,6 @@
 - **[2026-12-07 12:12 UTC]** Por que Paulo Dantas renunciou ao governo de Alagoas? Entenda a movimentação
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/07/por-que-paulo-dantas-renunciou-ao-governo-de-alagoas-entenda-a-movimentacao.ghtml)_
 
+- **[2026-12-07 21:39 UTC]** Um dia após renunciar, Paulo Dantas é nomeado para cargo vitalício de R$ 41,8 mil no Tribunal de Contas
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/07/um-dia-apos-renunciar-paulo-dantas-e-aprovado-para-cargo-vitalicio-de-r-418-mil-no-tribunal-de-contas.ghtml)_
+
