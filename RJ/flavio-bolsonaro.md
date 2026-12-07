@@ -11296,3 +11296,6 @@
 - **[2026-12-06 17:00 UTC]** Flávio posta 'textão enigmático' com indiretas: 'Traíras acabam morrendo pela boca'
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/06/flvio-posta-texto-enigmtico-com-indiretas-traras-acabam-morrendo-pela-boca.ghtml)_
 
+- **[2026-12-07 08:00 UTC]** No RS, Zucco dá sobrevida a projeto econômico de Flávio
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/07/no-rs-zucco-da-sobrevida-a-projeto-economico-de-flavio.ghtml)_
+
