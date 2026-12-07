@@ -242,3 +242,6 @@
 - **[2026-12-07 18:59 UTC]** 'Não acho que tenha de ser feito', diz Gilmar sobre Lula escolher mulher para o STF em 2027
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/nao-acho-que-tenha-de-ser-feito-diz-gilmar-sobre-lula-escolher-mulher-para-o-stf-em-2027.shtml)_
 
+- **[2026-12-07 16:22 UTC]** Gilmar diverge e vota pela continuidade de ação no STF por 2º turno no RJ; placar está 2 a 1
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gilmar-diverge-e-vota-pela-continuidade-de-acao-no-stf-por-2o-turno-no-rj-placar-esta-2-a-1.shtml)_
+
