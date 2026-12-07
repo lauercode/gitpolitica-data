@@ -245,3 +245,6 @@
 - **[2026-12-07 11:18 UTC]** Agenda de empresas: Petrobras leiloa plataformas; RD Saúde anuncia proventos
   _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/07/agenda-de-empresas-petrobras-leiloa-plataformas-rd-saude-anuncia-proventos.ghtml)_
 
+- **[2026-12-07 21:23 UTC]** Em Cuba, ministro da Saúde de Lula defende criação de “novas alianças”
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/mundo/em-cuba-ministro-da-saude-de-lula-defende-criar-novas-aliancas/)_
+
