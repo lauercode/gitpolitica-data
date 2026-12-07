@@ -236,3 +236,6 @@
 - **[2026-12-07 17:15 UTC]** Novo espaço cultural do Senado abre as portas nesta quarta-feira
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/cultura/audio/2026-12/novo-espaco-cultural-do-senado-abre-portas-nesta-quarta-feira)_
 
+- **[2026-12-07 15:24 UTC]** Novo pacote de ajuste do governo inclui cobrança de IOF sobre títulos como LCA e LCI
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/novo-pacote-de-ajuste-do-governo-inclui-cobranca-de-iof-sobre-titulos-como-lca-e-lci.shtml)_
+
