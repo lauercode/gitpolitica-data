@@ -140,3 +140,6 @@
 - **[2026-12-04 19:01 UTC]** Tite é demitido após rebaixamento do Botafogo para a Série B
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/tite-e-demitido-apos-rebaixamento-do-botafogo-para-a-serie-b/)_
 
+- **[2026-12-07 17:23 UTC]** Botafogo prepara primeira saída em reformulação para 2027
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/botafogo-prepara-primeira-saida-em-reformulacao-para-2027/)_
+
