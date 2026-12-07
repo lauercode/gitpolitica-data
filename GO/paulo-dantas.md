@@ -44,3 +44,6 @@
 - **[2026-12-07 13:14 UTC]** Saiba quem é Marcelo Victor, deputado que assume o governo de Alagoas após renúncia de Paulo Dantas
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/07/saiba-quem-e-marcelo-victor-deputado-que-assume-o-governo-de-alagoas-apos-renuncia-de-paulo-dantas.ghtml)_
 
+- **[2026-12-07 21:20 UTC]** Após renunciar ao governo de Alagoas, Paulo Dantas é aprovado para vaga no Tribunal de Contas do Estado
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/07/aps-renunciar-ao-governo-de-alagoas-paulo-dantas-indicado-ao-tribunal-de-contas-do-estado.ghtml)_
+
