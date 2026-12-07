@@ -35,3 +35,6 @@
 - **[2026-12-05 20:33 UTC]** Com Robert Scheidt, Brasil vai às quartas do Mundial de Vela no RJ
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/com-robert-scheidt-brasil-vai-quartas-do-mundial-de-vela-no-rj)_
 
+- **[2026-12-06 16:31 UTC]** Brasil busca semifinal da Copa do Mundo da Vela em grupo com três seleções de ponta
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/brasil-busca-semifinal-da-copa-do-mundo-da-vela-em-grupo-com-tres-selecoes-de-ponta/)_
+
