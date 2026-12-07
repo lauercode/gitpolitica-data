@@ -14,3 +14,6 @@
 - **[2026-12-07 10:29 UTC]** MC Gui e noiva piauiense anunciam espera do primeiro filho e visitam Piauí para comer carne de carneiro
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/07/mc-gui-noiva-primeiro-filho-visitam-piaui.ghtml)_
 
+- **[2026-12-07 15:43 UTC]** Noiva de MC Gui tem desejo de comer carneiro na gravidez; veja como piauienses preparam a iguaria
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/07/noiva-mc-gui-desejo-comer-carneiro.ghtml)_
+
