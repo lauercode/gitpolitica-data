@@ -233,3 +233,6 @@
 - **[2026-12-07 08:00 UTC]** Novo tributo pode gerar até R$ 60 bi a mais
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/07/novo-tributo-pode-gerar-ate-r-60-bi-a-mais.ghtml)_
 
+- **[2026-12-07 17:15 UTC]** Novo espaço cultural do Senado abre as portas nesta quarta-feira
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/cultura/audio/2026-12/novo-espaco-cultural-do-senado-abre-portas-nesta-quarta-feira)_
+
