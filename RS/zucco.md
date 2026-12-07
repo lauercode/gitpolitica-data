@@ -98,3 +98,6 @@
 - **[2026-11-27 18:00 UTC]** Daniella Marques, economista de Flávio, e Sachsida, ex-ministro de Bolsonaro, integram conselho econômico do governo Zucco no RS
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/eleicoes/2026/noticia/2026/11/27/daniella-marques-economista-de-flavio-e-sachsida-ex-ministro-de-bolsonaro-integram-conselho-economico-do-governo-zucco-no-rs.ghtml)_
 
+- **[2026-12-07 08:00 UTC]** No RS, Zucco dá sobrevida a projeto econômico de Flávio
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/07/no-rs-zucco-da-sobrevida-a-projeto-economico-de-flavio.ghtml)_
+
