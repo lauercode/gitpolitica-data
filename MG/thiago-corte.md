@@ -122,3 +122,6 @@
 - **[2026-12-07 20:44 UTC]** Corte de emendas, freio nos gastos e aumento de impostos: entenda o novo pacote fiscal do governo
   _fonte: [G1 - Política:](https://g1.globo.com/economia/noticia/2026/12/07/entenda-o-novo-pacote-fiscal-do-governo.ghtml)_
 
+- **[2026-12-07 14:27 UTC]** Corte das emendas parlamentares pode acabar com a “lua de mel” de Lula com o Centrão
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/corte-das-emendas-parlamentares-pode-acabar-com-a-lua-de-mel-de-lula-com-o-centrao/)_
+
