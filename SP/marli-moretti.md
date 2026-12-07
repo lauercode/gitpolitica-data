@@ -200,3 +200,6 @@
 - **[2026-12-07 21:05 UTC]** Moretti diz que aportes a fundo de investimentos dependerão de espaço no limite de 1,8%
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/07/moretti-diz-que-aportes-a-fundo-de-investimentos-dependero-de-espao-no-limite-de-18-pontos-percentuais.ghtml)_
 
+- **[2026-12-07 19:38 UTC]** 'Compliance de precatórios' deve economizar R$ 15 bilhões, afirma Moretti
+  _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/07/compliance-de-precatorios-deve-economizar-r-15-bilhoes-afirma-moretti.ghtml)_
+
