@@ -11,3 +11,6 @@
 - **[2026-10-16 14:59 UTC]** MC Gui é assaltado dentro de caminhão em Campina Grande, na PB
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/10/16/mc-gui-e-assaltado-dentro-de-caminhao-em-campina-grande-na-pb.ghtml)_
 
+- **[2026-12-07 10:29 UTC]** MC Gui e noiva piauiense anunciam espera do primeiro filho e visitam Piauí para comer carne de carneiro
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/07/mc-gui-noiva-primeiro-filho-visitam-piaui.ghtml)_
+
