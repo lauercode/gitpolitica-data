@@ -248,3 +248,6 @@
 - **[2026-12-07 21:23 UTC]** Em Cuba, ministro da Saúde de Lula defende criação de “novas alianças”
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/mundo/em-cuba-ministro-da-saude-de-lula-defende-criar-novas-aliancas/)_
 
+- **[2026-12-07 18:25 UTC]** Fazenda Rio Grande inaugura USF e entrega novos veículos para a Saúde
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/especial-publicitario/prefeitura-de-fazenda-rio-grande/fazenda-bem-cuidada/noticia/2026/12/07/fazenda-rio-grande-inaugura-usf-e-entrega-novos-veiculos-para-a-saude.ghtml)_
+
