@@ -239,3 +239,6 @@
 - **[2026-12-07 08:00 UTC]** Gilmar propõe regra que pode levar Master ao plenário
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/07/gilmar-propoe-regra-que-pode-levar-master-ao-plenario.ghtml)_
 
+- **[2026-12-07 18:59 UTC]** 'Não acho que tenha de ser feito', diz Gilmar sobre Lula escolher mulher para o STF em 2027
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/nao-acho-que-tenha-de-ser-feito-diz-gilmar-sobre-lula-escolher-mulher-para-o-stf-em-2027.shtml)_
+
