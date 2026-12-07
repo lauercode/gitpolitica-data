@@ -482,3 +482,6 @@
 - **[2026-12-06 19:48 UTC]** O que pode mudar para imigrantes na Espanha com vitória da direita nas eleições
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cm15e0j214xyo?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-07 18:07 UTC]** Direita e ultradireita contestam eleições na Espanha e fazem acordo para investigar suposta fraude
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/direita-e-ultradireita-contestam-eleicoes-na-espanha-e-fazem-acordo-para-investigar-suposta-fraude.shtml)_
+
