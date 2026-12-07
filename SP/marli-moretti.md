@@ -194,3 +194,6 @@
 - **[2026-12-03 00:41 UTC]** Moretti diz que expectativa no governo é fechar novas medidas de ajuste fiscal nesta quinta-feira
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/02/moretti-diz-que-expectativa-no-governo-fechar-novas-medidas-de-ajuste-fiscal-nesta-quinta-feira.ghtml)_
 
+- **[2026-12-07 11:51 UTC]** Durigan e Moretti dão entrevista às 15h para falar sobre plano de ajuste fiscal; Trabuco participa
+  _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/07/durigan-e-moretti-dao-entrevista-as-15h-para-falar-sobre-plano-de-ajuste-fiscal-trabuco-participa.ghtml)_
+
