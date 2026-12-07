@@ -242,3 +242,6 @@
 - **[2026-12-07 15:22 UTC]** Novo pacote de ajuste do governo Lula propõe aumento de tributo e trava mais dura para crescimento dos gastos
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-apresenta-pacote-para-economizar-ate-r-78-bi-em-2027-e-preve-alta-de-arrecadacao-de-r-22-bi.shtml)_
 
+- **[2026-12-07 22:10 UTC]** Novo medicamento para o sono anuncia início de possíveis tratamentos de sucesso
+  _fonte: [Valor Econômico](https://valor.globo.com/inovacao/noticia/2026/12/07/novo-medicamento-para-o-sono-anuncia-inicio-de-possiveis-tratamentos-de-sucesso.ghtml)_
+
