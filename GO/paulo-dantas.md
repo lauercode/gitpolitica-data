@@ -20,3 +20,6 @@
 - **[2026-11-16 19:25 UTC]** Equipe de JHC falta à 1ª reunião de transição com gestão de Paulo Dantas; governador eleito não se pronuncia
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/11/16/equipe-de-jhc-falta-a-1a-reuniao-de-transicao-com-gestao-de-paulo-dantas-governador-eleito-nao-se-pronuncia.ghtml)_
 
+- **[2026-12-07 00:08 UTC]** Paulo Dantas renuncia ao governo de Alagoas um mês antes do fim do mandato
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/06/governador-de-alagoas-renuncia.ghtml)_
+
