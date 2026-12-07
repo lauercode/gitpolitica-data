@@ -197,3 +197,6 @@
 - **[2026-12-07 11:51 UTC]** Durigan e Moretti dão entrevista às 15h para falar sobre plano de ajuste fiscal; Trabuco participa
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/07/durigan-e-moretti-dao-entrevista-as-15h-para-falar-sobre-plano-de-ajuste-fiscal-trabuco-participa.ghtml)_
 
+- **[2026-12-07 21:05 UTC]** Moretti diz que aportes a fundo de investimentos dependerão de espaço no limite de 1,8%
+  _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/07/moretti-diz-que-aportes-a-fundo-de-investimentos-dependero-de-espao-no-limite-de-18-pontos-percentuais.ghtml)_
+
