@@ -47,3 +47,6 @@
 - **[2026-12-07 22:55 UTC]** Corpos de irmãos que morreram afogados no Rio Paraíba são sepultados em Cruz do Espírito Santo
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/07/corpos-de-irmaos-que-morreram-afogados-no-rio-paraiba-sao-sepultados-em-cruz-do-espirito-santo.ghtml)_
 
+- **[2026-12-07 12:35 UTC]** Duas crianças morrem após se afogarem no Rio Paraíba, em Cruz do Espírito Santo
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/07/duas-criancas-morrem-apos-se-afogarem-em-rio-na-paraiba.ghtml)_
+
