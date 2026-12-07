@@ -998,3 +998,6 @@
 - **[2026-12-06 18:04 UTC]** Bolsonaristas manterão cerco a Moraes, enquanto ala do PL vê ganho para Alcolumbre com dosimetria
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/bolsonaristas-manterao-cerco-a-moraes-enquanto-ala-do-pl-ve-ganho-para-alcolumbre-com-dosimetria.shtml)_
 
+- **[2026-12-07 01:34 UTC]** Hugo Motta e Alcolumbre: quando o dinheiro público parece não ter limites
+  _fonte: [Gazeta do Povo - Congresso Nacional](https://www.gazetadopovo.com.br/vozes/alexandre-garcia/hugo-motta-e-alcolumbre-quando-o-dinheiro-publico-parece-nao-ter-limites/)_
+
