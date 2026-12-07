@@ -242,3 +242,6 @@
 - **[2026-12-06 19:02 UTC]** Unidades Móveis de Saúde da Mulher atendem em novos endereços em Manaus; confira os locais
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/utilidade-publica/noticia/2026/12/06/unidades-moveis-de-saude-da-mulher-atendem-em-novos-enderecos-em-manaus-confira-os-locais.ghtml)_
 
+- **[2026-12-07 11:18 UTC]** Agenda de empresas: Petrobras leiloa plataformas; RD Saúde anuncia proventos
+  _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/07/agenda-de-empresas-petrobras-leiloa-plataformas-rd-saude-anuncia-proventos.ghtml)_
+
