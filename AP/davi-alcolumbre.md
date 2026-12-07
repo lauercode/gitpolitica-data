@@ -992,3 +992,6 @@
 - **[2026-12-06 04:00 UTC]** Empresa de aliado de Alcolumbre lucra com fraude em microcrédito da Caixa
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/empresa-de-aliado-de-alcolumbre-lucra-com-fraude-em-microcredito-da-caixa.shtml)_
 
+- **[2026-12-06 18:48 UTC]** Alcolumbre pauta projeto para punir discriminação de bancos contra políticos
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/alcolumbre-pauta-projeto-para-punir-discriminacao-de-bancos-contra-politicos.shtml)_
+
