@@ -149,3 +149,6 @@
 - **[2026-11-29 14:12 UTC]** O que impede o PL de lançar uma candidatura competitiva contra Hugo Motta
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/o-que-impede-o-pl-de-lancar-uma-candidatura-competitiva-contra-hugo-motta/)_
 
+- **[2026-12-07 01:34 UTC]** Hugo Motta e Alcolumbre: quando o dinheiro público parece não ter limites
+  _fonte: [Gazeta do Povo - Congresso Nacional](https://www.gazetadopovo.com.br/vozes/alexandre-garcia/hugo-motta-e-alcolumbre-quando-o-dinheiro-publico-parece-nao-ter-limites/)_
+
