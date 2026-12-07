@@ -458,3 +458,6 @@
 - **[2026-12-06 23:34 UTC]** Homem é morto a facadas durante discussão no interior do Tocantins
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/06/homem-e-morto-a-facadas-durante-discussao-no-interior-do-tocantins.ghtml)_
 
+- **[2026-12-07 18:16 UTC]** Baixo nível do rio Tocantins faz Praia do Cacau reaparecer em Imperatriz
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/regiao-tocantina/noticia/2026/12/07/baixo-nivel-do-rio-tocantins-faz-praia-do-cacau-reaparecer-em-imperatriz.ghtml)_
+
