@@ -236,3 +236,6 @@
 - **[2026-12-06 14:11 UTC]** Gilmar propõe mudança no regimento do STF que pode levar caso Master ao plenário
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/06/gilmar-prope-nova-regra-no-stf-que-abre-caminho-para-levar-caso-master-ao-plenrio.ghtml)_
 
+- **[2026-12-07 08:00 UTC]** Gilmar propõe regra que pode levar Master ao plenário
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/07/gilmar-propoe-regra-que-pode-levar-master-ao-plenario.ghtml)_
+
