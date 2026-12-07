@@ -245,3 +245,6 @@
 - **[2026-12-07 16:22 UTC]** Gilmar diverge e vota pela continuidade de ação no STF por 2º turno no RJ; placar está 2 a 1
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gilmar-diverge-e-vota-pela-continuidade-de-acao-no-stf-por-2o-turno-no-rj-placar-esta-2-a-1.shtml)_
 
+- **[2026-12-07 19:55 UTC]** Gilmar vota para reconhecer e julgar pedido do PSD para 2º turno no Rio; placar está em 2 a 1
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/07/gilmar-diverge-e-vota-para-reconhecer-e-julgar-pedido-do-psd-para-segundo-turno-ao-governo-do-rio.ghtml)_
+
