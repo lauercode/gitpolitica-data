@@ -56,3 +56,6 @@
 - **[2026-11-25 17:57 UTC]** Após chuvas no RS, Roberto Carlos adia show em Porto Alegre para junho
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/11/25/apos-chuvas-no-rs-roberto-carlos-adia-show-em-porto-alegre-para-junho.ghtml)_
 
+- **[2026-12-07 16:48 UTC]** Morre Antonio Wanderley, ex-pianista de Roberto Carlos, aos 85 anos
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/morre-antonio-wanderley-ex-pianista-de-roberto-carlos-aos-85-anos.shtml)_
+
