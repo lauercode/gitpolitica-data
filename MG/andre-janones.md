@@ -395,3 +395,6 @@
 - **[2026-12-06 14:05 UTC]** Janones usa camisa com anúncio de bet em live enquanto Lula critica apostas
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/janones-usa-camisa-com-anuncio-de-bet-em-live-enquanto-lula-critica-apostas.shtml)_
 
+- **[2026-12-07 09:09 UTC]** Lula, Janja, Alckmin e Janones vão a festa do Prerrogativas com show de Zeca Pagodinho
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/lula-janja-alckmin-e-janones-vao-a-festa-do-prerrogativas-com-show-de-zeca-pagodinho.shtml)_
+
