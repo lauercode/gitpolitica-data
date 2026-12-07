@@ -14,3 +14,6 @@
 - **[2026-11-10 19:43 UTC]** Arthur Elias convoca Seleção Brasileira Feminina sem Marta e Kerolin
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/arthur-elias-convoca-selecao-brasileira-feminina-sem-marta-e-kerolin/)_
 
+- **[2026-12-06 18:24 UTC]** Marta se emociona em painel da Globo na CCXP: 'Ainda não caiu a ficha'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/marta-se-emociona-em-painel-da-globo-na-ccxp-ainda-nao-caiu-a-ficha.shtml)_
+
