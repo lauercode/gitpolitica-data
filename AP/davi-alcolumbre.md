@@ -995,3 +995,6 @@
 - **[2026-12-06 18:48 UTC]** Alcolumbre pauta projeto para punir discriminação de bancos contra políticos
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/alcolumbre-pauta-projeto-para-punir-discriminacao-de-bancos-contra-politicos.shtml)_
 
+- **[2026-12-06 18:04 UTC]** Bolsonaristas manterão cerco a Moraes, enquanto ala do PL vê ganho para Alcolumbre com dosimetria
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/bolsonaristas-manterao-cerco-a-moraes-enquanto-ala-do-pl-ve-ganho-para-alcolumbre-com-dosimetria.shtml)_
+
