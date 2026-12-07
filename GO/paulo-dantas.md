@@ -38,3 +38,6 @@
 - **[2026-12-07 18:23 UTC]** PSDB aciona STF para tentar barrar eventual indicação de Paulo Dantas ao Tribunal de Contas de Alagoas
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/07/psdb-aciona-stf-para-tentar-barrar-eventual-indicacao-de-paulo-dantas-ao-tce-al.ghtml)_
 
+- **[2026-12-07 17:33 UTC]** Por que JHC diz que Paulo Dantas fez ‘manobra para permanecer no poder’ ao renunciar ao governo de Alagoas
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/07/por-que-jhc-diz-que-paulo-dantas-fez-manobra-para-permanecer-no-poder-ao-renunciar-em-al.ghtml)_
+
