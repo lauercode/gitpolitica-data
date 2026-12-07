@@ -230,3 +230,6 @@
 - **[2026-12-06 17:15 UTC]** Novo rompimento na Adutora do Semiárido afeta fornecimento de água para 10 municípios de Sergipe
   _fonte: [G1 - Regiões: Sergipe](https://g1.globo.com/se/sergipe/noticia/2026/12/06/novo-rompimento-adutora-semiarido.ghtml)_
 
+- **[2026-12-07 08:00 UTC]** Novo tributo pode gerar até R$ 60 bi a mais
+  _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/07/novo-tributo-pode-gerar-ate-r-60-bi-a-mais.ghtml)_
+
