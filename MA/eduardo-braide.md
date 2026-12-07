@@ -89,3 +89,6 @@
 - **[2026-12-05 11:53 UTC]** Eduardo Braide anuncia mais dois nomes para o governo do Maranhão; veja os oito escolhidos
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/05/braide-anuncia-mais-dois-nomes-governo-maranhao.ghtml)_
 
+- **[2026-12-07 14:57 UTC]** Eduardo Braide anuncia secretários da Fazenda, do Planejamento e de Ciência e Tecnologia no MA
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/07/braide-define-nomes-para-fazenda-planejamento-e-ciencia-e-tecnologia.ghtml)_
+
