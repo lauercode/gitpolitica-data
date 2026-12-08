@@ -62,3 +62,6 @@
 - **[2026-12-07 14:32 UTC]** Roberto Carlos derrapa com calhambeque azul ao chegar a cruzeiro em Santos
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/roberto-carlos-derrapa-com-calhambeque-azul-ao-chegar-a-cruzeiro-em-santos.shtml)_
 
+- **[2026-12-08 17:46 UTC]** Roberto Carlos defende viúva de Erasmo Carlos em disputa por herança: 'Ela fez ele muito feliz'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/roberto-carlos-defende-viuva-de-erasmo-carlos-em-disputa-por-heranca-ela-fez-ele-muito-feliz.shtml)_
+
