@@ -29,3 +29,6 @@
 - **[2026-12-07 08:00 UTC]** Cortes na saúde ameaçam projetos da indústria farmacêutica na Alemanha
   _fonte: [Valor Econômico](https://valor.globo.com/publicacoes/especiais/industria-farmaceutica/noticia/2026/12/07/cortes-na-saude-ameacam-projetos-da-industria-farmaceutica-na-alemanha.ghtml)_
 
+- **[2026-12-08 08:00 UTC]** Cortes do governo Trump na saúde já impactam americanos de baixa renda
+  _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/08/cortes-do-governo-trump-na-saude-ja-impactam-americanos-de-baixa-renda.ghtml)_
+
