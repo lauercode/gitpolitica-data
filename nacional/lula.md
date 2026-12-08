@@ -2894,3 +2894,6 @@
 - **[2026-12-08 14:15 UTC]** Rui Costa deve ser o próximo nome confirmado no Lula 4; presidente vai acelerar negociações com Centrão
   _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/08/rui-costa-deve-ser-o-proximo-nome-confirmado-no-lula-4-presidente-vai-acelerar-negociacoes-com-centrao.ghtml)_
 
+- **[2026-12-08 14:40 UTC]** Lula quer ex-presidente do BB para tentar conter inadimplência e recuperar banco
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/economia/lula-ex-presidente-bb-tentar-conter-inadimplencia-recuperar-banco/)_
+
