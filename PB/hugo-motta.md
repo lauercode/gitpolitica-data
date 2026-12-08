@@ -152,3 +152,6 @@
 - **[2026-12-07 01:34 UTC]** Hugo Motta e Alcolumbre: quando o dinheiro público parece não ter limites
   _fonte: [Gazeta do Povo - Congresso Nacional](https://www.gazetadopovo.com.br/vozes/alexandre-garcia/hugo-motta-e-alcolumbre-quando-o-dinheiro-publico-parece-nao-ter-limites/)_
 
+- **[2026-12-08 04:26 UTC]** Luiz Philippe rejeita aliança com Hugo Motta e sustenta disputa na Câmara
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/luiz-philippe-rejeita-alianca-com-hugo-motta-e-sustenta-disputa-na-camara/)_
+
