@@ -2891,3 +2891,6 @@
 - **[2026-12-08 08:00 UTC]** TSE tem mais de 30 ações sobre Flávio e Lula, mas casos não devem avançar
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/08/tse-tem-mais-de-30-acoes-sobre-flavio-e-lula-mas-casos-nao-devem-avancar.ghtml)_
 
+- **[2026-12-08 14:15 UTC]** Rui Costa deve ser o próximo nome confirmado no Lula 4; presidente vai acelerar negociações com Centrão
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/08/rui-costa-deve-ser-o-proximo-nome-confirmado-no-lula-4-presidente-vai-acelerar-negociacoes-com-centrao.ghtml)_
+
