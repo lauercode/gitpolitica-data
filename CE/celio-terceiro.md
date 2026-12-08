@@ -56,3 +56,6 @@
 - **[2026-11-17 00:30 UTC]** Terceiro mandato de Lula termina com dívida maior, juros elevados e economia desacelerando
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/economia/lula-3-economia-2023-2026/)_
 
+- **[2026-12-08 18:36 UTC]** Terceiro setor pede apoio na Câmara para participar da elaboração de políticas públicas
+  _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1327123-terceiro-setor-pede-apoio-na-camara-para-participar-da-elaboracao-de-politicas-publicas)_
+
