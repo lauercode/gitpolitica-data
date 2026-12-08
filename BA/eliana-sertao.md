@@ -116,3 +116,6 @@
 - **[2026-12-06 21:15 UTC]** Capotamento deixa uma pessoa morta e outras feridas na BR-230, no Sertão da PB
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/06/capotamento-deixa-uma-pessoa-morta-e-outras-feridas-na-br-230-no-sertao-da-pb.ghtml)_
 
+- **[2026-12-08 19:43 UTC]** Idoso é preso suspeito de manter cachorros presos e sem comida, no Sertão da Paraíba
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/08/idoso-e-preso-suspeito-de-manter-cachorros-presos-e-sem-comida-no-sertao-da-paraiba.ghtml)_
+
