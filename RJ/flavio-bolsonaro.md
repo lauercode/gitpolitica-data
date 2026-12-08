@@ -11305,3 +11305,6 @@
 - **[2026-12-08 08:00 UTC]** TSE tem mais de 30 ações sobre Flávio e Lula, mas casos não devem avançar
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/08/tse-tem-mais-de-30-acoes-sobre-flavio-e-lula-mas-casos-nao-devem-avancar.ghtml)_
 
+- **[2026-12-08 03:40 UTC]** Flávio Bolsonaro se distancia dos irmãos e elogia Nikolas em momento de racha no PL
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/08/flvio-bolsonaro-se-distancia-dos-irmos-e-elogia-nikolas-em-momento-de-racha-no-pl.ghtml)_
+
