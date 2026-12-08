@@ -98,3 +98,6 @@
 - **[2026-12-06 15:37 UTC]** Shows de MC Poze do Rodo são cancelados em Pernambuco após ameaças atribuídas ao PCC
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/shows-de-mc-poze-do-rodo-sao-cancelados-em-pernambuco-apos-ameacas-atribuidas-ao-pcc.shtml)_
 
+- **[2026-12-08 18:09 UTC]** Comissão debate avanço do domínio de facções criminosas em Pernambuco
+  _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1326986-comissao-debate-avanco-do-dominio-de-faccoes-criminosas-em-pernambuco)_
+
