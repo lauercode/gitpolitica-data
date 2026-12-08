@@ -1001,3 +1001,6 @@
 - **[2026-12-07 01:34 UTC]** Hugo Motta e Alcolumbre: quando o dinheiro público parece não ter limites
   _fonte: [Gazeta do Povo - Congresso Nacional](https://www.gazetadopovo.com.br/vozes/alexandre-garcia/hugo-motta-e-alcolumbre-quando-o-dinheiro-publico-parece-nao-ter-limites/)_
 
+- **[2026-12-08 03:00 UTC]** Pacote fiscal: relator do Orçamento se reúne com Alcolumbre em meio à expectativa sobre reação do Congresso; governo tem pressa
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/08/pacote-fiscal-relator-do-orcamento-se-reune-com-alcolumbre-em-meio-a-expectativa-sobre-reacao-do-congresso-governo-tem-pressa.ghtml)_
+
