@@ -107,3 +107,6 @@
 - **[2026-12-05 10:27 UTC]** Pais de quatro crianças morrem em colisão com motorista embriagado ao voltar de passeio em Gramado
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/05/casal-morre-acidente-motorista-embriagado-gramado-rs.ghtml)_
 
+- **[2026-12-08 09:00 UTC]** Pais trocam festa de 1 ano do filho por campanha para construção de parque em aldeia no Acre
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/08/casal-do-ac-transforma-1o-aniversario-do-filho-em-campanha-por-parque-infantil-em-terra-indigena.ghtml)_
+
