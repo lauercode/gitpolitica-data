@@ -56,3 +56,6 @@
 - **[2026-12-06 21:34 UTC]** Temporal com ventos de quase 80 km/h derrubou mais de 10 postes e deixou casas interditadas em Picos
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/06/temporal-picos.ghtml)_
 
+- **[2026-12-08 13:38 UTC]** Temporal danifica forros de duas escolas e derruba árvores em Imperatriz, no MA
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/08/temporal-derruba-arvores-danifica-escolas-imperatriz-ma.ghtml)_
+
