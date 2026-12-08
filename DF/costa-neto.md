@@ -56,3 +56,6 @@
 - **[2026-12-02 18:36 UTC]** Valdemar Costa Neto articula reaproximação do PL com o governo federal
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/valdemar-costa-neto-articula-reaproximacao-do-pl-com-o-governo-federal/)_
 
+- **[2026-12-08 04:55 UTC]** Valdemar Costa Neto gera crise no PL ao sinalizar aproximação com Lula
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/valdemar-costa-neto-gera-crise-no-pl-ao-sinalizar-aproximacao-com-lula/)_
+
