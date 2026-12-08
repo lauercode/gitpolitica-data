@@ -20,3 +20,6 @@
 - **[2026-12-06 03:00 UTC]** Maior alargamento de praia do Brasil forma 'lagoas' na areia, e Ibama exige adequações em SC
   _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/06/maior-alargamento-de-praia-do-brasil-lagoas-areia-ibama-exige-adequacoes.ghtml)_
 
+- **[2026-12-08 04:00 UTC]** Menor praia do Brasil? Faixa de areia de 2 metros 'escondida' entre costões em SC só pode ser acessada a pé
+  _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/08/menor-praia-brasil-faixa-areia-2-metros-escondida-costoes-sc-acessada-pe.ghtml)_
+
