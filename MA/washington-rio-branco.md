@@ -257,3 +257,6 @@
 - **[2026-12-07 23:43 UTC]** Moradores se unem para pintar quadra esportiva em bairro de Rio Branco: 'Vidas transformadas'
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/07/jovens-se-unem-para-pintar-quadra-esportiva-em-bairro-na-capital-do-acre.ghtml)_
 
+- **[2026-12-08 11:00 UTC]** Rio Branco registra queda de mais de 55% nos casos de malária em um ano, aponta Ministério da Saúde
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/08/rio-branco-registra-queda-de-mais-de-55percent-nos-casos-de-malaria-em-um-ano-aponta-ministerio-da-saude.ghtml)_
+
