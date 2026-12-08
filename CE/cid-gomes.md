@@ -20,3 +20,6 @@
 - **[2026-11-18 10:49 UTC]** Cid Gomes promete relatório do novo Desenrola para início de dezembro
   _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1320466-cid-gomes-promete-relatorio-do-novo-desenrola-para-inicio-de-dezembro)_
 
+- **[2026-12-08 13:34 UTC]** Cid Gomes diz que pode rever regra de projeto sobre fechamento de contas, mas defende punição a bancos
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/08/cid-gomes-diz-que-pode-rever-regra-de-projeto-sobre-fechamento-de-contas-mas-defende-punicao-a-bancos.ghtml)_
+
