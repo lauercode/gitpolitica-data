@@ -122,3 +122,6 @@
 - **[2026-11-01 13:00 UTC]** João Campos, Gleisi e Haddad: “desempregados” devem integrar equipe ministerial do Lula 4
   _fonte: [Gazeta do Povo - Governo Federal](https://www.gazetadopovo.com.br/eleicoes/2026/joao-campos-gleisi-e-haddad-desempregados-devem-integrar-equipe-ministerial-do-lula-4/)_
 
+- **[2026-12-08 08:00 UTC]** PSB espera que Lula anuncie João Campos como ministro nesta semana
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/08/psb-espera-que-campos-seja-anunciado-nesta-semana.ghtml)_
+
