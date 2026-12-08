@@ -2888,3 +2888,6 @@
 - **[2026-12-08 00:55 UTC]** Aceno do presidente do PL a Lula cria embaraços à candidatura de Marinho para o Senado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/aceno-do-presidente-do-pl-a-lula-cria-embaracos-a-candidatura-de-marinho-para-o-senado/)_
 
+- **[2026-12-08 08:00 UTC]** TSE tem mais de 30 ações sobre Flávio e Lula, mas casos não devem avançar
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/08/tse-tem-mais-de-30-acoes-sobre-flavio-e-lula-mas-casos-nao-devem-avancar.ghtml)_
+
