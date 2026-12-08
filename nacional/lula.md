@@ -2885,3 +2885,6 @@
 - **[2026-12-07 09:23 UTC]** Carta ao presidente Lula: os compromissos com as mulheres brasileiras
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/carta-ao-presidente-lula-os-compromissos-com-as-mulheres-brasileiras.shtml)_
 
+- **[2026-12-08 00:55 UTC]** Aceno do presidente do PL a Lula cria embaraços à candidatura de Marinho para o Senado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/aceno-do-presidente-do-pl-a-lula-cria-embaracos-a-candidatura-de-marinho-para-o-senado/)_
+
