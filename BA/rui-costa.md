@@ -68,3 +68,6 @@
 - **[2026-12-03 19:48 UTC]** Proposta de ‘reestatização parcial’ da Eletrobras será levada a Rui Costa
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/proposta-de-reestatizacao-parcial-da-eletrobras-sera-levada-a-rui-costa/)_
 
+- **[2026-12-08 14:15 UTC]** Rui Costa deve ser o próximo nome confirmado no Lula 4; presidente vai acelerar negociações com Centrão
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/08/rui-costa-deve-ser-o-proximo-nome-confirmado-no-lula-4-presidente-vai-acelerar-negociacoes-com-centrao.ghtml)_
+
