@@ -461,3 +461,6 @@
 - **[2026-12-07 18:16 UTC]** Baixo nível do rio Tocantins faz Praia do Cacau reaparecer em Imperatriz
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/regiao-tocantina/noticia/2026/12/07/baixo-nivel-do-rio-tocantins-faz-praia-do-cacau-reaparecer-em-imperatriz.ghtml)_
 
+- **[2026-12-08 11:37 UTC]** PF faz operação contra suspeita de falsificação de diplomas de Medicina no Tocantins
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/08/pf-faz-operacao-contra-suspeita-de-falsificacao-de-diplomas-de-medicina-no-tocantins.ghtml)_
+
