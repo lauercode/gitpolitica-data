@@ -101,3 +101,6 @@
 - **[2026-12-05 15:16 UTC]** Nas redes sociais, Michelle Bolsonaro indica que Jair terá alta neste sábado (5)
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/nas-redes-sociais-michelle-bolsonaro-indica-que-jair-tera-alta-neste-sabado-5/)_
 
+- **[2026-12-08 20:07 UTC]** TRE aprova com ressalvas contas da campanha de Michelle Bolsonaro ao Senado
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/08/tre-aprova-com-ressalvas-contas-da-campanha-de-michelle-bolsonaro-ao-senado.ghtml)_
+
