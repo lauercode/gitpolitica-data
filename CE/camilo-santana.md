@@ -47,3 +47,6 @@
 - **[2026-12-05 23:08 UTC]** Camilo Santana será relator no Senado da PEC de ajuste fiscal
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/05/camilo-santana-ser-relator-no-senado-da-pec-de-ajuste-fiscal.ghtml)_
 
+- **[2026-12-08 18:54 UTC]** Todos têm que fazer sacrifício, diz Camilo Santana sobre proposta de corte de emendas
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/08/todos-tm-que-fazer-sacrifcio-diz-camilo-santana-sobre-proposta-de-corte-de-emendas.ghtml)_
+
