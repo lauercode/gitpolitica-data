@@ -62,3 +62,6 @@
 - **[2026-12-04 11:09 UTC]** A nova punição do Vaticano a grupo ultraconservador presente no Brasil: 'Grave ferida na unidade da Igreja'
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/c6y4jg0zgnl3o?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-08 19:45 UTC]** Igreja de Porto da Folha é elevada a Santuário Mariano Diocesano
+  _fonte: [G1 - Regiões: Sergipe](https://g1.globo.com/se/sergipe/noticia/2026/12/08/igreja-de-porto-da-folha-e-elevada-a-santuario-mariano-diocesano.ghtml)_
+
