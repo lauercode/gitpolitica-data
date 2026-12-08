@@ -485,3 +485,6 @@
 - **[2026-12-07 18:07 UTC]** Direita e ultradireita contestam eleições na Espanha e fazem acordo para investigar suposta fraude
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/direita-e-ultradireita-contestam-eleicoes-na-espanha-e-fazem-acordo-para-investigar-suposta-fraude.shtml)_
 
+- **[2026-12-08 08:00 UTC]** Soberania digital tem custo: lições da Espanha para o Brasil
+  _fonte: [Valor Econômico](https://valor.globo.com/opiniao/coluna/soberania-digital-tem-custo-licoes-da-espanha-para-o-brasil.ghtml)_
+
