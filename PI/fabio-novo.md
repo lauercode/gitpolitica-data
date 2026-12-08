@@ -245,3 +245,6 @@
 - **[2026-12-07 22:10 UTC]** Novo medicamento para o sono anuncia início de possíveis tratamentos de sucesso
   _fonte: [Valor Econômico](https://valor.globo.com/inovacao/noticia/2026/12/07/novo-medicamento-para-o-sono-anuncia-inicio-de-possiveis-tratamentos-de-sucesso.ghtml)_
 
+- **[2026-12-08 15:58 UTC]** Novo ajuste fiscal desrespeita o agro, diz presidente da bancada ruralista
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/08/novo-ajuste-fiscal-desrespeita-o-agro-diz-presidente-da-bancada-ruralista.ghtml)_
+
