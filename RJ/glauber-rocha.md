@@ -14,3 +14,6 @@
 - **[2026-12-01 23:00 UTC]** Jornada Glauber Rocha vai exibir uma série de raridades restauradas
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/jornada-glauber-rocha-vai-exibir-uma-serie-de-raridades-restauradas.shtml)_
 
+- **[2026-12-09 13:41 UTC]** Glauber Rocha tem legado relembrado com cinebiografia e novas edições de livros
+  _fonte: [Valor Econômico](https://valor.globo.com/eu-e/noticia/2026/12/09/glauber-rocha-tem-legado-relembrado-com-cinebiografia-e-novas-edicoes-de-livros.ghtml)_
+
