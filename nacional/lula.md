@@ -2897,3 +2897,6 @@
 - **[2026-12-08 14:40 UTC]** Lula quer ex-presidente do BB para tentar conter inadimplência e recuperar banco
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/economia/lula-ex-presidente-bb-tentar-conter-inadimplencia-recuperar-banco/)_
 
+- **[2026-12-09 10:02 UTC]** Lula cancela participação em evento, e Planalto fala em preservar voz do presidente
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/lula-cancela-participacao-em-evento-e-planalto-fala-em-preservar-voz-do-presidente.shtml)_
+
