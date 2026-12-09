@@ -2900,3 +2900,6 @@
 - **[2026-12-09 10:02 UTC]** Lula cancela participação em evento, e Planalto fala em preservar voz do presidente
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/lula-cancela-participacao-em-evento-e-planalto-fala-em-preservar-voz-do-presidente.shtml)_
 
+- **[2026-12-09 13:11 UTC]** Novo presidente do TCU toma posse sem presença de Lula e com agradecimento a Bolsonaro
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/sem-presenca-de-lula-ex-ministro-de-bolsonaro-jorge-oliveira-toma-posse-na-presidencia-do-tcu.shtml)_
+
