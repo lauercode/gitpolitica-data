@@ -44,3 +44,6 @@
 - **[2026-11-20 11:50 UTC]** Pastor que matou ex-mulher com 38 facadas é condenado a 52 anos de prisão no MA
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/11/20/pastor-condenado-feminicidio-38-facadas-riachao-ma.ghtml)_
 
+- **[2026-12-09 15:31 UTC]** Pastor executado em Balneário Camboriú foi morto por engano após atirador confundir instruções recebidas por mensagem
+  _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/09/pastor-executado-balneario-camboriu-morto-por-engano-atirador-confunde-instrucoes.ghtml)_
+
