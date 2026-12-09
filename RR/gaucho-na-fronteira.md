@@ -59,3 +59,6 @@
 - **[2026-09-11 01:39 UTC]** Amazonas confirma três casos de sarampo em Tabatinga, na fronteira com Peru e Colômbia
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/09/10/amazonas-confirma-tres-casos-de-sarampo-em-tabatinga-na-fronteira-com-peru-e-colombia.ghtml)_
 
+- **[2026-12-09 19:08 UTC]** Forte temporal atinge estrutura de evento em município gaúcho na fronteira com a Argentina
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/09/temporal-estragos-rs.ghtml)_
+
