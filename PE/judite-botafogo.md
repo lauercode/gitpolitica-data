@@ -149,3 +149,6 @@
 - **[2026-12-08 23:50 UTC]** Após pedido do Botafogo, STJD toma decisão sobre caso Grêmio x Mirassol
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/apos-pedido-do-botafogo-stjd-toma-decisao-sobre-caso-gremio-x-mirassol/)_
 
+- **[2026-12-08 21:29 UTC]** Botafogo e Inter perdem vantagem na Copa do Brasil após rebaixamento
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/botafogo-e-inter-perdem-vantagem-na-copa-do-brasil-apos-rebaixamento/)_
+
