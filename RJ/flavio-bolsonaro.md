@@ -11314,3 +11314,6 @@
 - **[2026-12-09 16:11 UTC]** Senado diz ao STF que Flávio Bolsonaro não pediu autorização para deixar país e confirma suspensão de emendas
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/09/senado-diz-ao-stf-que-flavio-bolsonaro-nao-pediu-autorizacao-para-deixar-o-pais-e-confirma-suspensao-de-emendas.ghtml)_
 
+- **[2026-12-09 13:11 UTC]** Novo presidente do TCU toma posse sem presença de Lula e com agradecimento a Bolsonaro
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/sem-presenca-de-lula-ex-ministro-de-bolsonaro-jorge-oliveira-toma-posse-na-presidencia-do-tcu.shtml)_
+
