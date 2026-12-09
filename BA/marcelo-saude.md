@@ -254,3 +254,6 @@
 - **[2026-12-08 11:00 UTC]** Rio Branco registra queda de mais de 55% nos casos de malária em um ano, aponta Ministério da Saúde
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/08/rio-branco-registra-queda-de-mais-de-55percent-nos-casos-de-malaria-em-um-ano-aponta-ministerio-da-saude.ghtml)_
 
+- **[2026-12-08 23:39 UTC]** Câmara aprova projeto que regulamenta em lei a Rede Nacional de Dados em Saúde
+  _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1327450-camara-aprova-projeto-que-regulamenta-em-lei-a-rede-nacional-de-dados-em-saude)_
+
