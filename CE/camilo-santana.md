@@ -50,3 +50,6 @@
 - **[2026-12-08 18:54 UTC]** Todos têm que fazer sacrifício, diz Camilo Santana sobre proposta de corte de emendas
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/08/todos-tm-que-fazer-sacrifcio-diz-camilo-santana-sobre-proposta-de-corte-de-emendas.ghtml)_
 
+- **[2026-12-09 17:50 UTC]** Fachin se reúne com Moretti e Camilo Santana em meio a discussões sobre reajuste no Judiciário
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/09/fachin-se-reune-com-moretti-e-camilo-santana-em-meio-a-discussoes-sobre-reajuste-no-judiciario.ghtml)_
+
