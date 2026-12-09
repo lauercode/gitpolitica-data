@@ -167,3 +167,6 @@
 - **[2026-12-09 12:28 UTC]** Erika Hilton diz que filiação ao PT depende de encontro com Lula para discutir 'missões'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/erika-hilton-diz-que-filiacao-ao-pt-depende-de-encontro-com-lula-para-discutir-missoes.shtml)_
 
+- **[2026-12-09 14:39 UTC]** PSOL oferece a Erika Hilton 'todo espaço de que precisar' para mantê-la no partido
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/psol-oferece-a-erika-hilton-todo-espaco-que-precisar-para-mante-la-no-partido.shtml)_
+
