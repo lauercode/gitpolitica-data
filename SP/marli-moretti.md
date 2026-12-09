@@ -203,3 +203,6 @@
 - **[2026-12-07 19:38 UTC]** 'Compliance de precatórios' deve economizar R$ 15 bilhões, afirma Moretti
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/07/compliance-de-precatorios-deve-economizar-r-15-bilhoes-afirma-moretti.ghtml)_
 
+- **[2026-12-09 17:50 UTC]** Fachin se reúne com Moretti e Camilo Santana em meio a discussões sobre reajuste no Judiciário
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/09/fachin-se-reune-com-moretti-e-camilo-santana-em-meio-a-discussoes-sobre-reajuste-no-judiciario.ghtml)_
+
