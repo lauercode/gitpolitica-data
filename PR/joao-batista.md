@@ -41,3 +41,6 @@
 - **[2026-10-26 08:14 UTC]** São João Batista (SC): resultado do local de votação por zonas eleitorais no 2º turno
   _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/eleicoes/2026/noticia/2026/10/26/sao-joao-batista-sc-resultado-do-local-de-votacao-por-zonas-eleitorais-no-2o-turno.ghtml)_
 
+- **[2026-12-09 15:12 UTC]** Morre João Batista de Lima, médico e ex-deputado de Rondônia
+  _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/09/morre-joao-batista-de-lima-medico-e-ex-deputado-de-rondonia.ghtml)_
+
