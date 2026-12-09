@@ -143,3 +143,6 @@
 - **[2026-12-04 13:43 UTC]** Menino de 12 anos desmaia após beber álcool com energético em escola de SP
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/menino-de-12-anos-desmaia-apos-beber-alcool-com-energetico-em-escola-de-sp.shtml)_
 
+- **[2026-12-09 11:00 UTC]** Menino de 8 anos fica em estado grave após ser atacado por pitbulls no RN
+  _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/09/menino-ataque-caes-rn.ghtml)_
+
