@@ -185,3 +185,6 @@
 - **[2026-11-25 17:03 UTC]** Celina Leão diz que caso BRB será solucionado em 2 semanas com ‘possível’ socorro da Caixa
   _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/11/25/celina-leo-diz-que-caso-brb-ser-solucionado-em-duas-semanas-com-possvel-socorro-da-caixa.ghtml)_
 
+- **[2026-12-09 10:46 UTC]** Celina Leão propõe privatização ou venda do BRB à União após rombo
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/celina-leao-propoe-privatizacao-ou-venda-do-brb-uniao-apos-rombo)_
+
