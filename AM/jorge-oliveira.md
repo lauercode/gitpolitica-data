@@ -14,3 +14,6 @@
 - **[2026-12-08 23:00 UTC]** Repasses a estados e municípios e tributos serão foco do novo presidente do TCU, Jorge Oliveira
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/repasses-a-estados-e-municipios-e-tributos-serao-foco-do-novo-presidente-do-tcu-jorge-oliveira.shtml)_
 
+- **[2026-12-09 14:04 UTC]** Ministro Jorge Oliveira toma posse como presidente do TCU
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/09/ministro-jorge-oliveira-toma-posse-como-presidente-do-tcu.ghtml)_
+
