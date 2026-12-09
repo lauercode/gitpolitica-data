@@ -59,3 +59,6 @@
 - **[2026-12-09 15:26 UTC]** Palácio histórico do Recife reabre com exposição de arte
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/cultura/audio/2026-12/palacio-historico-do-recife-reabre-com-exposicao-de-arte)_
 
+- **[2026-12-09 13:19 UTC]** Palácio da Alvorada recebe programação natalina gratuita em Brasília
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/cultura/audio/2026-12/palacio-da-alvorada-recebe-programacao-natalina-gratuita-em-brasilia)_
+
