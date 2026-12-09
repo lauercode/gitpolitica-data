@@ -1004,3 +1004,6 @@
 - **[2026-12-08 03:00 UTC]** Pacote fiscal: relator do Orçamento se reúne com Alcolumbre em meio à expectativa sobre reação do Congresso; governo tem pressa
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/08/pacote-fiscal-relator-do-orcamento-se-reune-com-alcolumbre-em-meio-a-expectativa-sobre-reacao-do-congresso-governo-tem-pressa.ghtml)_
 
+- **[2026-12-09 02:43 UTC]** Alcolumbre coloca ajuste fiscal como prioridade na pauta do Senado nesta quarta-feira
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/08/alcolumbre-coloca-ajuste-fiscal-como-prioridade-na-pauta-do-senado-nesta-quarta-feira.ghtml)_
+
