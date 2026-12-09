@@ -38,3 +38,6 @@
 - **[2026-12-06 16:31 UTC]** Brasil busca semifinal da Copa do Mundo da Vela em grupo com três seleções de ponta
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/brasil-busca-semifinal-da-copa-do-mundo-da-vela-em-grupo-com-tres-selecoes-de-ponta/)_
 
+- **[2026-12-08 23:58 UTC]** França vence outra e abre folga no grupo do Brasil na Copa do Mundo da Vela
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/franca-vence-outra-e-abre-folga-no-grupo-do-brasil-na-copa-do-mundo-da-vela/)_
+
