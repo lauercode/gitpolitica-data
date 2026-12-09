@@ -260,3 +260,6 @@
 - **[2026-12-08 22:57 UTC]** Anúncio de Sidney Leite para comandar Saúde no AM pode devolver à Câmara deputado há mais tempo no cargo no Brasil
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/08/anuncio-de-sidney-leite-para-comandar-saude-no-am-pode-devolver-a-camara-deputado-ha-mais-tempo-no-cargo-no-brasil.ghtml)_
 
+- **[2026-12-08 21:25 UTC]** Omar Aziz confirma Sidney Leite como secretário de Saúde e promete mutirão de cirurgias nos primeiros 100 dias
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/08/omar-aziz-confirma-sidney-leite-como-secretario-de-saude-e-promete-mutirao-de-cirurgias-nos-primeiros-100-dias.ghtml)_
+
