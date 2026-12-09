@@ -146,3 +146,6 @@
 - **[2026-12-09 11:00 UTC]** Menino de 8 anos fica em estado grave após ser atacado por pitbulls no RN
   _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/09/menino-ataque-caes-rn.ghtml)_
 
+- **[2026-12-09 16:53 UTC]** Menino que se engasgou com milho de pipoca tem cirurgia adiada para tratar pneumonia no Acre
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/09/menino-que-engasgou-com-milho-de-pipoca-tem-cirurgia-adiada-para-tratar-pneumonia-no-acre.ghtml)_
+
