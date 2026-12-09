@@ -248,3 +248,6 @@
 - **[2026-12-08 15:58 UTC]** Novo ajuste fiscal desrespeita o agro, diz presidente da bancada ruralista
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/08/novo-ajuste-fiscal-desrespeita-o-agro-diz-presidente-da-bancada-ruralista.ghtml)_
 
+- **[2026-12-09 07:00 UTC]** Novo estudo revela que evangélicos desigrejados apoiaram Lula
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/novo-estudo-revela-que-evangelicos-desigrejados-apoiaram-lula.shtml)_
+
