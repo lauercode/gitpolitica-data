@@ -17,3 +17,6 @@
 - **[2026-12-09 14:04 UTC]** Ministro Jorge Oliveira toma posse como presidente do TCU
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/09/ministro-jorge-oliveira-toma-posse-como-presidente-do-tcu.ghtml)_
 
+- **[2026-12-09 15:57 UTC]** Jorge Oliveira se reunirá com dirigentes da USP e do Hospital das Clínicas em SP
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/jorge-oliveira-se-reune-com-dirigentes-da-usp-e-do-hospital-das-clinicas-em-sp.shtml)_
+
