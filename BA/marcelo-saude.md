@@ -263,3 +263,6 @@
 - **[2026-12-08 21:25 UTC]** Omar Aziz confirma Sidney Leite como secretário de Saúde e promete mutirão de cirurgias nos primeiros 100 dias
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/08/omar-aziz-confirma-sidney-leite-como-secretario-de-saude-e-promete-mutirao-de-cirurgias-nos-primeiros-100-dias.ghtml)_
 
+- **[2026-12-08 23:39 UTC]** Concurso da Saúde do TO divulga resultado preliminar; veja como consultar
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/08/concurso-da-saude-do-to-divulga-resultado-preliminar-das-provas-veja-como-consultar.ghtml)_
+
