@@ -104,3 +104,6 @@
 - **[2026-12-08 20:07 UTC]** TRE aprova com ressalvas contas da campanha de Michelle Bolsonaro ao Senado
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/08/tre-aprova-com-ressalvas-contas-da-campanha-de-michelle-bolsonaro-ao-senado.ghtml)_
 
+- **[2026-12-09 10:19 UTC]** TRE-SP contraria Ministério Público e aprova contas de Michelle Bolsonaro com ressalvas
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/tre-sp-contraria-ministerio-publico-e-aprova-contas-de-michelle-bolsonaro-com-ressalvas/)_
+
