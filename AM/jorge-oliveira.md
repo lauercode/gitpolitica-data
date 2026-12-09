@@ -11,3 +11,6 @@
 - **[2026-12-02 18:18 UTC]** Ministro Jorge Oliveira é eleito por unanimidade e será o presidente do TCU em 2027
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/02/ministro-jorge-oliveira-e-eleito-por-unanimidade-e-sera-o-presidente-do-tcu-em-2027.ghtml)_
 
+- **[2026-12-08 23:00 UTC]** Repasses a estados e municípios e tributos serão foco do novo presidente do TCU, Jorge Oliveira
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/repasses-a-estados-e-municipios-e-tributos-serao-foco-do-novo-presidente-do-tcu-jorge-oliveira.shtml)_
+
