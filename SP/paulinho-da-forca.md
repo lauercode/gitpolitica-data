@@ -218,3 +218,6 @@
 - **[2026-12-03 17:23 UTC]** Força de paz apoiada pelos EUA entrará em Gaza dentro de 60 dias, diz comandante
   _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/03/fora-de-paz-apoiada-pelos-eua-entrar-em-gaza-dentro-de-60-dias-diz-comandante.ghtml)_
 
+- **[2026-12-09 01:22 UTC]** Força-tarefa busca indígena de 80 anos desaparecido em área de mata no sul do Pará
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/08/forca-tarefa-busca-indigena-de-80-anos-desaparecido-em-area-de-mata-no-sul-do-para.ghtml)_
+
