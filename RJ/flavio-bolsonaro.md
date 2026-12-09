@@ -11320,3 +11320,6 @@
 - **[2026-12-09 18:48 UTC]** Valdemar defende Nikolas em briga com Eduardo e cobra volta de Flávio Bolsonaro
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/valdemar-defende-nikolas-briga-eduardo-cobra-volta-flavio-bolsonaro/)_
 
+- **[2026-12-09 18:39 UTC]** Senado diz ao STF que Flávio Bolsonaro não informou que deixaria país e que emendas foram suspensas
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/09/senado-diz-ao-stf-que-flavio-bolsonaro-nao-informou-que-deixaria-pais-e-que-emendas-foram-suspensas.ghtml)_
+
