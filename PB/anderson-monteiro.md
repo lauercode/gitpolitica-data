@@ -14,3 +14,6 @@
 - **[2026-11-25 00:10 UTC]** Homem é condenado a mais de 15 anos de prisão por tentativa de feminicídio contra ex-namorada em Monteiro, PB
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/11/24/homem-e-condenado-a-mais-de-15-anos-por-tentativa-de-feminicidio-contra-ex-namorada-em-monteiro-pb.ghtml)_
 
+- **[2026-12-09 15:24 UTC]** Agricultor morre após ser atingido por boi enquanto alimentava animal em Monteiro, na PB
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/09/agricultor-morre-apos-ser-atingido-por-boi-enquanto-alimentava-animal-em-monteiro-na-pb.ghtml)_
+
