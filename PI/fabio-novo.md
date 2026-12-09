@@ -251,3 +251,6 @@
 - **[2026-12-09 07:00 UTC]** Novo estudo revela que evangélicos desigrejados apoiaram Lula
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/novo-estudo-revela-que-evangelicos-desigrejados-apoiaram-lula.shtml)_
 
+- **[2026-12-09 15:11 UTC]** Novo decreto do SAC amplia regras para bancos e fintechs
+  _fonte: [Valor Econômico](https://valor.globo.com/patrocinado/dino/noticia/2026/12/09/novo-decreto-do-sac-amplia-regras-para-bancos-e-fintechs-1.ghtml)_
+
