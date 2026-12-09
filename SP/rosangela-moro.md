@@ -14,3 +14,6 @@
 - **[2026-10-05 01:52 UTC]** Eleições 2026: Rosangela Moro (PL) é eleita deputada federal pelo Paraná
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/eleicoes/2026/noticia/2026/10/04/eleicoes-2026-rosangela-moro-pl-e-eleita-deputada-federal-pelo-parana.ghtml)_
 
+- **[2026-12-09 11:44 UTC]** Sergio Moro anuncia a esposa, Rosangela Moro, para comandar Secretaria de Políticas Sociais do Paraná
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/09/sergio-moro-anuncia-a-esposa-rosangela-moro-secretaria-de-politicas-sociais-do-parana.ghtml)_
+
