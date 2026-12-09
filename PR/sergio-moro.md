@@ -209,3 +209,6 @@
 - **[2026-12-09 11:53 UTC]** Sergio Moro anuncia esposa para comandar secretaria de políticas sociais
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/sergio-moro-anuncia-esposa-para-comandar-secretaria-de-politicas-sociais.shtml)_
 
+- **[2026-12-09 14:22 UTC]** Sergio Moro anuncia 8 novos secretários que assumirão pastas no Paraná em 2027; veja quem são
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/09/sergio-moro-anuncia-novos-secretarios-que-assumirao-pastas-no-parana-em-2027-veja-quem-sao.ghtml)_
+
