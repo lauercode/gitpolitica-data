@@ -146,3 +146,6 @@
 - **[2026-11-28 16:14 UTC]** A ofensiva de Nikolas Ferreira para proibir ministros do STF em voos da FAB
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/cartaexpressa/a-ofensiva-de-nikolas-ferreira-para-proibir-ministros-do-stf-em-voos-da-fab/)_
 
+- **[2026-12-09 16:51 UTC]** Briga entre Nikolas Ferreira e filhos de Bolsonaro expõe disputa pelo futuro da direita
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/briga-entre-nikolas-ferreira-e-filhos-de-bolsonaro-expoe-disputa-pelo-futuro-da-direita/)_
+
