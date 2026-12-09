@@ -161,3 +161,6 @@
 - **[2026-11-25 19:27 UTC]** PSOL se esforçará para manter Erika Hilton no partido, diz Juliano Medeiros
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/cartaexpressa/psol-se-esforcara-para-manter-erika-hilton-no-partido-diz-juliano-medeiros/)_
 
+- **[2026-12-08 23:20 UTC]** Ala de Boulos e Erika Hilton anuncia saída do PSOL e ida para o PT
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/carta-capital/ala-de-boulos-e-erika-hilton-anuncia-saida-do-psol-e-ida-para-o-pt/)_
+
