@@ -146,3 +146,6 @@
 - **[2026-12-07 16:53 UTC]** Botafogo toma decisão sobre Matheus Martins após negociação frustrada com clube russo
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/botafogo-toma-decisao-sobre-matheus-martins-apos-negociacao-frustrada-com-clube-russo/)_
 
+- **[2026-12-08 23:50 UTC]** Após pedido do Botafogo, STJD toma decisão sobre caso Grêmio x Mirassol
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/apos-pedido-do-botafogo-stjd-toma-decisao-sobre-caso-gremio-x-mirassol/)_
+
