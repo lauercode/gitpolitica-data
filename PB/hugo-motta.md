@@ -158,3 +158,6 @@
 - **[2026-12-08 19:50 UTC]** Hugo Motta escolhe Cláudio Cajado como relator do ajuste fiscal
   _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/hugo-motta-escolhe-claudio-cajado-como-relator-de-ajuste-fiscal)_
 
+- **[2026-12-09 16:19 UTC]** Hugo Motta defende serenidade e diálogo no debate sobre o segundo pacote fiscal
+  _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1327722-hugo-motta-defende-serenidade-e-dialogo-no-debate-sobre-o-segundo-pacote-fiscal)_
+
