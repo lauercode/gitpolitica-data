@@ -287,3 +287,6 @@
 - **[2026-12-07 14:30 UTC]** Cleitinho convida irmão gêmeo para chefiar secretaria anticorrupção em Minas Gerais
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/cleitinho-convida-irmao-gemeo-para-chefiar-secretaria-anticorrupcao-em-minas-gerais.shtml)_
 
+- **[2026-12-08 22:00 UTC]** Ida de irmão de Cleitinho para secretaria manteria na Câmara deputado denunciado pela PGR
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ida-de-irmao-de-cleitinho-para-secretaria-manteria-na-camara-deputado-denunciado-pela-pgr.shtml)_
+
