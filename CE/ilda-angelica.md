@@ -23,3 +23,6 @@
 - **[2026-11-26 21:42 UTC]** Filho de Luciano Huck e Angélica vira empresário do mercado financeiro
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/11/filho-de-luciano-huck-e-angelica-vira-empresario-do-mercado-financeiro.shtml)_
 
+- **[2026-12-09 08:20 UTC]** Angélica muda o visual e resgata franja que usou na estreia de programa
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/angelica-muda-o-visual-e-resgata-franja-que-usou-na-estreia-de-programa.shtml)_
+
