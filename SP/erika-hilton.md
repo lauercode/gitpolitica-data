@@ -170,3 +170,6 @@
 - **[2026-12-09 14:39 UTC]** PSOL oferece a Erika Hilton 'todo espaço de que precisar' para mantê-la no partido
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/psol-oferece-a-erika-hilton-todo-espaco-que-precisar-para-mante-la-no-partido.shtml)_
 
+- **[2026-12-09 16:43 UTC]** Grupo de Boulos e Erika Hilton  anuncia saída do Psol rumo ao PT
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/09/boulos-erika-hilton-e-aliados-anunciam-saida-do-psol-rumo-ao-pt.ghtml)_
+
