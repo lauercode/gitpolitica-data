@@ -56,3 +56,6 @@
 - **[2026-12-03 20:47 UTC]** Prefeitura de SP lança nova central do Smart Sampa no Palácio dos Correios, no centro
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/prefeitura-de-sp-lanca-nova-central-do-smart-sampa-no-palacio-dos-correios-no-centro.shtml)_
 
+- **[2026-12-09 15:26 UTC]** Palácio histórico do Recife reabre com exposição de arte
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/cultura/audio/2026-12/palacio-historico-do-recife-reabre-com-exposicao-de-arte)_
+
