@@ -155,3 +155,6 @@
 - **[2026-12-08 04:26 UTC]** Luiz Philippe rejeita aliança com Hugo Motta e sustenta disputa na Câmara
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/luiz-philippe-rejeita-alianca-com-hugo-motta-e-sustenta-disputa-na-camara/)_
 
+- **[2026-12-08 19:50 UTC]** Hugo Motta escolhe Cláudio Cajado como relator do ajuste fiscal
+  _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/hugo-motta-escolhe-claudio-cajado-como-relator-de-ajuste-fiscal)_
+
