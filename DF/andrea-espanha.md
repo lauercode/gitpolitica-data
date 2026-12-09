@@ -488,3 +488,6 @@
 - **[2026-12-08 08:00 UTC]** Soberania digital tem custo: lições da Espanha para o Brasil
   _fonte: [Valor Econômico](https://valor.globo.com/opiniao/coluna/soberania-digital-tem-custo-licoes-da-espanha-para-o-brasil.ghtml)_
 
+- **[2026-12-09 10:03 UTC]** Supremo Tribunal da Espanha confirma absolvição de Daniel Alves em caso de estupro
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/supremo-tribunal-da-espanha-confirma-absolvicao-de-daniel-alves-em-caso-de-estupro.shtml)_
+
