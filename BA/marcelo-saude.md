@@ -257,3 +257,6 @@
 - **[2026-12-08 23:39 UTC]** Câmara aprova projeto que regulamenta em lei a Rede Nacional de Dados em Saúde
   _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1327450-camara-aprova-projeto-que-regulamenta-em-lei-a-rede-nacional-de-dados-em-saude)_
 
+- **[2026-12-08 22:57 UTC]** Anúncio de Sidney Leite para comandar Saúde no AM pode devolver à Câmara deputado há mais tempo no cargo no Brasil
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/08/anuncio-de-sidney-leite-para-comandar-saude-no-am-pode-devolver-a-camara-deputado-ha-mais-tempo-no-cargo-no-brasil.ghtml)_
+
