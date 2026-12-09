@@ -59,3 +59,6 @@
 - **[2026-12-08 13:38 UTC]** Temporal danifica forros de duas escolas e derruba árvores em Imperatriz, no MA
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/08/temporal-derruba-arvores-danifica-escolas-imperatriz-ma.ghtml)_
 
+- **[2026-12-09 11:49 UTC]** Temporal deixa 11 mortos e provoca destruição e apagões no Paraguai
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/mundo/temporal-deixa-11-mortos-e-provoca-destruicao-e-apagoes-no-paraguai/)_
+
