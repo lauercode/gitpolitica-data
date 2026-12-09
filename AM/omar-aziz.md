@@ -227,3 +227,6 @@
 - **[2026-11-27 16:34 UTC]** Omar Aziz cobra recursos do Fundo Amazônia para combater queimadas no AM e alerta para cenário pior em 2027
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/11/27/omar-aziz-cobra-recursos-do-fundo-amazonia-para-combater-queimadas-no-am-e-alerta-para-cenario-pior-em-2027.ghtml)_
 
+- **[2026-12-08 21:25 UTC]** Omar Aziz confirma Sidney Leite como secretário de Saúde e promete mutirão de cirurgias nos primeiros 100 dias
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/08/omar-aziz-confirma-sidney-leite-como-secretario-de-saude-e-promete-mutirao-de-cirurgias-nos-primeiros-100-dias.ghtml)_
+
