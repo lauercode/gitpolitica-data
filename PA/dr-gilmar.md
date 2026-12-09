@@ -248,3 +248,6 @@
 - **[2026-12-07 19:55 UTC]** Gilmar vota para reconhecer e julgar pedido do PSD para 2º turno no Rio; placar está em 2 a 1
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/07/gilmar-diverge-e-vota-para-reconhecer-e-julgar-pedido-do-psd-para-segundo-turno-ao-governo-do-rio.ghtml)_
 
+- **[2026-12-09 00:25 UTC]** Proposta de Gilmar dá ao indicado de Lula poder de enterrar o caso Master no STF
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/vozes/renan-ramalho/proposta-de-gilmar-da-ao-indicado-de-lula-poder-de-enterrar-o-caso-master-no-stf/)_
+
