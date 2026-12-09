@@ -230,6 +230,17 @@
     "senado_id": "4994"
   },
   {
+    "slug": "eduardo-girao",
+    "name": "Eduardo Girão",
+    "role": "Senador(a) (CE)",
+    "party": "NOVO",
+    "aliases": [
+      "Eduardo Girão",
+      "Girão"
+    ],
+    "senado_id": "5976"
+  },
+  {
     "slug": "eduardo-gomes",
     "name": "Eduardo Gomes",
     "role": "Senador(a) (TO)",
@@ -730,16 +741,6 @@
       "Romário"
     ],
     "senado_id": "5322"
-  },
-  {
-    "slug": "sargento-reginauro",
-    "name": "Sargento Reginauro",
-    "role": "Senador(a) (CE)",
-    "party": "PSDB",
-    "aliases": [
-      "Sargento Reginauro"
-    ],
-    "senado_id": "5974"
   },
   {
     "slug": "sergio-moro",
