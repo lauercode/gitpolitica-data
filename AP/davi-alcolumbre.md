@@ -1010,3 +1010,6 @@
 - **[2026-12-08 22:55 UTC]** Alcolumbre adia para quarta-feira votação do projeto que pune bancos por 'discriminação' contra pessoas politicamente expostas
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/08/alcolumbre-adia-para-quarta-feira-votacao-do-projeto-que-pune-bancos-por-discriminacao-contra-pessoas-politicamente-expostas.ghtml)_
 
+- **[2026-12-09 14:58 UTC]** “Discriminação bancária”: Alcolumbre acelera votação de projeto que protege políticos investigados
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/economia/bancos-discriminacao-bancaria-senado-projeto-protege-politicos-investigados/)_
+
