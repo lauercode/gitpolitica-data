@@ -1007,3 +1007,6 @@
 - **[2026-12-09 02:43 UTC]** Alcolumbre coloca ajuste fiscal como prioridade na pauta do Senado nesta quarta-feira
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/08/alcolumbre-coloca-ajuste-fiscal-como-prioridade-na-pauta-do-senado-nesta-quarta-feira.ghtml)_
 
+- **[2026-12-08 22:55 UTC]** Alcolumbre adia para quarta-feira votação do projeto que pune bancos por 'discriminação' contra pessoas politicamente expostas
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/08/alcolumbre-adia-para-quarta-feira-votacao-do-projeto-que-pune-bancos-por-discriminacao-contra-pessoas-politicamente-expostas.ghtml)_
+
