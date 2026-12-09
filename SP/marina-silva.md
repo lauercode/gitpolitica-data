@@ -101,3 +101,6 @@
 - **[2026-11-20 03:00 UTC]** Marina Silva, Fachin e Erika Hilton ampliam pressão sobre Lula por ministra negra no STF: 'Abismo social e estrutural'
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/11/20/marina-silva-fachin-e-erika-hilton-lula-ministra-negra-no-stf.ghtml)_
 
+- **[2026-12-08 19:39 UTC]** Observatório do Clima defende a recondução de Marina Silva ao Ministério do Meio Ambiente
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/observatorio-do-clima-defende-a-reconducao-de-marina-silva-ao-ministerio-do-meio-ambiente/)_
+
