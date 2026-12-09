@@ -11311,3 +11311,6 @@
 - **[2026-12-09 01:53 UTC]** Valdemar diz que tentará convencer Flávio a retornar ao Brasil durante viagem aos EUA: 'Ele vai voltar em breve'
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/08/valdemar-diz-que-tentara-convencer-flavio-a-voltar-ao-brasil-e-espera-retorno-dele-em-breve.ghtml)_
 
+- **[2026-12-09 16:11 UTC]** Senado diz ao STF que Flávio Bolsonaro não pediu autorização para deixar país e confirma suspensão de emendas
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/09/senado-diz-ao-stf-que-flavio-bolsonaro-nao-pediu-autorizacao-para-deixar-o-pais-e-confirma-suspensao-de-emendas.ghtml)_
+
