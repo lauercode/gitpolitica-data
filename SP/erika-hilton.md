@@ -164,3 +164,6 @@
 - **[2026-12-08 23:20 UTC]** Ala de Boulos e Erika Hilton anuncia saída do PSOL e ida para o PT
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/carta-capital/ala-de-boulos-e-erika-hilton-anuncia-saida-do-psol-e-ida-para-o-pt/)_
 
+- **[2026-12-09 12:28 UTC]** Erika Hilton diz que filiação ao PT depende de encontro com Lula para discutir 'missões'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/erika-hilton-diz-que-filiacao-ao-pt-depende-de-encontro-com-lula-para-discutir-missoes.shtml)_
+
