@@ -11308,3 +11308,6 @@
 - **[2026-12-08 03:40 UTC]** Flávio Bolsonaro se distancia dos irmãos e elogia Nikolas em momento de racha no PL
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/08/flvio-bolsonaro-se-distancia-dos-irmos-e-elogia-nikolas-em-momento-de-racha-no-pl.ghtml)_
 
+- **[2026-12-09 01:53 UTC]** Valdemar diz que tentará convencer Flávio a retornar ao Brasil durante viagem aos EUA: 'Ele vai voltar em breve'
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/08/valdemar-diz-que-tentara-convencer-flavio-a-voltar-ao-brasil-e-espera-retorno-dele-em-breve.ghtml)_
+
