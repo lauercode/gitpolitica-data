@@ -92,3 +92,6 @@
 - **[2026-11-19 10:15 UTC]** Gonet defende prorrogação de investigações do caso Master contra Jaques Wagner
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gonet-defende-prorrogacao-de-investigacoes-do-caso-master-contra-jaques-wagner/)_
 
+- **[2026-12-08 22:13 UTC]** Jaques Wagner protocola PEC do ajuste fiscal
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/08/jaques-wagner-protocola-pec-do-ajuste-fiscal.ghtml)_
+
