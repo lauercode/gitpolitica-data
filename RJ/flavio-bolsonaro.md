@@ -11323,3 +11323,6 @@
 - **[2026-12-09 18:39 UTC]** Senado diz ao STF que Flávio Bolsonaro não informou que deixaria país e que emendas foram suspensas
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/09/senado-diz-ao-stf-que-flavio-bolsonaro-nao-informou-que-deixaria-pais-e-que-emendas-foram-suspensas.ghtml)_
 
+- **[2026-12-09 14:42 UTC]** Senado diz ao STF que Flávio foi aos EUA sem autorização e confirma suspensão de emendas
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/senado-diz-ao-stf-que-flavio-foi-aos-eua-sem-autorizacao-e-confirma-suspensao-de-emendas/)_
+
