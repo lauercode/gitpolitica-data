@@ -206,3 +206,6 @@
 - **[2026-12-04 15:14 UTC]** Sergio Moro anuncia deputado federal Pedro Lupion para secretaria que funde Agricultura e Meio Ambiente no Paraná
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/04/moro-anuncia-pedro-lupion-secretaria-agricultura-meio-ambiente-parana.ghtml)_
 
+- **[2026-12-09 11:53 UTC]** Sergio Moro anuncia esposa para comandar secretaria de políticas sociais
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/sergio-moro-anuncia-esposa-para-comandar-secretaria-de-politicas-sociais.shtml)_
+
