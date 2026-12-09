@@ -125,3 +125,6 @@
 - **[2026-12-07 14:27 UTC]** Corte das emendas parlamentares pode acabar com a “lua de mel” de Lula com o Centrão
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/corte-das-emendas-parlamentares-pode-acabar-com-a-lua-de-mel-de-lula-com-o-centrao/)_
 
+- **[2026-12-09 11:44 UTC]** ANÁLISE: Corte de emendas pelo Congresso deve ser menor do que o esperado pelo governo
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/julia-duailibi/post/2026/12/09/analise-emendas-congresso.ghtml)_
+
