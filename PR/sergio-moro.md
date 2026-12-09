@@ -212,3 +212,6 @@
 - **[2026-12-09 14:22 UTC]** Sergio Moro anuncia 8 novos secretários que assumirão pastas no Paraná em 2027; veja quem são
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/09/sergio-moro-anuncia-novos-secretarios-que-assumirao-pastas-no-parana-em-2027-veja-quem-sao.ghtml)_
 
+- **[2026-12-09 11:44 UTC]** Sergio Moro anuncia a esposa, Rosangela Moro, para comandar Secretaria de Políticas Sociais do Paraná
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/09/sergio-moro-anuncia-a-esposa-rosangela-moro-secretaria-de-politicas-sociais-do-parana.ghtml)_
+
