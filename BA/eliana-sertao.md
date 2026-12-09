@@ -122,3 +122,6 @@
 - **[2026-12-08 15:23 UTC]** Acidente entre moto e carro deixa três mortos na PB-306, incluindo mãe e filho, no Sertão da Paraíba
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/08/acidente-entre-moto-e-carro-deixa-tres-mortos-sertao-da-paraiba-manaira.ghtml)_
 
+- **[2026-12-09 11:58 UTC]** Prefeitura de Patos, no Sertão da PB, propõe mudar horário do comércio devido ao calor intenso
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/09/prefeitura-de-patos-no-sertao-da-pb-propoe-mudar-horario-do-comercio-devido-ao-calor-intenso.ghtml)_
+
