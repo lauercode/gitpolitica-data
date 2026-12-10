@@ -23,3 +23,6 @@
 - **[2026-10-28 15:41 UTC]** Sâmia Bomfim protocola PEC para garantir soberania digital nacional
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/10/samia-bomfim-protocola-pec-para-garantir-soberania-digital-nacional.shtml)_
 
+- **[2026-12-10 10:40 UTC]** Danilo Gentili tem condenação definitiva por ofensas gordofóbicas contra Sâmia Bomfim
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/danilo-gentili-tem-condenacao-definitiva-por-ofensas-gordofobicas-contra-samia-bomfim.shtml)_
+
