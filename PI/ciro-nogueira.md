@@ -80,3 +80,6 @@
 - **[2026-11-12 14:53 UTC]** Caso Master: Fachin prorroga por 60 dias investigação sobre Ciro Nogueira
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/12/caso-master-fachin-prorroga-por-60-dias-investigacao-sobre-ciro-nogueira.ghtml)_
 
+- **[2026-12-10 12:30 UTC]** Ciro Nogueira é nomeado secretário de Articulação Institucional da Prefeitura de Teresina
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/10/ciro-secretario-de-relacoes.ghtml)_
+
