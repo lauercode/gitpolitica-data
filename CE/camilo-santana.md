@@ -62,3 +62,6 @@
 - **[2026-12-10 08:51 UTC]** Camilo Santana volta atrás e tira mudança sobre folga na escala 5x2 da PEC do ajuste fiscal
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camilo-santana-volta-atras-e-avisa-que-vai-tirar-mudanca-sobre-folga-na-escala-5x2-do-pec-do-ajuste-fiscal.shtml)_
 
+- **[2026-12-10 13:29 UTC]** Camilo Santana recua de “jabuti” na PEC do ajuste fiscal que restringia folgas remuneradas
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/camilo-santana-recua-de-jabuti-na-pec-do-ajuste-fiscal-que-restringia-folgas-remuneradas/)_
+
