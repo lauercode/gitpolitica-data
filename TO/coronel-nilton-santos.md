@@ -14,3 +14,6 @@
 - **[2026-11-19 21:35 UTC]** Jogo das Estrelas, de Zico, deixa o Maracanã após 13 anos e será realizado no Nilton Santos
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/jogo-das-estrelas-de-zico-deixa-o-maracana-apos-13-anos-e-sera-realizado-no-nilton-santos/)_
 
+- **[2026-12-09 21:41 UTC]** Jogo das Estrelas de Zico perde o Nilton Santos e busca novo estádio para edição de 2026
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/jogo-das-estrelas-de-zico-perde-o-nilton-santos-e-busca-novo-estadio-para-edicao-de-2026/)_
+
