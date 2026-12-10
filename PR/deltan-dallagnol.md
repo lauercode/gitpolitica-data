@@ -140,3 +140,6 @@
 - **[2026-12-03 13:59 UTC]** TSE mantém caso Deltan Dallagnol sem definição às vésperas da diplomação ao Senado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/parana/tse-deltan-dallagnol-sem-definicao-as-vesperas-diplomacao-senado/)_
 
+- **[2026-12-09 20:52 UTC]** Ação mira Moro, Dallagnol e Hardt para pedir reparação por perdas atribuídas à Lava Jato
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/acao-mira-moro-dallagnol-e-hardt-para-pedir-reparacao-por-perdas-atribuidas-a-lava-jato/)_
+
