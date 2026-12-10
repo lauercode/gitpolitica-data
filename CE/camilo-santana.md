@@ -53,3 +53,6 @@
 - **[2026-12-09 17:50 UTC]** Fachin se reúne com Moretti e Camilo Santana em meio a discussões sobre reajuste no Judiciário
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/09/fachin-se-reune-com-moretti-e-camilo-santana-em-meio-a-discussoes-sobre-reajuste-no-judiciario.ghtml)_
 
+- **[2026-12-10 00:21 UTC]** Relator da PEC fiscal, Camilo Santana reduz de 30% para 10% corte previsto em emendas
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/09/relator-da-pec-fiscal-camilo-santana-reduz-de-30percent-para-10percent-corte-previsto-em-emendas-parlamentares.ghtml)_
+
