@@ -17,3 +17,6 @@
 - **[2026-12-09 11:44 UTC]** Sergio Moro anuncia a esposa, Rosangela Moro, para comandar Secretaria de Políticas Sociais do Paraná
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/09/sergio-moro-anuncia-a-esposa-rosangela-moro-secretaria-de-politicas-sociais-do-parana.ghtml)_
 
+- **[2026-12-10 06:00 UTC]** Julgamento sobre nepotismo em cargos políticos no STF pode impactar nomeação de Rosangela Moro como secretária estadual do Paraná; entenda
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/10/nomeacao-rosangela-moro-secretaria-parana-nepotismo-entenda.ghtml)_
+
