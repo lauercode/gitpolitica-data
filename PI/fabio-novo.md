@@ -260,3 +260,6 @@
 - **[2026-12-09 19:53 UTC]** Novo relatório da PF a Fachin não encontra indícios de crime entre Mendonça e Vorcaro
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/novo-relatorio-pf-fachin-nao-encontra-indicios-crime-mendonca-vorcaro/)_
 
+- **[2026-12-10 08:00 UTC]** Novo presidente do TCU defende capacitação de gestores por tribunal
+  _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/10/novo-presidente-do-tcu-defende-capacitacao-de-gestores-por-tribunal.ghtml)_
+
