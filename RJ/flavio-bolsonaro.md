@@ -11332,3 +11332,6 @@
 - **[2026-12-10 08:00 UTC]** Senado suspende R$ 79 milhões em emendas de Flávio
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/10/senado-suspende-r-79-milhoes-em-emendas-de-flavio.ghtml)_
 
+- **[2026-12-10 10:23 UTC]** Flávio Bolsonaro pede a Moraes suspensão de processo envolvendo Lula para negociar acordo
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-pede-a-moraes-suspensao-de-processo-por-suposta-calunia-contra-lula/)_
+
