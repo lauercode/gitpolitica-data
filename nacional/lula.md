@@ -2906,3 +2906,6 @@
 - **[2026-12-09 23:00 UTC]** Lula recebe presidente do União Brasil e fala em zerar relação com sigla que havia rompido com governo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-recebe-presidente-do-uniao-brasil-e-fala-em-zerar-relacao-com-sigla-que-havia-rompido-com-governo.shtml)_
 
+- **[2026-12-10 10:23 UTC]** Flávio Bolsonaro pede a Moraes suspensão de processo envolvendo Lula para negociar acordo
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-pede-a-moraes-suspensao-de-processo-por-suposta-calunia-contra-lula/)_
+
