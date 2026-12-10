@@ -263,3 +263,6 @@
 - **[2026-12-10 08:00 UTC]** Novo presidente do TCU defende capacitação de gestores por tribunal
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/10/novo-presidente-do-tcu-defende-capacitacao-de-gestores-por-tribunal.ghtml)_
 
+- **[2026-12-10 13:42 UTC]** Novo ajuste fiscal altera regras de crédito presumido para instituições financeiras
+  _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1328100-novo-ajuste-fiscal-altera-regras-de-credito-presumido-para-instituicoes-financeiras)_
+
