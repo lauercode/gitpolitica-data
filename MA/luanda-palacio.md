@@ -62,3 +62,6 @@
 - **[2026-12-09 13:19 UTC]** Palácio da Alvorada recebe programação natalina gratuita em Brasília
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/cultura/audio/2026-12/palacio-da-alvorada-recebe-programacao-natalina-gratuita-em-brasilia)_
 
+- **[2026-12-10 00:13 UTC]** Indígenas e comunidades tradicionais protestam em frente ao Palácio do Governo, em Belém
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/09/indigenas-e-comunidades-tradicionais-protestam-em-frente-ao-palacio-do-governo-em-belem.ghtml)_
+
