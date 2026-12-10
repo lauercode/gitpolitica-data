@@ -14,3 +14,6 @@
 - **[2026-10-31 23:00 UTC]** Maneva e Mato Seco fazem shows grátis na Praça da Luz, no centro de SP
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://guia.folha.uol.com.br/shows/2026/10/maneva-e-mato-seco-fazem-shows-gratis-na-praca-da-luz-no-centro-de-sp.shtml)_
 
+- **[2026-12-10 13:33 UTC]** Programação da Festa da Luz 2027, em Guarabira, é divulgada; confira
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/10/programacao-da-festa-da-luz-2027-em-guarabira-e-divulgada-confira.ghtml)_
+
