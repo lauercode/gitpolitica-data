@@ -467,3 +467,6 @@
 - **[2026-12-10 11:45 UTC]** Tocantins cria rede estadual para enfrentar violência contra a mulher
   _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/tocantins-cria-rede-estadual-para-enfrentar-violencia-contra-mulher)_
 
+- **[2026-12-10 11:45 UTC]** Adolescente de 15 anos morre após disparo de arma de fogo no Tocantins
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/10/adolescente-de-15-anos-morre-apos-disparo-de-arma-de-fogo-no-tocantins.ghtml)_
+
