@@ -17,3 +17,6 @@
 - **[2026-12-09 10:03 UTC]** Supremo Tribunal da Espanha confirma absolvição de Daniel Alves em caso de estupro
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/supremo-tribunal-da-espanha-confirma-absolvicao-de-daniel-alves-em-caso-de-estupro.shtml)_
 
+- **[2026-12-10 13:50 UTC]** Daniel Alves comemora que 'a justiça tenha sido feita' após ser absolvido de estupro
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/daniel-alves-comemora-que-a-justica-tenha-sido-feita-apos-ser-absolvido-de-estupro.shtml)_
+
