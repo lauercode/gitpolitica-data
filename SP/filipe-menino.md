@@ -149,3 +149,6 @@
 - **[2026-12-09 16:53 UTC]** Menino que se engasgou com milho de pipoca tem cirurgia adiada para tratar pneumonia no Acre
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/09/menino-que-engasgou-com-milho-de-pipoca-tem-cirurgia-adiada-para-tratar-pneumonia-no-acre.ghtml)_
 
+- **[2026-12-10 01:30 UTC]** Menino de 3 anos morre atropelado por motorista sem CNH na Região Metropolitana de Porto Alegre
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/09/menino-morre-atropelado-motorista-cnh-regiao-metropolitana-porto-alegre.ghtml)_
+
