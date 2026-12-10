@@ -215,3 +215,6 @@
 - **[2026-12-09 11:44 UTC]** Sergio Moro anuncia a esposa, Rosangela Moro, para comandar Secretaria de Políticas Sociais do Paraná
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/09/sergio-moro-anuncia-a-esposa-rosangela-moro-secretaria-de-politicas-sociais-do-parana.ghtml)_
 
+- **[2026-12-10 11:45 UTC]** Plano de privatização da Celepar será revisto, diz Sergio Moro
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/plano-de-privatizacao-da-celepar-sera-revisto-diz-sergio-moro.shtml)_
+
