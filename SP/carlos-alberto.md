@@ -29,3 +29,6 @@
 - **[2026-10-29 19:01 UTC]** Carlos Alberto de Nóbrega volta a gravar 'A Praça É Nossa' após implante de marcapasso
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/10/carlos-alberto-de-nobrega-volta-a-gravar-a-praca-e-nossa-apos-implante-de-marcapasso.shtml)_
 
+- **[2026-12-10 16:06 UTC]** Carlos Alberto Pinto assume área comercial da PowerOfData
+  _fonte: [Valor Econômico](https://valor.globo.com/patrocinado/dino/noticia/2026/12/10/carlos-alberto-pinto-assume-area-comercial-da-powerofdata-1.ghtml)_
+
