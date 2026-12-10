@@ -2903,3 +2903,6 @@
 - **[2026-12-09 13:11 UTC]** Novo presidente do TCU toma posse sem presença de Lula e com agradecimento a Bolsonaro
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/sem-presenca-de-lula-ex-ministro-de-bolsonaro-jorge-oliveira-toma-posse-na-presidencia-do-tcu.shtml)_
 
+- **[2026-12-09 23:00 UTC]** Lula recebe presidente do União Brasil e fala em zerar relação com sigla que havia rompido com governo
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-recebe-presidente-do-uniao-brasil-e-fala-em-zerar-relacao-com-sigla-que-havia-rompido-com-governo.shtml)_
+
