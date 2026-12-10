@@ -26,3 +26,6 @@
 - **[2026-11-24 14:36 UTC]** Gleisi acusa mercado financeiro de agir com “faca apontada” contra Lula
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gleisi-acusa-mercado-financeiro-agir-faca-apontada-lula/)_
 
+- **[2026-12-09 21:22 UTC]** Lula prepara ‘combo de esquerda’ com Benedita no Ministério do Idoso e Gleisi na Secom
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/lula-prepara-combo-de-esquerda-com-benedita-no-ministerio-do-idoso-e-gleisi-na-secom/)_
+
