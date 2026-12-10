@@ -149,3 +149,6 @@
 - **[2026-12-04 22:28 UTC]** “Só a direita não pode falar o que pensa”, diz Van Hattem em desabafo na tribuna; assista
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/so-a-direita-nao-pode-falar-o-que-pensa-diz-van-hattem-em-desabafo-na-tribuna-assista/)_
 
+- **[2026-12-10 11:00 UTC]** STF marca julgamento que pode tornar Van Hattem réu por críticas a delegado da PF
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/stf-marca-julgamento-que-pode-tornar-van-hattem-reu-por-criticas-a-delegado-da-pf/)_
+
