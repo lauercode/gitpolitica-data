@@ -2909,3 +2909,6 @@
 - **[2026-12-10 10:23 UTC]** Flávio Bolsonaro pede a Moraes suspensão de processo envolvendo Lula para negociar acordo
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-pede-a-moraes-suspensao-de-processo-por-suposta-calunia-contra-lula/)_
 
+- **[2026-12-10 12:18 UTC]** Lula é diplomado no TSE hoje: quando é a posse do presidente?
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cv62ywnkw6xyo?at_medium=RSS&at_campaign=rss)_
+
