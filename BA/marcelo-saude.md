@@ -275,3 +275,6 @@
 - **[2026-12-09 19:30 UTC]** Concurso da Saúde de Porto Velho: locais de prova já estão disponíveis; veja horários
   _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/09/concurso-da-saude-de-porto-velho-locais-de-prova-ja-estao-disponiveis-veja-horarios.ghtml)_
 
+- **[2026-12-09 21:01 UTC]** Resultado preliminar do concurso da Saúde TO é republicado com divisão por município
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/09/resultado-preliminar-do-concurso-da-saude-to-e-republicado-com-divisao-por-municipio-veja-como-consultar.ghtml)_
+
