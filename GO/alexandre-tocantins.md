@@ -464,3 +464,6 @@
 - **[2026-12-08 11:37 UTC]** PF faz operação contra suspeita de falsificação de diplomas de Medicina no Tocantins
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/08/pf-faz-operacao-contra-suspeita-de-falsificacao-de-diplomas-de-medicina-no-tocantins.ghtml)_
 
+- **[2026-12-10 11:45 UTC]** Tocantins cria rede estadual para enfrentar violência contra a mulher
+  _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/tocantins-cria-rede-estadual-para-enfrentar-violencia-contra-mulher)_
+
