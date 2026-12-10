@@ -263,3 +263,6 @@
 - **[2026-12-10 01:25 UTC]** Vereadores aprovam orçamento de quase R$ 3 bilhões para 2027 em Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/09/camara-municipal-orcamento-2027-rio-branco.ghtml)_
 
+- **[2026-12-09 20:56 UTC]** Rompimento em estação reduz abastecimento de água em mais de 50 bairros de Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/09/rompimento-em-estacao-reduz-abastecimento-de-agua-em-mais-de-50-bairros-de-rio-branco.ghtml)_
+
