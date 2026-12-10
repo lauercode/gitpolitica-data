@@ -32,3 +32,6 @@
 - **[2026-11-15 23:00 UTC]** Racismo e machismo também persistem na esquerda, diz Benedita da Silva
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/racismo-e-machismo-tambem-persistem-na-esquerda-diz-benedita-da-silva.shtml)_
 
+- **[2026-12-09 18:41 UTC]** Lula convida Benedita da Silva para chefiar futuro Ministério dos Idosos, afirmam aliados
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-convida-benedita-para-futuro-ministerio-dos-idosos-afirmam-aliados.shtml)_
+
