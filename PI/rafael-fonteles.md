@@ -113,3 +113,6 @@
 - **[2026-12-04 20:54 UTC]** Rafael Fonteles confirma permanência de gestores de quatro órgãos estaduais no próximo mandato
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/04/rafael-fonteles-gestores-orgaos-estaduais.ghtml)_
 
+- **[2026-12-09 20:48 UTC]** Rafael Fonteles é o favorito para assumir Ministério da Educação após ser preterido para Fazenda
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/educacao/2026/12/rafael-fonteles-e-o-favorito-para-assumir-ministerio-da-educacao-apos-ser-preterido-para-fazenda.shtml)_
+
