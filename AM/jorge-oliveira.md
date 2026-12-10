@@ -20,3 +20,6 @@
 - **[2026-12-09 15:57 UTC]** Jorge Oliveira se reunirá com dirigentes da USP e do Hospital das Clínicas em SP
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/jorge-oliveira-se-reune-com-dirigentes-da-usp-e-do-hospital-das-clinicas-em-sp.shtml)_
 
+- **[2026-12-10 12:49 UTC]** Jorge Oliveira agradece Bolsonaro por indicação ao assumir presidência do TCU
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/jorge-oliveira-agradece-bolsonaro-indicacao-assumir-presidencia-tcu/)_
+
