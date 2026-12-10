@@ -260,3 +260,6 @@
 - **[2026-12-08 11:00 UTC]** Rio Branco registra queda de mais de 55% nos casos de malária em um ano, aponta Ministério da Saúde
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/08/rio-branco-registra-queda-de-mais-de-55percent-nos-casos-de-malaria-em-um-ano-aponta-ministerio-da-saude.ghtml)_
 
+- **[2026-12-10 01:25 UTC]** Vereadores aprovam orçamento de quase R$ 3 bilhões para 2027 em Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/09/camara-municipal-orcamento-2027-rio-branco.ghtml)_
+
