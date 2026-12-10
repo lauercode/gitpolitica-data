@@ -14,3 +14,6 @@
 - **[2026-10-06 13:25 UTC]** Com 91 anos, Erundina é a deputada estadual mais velha eleita em 2026
   _fonte: [Agência Brasil - Política](https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/com-91-anos-erundina-e-deputada-estadual-mais-velha-eleita-em-2026)_
 
+- **[2026-12-09 23:59 UTC]** Aos 92 anos, Luiza Erundina se despede da Câmara dos Deputados após 28 anos de mandato
+  _fonte: [Agência Câmara - Política](https://www.camara.leg.br/noticias/1328001-aos-92-anos-luiza-erundina-se-despede-da-camara-dos-deputados-apos-28-anos-de-mandato)_
+
