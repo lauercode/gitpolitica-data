@@ -56,3 +56,6 @@
 - **[2026-11-20 07:18 UTC]** Após embates, Nunes e Pavanato trocam elogios e se aproximam
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/apos-embates-nunes-e-pavanato-trocam-elogios-e-se-aproximam.shtml)_
 
+- **[2026-12-10 09:00 UTC]** PL avalia lançar Pavanato para a Prefeitura de SP em 2028
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/pl-avalia-lancar-pavanato-para-a-prefeitura-de-sp-em-2028.shtml)_
+
