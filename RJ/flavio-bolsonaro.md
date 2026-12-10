@@ -11329,3 +11329,6 @@
 - **[2026-12-09 22:49 UTC]** Defesa de Flávio negocia acordo com PGR sobre calúnia contra Lula e pede que senador seja notificado em Miami
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/09/defesa-de-flavio-negocia-acordo-com-pgr-sobre-calunia-contra-lula-e-pede-que-senador-seja-notificado-em-miami.ghtml)_
 
+- **[2026-12-10 08:00 UTC]** Senado suspende R$ 79 milhões em emendas de Flávio
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/10/senado-suspende-r-79-milhoes-em-emendas-de-flavio.ghtml)_
+
