@@ -11326,3 +11326,6 @@
 - **[2026-12-09 14:42 UTC]** Senado diz ao STF que Flávio foi aos EUA sem autorização e confirma suspensão de emendas
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/senado-diz-ao-stf-que-flavio-foi-aos-eua-sem-autorizacao-e-confirma-suspensao-de-emendas/)_
 
+- **[2026-12-09 22:49 UTC]** Defesa de Flávio negocia acordo com PGR sobre calúnia contra Lula e pede que senador seja notificado em Miami
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/09/defesa-de-flavio-negocia-acordo-com-pgr-sobre-calunia-contra-lula-e-pede-que-senador-seja-notificado-em-miami.ghtml)_
+
