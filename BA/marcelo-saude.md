@@ -272,3 +272,6 @@
 - **[2026-12-09 19:10 UTC]** Vigilantes contratados pela Secretaria de Saúde do AM fazem protesto para cobrar salários atrasados em Manaus
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/09/vigilantes-protesto-salarios-atrasados-saude-manaus.ghtml)_
 
+- **[2026-12-09 19:30 UTC]** Concurso da Saúde de Porto Velho: locais de prova já estão disponíveis; veja horários
+  _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/09/concurso-da-saude-de-porto-velho-locais-de-prova-ja-estao-disponiveis-veja-horarios.ghtml)_
+
