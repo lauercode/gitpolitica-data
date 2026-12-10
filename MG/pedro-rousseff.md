@@ -11,3 +11,6 @@
 - **[2026-10-11 13:15 UTC]** Pedro Rousseff, sobrinho de Dilma, diz que PT pode acabar se não mudar
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/folhateen/2026/10/pedro-rousseff-sobrinho-de-dilma-diz-que-pt-pode-acabar-se-nao-mudar.shtml)_
 
+- **[2026-12-09 19:27 UTC]** Não estou no Congresso para representar minoria ou defender bandido, diz Pedro Rousseff
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/entrevistas/nao-estou-no-congresso-para-representar-minoria-ou-defender-bandido-diz-pedro-rousseff/)_
+
