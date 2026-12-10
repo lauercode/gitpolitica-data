@@ -206,3 +206,6 @@
 - **[2026-12-04 13:49 UTC]** Douglas Ruas anuncia secretários da Saúde, Ciência e Defesa Civil
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/04/douglas-ruas-anuncia-secretrios-da-sade-cincia-e-defesa-civil.ghtml)_
 
+- **[2026-12-10 13:50 UTC]** Douglas Ruas anuncia cinco novos nomes para secretarias do Rio
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/10/douglas-ruas-anuncia-cinco-novos-nomes-para-secretarias-do-rio.ghtml)_
+
