@@ -14,3 +14,6 @@
 - **[2026-12-09 13:40 UTC]** Marcelo Ramos deve receber alta nesta quarta-feira após procedimento no coração em SP
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/09/marcelo-ramos-deve-receber-alta-nesta-quarta-feira-apos-procedimento-no-coracao-em-sp.ghtml)_
 
+- **[2026-12-09 21:07 UTC]** Marcelo Ramos recebe alta após procedimento no coração em São Paulo
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/09/marcelo-ramos-recebe-alta-apos-procedimento-no-coracao-em-sao-paulo.ghtml)_
+
