@@ -14,3 +14,6 @@
 - **[2026-09-10 11:23 UTC]** Olho seco: uso excessivo de telas entre crianças reduz ato de piscar
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/saude/noticia/2026-09/olho-seco-uso-excessivo-de-telas-entre-criancas-reduz-ato-de-piscar)_
 
+- **[2026-12-10 13:00 UTC]** Olho da África pode ser muito mais antigo do que se imaginava
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/olho-da-africa-pode-ser-muito-mais-antigo-do-que-se-imaginava.shtml)_
+
