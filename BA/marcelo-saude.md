@@ -278,3 +278,6 @@
 - **[2026-12-09 21:01 UTC]** Resultado preliminar do concurso da Saúde TO é republicado com divisão por município
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/09/resultado-preliminar-do-concurso-da-saude-to-e-republicado-com-divisao-por-municipio-veja-como-consultar.ghtml)_
 
+- **[2026-12-10 13:49 UTC]** Concurso da Saúde TO: veja quando sai o resultado final e as próximas etapas
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/10/concurso-da-saude-to-veja-quando-sai-o-resultado-final-e-as-proximas-etapas.ghtml)_
+
