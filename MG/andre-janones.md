@@ -398,3 +398,6 @@
 - **[2026-12-07 09:09 UTC]** Lula, Janja, Alckmin e Janones vão a festa do Prerrogativas com show de Zeca Pagodinho
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/lula-janja-alckmin-e-janones-vao-a-festa-do-prerrogativas-com-show-de-zeca-pagodinho.shtml)_
 
+- **[2026-12-10 04:00 UTC]** Lula será diplomado em evento com segurança reforçada, acompanhado de Janones e ministros do PT
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-sera-diplomado-em-evento-com-seguranca-reforcada-acompanhado-de-janones-e-ministros-do-pt.shtml)_
+
