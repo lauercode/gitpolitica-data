@@ -257,3 +257,6 @@
 - **[2026-12-09 13:11 UTC]** Novo presidente do TCU toma posse sem presença de Lula e com agradecimento a Bolsonaro
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/sem-presenca-de-lula-ex-ministro-de-bolsonaro-jorge-oliveira-toma-posse-na-presidencia-do-tcu.shtml)_
 
+- **[2026-12-09 19:53 UTC]** Novo relatório da PF a Fachin não encontra indícios de crime entre Mendonça e Vorcaro
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/novo-relatorio-pf-fachin-nao-encontra-indicios-crime-mendonca-vorcaro/)_
+
