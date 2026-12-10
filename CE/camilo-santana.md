@@ -56,3 +56,6 @@
 - **[2026-12-10 00:21 UTC]** Relator da PEC fiscal, Camilo Santana reduz de 30% para 10% corte previsto em emendas
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/09/relator-da-pec-fiscal-camilo-santana-reduz-de-30percent-para-10percent-corte-previsto-em-emendas-parlamentares.ghtml)_
 
+- **[2026-12-10 11:24 UTC]** Rafael Fonteles pediu MEC a Lula e deve abrir disputa presidencial com Camilo Santana
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/rafael-fonteles-pediu-mec-a-lula-e-deve-abrir-disputa-presidencial-com-camilo-santana.shtml)_
+
