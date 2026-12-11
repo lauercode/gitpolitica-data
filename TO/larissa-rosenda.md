@@ -23,3 +23,6 @@
 - **[2026-12-03 19:57 UTC]** 'Lá na Minha Terra': Rosenda diz aos filhos que não encontrou Severino
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://aovivo.folha.uol.com.br/f5/2026/11/09/6569-la-na-minha-terra-acompanhe-aqui-todos-os-resumos-da-novela.shtml#post468089)_
 
+- **[2026-12-10 19:47 UTC]** 'Lá na Minha Terra': Almerindo afirma que deseja celebrar com Rosenda sua nova vida
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://aovivo.folha.uol.com.br/f5/2026/11/09/6569-la-na-minha-terra-acompanhe-aqui-todos-os-resumos-da-novela.shtml#post468099)_
+
