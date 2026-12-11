@@ -50,3 +50,6 @@
 - **[2026-12-07 12:35 UTC]** Duas crianças morrem após se afogarem no Rio Paraíba, em Cruz do Espírito Santo
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/07/duas-criancas-morrem-apos-se-afogarem-em-rio-na-paraiba.ghtml)_
 
+- **[2026-12-10 16:27 UTC]** Padre desaparecido desde segunda-feira é encontrado morto, e suspeito é preso no Espírito Santo
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/padre-desaparecido-desde-segunda-feira-e-encontrado-morto-e-suspeito-e-preso-no-espirito-santo.shtml)_
+
