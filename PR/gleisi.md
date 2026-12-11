@@ -29,3 +29,6 @@
 - **[2026-12-09 21:22 UTC]** Lula prepara ‘combo de esquerda’ com Benedita no Ministério do Idoso e Gleisi na Secom
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/lula-prepara-combo-de-esquerda-com-benedita-no-ministerio-do-idoso-e-gleisi-na-secom/)_
 
+- **[2026-12-10 19:05 UTC]** Lula nomeará Gleisi para ministério do Bolsa Família e Reginaldo Lopes para Secom, dizem aliados
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-nomeara-gleisi-para-ministerio-do-bolsa-familia-e-reginaldo-lopes-para-secom-dizem-aliados.shtml)_
+
