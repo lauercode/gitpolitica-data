@@ -266,3 +266,6 @@
 - **[2026-12-10 13:42 UTC]** Novo ajuste fiscal altera regras de crédito presumido para instituições financeiras
   _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1328100-novo-ajuste-fiscal-altera-regras-de-credito-presumido-para-instituicoes-financeiras)_
 
+- **[2026-12-10 21:20 UTC]** Novo primeiro-ministro de Israel e Trump prometem ‘fortalecer a cooperação’
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/mundo/novo-primeiro-ministro-de-israel-e-trump-prometem-fortalecer-a-cooperacao/)_
+
