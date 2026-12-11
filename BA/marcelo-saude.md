@@ -281,3 +281,6 @@
 - **[2026-12-10 13:49 UTC]** Concurso da Saúde TO: veja quando sai o resultado final e as próximas etapas
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/10/concurso-da-saude-to-veja-quando-sai-o-resultado-final-e-as-proximas-etapas.ghtml)_
 
+- **[2026-12-10 19:44 UTC]** Ministério da Saúde recebe 25 mil doses de vacina contra mpox
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox)_
+
