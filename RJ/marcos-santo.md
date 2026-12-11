@@ -53,3 +53,6 @@
 - **[2026-12-10 16:27 UTC]** Padre desaparecido desde segunda-feira é encontrado morto, e suspeito é preso no Espírito Santo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/padre-desaparecido-desde-segunda-feira-e-encontrado-morto-e-suspeito-e-preso-no-espirito-santo.shtml)_
 
+- **[2026-12-10 15:37 UTC]** Influenciadora relata caso de racismo em escola particular no Espírito Santo: 'Foi um baque'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/voceviu/2026/12/influenciadora-relata-caso-de-racismo-em-escola-particular-no-espirito-santo-foi-um-baque.shtml)_
+
