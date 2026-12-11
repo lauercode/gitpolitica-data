@@ -29,3 +29,6 @@
 - **[2026-12-11 17:04 UTC]** Toffoli manda transferir ao STF R$ 13 milhões de Eduardo Cunha repatriados da Suíça
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/toffoli-manda-transferir-ao-stf-13-milhoes-de-educardo-cunha-repatriados-da-suica/)_
 
+- **[2026-12-11 12:23 UTC]** Irmão de Ciro Gomes desidrata PL da filha de Eduardo Cunha contra “discriminação bancária”
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/irmao-de-ciro-gomes-desidrata-pl-da-filha-de-eduardo-cunha-contra-discriminacao-bancaria/)_
+
