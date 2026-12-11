@@ -269,3 +269,6 @@
 - **[2026-12-10 15:02 UTC]** Vereadores aprovam criação de secretaria da Mulher, mas rejeitam emenda sobre atendimento a vítimas de violência em Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/10/vereadores-aprovam-criacao-de-secretaria-da-mulher-mas-rejeitam-emenda-sobre-atendimento-a-vitimas-de-violencia-em-rio-branco.ghtml)_
 
+- **[2026-12-10 23:58 UTC]** Monitorado por tornozeleira eletrônica é morto a tiros no quintal de casa em Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/10/monitorado-por-tornozeleira-eletronica-e-morto-a-tiros-no-quintal-de-casa-em-rio-branco.ghtml)_
+
