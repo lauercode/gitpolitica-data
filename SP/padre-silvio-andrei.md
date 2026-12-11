@@ -122,3 +122,6 @@
 - **[2026-12-10 22:20 UTC]** Gilmar Mendes libera para julgamento decisão de Mendonça sobre Andrei Rodrigues
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/gilmar-mendes-libera-para-julgamento-decisao-de-mendonca-sobre-andrei-rodrigues/)_
 
+- **[2026-12-11 10:07 UTC]** Gilmar libera julgamento sobre afastamento de Andrei Rodrigues após três meses
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-libera-julgamento-sobre-afastamento-de-andrei-rodrigues-apos-tres-meses/)_
+
