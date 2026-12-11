@@ -272,3 +272,6 @@
 - **[2026-12-10 23:58 UTC]** Monitorado por tornozeleira eletrônica é morto a tiros no quintal de casa em Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/10/monitorado-por-tornozeleira-eletronica-e-morto-a-tiros-no-quintal-de-casa-em-rio-branco.ghtml)_
 
+- **[2026-12-11 13:12 UTC]** Câmara de Rio Branco inaugura nova sede e elege mesa diretora; VEJA composição
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/11/camara-de-rio-branco-inaugura-nova-sede-e-elege-mesa-diretora-veja-composicao.ghtml)_
+
