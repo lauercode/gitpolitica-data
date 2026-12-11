@@ -98,3 +98,6 @@
 - **[2026-11-05 18:32 UTC]** Vicentinho Júnior visita HGP, critica dívida do Estado e diz que Tocantins virou 'mau pagador'
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/11/05/vicentinho-junior-visita-hgp-critica-divida-do-estado-e-diz-que-tocantins-virou-mau-pagador.ghtml)_
 
+- **[2026-12-10 20:33 UTC]** Vicentinho Júnior confirma Cinthia Ribeiro em secretaria e anuncia novos nomes para o governo do TO
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/10/vicentinho-junior-confirma-cinthia-ribeiro-em-secretaria-e-anuncia-novos-nomes-para-o-governo-do-to.ghtml)_
+
