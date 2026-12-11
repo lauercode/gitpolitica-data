@@ -29,3 +29,6 @@
 - **[2026-11-27 03:00 UTC]** Atlético-MG lidera o ranking dos clubes mais endividados do Brasil em 2026; veja a lista
   _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/11/27/atletico-mg-lidera-o-ranking-dos-clubes-mais-endividados-do-brasil-em-2026-veja-a-lista.ghtml)_
 
+- **[2026-12-11 15:23 UTC]** Tribunal de MG suspende dois dos maiores projetos de terras raras do Brasil, avaliados em R$ 5 bi
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/tribunal-de-mg-suspende-dois-dos-maiores-projetos-de-terras-raras-do-brasil-avaliados-em-r-5-bi.shtml)_
+
