@@ -65,3 +65,6 @@
 - **[2026-12-09 17:29 UTC]** Temporal com ventos de até 60 km/h derruba estruturas e árvores no MA
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/09/temporal-com-ventos-de-ate-60-kmh-derruba-estruturas-e-arvores-no-ma.ghtml)_
 
+- **[2026-12-10 21:59 UTC]** Temporal e ventos derrubam árvores e provocam estragos em Palmas
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/10/temporal-e-ventos-derrubam-arvores-e-provocam-estragos-em-palmas.ghtml)_
+
