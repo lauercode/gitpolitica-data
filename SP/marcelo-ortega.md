@@ -11,3 +11,6 @@
 - **[2026-11-21 17:51 UTC]** Os cidadãos impedidos pelo governo Ortega de voltar à Nicarágua: 'Sou ilegal no meu próprio país'
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/c60rknr0jg4zo?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-11 15:53 UTC]** Delcy deve participar da posse de Lula; Milei e Ortega ficam sem convite
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/delcy-deve-participar-da-posse-de-lula-milei-e-ortega-ficam-sem-convite.shtml)_
+
