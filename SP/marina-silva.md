@@ -104,3 +104,6 @@
 - **[2026-12-08 19:39 UTC]** Observatório do Clima defende a recondução de Marina Silva ao Ministério do Meio Ambiente
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/observatorio-do-clima-defende-a-reconducao-de-marina-silva-ao-ministerio-do-meio-ambiente/)_
 
+- **[2026-12-10 21:29 UTC]** República.org reúne Kátia Abreu, Marina Silva e Kassab em celebração de 10 anos da organização
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/republicaorg-reune-katia-abreu-marina-silva-e-kassab-em-celebracao-de-10-anos-da-organizacao.shtml)_
+
