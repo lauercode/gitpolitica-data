@@ -2930,3 +2930,6 @@
 - **[2026-12-10 20:41 UTC]** Lula e Alckmin são diplomados pelo TSE; presidente prega reforma política e revisão de supersalários
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/10/lula-chega-para-diplomacao-ao-lado-de-janja-e-nunes-marques.ghtml)_
 
+- **[2026-12-11 12:10 UTC]** Flávio Bolsonaro cobrará Valdemar a rejeitar qualquer negociação com Lula
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-cobrara-valdemar-rejeitar-qualquer-negociacao-lula/)_
+
