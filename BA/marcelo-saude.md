@@ -284,3 +284,6 @@
 - **[2026-12-10 19:44 UTC]** Ministério da Saúde recebe 25 mil doses de vacina contra mpox
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox)_
 
+- **[2026-12-11 16:14 UTC]** Comissão debate inclusão de doulas no Sistema Único de Saúde
+  _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1328198-comissao-debate-inclusao-de-doulas-no-sistema-unico-de-saude)_
+
