@@ -401,3 +401,6 @@
 - **[2026-12-10 04:00 UTC]** Lula será diplomado em evento com segurança reforçada, acompanhado de Janones e ministros do PT
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-sera-diplomado-em-evento-com-seguranca-reforcada-acompanhado-de-janones-e-ministros-do-pt.shtml)_
 
+- **[2026-12-10 22:05 UTC]** Lula de óculos escuros, fotos com Janones e cotados para ministérios sem lugar; veja como foi diplomação
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/10/lula-de-culos-escuros-fotos-com-janones-e-cotados-para-ministrios-sem-lugar-veja-como-foi-diplomao.ghtml)_
+
