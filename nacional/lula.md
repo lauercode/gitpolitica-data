@@ -2927,3 +2927,6 @@
 - **[2026-12-10 22:34 UTC]** Alvo de críticas de Lula durante a campanha, Nunes Marques elogia presidente em diplomação
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/10/nunes-marques-elogia-lula-em-diplomacao-eximio-negociador-reconhecido-pela-abertura-ao-dialogo.ghtml)_
 
+- **[2026-12-10 20:41 UTC]** Lula e Alckmin são diplomados pelo TSE; presidente prega reforma política e revisão de supersalários
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/10/lula-chega-para-diplomacao-ao-lado-de-janja-e-nunes-marques.ghtml)_
+
