@@ -47,3 +47,6 @@
 - **[2026-12-09 15:31 UTC]** Pastor executado em Balneário Camboriú foi morto por engano após atirador confundir instruções recebidas por mensagem
   _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/09/pastor-executado-balneario-camboriu-morto-por-engano-atirador-confunde-instrucoes.ghtml)_
 
+- **[2026-12-10 19:04 UTC]** Pastor é sequestrado e encontrado dentro de carro sob ameaça em Teresina, diz GCM
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/10/pastor-teresina.ghtml)_
+
