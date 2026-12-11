@@ -62,3 +62,6 @@
 - **[2026-12-05 19:54 UTC]** TRE mantém condenação de Ciro Gomes por violência política de gênero e o torna inelegível; cabe recurso
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tre-mantem-condenacao-de-ciro-gomes-por-violencia-politica-de-genero-e-o-torna-inelegivel-cabe-recurso.shtml)_
 
+- **[2026-12-11 12:23 UTC]** Irmão de Ciro Gomes desidrata PL da filha de Eduardo Cunha contra “discriminação bancária”
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/irmao-de-ciro-gomes-desidrata-pl-da-filha-de-eduardo-cunha-contra-discriminacao-bancaria/)_
+
