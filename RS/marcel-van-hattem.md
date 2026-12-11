@@ -152,3 +152,6 @@
 - **[2026-12-10 11:00 UTC]** STF marca julgamento que pode tornar Van Hattem réu por críticas a delegado da PF
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/stf-marca-julgamento-que-pode-tornar-van-hattem-reu-por-criticas-a-delegado-da-pf/)_
 
+- **[2026-12-11 11:38 UTC]** Van Hattem x Motta: o que está por trás do embate dentro do Congresso
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/van-hattem-x-motta-o-que-esta-por-tras-do-embate-dentro-do-congresso/)_
+
