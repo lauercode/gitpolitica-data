@@ -257,3 +257,6 @@
 - **[2026-12-11 10:07 UTC]** Gilmar libera julgamento sobre afastamento de Andrei Rodrigues após três meses
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-libera-julgamento-sobre-afastamento-de-andrei-rodrigues-apos-tres-meses/)_
 
+- **[2026-12-11 13:22 UTC]** STF começa a julgar proposta de Gilmar para barrar ‘pautas-bomba’ do Congresso
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/stf-comeca-a-julgar-proposta-de-gilmar-para-barrar-pautas-bomba-do-congresso/)_
+
