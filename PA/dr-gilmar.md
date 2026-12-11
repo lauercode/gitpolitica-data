@@ -251,3 +251,6 @@
 - **[2026-12-09 00:25 UTC]** Proposta de Gilmar dá ao indicado de Lula poder de enterrar o caso Master no STF
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/vozes/renan-ramalho/proposta-de-gilmar-da-ao-indicado-de-lula-poder-de-enterrar-o-caso-master-no-stf/)_
 
+- **[2026-12-11 11:02 UTC]** Fachin pauta proposta de Gilmar para proibir atuação de policiais nos gabinetes do STF
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/fachin-pauta-proposta-de-gilmar-para-proibir-atuacao-de-policiais-nos-gabinetes/)_
+
