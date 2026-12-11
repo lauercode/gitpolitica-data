@@ -77,3 +77,6 @@
 - **[2026-10-06 00:05 UTC]** Base aliada de Dr. Daniel elege 5 dos 17 deputados federais do Pará
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/eleicoes/2026/noticia/2026/10/05/base-aliada-de-dr-daniel-elege-5-dos-17-deputados-federais-do-para.ghtml)_
 
+- **[2026-12-11 18:03 UTC]** Dr. Daniel anuncia advogada Tatyane Amaral como nova diretora do Detran-PA
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/11/dr-daniel-anuncia-advogada-tatyane-amaral-como-nova-diretora-do-detran-pa.ghtml)_
+
