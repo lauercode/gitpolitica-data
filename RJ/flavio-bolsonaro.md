@@ -11335,3 +11335,6 @@
 - **[2026-12-10 10:23 UTC]** Flávio Bolsonaro pede a Moraes suspensão de processo envolvendo Lula para negociar acordo
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-pede-a-moraes-suspensao-de-processo-por-suposta-calunia-contra-lula/)_
 
+- **[2026-12-10 22:00 UTC]** 'Isso se chama democracia', diz leitor sobre diplomação de Lula por Kassio Nunes Marques, indicado de Bolsonaro
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2026/12/isso-se-chama-democracia-diz-leitor-sobre-diplomacao-de-lula-por-kassio-nunes-marques-indicado-de-bolsonaro.shtml)_
+
