@@ -272,3 +272,6 @@
 - **[2026-12-11 13:56 UTC]** Novo imposto sobre big techs pode encarecer delivery e serviços digitais, alertam empresas
   _fonte: [Gazeta do Povo - Congresso Nacional](https://www.gazetadopovo.com.br/economia/novo-imposto-big-techs-pode-encarecer-delivery-servicos-digitais/)_
 
+- **[2026-12-11 12:01 UTC]** Análise: Novo premiê de Israel pode facilitar avanços diplomáticos de Trump em Gaza e no Irã
+  _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/11/analise-novo-premie-de-israel-pode-facilitar-avancos-diplomaticos-de-trump-em-gaza-e-no-ira.ghtml)_
+
