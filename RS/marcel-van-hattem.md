@@ -155,3 +155,6 @@
 - **[2026-12-11 11:38 UTC]** Van Hattem x Motta: o que está por trás do embate dentro do Congresso
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/van-hattem-x-motta-o-que-esta-por-tras-do-embate-dentro-do-congresso/)_
 
+- **[2026-12-11 02:09 UTC]** Caso Van Hattem mobiliza mais de 50 instituições; OAB não se posiciona sobre imunidade parlamentar
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/vida-e-cidadania/caso-van-hattem-mobiliza-50-instituicoes-oab-nao-se-posiciona-sobre-imunidade-parlamentar/)_
+
