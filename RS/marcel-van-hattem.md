@@ -158,3 +158,6 @@
 - **[2026-12-11 02:09 UTC]** Caso Van Hattem mobiliza mais de 50 instituições; OAB não se posiciona sobre imunidade parlamentar
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/vida-e-cidadania/caso-van-hattem-mobiliza-50-instituicoes-oab-nao-se-posiciona-sobre-imunidade-parlamentar/)_
 
+- **[2026-12-11 17:44 UTC]** Van Hattem diz que Alcolumbre prometeu procurar Cármen Lúcia para tentar adiar julgamento
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/van-hattem-diz-que-alcolumbre-prometeu-procurar-carmen-lucia-para-tentar-adiar-julgamento/)_
+
