@@ -83,3 +83,6 @@
 - **[2026-12-10 12:30 UTC]** Ciro Nogueira é nomeado secretário de Articulação Institucional da Prefeitura de Teresina
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/10/ciro-secretario-de-relacoes.ghtml)_
 
+- **[2026-12-11 13:14 UTC]** Ciro Nogueira assume secretaria em Teresina após primeira derrota eleitoral em 26 anos
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/ciro-nogueira-assume-secretaria-em-teresina-apos-primeira-derrota-eleitoral-em-26-anos/)_
+
