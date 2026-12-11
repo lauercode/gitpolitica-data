@@ -122,3 +122,6 @@
 - **[2026-12-10 21:28 UTC]** Rafael Fonteles será ministro da Educação no quarto mandato de Lula, dizem aliados
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/educacao/2026/12/rafael-fonteles-sera-ministro-da-educacao-no-quarto-mandato-de-lula-dizem-aliados.shtml)_
 
+- **[2026-12-11 16:19 UTC]** Rafael Fonteles define chefias do Detran e do Iaspi e anuncia mais seis nomes para gestão
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/11/rafael-fonteles-detran-iaspi-nomes-para-gestao.ghtml)_
+
