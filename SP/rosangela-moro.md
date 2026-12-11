@@ -20,3 +20,6 @@
 - **[2026-12-10 06:00 UTC]** Julgamento sobre nepotismo em cargos políticos no STF pode impactar nomeação de Rosangela Moro como secretária estadual do Paraná; entenda
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/10/nomeacao-rosangela-moro-secretaria-parana-nepotismo-entenda.ghtml)_
 
+- **[2026-12-11 03:00 UTC]** Advogada e defensora de direitos das pessoas com deficiência: qual a trajetória de Rosangela Moro, escolhida pelo marido para assumir secretaria no PR
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/11/advogada-e-defensora-de-direitos-das-pessoas-com-deficiencia-qual-a-trajetoria-de-rosangela-moro-escolhida-pelo-marido-para-assumir-secretaria-no-pr.ghtml)_
+
