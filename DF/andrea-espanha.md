@@ -491,3 +491,6 @@
 - **[2026-12-09 10:03 UTC]** Supremo Tribunal da Espanha confirma absolvição de Daniel Alves em caso de estupro
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/supremo-tribunal-da-espanha-confirma-absolvicao-de-daniel-alves-em-caso-de-estupro.shtml)_
 
+- **[2026-12-10 19:32 UTC]** A Espanha de 2026 mostra o que o Brasil pode esperar em 2030
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/opiniao/a-espanha-de-2026-mostra-o-que-o-brasil-pode-esperar-em-2030/)_
+
