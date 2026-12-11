@@ -116,3 +116,6 @@
 - **[2026-12-10 13:24 UTC]** Relatórios da PF aumentam desgaste de Andrei e são comemorados nos bastidores por delegados
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/relatorios-da-pf-aumentam-desgaste-de-andrei-e-sao-comemorados-nos-bastidores-por-delegados.shtml)_
 
+- **[2026-12-11 00:35 UTC]** Delegados desafiam Andrei Rodrigues, resgatam relatórios rejeitados e aprofundam crise na PF
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/delegados-desafiam-andrei-rodrigues-resgatam-relatorios-rejeitados-e-aprofundam-crise-na-pf/)_
+
