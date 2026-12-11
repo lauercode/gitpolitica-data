@@ -35,3 +35,6 @@
 - **[2026-12-06 15:00 UTC]** Governo Tarcísio repassou R$ 3,86 bilhões a municípios durante o mandato
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-tarcisio-repassou-r-386-bilhoes-a-municipios-durante-o-mandato.shtml)_
 
+- **[2026-12-11 15:27 UTC]** Governo Tarcísio troca comando de delegacia que investiga policiais e corpos espalhados por SP
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/governo-tarcisio-troca-comando-de-delegacia-que-investiga-policiais-e-corpos-espalhados-por-sp.shtml)_
+
