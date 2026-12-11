@@ -119,3 +119,6 @@
 - **[2026-12-11 00:35 UTC]** Delegados desafiam Andrei Rodrigues, resgatam relatórios rejeitados e aprofundam crise na PF
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/delegados-desafiam-andrei-rodrigues-resgatam-relatorios-rejeitados-e-aprofundam-crise-na-pf/)_
 
+- **[2026-12-10 22:20 UTC]** Gilmar Mendes libera para julgamento decisão de Mendonça sobre Andrei Rodrigues
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/gilmar-mendes-libera-para-julgamento-decisao-de-mendonca-sobre-andrei-rodrigues/)_
+
