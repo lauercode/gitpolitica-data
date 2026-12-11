@@ -254,3 +254,6 @@
 - **[2026-12-11 11:02 UTC]** Fachin pauta proposta de Gilmar para proibir atuação de policiais nos gabinetes do STF
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/fachin-pauta-proposta-de-gilmar-para-proibir-atuacao-de-policiais-nos-gabinetes/)_
 
+- **[2026-12-11 10:07 UTC]** Gilmar libera julgamento sobre afastamento de Andrei Rodrigues após três meses
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-libera-julgamento-sobre-afastamento-de-andrei-rodrigues-apos-tres-meses/)_
+
