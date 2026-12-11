@@ -26,3 +26,6 @@
 - **[2026-11-30 16:15 UTC]** STF mantém livro publicado sob o pseudônimo 'Eduardo Cunha' fora de circulação
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/11/stf-mantem-livro-publicado-sob-o-pseudonimo-eduardo-cunha-fora-de-circulacao.shtml)_
 
+- **[2026-12-11 17:04 UTC]** Toffoli manda transferir ao STF R$ 13 milhões de Eduardo Cunha repatriados da Suíça
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/toffoli-manda-transferir-ao-stf-13-milhoes-de-educardo-cunha-repatriados-da-suica/)_
+
