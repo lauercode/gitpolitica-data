@@ -47,3 +47,6 @@
 - **[2026-11-27 11:13 UTC]** Agenda de empresas: Brava inicia produção em poço do Papa-Terra; CSN anuncia novo diretor financeiro
   _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/11/27/agenda-de-empresas-brava-inicia-producao-em-poco-do-papa-terra-csn-anuncia-novo-diretor-financeiro.ghtml)_
 
+- **[2026-12-11 09:39 UTC]** Papa incentiva católicos a denunciarem suspeitas de abuso sexual
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-incentiva-catolicos-denunciarem-suspeitas-de-abuso-sexual)_
+
