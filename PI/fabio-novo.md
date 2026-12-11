@@ -269,3 +269,6 @@
 - **[2026-12-10 21:20 UTC]** Novo primeiro-ministro de Israel e Trump prometem ‘fortalecer a cooperação’
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/mundo/novo-primeiro-ministro-de-israel-e-trump-prometem-fortalecer-a-cooperacao/)_
 
+- **[2026-12-11 13:56 UTC]** Novo imposto sobre big techs pode encarecer delivery e serviços digitais, alertam empresas
+  _fonte: [Gazeta do Povo - Congresso Nacional](https://www.gazetadopovo.com.br/economia/novo-imposto-big-techs-pode-encarecer-delivery-servicos-digitais/)_
+
