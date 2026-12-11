@@ -11341,3 +11341,6 @@
 - **[2026-12-10 19:41 UTC]** Flávio Bolsonaro diz querer 'conversa franca' com Valdemar sobre PL: 'Está ruim'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/flavio-bolsonaro-diz-querer-conversa-franca-com-valdemar-sobre-pl-esta-ruim.shtml)_
 
+- **[2026-12-11 12:10 UTC]** Flávio Bolsonaro cobrará Valdemar a rejeitar qualquer negociação com Lula
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-cobrara-valdemar-rejeitar-qualquer-negociacao-lula/)_
+
