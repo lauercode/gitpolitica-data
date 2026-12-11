@@ -2915,3 +2915,6 @@
 - **[2026-12-10 21:12 UTC]** Lula discursa no TSE de óculos escuros; presidente passou por cirurgia nas pálpebras
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/10/lula-discursa-no-tse-de-oculos-escuros-presidente-passou-por-cirurgia-nas-palpebras.ghtml)_
 
+- **[2026-12-10 20:59 UTC]** Após reeleição, Lula e Geraldo Alckmin são diplomados pelo TSE; presidente defende reforma política e faz críticas a fundo partidário
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/10/apos-reeleicao-lula-e-geraldo-alckmin-sao-diplomados-pelo-tse.ghtml)_
+
