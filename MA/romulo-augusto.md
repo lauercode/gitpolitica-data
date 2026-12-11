@@ -32,3 +32,6 @@
 - **[2026-12-06 03:01 UTC]** Prisão de Augusto Lima expõe conexão entre Banco Master e o PT da Bahia
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/prisao-de-augusto-lima-expoe-conexao-entre-banco-master-e-o-pt-da-bahia/)_
 
+- **[2026-12-11 15:06 UTC]** Devolução do caso Master para Mendonça suspende julgamento da prisão de Augusto Lima pelo STF
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/devolucao-do-caso-master-para-mendonca-suspende-julgamento-da-prisao-de-augusto-lima-pelo-stf.shtml)_
+
