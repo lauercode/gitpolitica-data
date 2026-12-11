@@ -50,3 +50,6 @@
 - **[2026-12-10 19:04 UTC]** Pastor é sequestrado e encontrado dentro de carro sob ameaça em Teresina, diz GCM
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/10/pastor-teresina.ghtml)_
 
+- **[2026-12-11 10:29 UTC]** Pastor e outros dois homens são baleados durante jogo de futebol em São Luís; VÍDEO
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/11/pastor-e-baleado-durante-ataque-a-tiros-em-arena-de-futebol-em-sao-luis.ghtml)_
+
