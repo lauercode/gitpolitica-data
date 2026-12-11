@@ -164,3 +164,6 @@
 - **[2026-12-11 00:04 UTC]** Hugo Motta abre discussão da PEC do ajuste fiscal na Câmara
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/10/hugo-motta-abre-discusso-da-pec-do-ajuste-fiscal-na-cmara.ghtml)_
 
+- **[2026-12-11 13:13 UTC]** Hugo Motta espera concluir votação da PEC do ajuste fiscal nesta sexta
+  _fonte: [Agência Câmara - Política](https://www.camara.leg.br/noticias/1328622-hugo-motta-espera-concluir-votacao-da-pec-do-ajuste-fiscal-nesta-sexta)_
+
