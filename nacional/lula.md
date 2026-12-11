@@ -2918,3 +2918,6 @@
 - **[2026-12-10 20:59 UTC]** Após reeleição, Lula e Geraldo Alckmin são diplomados pelo TSE; presidente defende reforma política e faz críticas a fundo partidário
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/10/apos-reeleicao-lula-e-geraldo-alckmin-sao-diplomados-pelo-tse.ghtml)_
 
+- **[2026-12-10 22:00 UTC]** 'Isso se chama democracia', diz leitor sobre diplomação de Lula por Kassio Nunes Marques, indicado de Bolsonaro
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2026/12/isso-se-chama-democracia-diz-leitor-sobre-diplomacao-de-lula-por-kassio-nunes-marques-indicado-de-bolsonaro.shtml)_
+
