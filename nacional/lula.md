@@ -2924,3 +2924,6 @@
 - **[2026-12-10 18:19 UTC]** Lula é diplomado presidente no TSE, defende reformas e diz que encerra seu ciclo político
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-e-diplomado-presidente-pela-4a-vez-e-diz-que-etapa-encerra-seu-ciclo-politico.shtml)_
 
+- **[2026-12-10 22:34 UTC]** Alvo de críticas de Lula durante a campanha, Nunes Marques elogia presidente em diplomação
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/10/nunes-marques-elogia-lula-em-diplomacao-eximio-negociador-reconhecido-pela-abertura-ao-dialogo.ghtml)_
+
