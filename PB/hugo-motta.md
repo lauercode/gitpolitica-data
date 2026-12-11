@@ -161,3 +161,6 @@
 - **[2026-12-09 16:19 UTC]** Hugo Motta defende serenidade e diálogo no debate sobre o segundo pacote fiscal
   _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1327722-hugo-motta-defende-serenidade-e-dialogo-no-debate-sobre-o-segundo-pacote-fiscal)_
 
+- **[2026-12-11 00:04 UTC]** Hugo Motta abre discussão da PEC do ajuste fiscal na Câmara
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/10/hugo-motta-abre-discusso-da-pec-do-ajuste-fiscal-na-cmara.ghtml)_
+
