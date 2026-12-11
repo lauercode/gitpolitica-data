@@ -2912,3 +2912,6 @@
 - **[2026-12-10 12:18 UTC]** Lula é diplomado no TSE hoje: quando é a posse do presidente?
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cv62ywnkw6xyo?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-10 21:12 UTC]** Lula discursa no TSE de óculos escuros; presidente passou por cirurgia nas pálpebras
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/10/lula-discursa-no-tse-de-oculos-escuros-presidente-passou-por-cirurgia-nas-palpebras.ghtml)_
+
