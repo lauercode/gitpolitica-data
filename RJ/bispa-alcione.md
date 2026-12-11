@@ -17,3 +17,6 @@
 - **[2026-11-29 10:24 UTC]** Recordar TV festeja os 79 anos da sambista Alcione neste domingo
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/recordar-tv-festeja-os-79-anos-da-sambista-alcione-neste-domingo)_
 
+- **[2026-12-11 10:00 UTC]** Alcione, Circo Celestia, Mostra de Teatro e mais: veja a agenda cultural do fim de semana na Paraíba
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/11/alcione-circo-celestia-mostra-de-teatro-e-mais-veja-a-agenda-cultural-do-fim-de-semana-na-paraiba.ghtml)_
+
