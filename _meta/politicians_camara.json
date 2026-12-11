@@ -3959,6 +3959,17 @@
     "camara_id": 160561
   },
   {
+    "slug": "moaceny-felix",
+    "name": "Moaceny Félix",
+    "role": "Deputado(a) Federal (CE)",
+    "party": "MDB",
+    "aliases": [
+      "Moaceny Félix",
+      "Félix"
+    ],
+    "camara_id": 238160
+  },
+  {
     "slug": "moses-rodrigues",
     "name": "Moses Rodrigues",
     "role": "Deputado(a) Federal (CE)",
