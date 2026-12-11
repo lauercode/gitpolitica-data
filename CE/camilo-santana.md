@@ -65,3 +65,6 @@
 - **[2026-12-10 13:29 UTC]** Camilo Santana recua de “jabuti” na PEC do ajuste fiscal que restringia folgas remuneradas
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/camilo-santana-recua-de-jabuti-na-pec-do-ajuste-fiscal-que-restringia-folgas-remuneradas/)_
 
+- **[2026-12-10 18:25 UTC]** Condução da PEC do ajuste fiscal por Camilo Santana acumula críticas de integrantes do governo
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/10/conducao-da-pec-do-ajuste-fiscal-por-camilo-santana-acumula-criticas-de-integrantes-do-governo.ghtml)_
+
