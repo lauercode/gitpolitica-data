@@ -470,3 +470,6 @@
 - **[2026-12-10 11:45 UTC]** Adolescente de 15 anos morre após disparo de arma de fogo no Tocantins
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/10/adolescente-de-15-anos-morre-apos-disparo-de-arma-de-fogo-no-tocantins.ghtml)_
 
+- **[2026-12-10 20:08 UTC]** Operação contra tráfico e homicídios cumpre 12 mandados de prisão no Tocantins e na Bahia
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/10/operacao-contra-trafico-de-drogas-e-homicidios-cumpre-12-mandados-de-prisao-no-to-e-em-outros-estados.ghtml)_
+
