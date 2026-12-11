@@ -8,3 +8,6 @@
 - **[2026-08-26 22:20 UTC]** Motta indica deputado do PT para presidir comissão sobre fim da taxa das blusinhas
   _fonte: [Gazeta do Povo - Congresso Nacional](https://www.gazetadopovo.com.br/economia/motta-indica-deputado-do-pt-para-presidir-comissao-sobre-fim-da-taxa-das-blusinhas/)_
 
+- **[2026-12-10 19:05 UTC]** Lula nomeará Gleisi para ministério do Bolsa Família e Reginaldo Lopes para Secom, dizem aliados
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-nomeara-gleisi-para-ministerio-do-bolsa-familia-e-reginaldo-lopes-para-secom-dizem-aliados.shtml)_
+
