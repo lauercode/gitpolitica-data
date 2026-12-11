@@ -2921,3 +2921,6 @@
 - **[2026-12-10 22:00 UTC]** 'Isso se chama democracia', diz leitor sobre diplomação de Lula por Kassio Nunes Marques, indicado de Bolsonaro
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2026/12/isso-se-chama-democracia-diz-leitor-sobre-diplomacao-de-lula-por-kassio-nunes-marques-indicado-de-bolsonaro.shtml)_
 
+- **[2026-12-10 18:19 UTC]** Lula é diplomado presidente no TSE, defende reformas e diz que encerra seu ciclo político
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-e-diplomado-presidente-pela-4a-vez-e-diz-que-etapa-encerra-seu-ciclo-politico.shtml)_
+
