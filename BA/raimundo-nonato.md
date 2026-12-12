@@ -26,3 +26,6 @@
 - **[2026-10-26 12:01 UTC]** Escola Municipal Raimundo Nonato Leda dos Santos, 7ª zona eleitoral: resultado da votação em Pacaraima (RR) no 2º turno
   _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/eleicoes/2026/noticia/2026/10/26/escola-municipal-raimundo-nonato-leda-dos-santos-7a-zona-eleitoral-resultado-da-votacao-em-pacaraima-rr-no-2o-turno.ghtml)_
 
+- **[2026-12-11 19:30 UTC]** PM é condenado a 21 anos de prisão por matar adolescente com tiro na nuca em São Raimundo Nonato
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/11/pm-morte-adolescente.ghtml)_
+
