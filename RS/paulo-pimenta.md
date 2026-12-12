@@ -98,3 +98,6 @@
 - **[2026-10-06 05:07 UTC]** Resultado das eleições 2026 em Pimenta Bueno (RO): votação para presidente no Luiz Cabral de Souza - Escola Polo Municipal, na 9ª zona eleitoral
   _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/eleicoes/2026/noticia/2026/10/06/resultado-das-eleicoes-2026-em-pimenta-bueno-ro-votacao-para-presidente-no-luiz-cabral-de-souza-escola-polo-municipal-na-9a-zona-eleitoral.ghtml)_
 
+- **[2026-12-11 22:48 UTC]** Paulo Pimenta assumirá Ministério da Previdência do Lula 4, segundo aliados
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/paulo-pimenta-assumira-ministerio-da-previdencia-do-lula-4-segundo-aliados.shtml)_
+
