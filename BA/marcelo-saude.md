@@ -287,3 +287,6 @@
 - **[2026-12-11 16:14 UTC]** Comissão debate inclusão de doulas no Sistema Único de Saúde
   _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1328198-comissao-debate-inclusao-de-doulas-no-sistema-unico-de-saude)_
 
+- **[2026-12-12 05:00 UTC]** PT deve continuar no comando de Saúde e Educação; pastas concentram maiores orçamentos e promessas de campanha
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/12/pt-deve-continuar-no-comando-de-saude-e-educacao-pastas-concentram-maiores-orcamentos-e-promessas-de-campanha.ghtml)_
+
