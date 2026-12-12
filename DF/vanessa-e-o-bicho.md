@@ -29,3 +29,6 @@
 - **[2026-12-03 19:20 UTC]** Bicho-preguiça é encontrado por pedestre e resgatado na Ponta Negra, em Manaus
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/03/bicho-preguica-e-encontrado-por-pedestre-e-resgatado-na-ponta-negra-em-manaus.ghtml)_
 
+- **[2026-12-11 21:30 UTC]** Bicho-preguiça é resgatado após circular entre carros em via de João Pessoa; VÍDEO
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/11/bicho-preguica-e-resgatado-apos-circular-entre-carros-em-via-de-joao-pessoa-video.ghtml)_
+
