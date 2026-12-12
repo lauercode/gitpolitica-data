@@ -497,3 +497,6 @@
 - **[2026-12-12 07:46 UTC]** Líder separatista catalão Carles Puigdemont retorna à Espanha após 9 anos exilado
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lider-separatista-catalao-carles-puigdemont-retorna-a-espanha-apos-9-anos-exilado.shtml)_
 
+- **[2026-12-12 12:59 UTC]** Separatista catalão Puigdemont retorna à Espanha após decisão sobre anistia, depois de anos exilado na Bélgica
+  _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/12/separatista-catalo-puigdemont-retorna-espanha-aps-deciso-sobre-anistia-depois-de-anos-exilado-na-blgica.ghtml)_
+
