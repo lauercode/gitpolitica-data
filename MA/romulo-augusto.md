@@ -35,3 +35,6 @@
 - **[2026-12-11 15:06 UTC]** Devolução do caso Master para Mendonça suspende julgamento da prisão de Augusto Lima pelo STF
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/devolucao-do-caso-master-para-mendonca-suspende-julgamento-da-prisao-de-augusto-lima-pelo-stf.shtml)_
 
+- **[2026-12-11 22:22 UTC]** Devolução do caso Master a Mendonça atrasa análise da prisão de Augusto Lima e cria impasse sobre competência
+  _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/11/devolucao-do-caso-master-a-mendonca-atrasa-analise-da-prisao-de-augusto-lima-e-cria-impasse-sobre-competencia.ghtml)_
+
