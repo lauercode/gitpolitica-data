@@ -29,3 +29,6 @@
 - **[2026-11-19 09:09 UTC]** Marina JHC no Senado: entenda a disputa judicial em torno da candidatura
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/11/19/marina-jhc-no-senado-entenda-a-disputa-judicial-em-torno-da-candidatura.ghtml)_
 
+- **[2026-12-12 13:25 UTC]** TSE marca julgamento de recurso que pode impedir posse de Marina JHC no Senado
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/12/tse-marca-julgamento-de-recurso-que-pode-impedir-posse-de-marina-jhc-no-senado.ghtml)_
+
