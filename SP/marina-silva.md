@@ -107,3 +107,6 @@
 - **[2026-12-10 21:29 UTC]** República.org reúne Kátia Abreu, Marina Silva e Kassab em celebração de 10 anos da organização
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/republicaorg-reune-katia-abreu-marina-silva-e-kassab-em-celebracao-de-10-anos-da-organizacao.shtml)_
 
+- **[2026-12-12 13:56 UTC]** Marina Silva deve ser ministra do Meio Ambiente
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/12/marina-silva-deve-ser-ministra-do-meio-ambiente.shtml)_
+
