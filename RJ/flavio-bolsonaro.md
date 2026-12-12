@@ -11344,3 +11344,6 @@
 - **[2026-12-11 12:10 UTC]** Flávio Bolsonaro cobrará Valdemar a rejeitar qualquer negociação com Lula
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-cobrara-valdemar-rejeitar-qualquer-negociacao-lula/)_
 
+- **[2026-12-11 23:18 UTC]** Defesa de Flávio Bolsonaro pede ao STF derrubada de bloqueio de emendas parlamentares e troca de relator
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/11/defesa-de-flavio-bolsonaro-pede-ao-stf-troca-de-relator-de-investigacao-e-derrubada-de-bloqueio-de-emendas-parlamentares.ghtml)_
+
