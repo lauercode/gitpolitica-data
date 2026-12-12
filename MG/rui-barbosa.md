@@ -38,3 +38,6 @@
 - **[2026-10-29 13:32 UTC]** Carta de Flávio: quem são Rui Barbosa, de Gaulle, Guaidó e outros líderes da América Latina citados
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cmwyvkl9yjxeo?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-12 01:52 UTC]** Janones é homenageado com Medalha Rui Barbosa
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/janones-e-homenageado-com-medalha-rui-barbosa/)_
+
