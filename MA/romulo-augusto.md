@@ -38,3 +38,6 @@
 - **[2026-12-11 22:22 UTC]** Devolução do caso Master a Mendonça atrasa análise da prisão de Augusto Lima e cria impasse sobre competência
   _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/11/devolucao-do-caso-master-a-mendonca-atrasa-analise-da-prisao-de-augusto-lima-e-cria-impasse-sobre-competencia.ghtml)_
 
+- **[2026-12-11 21:03 UTC]** Augusto Lima, ex-sócio de Vorcaro, passa mal na Papudinha e é internado
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/augusto-lima-ex-socio-de-vorcaro-passa-mal-na-papudinha-e-e-internado/)_
+
