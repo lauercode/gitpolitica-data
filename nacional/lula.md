@@ -2933,3 +2933,6 @@
 - **[2026-12-11 12:10 UTC]** Flávio Bolsonaro cobrará Valdemar a rejeitar qualquer negociação com Lula
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-cobrara-valdemar-rejeitar-qualquer-negociacao-lula/)_
 
+- **[2026-12-11 23:00 UTC]** Motta reivindica indicar presidente da Caixa e repetir acordo feito por governo Lula com Lira
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/motta-reivindica-indicar-presidente-da-caixa-e-repetir-acordo-feito-por-governo-lula-com-lira.shtml)_
+
