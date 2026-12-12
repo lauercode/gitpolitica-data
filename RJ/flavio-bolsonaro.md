@@ -11350,3 +11350,6 @@
 - **[2026-12-11 23:36 UTC]** Flávio e Eduardo Bolsonaro encontram Valdemar nos EUA e pedem comando de órgão do PL
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/flavio-e-eduardo-bolsonaro-encontram-valdemar-nos-eua-e-pedem-comando-de-orgao-do-pl.shtml)_
 
+- **[2026-12-11 17:08 UTC]** Ex-marqueteiro de Lula deixa associação do setor após pedir expulsão de publicitário de Flávio
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ex-marqueteiro-de-lula-deixa-associacao-do-setor-apos-pedir-expulsao-de-publicitario-de-flavio.shtml)_
+
