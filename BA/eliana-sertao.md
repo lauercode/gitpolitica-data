@@ -128,3 +128,6 @@
 - **[2026-12-11 14:15 UTC]** Homem investigado por violência doméstica é preso após tentar fugir pelo telhado no Sertão da PB
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/11/homem-investigado-por-violencia-domestica-e-preso-apos-tentar-fugir-pelo-telhado-no-sertao-da-pb.ghtml)_
 
+- **[2026-12-11 22:47 UTC]** Concurso da Prefeitura de Sousa, no Sertão, oferece 45 vagas para professores com salário de R$ 5,3 mil
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/11/concurso-da-prefeitura-de-sousa-no-sertao-oferece-45-vagas-para-professores-com-salario-de-r-53-mil.ghtml)_
+
