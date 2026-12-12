@@ -278,3 +278,6 @@
 - **[2026-12-12 01:28 UTC]** Novo livro trata a filosofia pós-estruturalista como revista de fofocas
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/mariosergioconti/2026/12/novo-livro-trata-a-filosofia-pos-estruturalista-como-revista-de-fofocas.shtml)_
 
+- **[2026-12-11 22:00 UTC]** Novo premiê é promessa frágil de mudança em Israel
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/novo-premie-e-promessa-fragil-de-mudanca-em-israel.shtml)_
+
