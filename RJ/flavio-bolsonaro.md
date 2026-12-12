@@ -11356,3 +11356,6 @@
 - **[2026-12-11 23:29 UTC]** Flávio se reúne com Valdemar nos EUA e cobra mais protagonismo da ala bolsonarista no comando do PL
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/11/flavio-se-reune-com-valdemar-nos-eua-e-cobra-mais-protagonismo-da-ala-bolsonarista-no-comando-do-pl.ghtml)_
 
+- **[2026-12-12 11:23 UTC]** Em encontro com Valdemar, Flávio e Eduardo defendem PL mais ideológico
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/12/valdemar-encontra-eduardo-e-flavio-nos-eua-em-meio-a-racha-no-pl.ghtml)_
+
