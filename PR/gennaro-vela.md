@@ -41,3 +41,6 @@
 - **[2026-12-08 23:58 UTC]** França vence outra e abre folga no grupo do Brasil na Copa do Mundo da Vela
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/franca-vence-outra-e-abre-folga-no-grupo-do-brasil-na-copa-do-mundo-da-vela/)_
 
+- **[2026-12-11 18:44 UTC]** Brasil luta, mas é eliminado nas quartas do Mundial de Vela no RJ
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-luta-mas-e-eliminado-nas-quartas-do-mundial-de-vela-no-rj)_
+
