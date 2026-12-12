@@ -35,3 +35,6 @@
 - **[2026-11-25 14:45 UTC]** Gato embarca sozinho em trem, viaja 119 km e é levado de volta para casa por funcionários
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/bichos/2026/11/gato-embarca-sozinho-em-trem-viaja-119-km-e-e-levado-de-volta-para-casa-por-funcionarios.shtml)_
 
+- **[2026-12-12 00:11 UTC]** Gato-do-mato ameaçado de extinção é encontrado morto em rodovia no interior de Roraima
+  _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2026/12/11/gato-do-mato-ameacado-de-extincao-e-encontrado-morto-em-rodovia-no-interior-de-roraima.ghtml)_
+
