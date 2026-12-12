@@ -275,3 +275,6 @@
 - **[2026-12-11 12:01 UTC]** Análise: Novo premiê de Israel pode facilitar avanços diplomáticos de Trump em Gaza e no Irã
   _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/11/analise-novo-premie-de-israel-pode-facilitar-avancos-diplomaticos-de-trump-em-gaza-e-no-ira.ghtml)_
 
+- **[2026-12-12 01:28 UTC]** Novo livro trata a filosofia pós-estruturalista como revista de fofocas
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/mariosergioconti/2026/12/novo-livro-trata-a-filosofia-pos-estruturalista-como-revista-de-fofocas.shtml)_
+
