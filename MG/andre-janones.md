@@ -404,3 +404,6 @@
 - **[2026-12-10 22:05 UTC]** Lula de óculos escuros, fotos com Janones e cotados para ministérios sem lugar; veja como foi diplomação
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/10/lula-de-culos-escuros-fotos-com-janones-e-cotados-para-ministrios-sem-lugar-veja-como-foi-diplomao.ghtml)_
 
+- **[2026-12-12 01:52 UTC]** Janones é homenageado com Medalha Rui Barbosa
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/janones-e-homenageado-com-medalha-rui-barbosa/)_
+
