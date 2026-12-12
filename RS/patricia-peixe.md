@@ -32,3 +32,6 @@
 - **[2026-12-07 05:00 UTC]** Peixe-leão expõe diferenças na contaminação de ambientes marinhos e ameaça fauna
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/peixe-leao-expoe-diferencas-na-contaminacao-de-ambientes-marinhos-e-ameaca-fauna.shtml)_
 
+- **[2026-12-11 19:38 UTC]** Parque Estadual Rio do Peixe, no oeste de SP, será ampliado em 419 hectares
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/parque-estadual-rio-do-peixe-no-oeste-de-sp-sera-ampliado-em-419-hectares.shtml)_
+
