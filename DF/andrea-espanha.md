@@ -494,3 +494,6 @@
 - **[2026-12-10 19:32 UTC]** A Espanha de 2026 mostra o que o Brasil pode esperar em 2030
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/opiniao/a-espanha-de-2026-mostra-o-que-o-brasil-pode-esperar-em-2030/)_
 
+- **[2026-12-12 07:46 UTC]** Líder separatista catalão Carles Puigdemont retorna à Espanha após 9 anos exilado
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lider-separatista-catalao-carles-puigdemont-retorna-a-espanha-apos-9-anos-exilado.shtml)_
+
