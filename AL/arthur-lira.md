@@ -59,3 +59,6 @@
 - **[2026-12-05 11:01 UTC]** Arthur Elias admite falhas do Brasil contra o Japão e projeta preparação para a Copa do Mundo
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/arthur-elias-admite-falhas-do-brasil-contra-o-japao-e-projeta-preparacao-para-a-copa-do-mundo/)_
 
+- **[2026-12-11 20:29 UTC]** Copa Feminina: Arthur Elias alerta para caminho até eventual final
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/copa-feminina-arthur-elias-alerta-para-caminho-ate-eventual-final)_
+
