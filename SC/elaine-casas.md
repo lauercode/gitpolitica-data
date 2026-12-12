@@ -26,3 +26,6 @@
 - **[2026-11-25 09:32 UTC]** Casas destelhadas por supercélula que devastou Tupanciretã são alagadas novamente após temporal
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/11/25/chuva-volta-alagar-tupancireta-apos-temporal.ghtml)_
 
+- **[2026-12-11 20:15 UTC]** Casas mais frescas no verão: escolha dos materiais de construção pode reduzir a dependência do ar-condicionado
+  _fonte: [Valor Econômico](https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/11/casas-mais-frescas-no-verao-escolha-dos-materiais-de-construcao-pode-reduzir-a-dependencia-do-arcondicionado-1.ghtml)_
+
