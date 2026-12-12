@@ -290,3 +290,6 @@
 - **[2026-12-12 05:00 UTC]** PT deve continuar no comando de Saúde e Educação; pastas concentram maiores orçamentos e promessas de campanha
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/12/pt-deve-continuar-no-comando-de-saude-e-educacao-pastas-concentram-maiores-orcamentos-e-promessas-de-campanha.ghtml)_
 
+- **[2026-12-11 22:14 UTC]** Servidores em greve ocupam Secretaria de Saúde de Parauapebas contra terceirização
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/11/servidores-em-greve-ocupam-secretaria-de-saude-de-parauapebas-contra-terceirizacao.ghtml)_
+
