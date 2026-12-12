@@ -503,3 +503,6 @@
 - **[2026-12-12 11:00 UTC]** Caminho do Brasil até a taça na Copa feminina de 2027 pode ter Espanha já nas quartas
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/agencia/caminho-do-brasil-ate-a-taca-na-copa-feminina-de-2027-pode-ter-espanha-ja-nas-quartas/)_
 
+- **[2026-12-12 08:51 UTC]** Líder independentista catalão Carles Puigdemont retorna à Espanha após 9 anos de exílio
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/agencia/lider-independentista-catalao-carles-puigdemont-retorna-a-espanha-apos-9-anos-de-exilio/)_
+
