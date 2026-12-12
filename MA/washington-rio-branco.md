@@ -275,3 +275,6 @@
 - **[2026-12-11 13:12 UTC]** Câmara de Rio Branco inaugura nova sede e elege mesa diretora; VEJA composição
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/11/camara-de-rio-branco-inaugura-nova-sede-e-elege-mesa-diretora-veja-composicao.ghtml)_
 
+- **[2026-12-11 20:16 UTC]** Estudo recomenda demolição de passarela devido à movimentação de solo em Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/11/estudo-recomenda-demolicao-de-passarela-devido-a-movimentacao-de-solo-em-rio-branco.ghtml)_
+
