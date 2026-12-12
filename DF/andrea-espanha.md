@@ -500,3 +500,6 @@
 - **[2026-12-12 12:59 UTC]** Separatista catalão Puigdemont retorna à Espanha após decisão sobre anistia, depois de anos exilado na Bélgica
   _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/12/separatista-catalo-puigdemont-retorna-espanha-aps-deciso-sobre-anistia-depois-de-anos-exilado-na-blgica.ghtml)_
 
+- **[2026-12-12 11:00 UTC]** Caminho do Brasil até a taça na Copa feminina de 2027 pode ter Espanha já nas quartas
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/agencia/caminho-do-brasil-ate-a-taca-na-copa-feminina-de-2027-pode-ter-espanha-ja-nas-quartas/)_
+
