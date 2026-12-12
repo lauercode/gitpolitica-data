@@ -11347,3 +11347,6 @@
 - **[2026-12-11 23:18 UTC]** Defesa de Flávio Bolsonaro pede ao STF derrubada de bloqueio de emendas parlamentares e troca de relator
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/11/defesa-de-flavio-bolsonaro-pede-ao-stf-troca-de-relator-de-investigacao-e-derrubada-de-bloqueio-de-emendas-parlamentares.ghtml)_
 
+- **[2026-12-11 23:36 UTC]** Flávio e Eduardo Bolsonaro encontram Valdemar nos EUA e pedem comando de órgão do PL
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/flavio-e-eduardo-bolsonaro-encontram-valdemar-nos-eua-e-pedem-comando-de-orgao-do-pl.shtml)_
+
