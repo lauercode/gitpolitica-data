@@ -11353,3 +11353,6 @@
 - **[2026-12-11 17:08 UTC]** Ex-marqueteiro de Lula deixa associação do setor após pedir expulsão de publicitário de Flávio
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ex-marqueteiro-de-lula-deixa-associacao-do-setor-apos-pedir-expulsao-de-publicitario-de-flavio.shtml)_
 
+- **[2026-12-11 23:29 UTC]** Flávio se reúne com Valdemar nos EUA e cobra mais protagonismo da ala bolsonarista no comando do PL
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/11/flavio-se-reune-com-valdemar-nos-eua-e-cobra-mais-protagonismo-da-ala-bolsonarista-no-comando-do-pl.ghtml)_
+
