@@ -2936,3 +2936,6 @@
 - **[2026-12-11 23:00 UTC]** Motta reivindica indicar presidente da Caixa e repetir acordo feito por governo Lula com Lira
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/motta-reivindica-indicar-presidente-da-caixa-e-repetir-acordo-feito-por-governo-lula-com-lira.shtml)_
 
+- **[2026-12-11 17:08 UTC]** Ex-marqueteiro de Lula deixa associação do setor após pedir expulsão de publicitário de Flávio
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ex-marqueteiro-de-lula-deixa-associacao-do-setor-apos-pedir-expulsao-de-publicitario-de-flavio.shtml)_
+
