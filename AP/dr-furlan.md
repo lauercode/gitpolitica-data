@@ -158,3 +158,6 @@
 - **[2026-11-24 19:22 UTC]** Equipes de Clécio Luís e Dr. Furlan iniciam reuniões técnicas da transição de governo no AP
   _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/noticia/2026/11/24/equipes-de-clecio-luis-e-dr-furlan-iniciam-reunioes-tecnicas-da-transicao-de-governo-no-ap.ghtml)_
 
+- **[2026-12-11 22:37 UTC]** Governador eleito do Amapá, Dr. Furlan abre calendário nacional e é o primeiro diplomado no país
+  _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/eleicoes/2026/noticia/2026/12/11/dr-furlan-se-torna-o-primeiro-governador-diplomado-no-brasil-apos-as-eleicoes-de-outubro.ghtml)_
+
