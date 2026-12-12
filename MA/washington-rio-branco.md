@@ -278,3 +278,6 @@
 - **[2026-12-11 20:16 UTC]** Estudo recomenda demolição de passarela devido à movimentação de solo em Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/11/estudo-recomenda-demolicao-de-passarela-devido-a-movimentacao-de-solo-em-rio-branco.ghtml)_
 
+- **[2026-12-12 12:00 UTC]** Contratação de banca do concurso da Câmara de Rio Branco é alvo de apuração do MP
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/12/contratacao-de-banca-do-concurso-da-camara-de-rio-branco-e-alvo-de-apuracao-do-mp.ghtml)_
+
