@@ -290,3 +290,6 @@
 - **[2026-12-08 22:00 UTC]** Ida de irmão de Cleitinho para secretaria manteria na Câmara deputado denunciado pela PGR
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ida-de-irmao-de-cleitinho-para-secretaria-manteria-na-camara-deputado-denunciado-pela-pgr.shtml)_
 
+- **[2026-12-12 19:37 UTC]** Cleitinho cancela repasse de R$ 15 milhões ao carnaval de Belo Horizonte
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/brasil/cleitinho-cancela-repasse-de-r-15-milhoes-ao-carnaval-de-belo-horizonte/)_
+
