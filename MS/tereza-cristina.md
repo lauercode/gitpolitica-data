@@ -107,3 +107,6 @@
 - **[2026-12-03 11:21 UTC]** Senado aprova Estatuto do Aprendiz com alteração de Tereza Cristina que reduz multas
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/senado-aprova-estatuto-do-aprendiz-com-alteracao-de-tereza-cristina-que-reduz-multas/)_
 
+- **[2026-12-13 13:12 UTC]** Tereza Cristina diz que não rejeitará votos do PT na disputa pela presidência do Senado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/tereza-cristina-diz-aceitar-votos-do-pt-para-a-presidencia-do-senado/)_
+
