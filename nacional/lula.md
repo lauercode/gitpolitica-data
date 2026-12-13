@@ -2939,3 +2939,6 @@
 - **[2026-12-11 17:08 UTC]** Ex-marqueteiro de Lula deixa associação do setor após pedir expulsão de publicitário de Flávio
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ex-marqueteiro-de-lula-deixa-associacao-do-setor-apos-pedir-expulsao-de-publicitario-de-flavio.shtml)_
 
+- **[2026-12-13 12:10 UTC]** Lula embarca neste domingo para o G20 nos EUA; presidente terá reuniões com Xi Jinping e sindicalistas americanos
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/13/lula-embarca-neste-domingo-para-o-g20-nos-eua-presidente-tera-reunioes-com-xi-jinping-e-sindicalistas-americanos.ghtml)_
+
