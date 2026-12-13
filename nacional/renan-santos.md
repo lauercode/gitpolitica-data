@@ -473,3 +473,6 @@
 - **[2026-12-03 03:19 UTC]** Presidente do Porto de Santos será ministro de Portos e Aeroportos, e Aguinaldo Ribeiro pode assumir o Mdic, dizem fontes
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/03/presidente-do-porto-de-santos-ser-ministro-de-portos-e-aeroportos-e-aguinaldo-ribeiro-pode-assumir-o-mdic-dizem-fontes.ghtml)_
 
+- **[2026-12-12 18:01 UTC]** Teixeira é reeleito presidente do Santos em maior eleição da história do clube
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/teixeira-e-reeleito-presidente-do-santos-em-maior-eleicao-da-historia-do-clube.shtml)_
+
