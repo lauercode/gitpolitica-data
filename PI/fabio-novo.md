@@ -287,3 +287,6 @@
 - **[2026-12-13 06:00 UTC]** Senador eleito pelo Novo aposta em lei que beneficiou filho de Arthur Lira para garantir diplomação
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/senador-eleito-pelo-novo-aposta-em-lei-que-beneficiou-filho-de-arthur-lira-para-garantir-diplomacao.shtml)_
 
+- **[2026-12-13 11:27 UTC]** Novo chanceler de Israel diz que situação em Gaza é 'tragédia humana', mas descarta Estado palestino
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/novo-chanceler-de-israel-diz-que-situacao-em-gaza-e-tragedia-humana-mas-descarta-estado-palestino.shtml)_
+
