@@ -65,3 +65,6 @@
 - **[2026-12-11 17:09 UTC]** Adversários pregam respeito ao Brasil, e Arthur Elias faz alerta sobre o mata-mata
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/adversarios-pregam-respeito-ao-brasil-e-arthur-elias-faz-alerta-sobre-o-mata-mata.shtml)_
 
+- **[2026-12-13 06:00 UTC]** Senador eleito pelo Novo aposta em lei que beneficiou filho de Arthur Lira para garantir diplomação
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/senador-eleito-pelo-novo-aposta-em-lei-que-beneficiou-filho-de-arthur-lira-para-garantir-diplomacao.shtml)_
+
