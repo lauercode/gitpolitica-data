@@ -68,3 +68,6 @@
 - **[2026-12-10 18:25 UTC]** Condução da PEC do ajuste fiscal por Camilo Santana acumula críticas de integrantes do governo
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/10/conducao-da-pec-do-ajuste-fiscal-por-camilo-santana-acumula-criticas-de-integrantes-do-governo.ghtml)_
 
+- **[2026-12-12 19:17 UTC]** Presidente inaugura estilo 'Lulinha sem freio' e expõe Camilo Santana na live
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/12/presidente-inaugura-estilo-lulinha-sem-freio-e-expoe-camilo-santana-na-live.ghtml)_
+
