@@ -476,3 +476,6 @@
 - **[2026-12-12 18:01 UTC]** Teixeira é reeleito presidente do Santos em maior eleição da história do clube
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/teixeira-e-reeleito-presidente-do-santos-em-maior-eleicao-da-historia-do-clube.shtml)_
 
+- **[2026-12-12 17:51 UTC]** Marcelo Teixeira é reeleito presidente do Santos para triênio 2027-2029
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/marcelo-teixeira-e-reeleito-presidente-do-santos-para-trienio-2027-2029/)_
+
