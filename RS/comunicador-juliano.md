@@ -38,3 +38,6 @@
 - **[2026-11-29 13:25 UTC]** Henrique, da dupla com Juliano, ganha patch de Gustavo Gómez após título do Palmeiras na Libertadores; VÍDEO
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/11/29/sertanejo-henrique-ganha-patch-da-libertadores-de-gustavo-gomez-e-celebra-titulo-do-palmeiras-video.ghtml)_
 
+- **[2026-12-13 10:00 UTC]** Fã acreano conhece Henrique & Juliano após gravar e postar 97 vídeos com músicas da dupla; VÍDEO
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/13/fa-acreano-conhece-henrique-and-juliano-apos-gravar-e-postar-97-videos-com-musicas-da-dupla-video.ghtml)_
+
