@@ -44,3 +44,6 @@
 - **[2026-12-11 21:03 UTC]** Augusto Lima, ex-sócio de Vorcaro, passa mal na Papudinha e é internado
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/augusto-lima-ex-socio-de-vorcaro-passa-mal-na-papudinha-e-e-internado/)_
 
+- **[2026-12-12 18:26 UTC]** Fundador da Reag diz à PF que fez empréstimo a filha de Jaques Wagner a pedido de Augusto Lima
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/12/fundador-da-reag-diz-a-pf-que-fez-emprestimo-a-filha-de-jaques-wagner-a-pedido-de-augusto-lima.ghtml)_
+
