@@ -47,3 +47,6 @@
 - **[2026-12-12 14:26 UTC]** Copa do Mundo da Vela terá semifinais neste sábado no Rio; capitães projetam disputas por vagas na decisão
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/copa-do-mundo-da-vela-tera-semifinais-neste-sabado-no-rio-capitaes-projetam-disputas-por-vagas-na-decisao/)_
 
+- **[2026-12-13 10:22 UTC]** Ex-tripulante do Brasil 1, espanhol Chuny Bermúdez disputa título da Copa do Mundo da Vela no Rio
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/ex-tripulante-do-brasil-1-espanhol-chuny-bermudez-disputa-titulo-da-copa-do-mundo-da-vela-no-rio/)_
+
