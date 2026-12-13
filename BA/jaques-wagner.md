@@ -95,3 +95,6 @@
 - **[2026-12-08 22:13 UTC]** Jaques Wagner protocola PEC do ajuste fiscal
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/08/jaques-wagner-protocola-pec-do-ajuste-fiscal.ghtml)_
 
+- **[2026-12-12 18:26 UTC]** Fundador da Reag diz à PF que fez empréstimo a filha de Jaques Wagner a pedido de Augusto Lima
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/12/fundador-da-reag-diz-a-pf-que-fez-emprestimo-a-filha-de-jaques-wagner-a-pedido-de-augusto-lima.ghtml)_
+
