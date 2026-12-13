@@ -284,3 +284,6 @@
 - **[2026-12-12 19:36 UTC]** Abastecimento de água é normalizado após problemas na captação da ETA I em Rio Branco, diz Saerb
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/12/abastecimento-de-agua-e-normalizado-apos-problemas-na-captacao-da-eta-i-em-rio-branco.ghtml)_
 
+- **[2026-12-12 19:10 UTC]** Com show de voz e violão, dupla celebra gerações da MPB em Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/12/com-show-de-voz-e-violao-dupla-celebra-geracoes-da-mpb-em-rio-branco.ghtml)_
+
