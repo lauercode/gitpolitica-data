@@ -290,3 +290,6 @@
 - **[2026-12-13 11:27 UTC]** Novo chanceler de Israel diz que situação em Gaza é 'tragédia humana', mas descarta Estado palestino
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/novo-chanceler-de-israel-diz-que-situacao-em-gaza-e-tragedia-humana-mas-descarta-estado-palestino.shtml)_
 
+- **[2026-12-13 12:44 UTC]** Novo chanceler de Israel evoca ‘tragédia humana’ em Gaza, mas rejeita estado palestino ‘nos próximos anos’
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/agencia/novo-chanceler-de-israel-evoca-tragedia-humana-em-gaza-mas-rejeita-estado-palestino-nos-proximos-anos/)_
+
