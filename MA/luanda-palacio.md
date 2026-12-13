@@ -68,3 +68,6 @@
 - **[2026-12-12 21:32 UTC]** Palácio do Alvorada inaugura árvore e programação especial de Natal
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/palacio-do-alvorada-inaugura-arvore-e-programacao-especial-de-natal)_
 
+- **[2026-12-13 11:26 UTC]** Palácio da Alvorada recebe visitantes para o Natal pela 1ª vez
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/palacio-da-alvorada-recebe-visitantes-para-o-natal-pela-1a-vez)_
+
