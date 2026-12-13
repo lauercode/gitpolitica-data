@@ -17,3 +17,6 @@
 - **[2026-12-02 20:01 UTC]** "É coisa de orixá", diz Leci Brandão sobre carreira e vida política
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/e-coisa-de-orixa-diz-leci-brandao-sobre-carreira-e-vida-na-politica)_
 
+- **[2026-12-12 20:31 UTC]** Leci Brandão cancela show no Rio de Janeiro por problema de saúde
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/leci-brandao-cancela-show-no-rio-de-janeiro-por-problema-de-saude.shtml)_
+
