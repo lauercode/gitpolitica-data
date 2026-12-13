@@ -11365,3 +11365,6 @@
 - **[2026-12-12 23:32 UTC]** Disputa pelo comando do Senado provoca novo atrito entre Michelle e Flávio Bolsonaro
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/disputa-pelo-comando-do-senado-provoca-novo-atrito-entre-michelle-e-flavio-bolsonaro/)_
 
+- **[2026-12-13 01:47 UTC]** Michelle responde a cobrança de Flávio sobre não apoiar Rogério Marinho: 'minha aliança é com meu marido'
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/12/michelle-responde-a-cobrana-de-flvio-sobre-no-apoiar-rogrio-marinho-minha-aliana-com-meu-marido.ghtml)_
+
