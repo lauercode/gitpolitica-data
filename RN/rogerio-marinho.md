@@ -166,3 +166,6 @@
 - **[2026-12-01 00:25 UTC]** Alcolumbre infla apoio no Senado para simular favoritismo contra Rogério Marinho
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/alcolumbre-infla-apoio-no-senado-para-simular-favoritismo-contra-rogerio-marinho/)_
 
+- **[2026-12-12 21:37 UTC]** Michelle responde a cobrança de Flávio sobre não apoiar Rogério Marinho: 'Minha aliança é com meu marido'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/michelle-responde-a-cobranca-de-flavio-sobre-nao-apoiar-rogerio-marinho-minha-alianca-e-com-meu-marido.shtml)_
+
