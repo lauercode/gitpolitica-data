@@ -134,3 +134,6 @@
 - **[2026-12-05 12:43 UTC]** Michelle anuncia que Bolsonaro deve receber alta neste sábado
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/michelle-anuncia-que-bolsonaro-deve-receber-alta-neste-sabado/)_
 
+- **[2026-12-12 21:37 UTC]** Michelle responde a cobrança de Flávio sobre não apoiar Rogério Marinho: 'Minha aliança é com meu marido'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/michelle-responde-a-cobranca-de-flavio-sobre-nao-apoiar-rogerio-marinho-minha-alianca-e-com-meu-marido.shtml)_
+
