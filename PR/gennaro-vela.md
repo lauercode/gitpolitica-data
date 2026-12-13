@@ -44,3 +44,6 @@
 - **[2026-12-11 18:44 UTC]** Brasil luta, mas é eliminado nas quartas do Mundial de Vela no RJ
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-luta-mas-e-eliminado-nas-quartas-do-mundial-de-vela-no-rj)_
 
+- **[2026-12-12 14:26 UTC]** Copa do Mundo da Vela terá semifinais neste sábado no Rio; capitães projetam disputas por vagas na decisão
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/copa-do-mundo-da-vela-tera-semifinais-neste-sabado-no-rio-capitaes-projetam-disputas-por-vagas-na-decisao/)_
+
