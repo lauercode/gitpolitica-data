@@ -1019,3 +1019,6 @@
 - **[2026-12-12 17:00 UTC]** Alcolumbre reconhece Senado como instituição científica e abre caminho para despesas fora do arcabouço
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/alcolumbre-reconhece-senado-como-instituicao-cientifica-e-abre-caminho-para-despesas-fora-do-arcabouco.shtml)_
 
+- **[2026-12-13 00:00 UTC]** Apoio popular ao impeachment de Moraes em reduto eleitoral de Lula ameaça Alcolumbre no Senado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/apoio-popular-ao-impeachment-de-moraes-em-reduto-eleitoral-de-lula-ameaca-alcolumbre-no-senado/)_
+
