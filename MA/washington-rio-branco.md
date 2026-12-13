@@ -287,3 +287,6 @@
 - **[2026-12-12 19:10 UTC]** Com show de voz e violão, dupla celebra gerações da MPB em Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/12/com-show-de-voz-e-violao-dupla-celebra-geracoes-da-mpb-em-rio-branco.ghtml)_
 
+- **[2026-12-13 08:00 UTC]** Com medo de assaltos, motociclista transforma moto em atração rosa em Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/13/com-medo-de-assaltos-motociclista-transforma-moto-em-atracao-rosa-em-rio-branco.ghtml)_
+
