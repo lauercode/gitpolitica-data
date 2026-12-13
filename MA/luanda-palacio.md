@@ -65,3 +65,6 @@
 - **[2026-12-10 00:13 UTC]** Indígenas e comunidades tradicionais protestam em frente ao Palácio do Governo, em Belém
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/09/indigenas-e-comunidades-tradicionais-protestam-em-frente-ao-palacio-do-governo-em-belem.ghtml)_
 
+- **[2026-12-12 21:32 UTC]** Palácio do Alvorada inaugura árvore e programação especial de Natal
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/palacio-do-alvorada-inaugura-arvore-e-programacao-especial-de-natal)_
+
