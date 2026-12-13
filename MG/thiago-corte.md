@@ -128,3 +128,6 @@
 - **[2026-12-09 11:44 UTC]** ANÁLISE: Corte de emendas pelo Congresso deve ser menor do que o esperado pelo governo
   _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/julia-duailibi/post/2026/12/09/analise-emendas-congresso.ghtml)_
 
+- **[2026-12-12 20:30 UTC]** Corte de 20% de benefícios pode se transformar na medida mais potente da PEC do ajuste fiscal
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/corte-de-20-de-beneficios-pode-se-transformar-na-medida-mais-potente-da-pec-do-ajuste-fiscal.shtml)_
+
