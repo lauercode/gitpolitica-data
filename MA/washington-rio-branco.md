@@ -281,3 +281,6 @@
 - **[2026-12-12 12:00 UTC]** Contratação de banca do concurso da Câmara de Rio Branco é alvo de apuração do MP
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/12/contratacao-de-banca-do-concurso-da-camara-de-rio-branco-e-alvo-de-apuracao-do-mp.ghtml)_
 
+- **[2026-12-12 19:36 UTC]** Abastecimento de água é normalizado após problemas na captação da ETA I em Rio Branco, diz Saerb
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/12/abastecimento-de-agua-e-normalizado-apos-problemas-na-captacao-da-eta-i-em-rio-branco.ghtml)_
+
