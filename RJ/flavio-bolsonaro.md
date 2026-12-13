@@ -11359,3 +11359,6 @@
 - **[2026-12-12 11:23 UTC]** Em encontro com Valdemar, Flávio e Eduardo defendem PL mais ideológico
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/12/valdemar-encontra-eduardo-e-flavio-nos-eua-em-meio-a-racha-no-pl.ghtml)_
 
+- **[2026-12-12 21:37 UTC]** Michelle responde a cobrança de Flávio sobre não apoiar Rogério Marinho: 'Minha aliança é com meu marido'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/michelle-responde-a-cobranca-de-flavio-sobre-nao-apoiar-rogerio-marinho-minha-alianca-e-com-meu-marido.shtml)_
+
