@@ -281,3 +281,6 @@
 - **[2026-12-11 22:00 UTC]** Novo premiê é promessa frágil de mudança em Israel
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/opiniao/2026/12/novo-premie-e-promessa-fragil-de-mudanca-em-israel.shtml)_
 
+- **[2026-12-13 09:02 UTC]** Novo livro de 'Gossip Girl' sobre Blair ganha detalhes e conta com escândalo de Chuck Bass
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/cinema-e-series/2026/12/novo-livro-de-gossip-girl-sobre-blair-ganha-detalhes-e-conta-com-escandalo-de-chuck-bass.shtml)_
+
