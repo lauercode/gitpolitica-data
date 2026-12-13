@@ -1016,3 +1016,6 @@
 - **[2026-12-11 17:44 UTC]** Van Hattem diz que Alcolumbre prometeu procurar Cármen Lúcia para tentar adiar julgamento
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/van-hattem-diz-que-alcolumbre-prometeu-procurar-carmen-lucia-para-tentar-adiar-julgamento/)_
 
+- **[2026-12-12 17:00 UTC]** Alcolumbre reconhece Senado como instituição científica e abre caminho para despesas fora do arcabouço
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/alcolumbre-reconhece-senado-como-instituicao-cientifica-e-abre-caminho-para-despesas-fora-do-arcabouco.shtml)_
+
