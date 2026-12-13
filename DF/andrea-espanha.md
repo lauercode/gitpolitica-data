@@ -506,3 +506,6 @@
 - **[2026-12-12 08:51 UTC]** Líder independentista catalão Carles Puigdemont retorna à Espanha após 9 anos de exílio
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/agencia/lider-independentista-catalao-carles-puigdemont-retorna-a-espanha-apos-9-anos-de-exilio/)_
 
+- **[2026-12-13 00:16 UTC]** Depois de eliminar a Seleção Brasileira, Espanha e França voltam a se enfrentar na final da SSL Gold Cup
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/depois-de-eliminar-a-selecao-brasileira-espanha-e-franca-voltam-a-se-enfrentar-na-final-da-ssl-gold-cup/)_
+
