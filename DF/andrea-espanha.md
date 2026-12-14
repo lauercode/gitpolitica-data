@@ -512,3 +512,6 @@
 - **[2026-12-13 15:56 UTC]** Itália derrota a Espanha e se sagra campeã mundial sub-17
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/italia-derrota-a-espanha-e-se-sagra-campea-mundial-sub-17.shtml)_
 
+- **[2026-12-13 17:50 UTC]** Espanha é campeã mundial também na vela e supera França em decisão no Rio
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/espanha-e-campea-mundial-tambem-na-vela-e-supera-franca-em-decisao-no-rio/)_
+
