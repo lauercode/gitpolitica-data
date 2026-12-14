@@ -44,3 +44,6 @@
 - **[2026-12-12 18:26 UTC]** Fundador da Reag diz à PF que fez empréstimo a filha de Jaques Wagner a pedido de Augusto Lima
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/12/fundador-da-reag-diz-a-pf-que-fez-emprestimo-a-filha-de-jaques-wagner-a-pedido-de-augusto-lima.ghtml)_
 
+- **[2026-12-14 19:35 UTC]** Fundador da Reag diz que Augusto Lima pediu ingressos em camarote de show de Taylor Swift para 'agradar' ACM Neto e Jaques Wagner
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/14/fundador-da-reag-diz-que-augusto-lima-pediu-ingressos-para-show-de-taylor-swift-para-agradar-acm-e-wagner.ghtml)_
+
