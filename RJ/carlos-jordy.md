@@ -47,3 +47,6 @@
 - **[2026-11-07 13:18 UTC]** Moraes barra visitas de Gayer, Van Hattem e Jordy a Filipe Martins
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/moraes-barra-visitas-de-gayer-van-hattem-e-jordy-a-filipe-martins/)_
 
+- **[2026-12-13 23:41 UTC]** Jordy diz que vitória de Marinho pode destravar impeachment de ministros do STF
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/jordy-diz-que-vitoria-de-marinho-pode-destravar-impeachment-de-ministros-do-stf/)_
+
