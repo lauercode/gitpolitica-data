@@ -479,3 +479,6 @@
 - **[2026-12-14 16:59 UTC]** Confira a programação da posse de Vicentinho Júnior no governo do Tocantins
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/14/confira-a-programacao-da-posse-de-vicentinho-junior-no-governo-do-tocantins.ghtml)_
 
+- **[2026-12-14 13:38 UTC]** Escala 5x2: veja como empresas do Tocantins estão se preparando para mudança
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/14/escala-5x2-veja-como-empresas-do-tocantins-estao-se-preparando-para-mudanca.ghtml)_
+
