@@ -263,3 +263,6 @@
 - **[2026-12-14 17:30 UTC]** Gilmar rejeita ação do PL contra “orçamento paralelo” de Lula
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-rejeita-acao-do-pl-contra-orcamento-paralelo-de-lula/)_
 
+- **[2026-12-14 13:06 UTC]** Mendonça antecipa oposição à proposta de Gilmar contra policiais no STF
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/mendonca-antecipa-oposicao-a-proposta-de-gilmar-contra-policiais-no-stf/)_
+
