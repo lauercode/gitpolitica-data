@@ -485,3 +485,6 @@
 - **[2026-12-14 09:00 UTC]** Tocantins deve registrar pancadas de chuva e temperatura de até 35ºC durante a semana; veja a previsão
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/14/tocantins-deve-registrar-pancadas-de-chuva-e-temperatura-de-ate-35oc-durante-a-semana-veja-a-previsao.ghtml)_
 
+- **[2026-12-14 18:57 UTC]** Com quatro novos hotéis, Hilton dá primeiros passos na Paraíba,  no Ceará e no Tocantins
+  _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/14/com-quatro-novos-hoteis-hilton-da-primeiros-passos-na-paraiba-no-ceara-e-no-tocantins.ghtml)_
+
