@@ -221,3 +221,6 @@
 - **[2026-12-14 15:48 UTC]** Sergio Moro anuncia últimos nomes para o secretariado do governo do Paraná em 2027; veja quem são
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/14/sergio-moro-anuncia-ultimos-nomes-parana-veja-quem-sao.ghtml)_
 
+- **[2026-12-14 20:26 UTC]** Sergio Moro completa escolha de secretariado do Paraná, entre eles a própria esposa, e comenta: 'Pessoas muito preparadas e técnicas'; veja lista de nomes
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/14/lista-secretarios-estaduais-governo-parana-sergio-moro-2027.ghtml)_
+
