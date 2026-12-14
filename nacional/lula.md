@@ -2942,3 +2942,6 @@
 - **[2026-12-13 12:10 UTC]** Lula embarca neste domingo para o G20 nos EUA; presidente terá reuniões com Xi Jinping e sindicalistas americanos
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/13/lula-embarca-neste-domingo-para-o-g20-nos-eua-presidente-tera-reunioes-com-xi-jinping-e-sindicalistas-americanos.ghtml)_
 
+- **[2026-12-14 17:04 UTC]** G20: leia o discurso do presidente Lula na íntegra
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/14/g20-veja-discurso-do-presidente-lula-na-integra.ghtml)_
+
