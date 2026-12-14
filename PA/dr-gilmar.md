@@ -272,3 +272,6 @@
 - **[2026-12-14 16:41 UTC]** Gilmar vota e STF tem maioria para vetar delegados da PF em gabinetes de ministros
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/14/gilmar-vota-e-stf-tem-maioria-para-vetar-delegados-da-pf-em-gabinetes-de-ministros.ghtml)_
 
+- **[2026-12-14 13:36 UTC]** Gilmar pede ação imediata de Fachin contra delegados em gabinetes e alerta para criação de ‘milícias’ no STF
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/gilmar-pede-acao-imediata-de-fachin-contra-delegados-em-gabinetes-e-alerta-para-criacao-de-milicias-no-stf/)_
+
