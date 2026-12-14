@@ -518,3 +518,6 @@
 - **[2026-12-14 13:03 UTC]** Vox participará de transição de poder na Espanha a convite de Feijóo
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/mundo/vox-participara-de-transicao-de-poder-na-espanha-a-convite-de-feijoo/)_
 
+- **[2026-12-14 18:00 UTC]** Espanha conquista o título da Copa do Mundo de vela no Rio de Janeiro
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/espanha-conquista-titulo-da-copa-do-mundo-de-vela-no-rio-de-janeiro)_
+
