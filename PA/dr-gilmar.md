@@ -260,3 +260,6 @@
 - **[2026-12-11 13:22 UTC]** STF começa a julgar proposta de Gilmar para barrar ‘pautas-bomba’ do Congresso
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/stf-comeca-a-julgar-proposta-de-gilmar-para-barrar-pautas-bomba-do-congresso/)_
 
+- **[2026-12-14 17:30 UTC]** Gilmar rejeita ação do PL contra “orçamento paralelo” de Lula
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-rejeita-acao-do-pl-contra-orcamento-paralelo-de-lula/)_
+
