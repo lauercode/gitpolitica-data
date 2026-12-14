@@ -2957,3 +2957,6 @@
 - **[2026-12-14 15:59 UTC]** Lula convida Cristina Kirchner e deve chamar todos os ex-presidentes da Argentina para posse, mas ignora Milei
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/lula-convida-cristina-kirchner-e-deve-chamar-todos-os-ex-presidentes-da-argentina-para-posse.shtml)_
 
+- **[2026-12-14 20:50 UTC]** ‘Amigo, gigante e guerreiro', diz presidente Lula ao lamentar a morte de Raoni
+  _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/14/amigo-gigante-e-guerreiro-diz-presidente-lula-ao-lamentar-a-morte-de-raoni.ghtml)_
+
