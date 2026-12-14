@@ -38,3 +38,6 @@
 - **[2026-10-25 20:17 UTC]** Lorenzo Pazolini (Republicanos) é eleito governador do Espírito Santo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/lorenzo-pazolini-republicanos-e-eleito-governador-do-espirito-santo-projeta-datafolha.shtml)_
 
+- **[2026-12-14 14:44 UTC]** Governador eleito do ES, Lorenzo Pazolini recebe ameaça de morte no X e polícia cumpre mandado em Vila Velha
+  _fonte: [G1 - Política:](https://g1.globo.com/es/espirito-santo/noticia/2026/12/14/governador-eleito-do-es-lorenzo-pazolini-recebe-ameaca-de-morte-no-x-e-policia-cumpre-mandado-em-vila-velha.ghtml)_
+
