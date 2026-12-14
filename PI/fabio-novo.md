@@ -302,3 +302,6 @@
 - **[2026-12-14 08:09 UTC]** Novo governo de Israel cria comissão para investigar falhas do 7 de Outubro
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/novo-governo-de-israel-cria-comissao-para-investigar-falhas-do-7-de-outubro.shtml)_
 
+- **[2026-12-14 14:26 UTC]** Novo acordo da AstraZeneca pode impulsionar avanço em mercado de alto crescimento
+  _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/14/novo-acordo-da-astrazeneca-pode-impulsionar-avano-em-mercado-de-alto-crescimento.ghtml)_
+
