@@ -17,3 +17,6 @@
 - **[2026-12-06 18:24 UTC]** Marta se emociona em painel da Globo na CCXP: 'Ainda não caiu a ficha'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/marta-se-emociona-em-painel-da-globo-na-ccxp-ainda-nao-caiu-a-ficha.shtml)_
 
+- **[2026-12-14 09:42 UTC]** Filme sobre a jogadora Marta, com Alice Carvalho, ganha trailer; veja
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/filme-sobre-a-jogadora-marta-com-alice-carvalho-ganha-trailer-veja.shtml)_
+
