@@ -131,3 +131,6 @@
 - **[2026-12-11 22:47 UTC]** Concurso da Prefeitura de Sousa, no Sertão, oferece 45 vagas para professores com salário de R$ 5,3 mil
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/11/concurso-da-prefeitura-de-sousa-no-sertao-oferece-45-vagas-para-professores-com-salario-de-r-53-mil.ghtml)_
 
+- **[2026-12-13 20:29 UTC]** Drone é interceptado ao lançar pacote em presídio de Cajazeiras, no Sertão da Paraíba
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/13/drone-e-interceptado-ao-lancar-pacote-em-presidio-de-cajazeiras-no-sertao-da-paraiba.ghtml)_
+
