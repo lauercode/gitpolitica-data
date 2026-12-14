@@ -44,3 +44,6 @@
 - **[2026-10-30 14:27 UTC]** Senador reeleito Rogério Carvalho fala sobre prioridades para Sergipe no novo governo Lula
   _fonte: [G1 - Regiões: Sergipe](https://g1.globo.com/se/sergipe/eleicoes/2026/noticia/2026/10/30/senador-reeleito-rogerio-carvalho-fala-sobre-prioridades-para-sergipe-no-novo-governo-lula.ghtml)_
 
+- **[2026-12-14 12:05 UTC]** Rogério Carvalho afirma que PT deve lançar candidatura própria à Prefeitura de Aracaju em 2028
+  _fonte: [G1 - Regiões: Sergipe](https://g1.globo.com/se/sergipe/noticia/2026/12/14/rogerio-carvalho-afirma-que-pt-deve-lancar-candidatura-propria-a-prefeitura-de-aracaju-em-2028.ghtml)_
+
