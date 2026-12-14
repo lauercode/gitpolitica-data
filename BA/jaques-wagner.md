@@ -98,3 +98,6 @@
 - **[2026-12-12 18:26 UTC]** Fundador da Reag diz à PF que fez empréstimo a filha de Jaques Wagner a pedido de Augusto Lima
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/12/fundador-da-reag-diz-a-pf-que-fez-emprestimo-a-filha-de-jaques-wagner-a-pedido-de-augusto-lima.ghtml)_
 
+- **[2026-12-14 17:00 UTC]** Ex-dono da Reag diz à PF ter emprestado US$ 100 mil para filha de Jaques Wagner
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/ex-dono-da-reag-diz-a-pf-ter-emprestado-us-100-mil-para-filha-de-jaques-wagner.shtml)_
+
