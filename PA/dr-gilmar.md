@@ -269,3 +269,6 @@
 - **[2026-12-14 10:13 UTC]** Mendonça suspende votação de proposta de Gilmar para barrar policiais em gabinetes do STF
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/mendonca-suspende-votacao-de-proposta-de-gilmar-para-barrar-policiais-em-gabinetes/)_
 
+- **[2026-12-14 16:41 UTC]** Gilmar vota e STF tem maioria para vetar delegados da PF em gabinetes de ministros
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/14/gilmar-vota-e-stf-tem-maioria-para-vetar-delegados-da-pf-em-gabinetes-de-ministros.ghtml)_
+
