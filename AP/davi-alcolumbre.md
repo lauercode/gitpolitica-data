@@ -1025,3 +1025,6 @@
 - **[2026-12-14 11:06 UTC]** Vorcaro marcou encontro com Moraes e chamou Alcolumbre e Pacheco 1 mês antes de ser preso, diz portal
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/vorcaro-marcou-encontro-com-moraes-e-chamou-alcolumbre-e-pacheco-1-mes-antes-de-ser-preso-diz-portal.shtml)_
 
+- **[2026-12-14 19:36 UTC]** 'Lacuna difícil de preencher' e 'legado de coragem': Motta e Alcolumbre lamentam morte de Raoni
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/14/repercussao-morte-raoni-presidentes-poderes.ghtml)_
+
