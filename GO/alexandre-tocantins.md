@@ -476,3 +476,6 @@
 - **[2026-12-14 18:16 UTC]** Mais de 175 mil proprietários de veículos têm IPVA 2026 atrasado no Tocantins; veja como regularizar
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/14/mais-de-175-mil-proprietarios-de-veiculos-tem-ipva-2026-atrasado-no-tocantins-veja-como-regularizar.ghtml)_
 
+- **[2026-12-14 16:59 UTC]** Confira a programação da posse de Vicentinho Júnior no governo do Tocantins
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/14/confira-a-programacao-da-posse-de-vicentinho-junior-no-governo-do-tocantins.ghtml)_
+
