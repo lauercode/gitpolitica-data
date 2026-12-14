@@ -14,3 +14,6 @@
 - **[2026-11-06 15:57 UTC]** Duda Salabert propõe considerar horário de almoço como tempo de trabalho remunerado
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/cartaexpressa/duda-salabert-propoe-considerar-horario-de-almoco-como-tempo-de-trabalho-remunerado/)_
 
+- **[2026-12-14 15:06 UTC]** Deputada Duda Salabert ministra palestra sobre direitos humanos e democracia no Acre
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/14/deputada-duda-salabert-ministra-palestra-sobre-direitos-humanos-e-democracia-no-acre.ghtml)_
+
