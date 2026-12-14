@@ -290,3 +290,6 @@
 - **[2026-12-13 08:00 UTC]** Com medo de assaltos, motociclista transforma moto em atração rosa em Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/13/com-medo-de-assaltos-motociclista-transforma-moto-em-atracao-rosa-em-rio-branco.ghtml)_
 
+- **[2026-12-13 20:39 UTC]** Conheça a vereadora eleita para comandar a Câmara de Rio Branco após 26 anos sem mulheres na presidência
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/13/conheca-a-vereadora-eleita-para-comandar-a-camara-de-rio-branco.ghtml)_
+
