@@ -188,3 +188,6 @@
 - **[2026-12-09 10:46 UTC]** Celina Leão propõe privatização ou venda do BRB à União após rombo
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-12/celina-leao-propoe-privatizacao-ou-venda-do-brb-uniao-apos-rombo)_
 
+- **[2026-12-14 20:53 UTC]** Após reunião com Durigan e Trabuco, Celina Leão diz que 'solução definitiva' para o BRB está encaminhada
+  _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/14/apos-reuniao-com-durigan-e-trabuco-celina-leao-diz-que-solucao-definitiva-para-o-brb-esta-encaminhada.ghtml)_
+
