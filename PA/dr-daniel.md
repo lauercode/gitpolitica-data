@@ -83,3 +83,6 @@
 - **[2026-12-13 20:28 UTC]** Dr. Daniel anuncia Leila Freire como nova secretária de Educação do Pará
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/13/dr-daniel-anuncia-leila-freire-como-nova-secretaria-de-educacao-do-para.ghtml)_
 
+- **[2026-12-14 21:36 UTC]** Dr. Daniel anuncia jornalista Inara Soares para comandar Secretaria de Comunicação do Pará
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/14/dr-daniel-anuncia-jornalista-inara-soares-para-comandar-secretaria-de-comunicacao-do-para.ghtml)_
+
