@@ -2948,3 +2948,6 @@
 - **[2026-12-14 09:57 UTC]** Lula e Trump: as arestas entre os presidentes que irão se encontrar no G20
   _fonte: [G1 - Política:](https://g1.globo.com/mundo/noticia/2026/12/14/lula-e-trump-as-arestas-entre-os-presidentes-que-irao-se-encontrar-no-g20.ghtml)_
 
+- **[2026-12-14 14:14 UTC]** Leia na íntegra pesquisa que mostra Lula como o 4º presidente mais popular da América do Sul
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/cartaexpressa/leia-na-integra-pesquisa-que-mostra-lula-como-o-4o-presidente-mais-popular-da-america-do-sul/)_
+
