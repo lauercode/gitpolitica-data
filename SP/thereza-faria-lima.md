@@ -80,3 +80,6 @@
 - **[2026-12-08 10:00 UTC]** 'Cortar R$ 3 trilhões em dez anos': ajuste fiscal defendido pela Faria Lima prevê revisão de benefícios e mudanças em educação e saúde
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cx30grqp6qm6o?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-14 19:53 UTC]** O ajuste fiscal que a Faria Lima quer, mas que a política não permite
+  _fonte: [Gazeta do Povo - Congresso Nacional](https://www.gazetadopovo.com.br/vozes/guilherme-macalossi/o-ajuste-fiscal-que-a-faria-lima-quer-mas-que-a-politica-nao-permite/)_
+
