@@ -1022,3 +1022,6 @@
 - **[2026-12-13 00:00 UTC]** Apoio popular ao impeachment de Moraes em reduto eleitoral de Lula ameaça Alcolumbre no Senado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/apoio-popular-ao-impeachment-de-moraes-em-reduto-eleitoral-de-lula-ameaca-alcolumbre-no-senado/)_
 
+- **[2026-12-14 11:06 UTC]** Vorcaro marcou encontro com Moraes e chamou Alcolumbre e Pacheco 1 mês antes de ser preso, diz portal
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/vorcaro-marcou-encontro-com-moraes-e-chamou-alcolumbre-e-pacheco-1-mes-antes-de-ser-preso-diz-portal.shtml)_
+
