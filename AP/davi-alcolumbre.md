@@ -1028,3 +1028,6 @@
 - **[2026-12-14 19:36 UTC]** 'Lacuna difícil de preencher' e 'legado de coragem': Motta e Alcolumbre lamentam morte de Raoni
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/14/repercussao-morte-raoni-presidentes-poderes.ghtml)_
 
+- **[2026-12-14 20:10 UTC]** Alcolumbre mira brecha no regimento para barrar vitória de Marinho na eleição do Senado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/alcolumbre-mira-brecha-no-regimento-para-barrar-vitoria-de-marinho-na-eleicao-do-senado/)_
+
