@@ -2951,3 +2951,6 @@
 - **[2026-12-14 14:14 UTC]** Leia na íntegra pesquisa que mostra Lula como o 4º presidente mais popular da América do Sul
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/cartaexpressa/leia-na-integra-pesquisa-que-mostra-lula-como-o-4o-presidente-mais-popular-da-america-do-sul/)_
 
+- **[2026-12-14 18:13 UTC]** Lula convida presidente do partido de Tarcísio de Freitas para ministério
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-convida-presidente-do-partido-de-tarcisio-de-freitas-para-ministerio.shtml)_
+
