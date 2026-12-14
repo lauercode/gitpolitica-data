@@ -2945,3 +2945,6 @@
 - **[2026-12-14 17:04 UTC]** G20: leia o discurso do presidente Lula na íntegra
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/14/g20-veja-discurso-do-presidente-lula-na-integra.ghtml)_
 
+- **[2026-12-14 09:57 UTC]** Lula e Trump: as arestas entre os presidentes que irão se encontrar no G20
+  _fonte: [G1 - Política:](https://g1.globo.com/mundo/noticia/2026/12/14/lula-e-trump-as-arestas-entre-os-presidentes-que-irao-se-encontrar-no-g20.ghtml)_
+
