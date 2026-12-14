@@ -29,3 +29,6 @@
 - **[2026-10-27 17:04 UTC]** Flávio Bolsonaro é comparado a Marco Aurélio, de 'Vale Tudo', após fuga
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/10/flavio-bolsonaro-e-comparado-a-marco-aurelio-de-vale-tudo-apos-fuga-do-pais.shtml)_
 
+- **[2026-12-14 18:10 UTC]** Marco Aurélio, do Prerrogativas, vira favorito para Ministério da Justiça, dizem aliados de Lula
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/marco-aurelio-do-prerrogativas-vira-favorito-para-ministerio-da-justica-dizem-aliados-de-lula.shtml)_
+
