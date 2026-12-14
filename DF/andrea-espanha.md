@@ -515,3 +515,6 @@
 - **[2026-12-13 17:50 UTC]** Espanha é campeã mundial também na vela e supera França em decisão no Rio
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/espanha-e-campea-mundial-tambem-na-vela-e-supera-franca-em-decisao-no-rio/)_
 
+- **[2026-12-14 13:03 UTC]** Vox participará de transição de poder na Espanha a convite de Feijóo
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/mundo/vox-participara-de-transicao-de-poder-na-espanha-a-convite-de-feijoo/)_
+
