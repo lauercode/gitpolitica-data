@@ -68,3 +68,6 @@
 - **[2026-12-10 21:59 UTC]** Temporal e ventos derrubam árvores e provocam estragos em Palmas
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/10/temporal-e-ventos-derrubam-arvores-e-provocam-estragos-em-palmas.ghtml)_
 
+- **[2026-12-14 16:30 UTC]** Temporal destrói casa, deixa ilhados e mobiliza assistência para mais de 60 famílias no Oeste de SC
+  _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/14/temporal-destroi-casa-deixa-ilhados-assistencia-oeste-sc-veja-previsao.ghtml)_
+
