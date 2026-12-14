@@ -218,3 +218,6 @@
 - **[2026-12-10 11:45 UTC]** Plano de privatização da Celepar será revisto, diz Sergio Moro
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/plano-de-privatizacao-da-celepar-sera-revisto-diz-sergio-moro.shtml)_
 
+- **[2026-12-14 15:48 UTC]** Sergio Moro anuncia últimos nomes para o secretariado do governo do Paraná em 2027; veja quem são
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/14/sergio-moro-anuncia-ultimos-nomes-parana-veja-quem-sao.ghtml)_
+
