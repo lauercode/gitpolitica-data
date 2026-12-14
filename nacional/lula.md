@@ -2954,3 +2954,6 @@
 - **[2026-12-14 18:13 UTC]** Lula convida presidente do partido de Tarcísio de Freitas para ministério
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-convida-presidente-do-partido-de-tarcisio-de-freitas-para-ministerio.shtml)_
 
+- **[2026-12-14 15:59 UTC]** Lula convida Cristina Kirchner e deve chamar todos os ex-presidentes da Argentina para posse, mas ignora Milei
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/lula-convida-cristina-kirchner-e-deve-chamar-todos-os-ex-presidentes-da-argentina-para-posse.shtml)_
+
