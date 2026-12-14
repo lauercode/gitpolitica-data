@@ -296,3 +296,6 @@
 - **[2026-12-13 20:08 UTC]** Novo premiê de Israel prepara primeiro encontro com Trump
   _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/13/novo-premie-de-israel-prepara-primeiro-encontro-com-trump.ghtml)_
 
+- **[2026-12-14 13:35 UTC]** Novo relatório da Receita do Orçamento de 2027 prevê acréscimo total de R$ 52,2 bilhões
+  _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1329027-novo-relatorio-da-receita-do-orcamento-de-2027-preve-acrescimo-total-de-r-522-bilhoes)_
+
