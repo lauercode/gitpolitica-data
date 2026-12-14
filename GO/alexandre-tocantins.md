@@ -482,3 +482,6 @@
 - **[2026-12-14 13:38 UTC]** Escala 5x2: veja como empresas do Tocantins estão se preparando para mudança
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/14/escala-5x2-veja-como-empresas-do-tocantins-estao-se-preparando-para-mudanca.ghtml)_
 
+- **[2026-12-14 09:00 UTC]** Tocantins deve registrar pancadas de chuva e temperatura de até 35ºC durante a semana; veja a previsão
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/14/tocantins-deve-registrar-pancadas-de-chuva-e-temperatura-de-ate-35oc-durante-a-semana-veja-a-previsao.ghtml)_
+
