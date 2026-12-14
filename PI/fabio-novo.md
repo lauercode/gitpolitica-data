@@ -305,3 +305,6 @@
 - **[2026-12-14 14:26 UTC]** Novo acordo da AstraZeneca pode impulsionar avanço em mercado de alto crescimento
   _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/14/novo-acordo-da-astrazeneca-pode-impulsionar-avano-em-mercado-de-alto-crescimento.ghtml)_
 
+- **[2026-12-14 12:31 UTC]** Novo governo de Israel abre investigação sobre falhas em ataques de 7 de Outubro
+  _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/14/novo-governo-de-israel-abre-investigacao-sobre-falhas-em-ataques-de-7-de-outubro.ghtml)_
+
