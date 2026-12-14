@@ -293,3 +293,6 @@
 - **[2026-12-13 12:44 UTC]** Novo chanceler de Israel evoca ‘tragédia humana’ em Gaza, mas rejeita estado palestino ‘nos próximos anos’
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/agencia/novo-chanceler-de-israel-evoca-tragedia-humana-em-gaza-mas-rejeita-estado-palestino-nos-proximos-anos/)_
 
+- **[2026-12-13 20:08 UTC]** Novo premiê de Israel prepara primeiro encontro com Trump
+  _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/13/novo-premie-de-israel-prepara-primeiro-encontro-com-trump.ghtml)_
+
