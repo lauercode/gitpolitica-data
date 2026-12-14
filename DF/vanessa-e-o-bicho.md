@@ -32,3 +32,6 @@
 - **[2026-12-11 21:30 UTC]** Bicho-preguiça é resgatado após circular entre carros em via de João Pessoa; VÍDEO
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/11/bicho-preguica-e-resgatado-apos-circular-entre-carros-em-via-de-joao-pessoa-video.ghtml)_
 
+- **[2026-12-13 17:26 UTC]** Bicho-preguiça é resgatado por agentes da Polícia Militar na zona norte de São Paulo
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/bichos/2026/12/bicho-preguica-e-resgatado-por-agentes-da-policia-militar-na-zona-norte-de-sao-paulo.shtml)_
+
