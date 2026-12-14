@@ -407,3 +407,6 @@
 - **[2026-12-12 01:52 UTC]** Janones é homenageado com Medalha Rui Barbosa
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/janones-e-homenageado-com-medalha-rui-barbosa/)_
 
+- **[2026-12-13 19:47 UTC]** Lula chama de imbecil jornalista que criticou canal de WhatsApp comandado por Janones
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-chama-de-imbecil-jornalista-que-criticou-canal-de-whatsapp-comandado-por-janones.shtml)_
+
