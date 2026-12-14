@@ -230,3 +230,6 @@
 - **[2026-12-01 20:18 UTC]** Após nomeação de Alckmin, Tarcísio diz que SP superou era em que facção desafiava o Estado
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/01/apos-nomeacao-de-alckmin-tarcisio-diz-que-sp-superou-era-em-que-faccao-desafiava-o-estado.ghtml)_
 
+- **[2026-12-14 16:57 UTC]** Tarcísio remaneja R$ 1 bilhão para cobrir Previdência e pagar 13º de aposentados em SP
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/com-deficit-tarcisio-remaneja-r-1-bilhao-para-previdencia-pagar-13o-de-aposentados-em-sp.shtml)_
+
