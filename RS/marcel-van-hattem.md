@@ -161,3 +161,6 @@
 - **[2026-12-11 17:44 UTC]** Van Hattem diz que Alcolumbre prometeu procurar Cármen Lúcia para tentar adiar julgamento
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/van-hattem-diz-que-alcolumbre-prometeu-procurar-carmen-lucia-para-tentar-adiar-julgamento/)_
 
+- **[2026-12-14 13:10 UTC]** Às vésperas de julgamento no STF, Van Hattem diz que povo sem parlamento livre 'é povo escravo'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/as-vesperas-de-julgamento-no-stf-van-hatten-diz-que-povo-sem-parlamento-livre-e-povo-escravo.shtml)_
+
