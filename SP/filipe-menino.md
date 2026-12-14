@@ -155,3 +155,6 @@
 - **[2026-12-09 16:53 UTC]** Menino que se engasgou com milho de pipoca tem procedimento adiado para tratar pneumonia no Acre
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/09/menino-que-engasgou-com-milho-de-pipoca-tem-cirurgia-adiada-para-tratar-pneumonia-no-acre.ghtml)_
 
+- **[2026-12-14 12:45 UTC]** Menino de 11 anos é morto com tiro no peito na zona rural de Quebrangulo, em Alagoas
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/14/menino-de-11-anos-e-morto-com-tiro-no-peito-na-zona-rural-de-quebrangulo-em-alagoas.ghtml)_
+
