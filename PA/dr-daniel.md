@@ -80,3 +80,6 @@
 - **[2026-12-11 18:03 UTC]** Dr. Daniel anuncia advogada Tatyane Amaral como nova diretora do Detran-PA
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/11/dr-daniel-anuncia-advogada-tatyane-amaral-como-nova-diretora-do-detran-pa.ghtml)_
 
+- **[2026-12-13 20:28 UTC]** Dr. Daniel anuncia Leila Freire como nova secretária de Educação do Pará
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/13/dr-daniel-anuncia-leila-freire-como-nova-secretaria-de-educacao-do-para.ghtml)_
+
