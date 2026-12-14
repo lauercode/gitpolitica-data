@@ -509,3 +509,6 @@
 - **[2026-12-13 00:16 UTC]** Depois de eliminar a Seleção Brasileira, Espanha e França voltam a se enfrentar na final da SSL Gold Cup
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/depois-de-eliminar-a-selecao-brasileira-espanha-e-franca-voltam-a-se-enfrentar-na-final-da-ssl-gold-cup/)_
 
+- **[2026-12-13 15:56 UTC]** Itália derrota a Espanha e se sagra campeã mundial sub-17
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/italia-derrota-a-espanha-e-se-sagra-campea-mundial-sub-17.shtml)_
+
