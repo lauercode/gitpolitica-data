@@ -14,3 +14,6 @@
 - **[2026-12-03 00:02 UTC]** Kaio Jorge celebra recuperação de lesão e termina temporada em alto nível pelo Cruzeiro: “Foi muito difícil”
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/kaio-jorge-celebra-recuperacao-de-lesao-e-termina-temporada-em-alto-nivel-pelo-cruzeiro-foi-muito-dificil/)_
 
+- **[2026-12-13 18:06 UTC]** Possível dupla de ataque do Cruzeiro em 2027, Kaio Jorge e Gabigol empatam em gols na temporada
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/possivel-dupla-de-ataque-do-cruzeiro-em-2027-kaio-jorge-e-gabigol-empatam-em-gols-na-temporada/)_
+
