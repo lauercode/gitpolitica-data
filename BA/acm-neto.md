@@ -68,3 +68,6 @@
 - **[2026-10-07 14:56 UTC]** ACM Neto anuncia apoio a Flávio Bolsonaro e fala em mobilizar bases na Bahia
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/acm-neto-anuncia-apoio-a-flavio-bolsonaro-e-fala-em-mobilizar-bases-na-bahia.shtml)_
 
+- **[2026-12-14 19:35 UTC]** Fundador da Reag diz que Augusto Lima pediu ingressos em camarote de show de Taylor Swift para 'agradar' ACM Neto e Jaques Wagner
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/14/fundador-da-reag-diz-que-augusto-lima-pediu-ingressos-para-show-de-taylor-swift-para-agradar-acm-e-wagner.ghtml)_
+
