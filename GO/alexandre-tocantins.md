@@ -473,3 +473,6 @@
 - **[2026-12-10 20:08 UTC]** Operação contra tráfico e homicídios cumpre 12 mandados de prisão no Tocantins e na Bahia
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/10/operacao-contra-trafico-de-drogas-e-homicidios-cumpre-12-mandados-de-prisao-no-to-e-em-outros-estados.ghtml)_
 
+- **[2026-12-14 18:16 UTC]** Mais de 175 mil proprietários de veículos têm IPVA 2026 atrasado no Tocantins; veja como regularizar
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/14/mais-de-175-mil-proprietarios-de-veiculos-tem-ipva-2026-atrasado-no-tocantins-veja-como-regularizar.ghtml)_
+
