@@ -299,3 +299,6 @@
 - **[2026-12-14 13:35 UTC]** Novo relatório da Receita do Orçamento de 2027 prevê acréscimo total de R$ 52,2 bilhões
   _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1329027-novo-relatorio-da-receita-do-orcamento-de-2027-preve-acrescimo-total-de-r-522-bilhoes)_
 
+- **[2026-12-14 08:09 UTC]** Novo governo de Israel cria comissão para investigar falhas do 7 de Outubro
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/novo-governo-de-israel-cria-comissao-para-investigar-falhas-do-7-de-outubro.shtml)_
+
