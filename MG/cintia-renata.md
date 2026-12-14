@@ -50,3 +50,6 @@
 - **[2026-11-24 00:32 UTC]** A Fazenda 18: Sérgio está na roça; Fran, Renata e Thaíde disputam Prova do Fazendeiro
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/televisao/a-fazenda-18/2026/11/a-fazenda-18-sergio-esta-na-roca-fran-renata-e-thaide-disputam-prova-do-fazendeiro.shtml)_
 
+- **[2026-12-13 23:28 UTC]** A Fazenda 18: Fran, Maíra, Mayk, Renata e Tina disputam segunda roça especial; vote na enquete
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/televisao/a-fazenda-18/2026/12/a-fazenda-18-fran-maira-mayk-renata-e-tina-disputam-segunda-roca-especial-vote-na-enquete.shtml)_
+
