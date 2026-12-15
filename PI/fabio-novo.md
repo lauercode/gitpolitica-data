@@ -317,3 +317,6 @@
 - **[2026-12-15 10:12 UTC]** Novo ranking da Conmebol define cabeças de chave da Libertadores e Sul-Americana de 2027
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/novo-ranking-da-conmebol-define-cabecas-de-chave-da-libertadores-e-sul-americana-de-2027/)_
 
+- **[2026-12-15 10:03 UTC]** Novo trabalho dos Racionais evoca São Paulo, a cruel e antimeritocrática ‘selva de pedra’
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/blogs/augusto-diniz/novo-trabalho-dos-racionais-evoca-sao-paulo-a-cruel-e-antimeritocratica-selva-de-pedra/)_
+
