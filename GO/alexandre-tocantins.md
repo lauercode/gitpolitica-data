@@ -497,3 +497,6 @@
 - **[2026-12-14 23:10 UTC]** Fiscalização encontra estruturas precárias e falta de profissionais em abrigos para idosos no Tocantins
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/14/fiscalizacao-encontra-estruturas-precarias-e-falta-de-profissionais-em-abrigos-para-idosos-no-tocantins.ghtml)_
 
+- **[2026-12-15 10:03 UTC]** Previsão do tempo hoje para Bom Jesus do Tocantins (PA): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-bom-jesus-do-tocantins-pa-sol-com-chuva-de-manha-e-diminuicao-de-nuvens-a-tarde-noite-com-muita-nebulosidade.ghtml)_
+
