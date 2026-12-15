@@ -293,3 +293,6 @@
 - **[2026-12-11 22:14 UTC]** Servidores em greve ocupam Secretaria de Saúde de Parauapebas contra terceirização
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/11/servidores-em-greve-ocupam-secretaria-de-saude-de-parauapebas-contra-terceirizacao.ghtml)_
 
+- **[2026-12-15 17:56 UTC]** Saúde de atingidos por crime da Samarco será monitorada por 15 anos
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/saude-de-atingidos-por-crime-da-samarco-sera-monitorada-por-15-anos)_
+
