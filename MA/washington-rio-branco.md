@@ -296,3 +296,6 @@
 - **[2026-12-15 10:39 UTC]** Incêndio atinge Palácio Rio Branco, no centro histórico de Salvador
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/incendio-atinge-palacio-rio-branco-no-centro-historico-de-salvador.shtml)_
 
+- **[2026-12-15 10:02 UTC]** Previsão do tempo hoje para Rio Branco (AC): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-rio-branco-ac-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
