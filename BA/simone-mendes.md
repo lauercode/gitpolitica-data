@@ -11,3 +11,6 @@
 - **[2026-10-05 14:53 UTC]** Simone Mendes rebate críticas após procedimento no nariz: 'Não fiquei tão feia assim'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/10/simone-mendes-rebate-criticas-apos-procedimento-no-nariz-nao-fiquei-tao-feia-assim.shtml)_
 
+- **[2026-12-15 17:48 UTC]** Simone Mendes e 'Uma Pitada de Açúcar': o que ver na TV e no streaming quarta
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/simone-mendes-e-uma-pitada-de-acucar-o-que-ver-na-tv-e-no-streaming-na-quarta.shtml)_
+
