@@ -29,3 +29,6 @@
 - **[2026-12-04 11:07 UTC]** Agenda de empresas: Prio divulga produção de novembro; Suzano aprova R$ 1,1 bi em proventos
   _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/04/agenda-de-empresas-prio-divulga-producao-de-novembro-suzano-aprova-r-11-em-proventos.ghtml)_
 
+- **[2026-12-15 18:14 UTC]** Suzano espera ano volátil e será 'ainda mais cirúrgica' na alocação de capital, afirma presidente
+  _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/15/suzano-espera-ano-volatil-e-sera-ainda-mais-cirurgica-na-alocacao-de-capital-afirma-presidente.ghtml)_
+
