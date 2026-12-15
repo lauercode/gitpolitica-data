@@ -35,3 +35,6 @@
 - **[2026-12-11 19:38 UTC]** Parque Estadual Rio do Peixe, no oeste de SP, será ampliado em 419 hectares
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/parque-estadual-rio-do-peixe-no-oeste-de-sp-sera-ampliado-em-419-hectares.shtml)_
 
+- **[2026-12-15 10:04 UTC]** Previsão do tempo hoje para Peixe-Boi (PA): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-peixe-boi-pa-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml)_
+
