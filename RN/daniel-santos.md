@@ -32,3 +32,6 @@
 - **[2026-12-02 13:46 UTC]** Governador eleito no PA, Daniel Santos anuncia comitê emergencial para combater incêndios florestais
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/02/governador-eleito-no-pa-daniel-santos-anuncia-comite-emergencial-para-combater-incendios-florestais.ghtml)_
 
+- **[2026-12-15 22:09 UTC]** Governador e vice eleitos do Pará, Daniel Santos e Elayne D'Almeida, são diplomados junto com parlamentares
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/15/governador-e-vice-eleitos-do-para-daniel-santos-e-elayne-dalmeida-sao-diplomados-junto-com-parlamentares.ghtml)_
+
