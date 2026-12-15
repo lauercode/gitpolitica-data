@@ -275,3 +275,6 @@
 - **[2026-12-14 13:36 UTC]** Gilmar pede ação imediata de Fachin contra delegados em gabinetes e alerta para criação de ‘milícias’ no STF
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/gilmar-pede-acao-imediata-de-fachin-contra-delegados-em-gabinetes-e-alerta-para-criacao-de-milicias-no-stf/)_
 
+- **[2026-12-14 12:10 UTC]** Zanin, Gilmar, Moraes e Cármen acompanham Dino para manter prazo de implementação da escala 5x2; placar é 5x0
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/14/julgamento-5x2-stf.ghtml)_
+
