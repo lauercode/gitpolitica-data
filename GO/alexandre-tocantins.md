@@ -494,3 +494,6 @@
 - **[2026-12-15 11:19 UTC]** Tocantins tem aumento de 37% na fila de espera por cirurgias, aponta relatório
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/15/tocantins-tem-aumento-de-37percent-na-fila-de-espera-por-cirurgias-aponta-relatorio.ghtml)_
 
+- **[2026-12-14 23:10 UTC]** Fiscalização encontra estruturas precárias e falta de profissionais em abrigos para idosos no Tocantins
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/14/fiscalizacao-encontra-estruturas-precarias-e-falta-de-profissionais-em-abrigos-para-idosos-no-tocantins.ghtml)_
+
