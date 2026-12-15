@@ -1052,3 +1052,6 @@
 - **[2026-12-15 17:40 UTC]** É papel dele buscar votos, diz Marinho sobre investida de Alcolumbre sobre PL
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/15/e-papel-dele-buscar-votos-diz-marinho-sobre-investida-de-alcolumbre-sobre-pl.ghtml)_
 
+- **[2026-12-15 18:52 UTC]** Alcolumbre indica que pode pautar PEC do fim da reeleição ainda esta semana
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/alcolumbre-indica-que-pode-pautar-pec-do-fim-da-reeleicao-ainda-esta-semana/)_
+
