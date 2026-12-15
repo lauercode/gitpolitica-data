@@ -11,3 +11,6 @@
 - **[2026-12-15 06:45 UTC]** Previsão do tempo hoje para Paraibano (MA): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulosidade
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-paraibano-ma-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml)_
 
+- **[2026-12-14 16:18 UTC]** Paraibano adotado por italianos busca ajuda para encontrar família biológica em João Pessoa
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/14/paraibano-adotado-por-italianos-busca-ajuda-para-encontrar-familia-biologica-em-joao-pessoa.ghtml)_
+
