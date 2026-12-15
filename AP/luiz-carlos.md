@@ -65,3 +65,6 @@
 - **[2026-12-01 14:50 UTC]** Leia íntegra do primeiro discurso de Luiz Carlos Trabuco após escolha como ministro da Fazenda
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/leia-integra-do-primeiro-discurso-de-luiz-carlos-trabuico-apos-nomeacao-como-ministro-da-fazenda.shtml)_
 
+- **[2026-12-15 11:00 UTC]** Luiz Carlos ‘Traxa’: o pacote fiscal de Lula e a conta que pode chegar ao crédito
+  _fonte: [Gazeta do Povo - Governo Federal](https://www.gazetadopovo.com.br/opiniao/artigos/luiz-carlos-traxa-e-o-novo-pacote-fiscal-do-governo-lula/)_
+
