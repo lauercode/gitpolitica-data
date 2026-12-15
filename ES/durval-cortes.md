@@ -32,3 +32,6 @@
 - **[2026-12-08 08:00 UTC]** Cortes do governo Trump na saúde já impactam americanos de baixa renda
   _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/08/cortes-do-governo-trump-na-saude-ja-impactam-americanos-de-baixa-renda.ghtml)_
 
+- **[2026-12-15 06:00 UTC]** Cortes de Trump em ajuda humanitária são ponto sem retorno, diz vice-presidente da Fundação Rockefeller
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/cortes-de-trump-em-ajuda-humanitaria-sao-ponto-sem-retorno-diz-vice-presidente-da-fundacao-rockefeller.shtml)_
+
