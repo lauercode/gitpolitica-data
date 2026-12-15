@@ -1034,3 +1034,6 @@
 - **[2026-12-14 22:26 UTC]** Alckmin se reúne com Motta e Alcolumbre para discutir projeto contra supersalários
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/14/alckmin-se-reune-com-motta-e-alcolumbre-para-discutir-projeto-contra-supersalarios.ghtml)_
 
+- **[2026-12-15 13:19 UTC]** Mensagens de Vorcaro mostram convite a Moraes, Alcolumbre e Pacheco antes da prisão
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/mensagens-vorcaro-convite-moraes-alcolumbre-pacheco-antes-prisao/)_
+
