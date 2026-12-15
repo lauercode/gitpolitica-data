@@ -128,3 +128,6 @@
 - **[2026-12-14 01:13 UTC]** Fux pauta julgamento sobre afastamento de Andrei Rodrigues da PF
   _fonte: [Gazeta do Povo - Congresso Nacional](https://www.gazetadopovo.com.br/cafe-com-a-gazeta/fux-pauta-julgamento-sobre-afastamento-de-andrei-rodrigues-da-pf/)_
 
+- **[2026-12-15 15:42 UTC]** Fux adia análise de afastamento de Andrei, critica ausência de Gilmar e cita deferência a Fachin
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fux-adia-analise-de-afastamento-de-andrei-critica-ausencia-de-gilmar-e-cita-deferencia-a-fachin.shtml)_
+
