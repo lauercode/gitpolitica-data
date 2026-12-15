@@ -164,3 +164,6 @@
 - **[2026-12-14 13:10 UTC]** Às vésperas de julgamento no STF, Van Hattem diz que povo sem parlamento livre 'é povo escravo'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/as-vesperas-de-julgamento-no-stf-van-hatten-diz-que-povo-sem-parlamento-livre-e-povo-escravo.shtml)_
 
+- **[2026-12-15 00:58 UTC]** STF retira de pauta julgamento que pode tornar Marcel van Hattem réu
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/vida-e-cidadania/stf-retira-de-pauta-julgamento-que-pode-tornar-marcel-van-hattem-reu/)_
+
