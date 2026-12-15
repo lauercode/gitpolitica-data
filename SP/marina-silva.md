@@ -110,3 +110,6 @@
 - **[2026-12-12 13:56 UTC]** Marina Silva deve ser ministra do Meio Ambiente
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/12/marina-silva-deve-ser-ministra-do-meio-ambiente.shtml)_
 
+- **[2026-12-15 13:07 UTC]** Marina Silva volta a ser defendida para reassumir Meio Ambiente com morte de Raoni
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/15/marina-silva-volta-a-ser-defendida-para-reassumir-meio-ambiente-com-morte-de-raoni.ghtml)_
+
