@@ -278,3 +278,6 @@
 - **[2026-12-14 12:10 UTC]** Zanin, Gilmar, Moraes e Cármen acompanham Dino para manter prazo de implementação da escala 5x2; placar é 5x0
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/14/julgamento-5x2-stf.ghtml)_
 
+- **[2026-12-15 00:25 UTC]** Em voto duro, Gilmar desafia Fux e acusa Mendonça de extrapolar poderes no STF
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/em-voto-duro-gilmar-desafia-fux-e-acusa-mendonca-de-extrapolar-poderes-no-stf/)_
+
