@@ -524,3 +524,6 @@
 - **[2026-12-15 09:06 UTC]** Espanha reabre na quinta trem de alta velocidade entre Madri e Sevilha após acidente com 69 mortos
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/espanha-reabre-na-quinta-trem-de-alta-velocidade-entre-madri-e-sevilha-apos-acidente-com-69-mortos.shtml)_
 
+- **[2026-12-15 19:39 UTC]** Espanha condena ex-ministro do Interior a 12 anos de prisão em caso de corrupção
+  _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/15/espanha-condena-ex-ministro-do-interior-a-12-anos-de-priso-em-caso-de-corrupo.ghtml)_
+
