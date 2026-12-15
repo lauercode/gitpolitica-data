@@ -491,3 +491,6 @@
 - **[2026-12-15 12:44 UTC]** Últimos dias: concurso da Câmara de Paraíso do Tocantins tem 15 vagas e salários de até R$ 6,2 mil
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/15/ultimos-dias-concurso-da-camara-de-paraiso-do-tocantins-tem-15-vagas-e-salarios-de-ate-r-62-mil.ghtml)_
 
+- **[2026-12-15 11:19 UTC]** Tocantins tem aumento de 37% na fila de espera por cirurgias, aponta relatório
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/15/tocantins-tem-aumento-de-37percent-na-fila-de-espera-por-cirurgias-aponta-relatorio.ghtml)_
+
