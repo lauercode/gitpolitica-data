@@ -11,3 +11,6 @@
 - **[2026-12-12 23:30 UTC]** Lixão de Tomé-Açu: MPPA pede na Justiça o fim do descarte a céu aberto
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/12/mppa-aciona-tome-acu-na-justica-para-encerrar-lixao-a-ceu-aberto-no-municipio.ghtml)_
 
+- **[2026-12-15 05:59 UTC]** Previsão do tempo hoje para Tomé-Açú (PA): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-tome-acu-pa-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml)_
+
