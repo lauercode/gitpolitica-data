@@ -11371,3 +11371,6 @@
 - **[2026-12-14 22:47 UTC]** Moraes nega suspender denúncia contra Flávio por calúnia a Lula; senador negocia acordo com PGR
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/14/moraes-nega-suspender-denuncia-contra-flavio-por-calunia-a-lula-senador-negocia-acordo-com-pgr.ghtml)_
 
+- **[2026-12-15 01:34 UTC]** Moraes nega pedido de Flávio para suspender ação por suposta calúnia contra Lula
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/moraes-nega-pedido-flavio-para-suspender-acao-por-suposta-calunia-contra-lula/)_
+
