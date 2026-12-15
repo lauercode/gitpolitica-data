@@ -554,3 +554,6 @@
 - **[2026-12-15 06:43 UTC]** Previsão do tempo hoje para Ponte Alta do Tocantins (TO): Sol com algumas nuvens; chove rápido durante o dia e à noite
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-ponte-alta-do-tocantins-to-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml)_
 
+- **[2026-12-15 06:43 UTC]** Previsão do tempo hoje para Pindorama do Tocantins (TO): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-pindorama-do-tocantins-to-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml)_
+
