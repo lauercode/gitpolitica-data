@@ -107,3 +107,6 @@
 - **[2026-12-15 15:19 UTC]** PF adia depoimento de Vorcaro sobre relação com Jaques Wagner
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/pf-adia-depoimento-vorcaro-relacao-jaques-wagner/)_
 
+- **[2026-12-15 11:28 UTC]** PF decide adiar depoimento de Vorcaro em investigação sobre Jaques Wagner
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/pf-decide-adiar-depoimento-de-vorcaro-em-investigacao-sobre-jaques-wagner/)_
+
