@@ -172,3 +172,6 @@
 - **[2026-12-13 01:47 UTC]** Michelle responde a cobrança de Flávio sobre não apoiar Rogério Marinho: 'minha aliança é com meu marido'
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/12/michelle-responde-a-cobrana-de-flvio-sobre-no-apoiar-rogrio-marinho-minha-aliana-com-meu-marido.ghtml)_
 
+- **[2026-12-15 17:33 UTC]** Gonet é contra insistência de Rogério Marinho para visitar Bolsonaro
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/gonet-e-contra-insistencia-de-rogerio-marinho-para-visitar-bolsonaro/)_
+
