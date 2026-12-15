@@ -140,3 +140,6 @@
 - **[2026-12-15 13:49 UTC]** Tornozeleira rosa, Via Mar e Secretaria da Mulher: Jorginho Mello faz balanço dos 4 anos e fala de prioridades para 2° mandato
   _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/entrevista-jorginho-mello-bom-dia-santa-catarina.ghtml)_
 
+- **[2026-12-15 19:56 UTC]** Deputados aprovam aumento de 37% no salário de Jorginho Mello, do vice-governador e de secretários
+  _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/deputados-aprovam-aumento-salario-jorginho-mello-vice-secretarios.ghtml)_
+
