@@ -293,3 +293,6 @@
 - **[2026-12-13 20:39 UTC]** Conheça a vereadora eleita para comandar a Câmara de Rio Branco após 26 anos sem mulheres na presidência
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/13/conheca-a-vereadora-eleita-para-comandar-a-camara-de-rio-branco.ghtml)_
 
+- **[2026-12-15 10:39 UTC]** Incêndio atinge Palácio Rio Branco, no centro histórico de Salvador
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/incendio-atinge-palacio-rio-branco-no-centro-historico-de-salvador.shtml)_
+
