@@ -134,3 +134,6 @@
 - **[2026-12-13 20:29 UTC]** Drone é interceptado ao lançar pacote em presídio de Cajazeiras, no Sertão da Paraíba
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/13/drone-e-interceptado-ao-lancar-pacote-em-presidio-de-cajazeiras-no-sertao-da-paraiba.ghtml)_
 
+- **[2026-12-15 10:15 UTC]** Homem é preso suspeito de atirar no irmão após discussão, no Sertão da Paraíba
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/15/homem-e-preso-suspeito-de-atirar-no-irmao-apos-discussao-no-sertao-da-paraiba.ghtml)_
+
