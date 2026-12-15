@@ -14,3 +14,6 @@
 - **[2026-11-11 18:05 UTC]** TJMA realiza mais uma edição do projeto Vagão da Conciliação em trem da Vale no MA
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/11/11/tjma-realiza-mais-uma-edicao-do-projeto-vagao-da-conciliacao-em-trem-da-vale-no-ma.ghtml)_
 
+- **[2026-12-15 06:47 UTC]** Previsão do tempo hoje para Trizidela do Vale (MA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-trizidela-do-vale-ma-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml)_
+
