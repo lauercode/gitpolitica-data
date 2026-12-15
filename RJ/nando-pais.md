@@ -110,3 +110,6 @@
 - **[2026-12-08 09:00 UTC]** Pais trocam festa de 1 ano do filho por campanha para construção de parque em aldeia no Acre
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/08/casal-do-ac-transforma-1o-aniversario-do-filho-em-campanha-por-parque-infantil-em-terra-indigena.ghtml)_
 
+- **[2026-12-15 18:00 UTC]** Pais relatam mais segurança em escolas cívico-militares de SP, mas registros de casos crescem
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/educacao/2026/12/pais-relatam-mais-seguranca-em-escolas-civico-militares-de-sp-mas-registros-de-casos-crescem.shtml)_
+
