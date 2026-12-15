@@ -160,3 +160,6 @@
 - **[2026-10-17 15:43 UTC]** Marcos Rogério (PL) indica 22 nomes para compor a equipe de transição do governo em RO
   _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/10/17/equipe-de-transicao-do-governo-em-ro.ghtml)_
 
+- **[2026-12-15 22:01 UTC]** Marcos Rogério e Rodrigo Camargo são diplomados pelo TRE-RO
+  _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/15/marcos-rogerio-e-rodrigo-camargo-sao-diplomados-pelo-tre-ro.ghtml)_
+
