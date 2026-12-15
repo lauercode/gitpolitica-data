@@ -2960,3 +2960,6 @@
 - **[2026-12-14 20:50 UTC]** ‘Amigo, gigante e guerreiro', diz presidente Lula ao lamentar a morte de Raoni
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/14/amigo-gigante-e-guerreiro-diz-presidente-lula-ao-lamentar-a-morte-de-raoni.ghtml)_
 
+- **[2026-12-15 01:34 UTC]** Moraes nega pedido de Flávio para suspender ação por suposta calúnia contra Lula
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/moraes-nega-pedido-flavio-para-suspender-acao-por-suposta-calunia-contra-lula/)_
+
