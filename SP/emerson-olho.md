@@ -17,3 +17,6 @@
 - **[2026-12-10 13:00 UTC]** Olho da África pode ser muito mais antigo do que se imaginava
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/olho-da-africa-pode-ser-muito-mais-antigo-do-que-se-imaginava.shtml)_
 
+- **[2026-12-15 06:45 UTC]** Previsão do tempo hoje para Olho D'Água das Cunhãs (MA): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-olho-d-agua-das-cunhas-ma-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml)_
+
