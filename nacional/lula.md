@@ -2966,3 +2966,6 @@
 - **[2026-12-15 12:05 UTC]** Moraes mantém ação contra Flávio por calúnia a Lula e manda PGR avaliar acordo
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/moraes-mantem-acao-contra-flavio-por-calunia-a-lula-e-manda-pgr-avaliar-acordo/)_
 
+- **[2026-12-15 16:55 UTC]** Tarcísio diz ser 'absolutamente contra' presidente do Republicanos assumir ministério no governo Lula
+  _fonte: [G1 - Política:](https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/tarcisio-diz-ser-absolutamente-contra-presidente-do-republicanos-assumir-ministerio-no-governo-lula.ghtml)_
+
