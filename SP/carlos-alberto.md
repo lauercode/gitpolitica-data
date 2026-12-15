@@ -32,3 +32,6 @@
 - **[2026-12-10 16:06 UTC]** Carlos Alberto Pinto assume área comercial da PowerOfData
   _fonte: [Valor Econômico](https://valor.globo.com/patrocinado/dino/noticia/2026/12/10/carlos-alberto-pinto-assume-area-comercial-da-powerofdata-1.ghtml)_
 
+- **[2026-12-15 07:37 UTC]** Paulinho Gogó critica direção do SBT após fim de programa de Carlos Alberto
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/televisao/2026/12/paulinho-gogo-critica-direcao-do-sbt-apos-fim-de-programa-de-carlos-alberto.shtml)_
+
