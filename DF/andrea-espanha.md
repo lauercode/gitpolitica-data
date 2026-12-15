@@ -527,3 +527,6 @@
 - **[2026-12-15 19:39 UTC]** Espanha condena ex-ministro do Interior a 12 anos de prisão em caso de corrupção
   _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/15/espanha-condena-ex-ministro-do-interior-a-12-anos-de-priso-em-caso-de-corrupo.ghtml)_
 
+- **[2026-12-15 18:15 UTC]** Lulinha aciona Justiça na Espanha contra blogueiro bolsonarista que filmou condomínio onde mora
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/lulinha-aciona-justica-na-espanha-contra-blogueiro-bolsonarista-que-filmou-condominio-onde-mora/)_
+
