@@ -104,3 +104,6 @@
 - **[2026-12-14 19:35 UTC]** Fundador da Reag diz que Augusto Lima pediu ingressos em camarote de show de Taylor Swift para 'agradar' ACM Neto e Jaques Wagner
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/14/fundador-da-reag-diz-que-augusto-lima-pediu-ingressos-para-show-de-taylor-swift-para-agradar-acm-e-wagner.ghtml)_
 
+- **[2026-12-15 15:19 UTC]** PF adia depoimento de Vorcaro sobre relação com Jaques Wagner
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/pf-adia-depoimento-vorcaro-relacao-jaques-wagner/)_
+
