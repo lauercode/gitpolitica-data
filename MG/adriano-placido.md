@@ -17,3 +17,6 @@
 - **[2026-10-26 12:01 UTC]** SESC Placido de Castro, 8ª zona eleitoral: resultado da votação em Plácido de Castro (AC) no 2º turno
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/eleicoes/2026/noticia/2026/10/26/sesc-placido-de-castro-8a-zona-eleitoral-resultado-da-votacao-em-placido-de-castro-ac-no-2o-turno.ghtml)_
 
+- **[2026-12-15 10:02 UTC]** Previsão do tempo hoje para Plácido de Castro (AC): Sol com algumas nuvens; chove rápido durante o dia e à noite
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-placido-de-castro-ac-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
