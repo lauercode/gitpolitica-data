@@ -560,3 +560,6 @@
 - **[2026-12-15 06:01 UTC]** Previsão do tempo hoje para Monte Santo do Tocantins (TO): Sol com algumas nuvens; chove rápido durante o dia e à noite
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-monte-santo-do-tocantins-to-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
 
+- **[2026-12-15 06:01 UTC]** Previsão do tempo hoje para Palmeiras do Tocantins (TO): Sol com algumas nuvens; chove rápido durante o dia e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-palmeiras-do-tocantins-to-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml)_
+
