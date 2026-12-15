@@ -11,3 +11,6 @@
 - **[2026-12-14 19:51 UTC]** Por que o Réveillon no Morro de Ouro Preto do Oeste, RO, foi cancelado? Entenda
   _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/14/por-que-o-reveillon-no-morro-de-ouro-preto-do-oeste-ro-foi-cancelado-entenda.ghtml)_
 
+- **[2026-12-15 10:01 UTC]** Previsão do tempo hoje para Ouro Preto do Oeste (RO): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-ouro-preto-do-oeste-ro-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
