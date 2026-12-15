@@ -1037,3 +1037,6 @@
 - **[2026-12-15 13:19 UTC]** Mensagens de Vorcaro mostram convite a Moraes, Alcolumbre e Pacheco antes da prisão
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/mensagens-vorcaro-convite-moraes-alcolumbre-pacheco-antes-prisao/)_
 
+- **[2026-12-15 00:11 UTC]** Aliados de Alcolumbre articulam manobra regimental para vencer eleição no Senado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/aliados-de-alcolumbre-articulam-manobra-regimental-para-vencer-eleicao-no-senado/)_
+
