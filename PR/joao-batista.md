@@ -44,3 +44,6 @@
 - **[2026-12-09 15:12 UTC]** Morre João Batista de Lima, médico e ex-deputado de Rondônia
   _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/09/morre-joao-batista-de-lima-medico-e-ex-deputado-de-rondonia.ghtml)_
 
+- **[2026-12-15 06:46 UTC]** Previsão do tempo hoje para São João Batista (MA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-sao-joao-batista-ma-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
