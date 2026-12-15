@@ -167,3 +167,6 @@
 - **[2026-12-11 13:13 UTC]** Hugo Motta espera concluir votação da PEC do ajuste fiscal nesta sexta
   _fonte: [Agência Câmara - Política](https://www.camara.leg.br/noticias/1328622-hugo-motta-espera-concluir-votacao-da-pec-do-ajuste-fiscal-nesta-sexta)_
 
+- **[2026-12-15 15:04 UTC]** Hugo Motta destaca avanços na alfabetização e importância dos municípios na educação
+  _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1329607-hugo-motta-destaca-avancos-na-alfabetizacao-e-importancia-dos-municipios-na-educacao)_
+
