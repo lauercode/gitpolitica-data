@@ -318,6 +318,17 @@
     "senado_id": "5894"
   },
   {
+    "slug": "gil-paraibano",
+    "name": "Gil Paraibano",
+    "role": "Senador(a) (PI)",
+    "party": "PP",
+    "aliases": [
+      "Gil Paraibano",
+      "Paraibano"
+    ],
+    "senado_id": "5900"
+  },
+  {
     "slug": "giordano",
     "name": "Giordano",
     "role": "Senador(a) (SP)",
