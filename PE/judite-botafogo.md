@@ -152,3 +152,6 @@
 - **[2026-12-08 21:29 UTC]** Botafogo e Inter perdem vantagem na Copa do Brasil após rebaixamento
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/botafogo-e-inter-perdem-vantagem-na-copa-do-brasil-apos-rebaixamento/)_
 
+- **[2026-12-15 17:16 UTC]** Presidente do Botafogo se posiciona sobre Danilo e Vitinho
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/presidente-do-botafogo-se-posiciona-sobre-danilo-e-vitinho/)_
+
