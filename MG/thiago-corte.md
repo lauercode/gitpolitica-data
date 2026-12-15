@@ -131,3 +131,6 @@
 - **[2026-12-12 20:30 UTC]** Corte de 20% de benefícios pode se transformar na medida mais potente da PEC do ajuste fiscal
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/corte-de-20-de-beneficios-pode-se-transformar-na-medida-mais-potente-da-pec-do-ajuste-fiscal.shtml)_
 
+- **[2026-12-15 16:03 UTC]** “Corte sob suspeita”, diz ex-juiz sobre encontro entre Moraes e Vorcaro
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/corte-sob-suspeita-diz-ex-juiz-sobre-reuniao-de-moraes-e-vorcaro/)_
+
