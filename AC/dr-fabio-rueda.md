@@ -8,3 +8,6 @@
 - **[2026-10-05 01:26 UTC]** Eleições 2026: Dr. Fábio Rueda (União Brasil) é eleito deputado federal pelo Acre
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/eleicoes/2026/noticia/2026/10/04/eleicoes-2026-dr-fabio-rueda-uniao-brasil-e-eleito-deputado-federal-pelo-acre.ghtml)_
 
+- **[2026-12-15 19:57 UTC]** PF aponta suspeita sobre contrato de escritório de Rueda e Master e suposta articulação com o BRB
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/15/pf-aponta-suspeita-sobre-contrato-de-escritrio-de-rueda-e-master-e-suposta-articulao-com-o-brb.ghtml)_
+
