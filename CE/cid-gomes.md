@@ -23,3 +23,6 @@
 - **[2026-12-08 13:34 UTC]** Cid Gomes diz que pode rever regra de projeto sobre fechamento de contas, mas defende punição a bancos
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/08/cid-gomes-diz-que-pode-rever-regra-de-projeto-sobre-fechamento-de-contas-mas-defende-punicao-a-bancos.ghtml)_
 
+- **[2026-12-15 20:08 UTC]** Cid Gomes dispara contra Galípolo, propõe aumento de imposto e ataca bancos
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/cid-gomes-dispara-contra-galipolo-propoe-aumento-de-imposto-e-ataca-bancos/)_
+
