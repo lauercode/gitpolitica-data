@@ -206,3 +206,6 @@
 - **[2026-12-09 17:50 UTC]** Fachin se reúne com Moretti e Camilo Santana em meio a discussões sobre reajuste no Judiciário
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/09/fachin-se-reune-com-moretti-e-camilo-santana-em-meio-a-discussoes-sobre-reajuste-no-judiciario.ghtml)_
 
+- **[2026-12-15 14:17 UTC]** Medidas elevam superávit a R$ 86 bi em 2027, acima do centro da meta, diz Moretti
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/medidas-elevam-superavit-a-r-86-bi-em-2027-acima-do-centro-da-meta-diz-moretti.shtml)_
+
