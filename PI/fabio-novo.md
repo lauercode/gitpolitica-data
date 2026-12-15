@@ -308,3 +308,6 @@
 - **[2026-12-14 12:31 UTC]** Novo governo de Israel abre investigação sobre falhas em ataques de 7 de Outubro
   _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/14/novo-governo-de-israel-abre-investigacao-sobre-falhas-em-ataques-de-7-de-outubro.ghtml)_
 
+- **[2026-12-15 00:10 UTC]** Crise no PL alimenta plano de partido próprio dos Bolsonaro e ambições do Novo
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/vida-e-cidadania/crise-no-pl-alimenta-plano-de-partido-proprio-dos-bolsonaro-e-ambicoes-do-novo/)_
+
