@@ -32,3 +32,6 @@
 - **[2026-11-12 14:00 UTC]** Mais de 2 mil atendimentos marcam ação do Senac Acre em Feijó
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/especial-publicitario/fecomercio-ac-transformando-vidas-fortalecendo-empresas-e-construindo-futuros/noticia/2026/11/12/mais-de-2-mil-atendimentos-marcam-acao-do-senac-acre-em-feijo.ghtml)_
 
+- **[2026-12-15 10:02 UTC]** Previsão do tempo hoje para Feijó (AC): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-feijo-ac-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
