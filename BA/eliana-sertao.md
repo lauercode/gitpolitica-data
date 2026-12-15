@@ -137,3 +137,6 @@
 - **[2026-12-15 10:15 UTC]** Homem é preso suspeito de atirar no irmão após discussão, no Sertão da Paraíba
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/15/homem-e-preso-suspeito-de-atirar-no-irmao-apos-discussao-no-sertao-da-paraiba.ghtml)_
 
+- **[2026-12-15 15:51 UTC]** Homem é suspeito de incitar cachorro a atacar outros animais, no Sertão da Paraíba; VÍDEO
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/15/homem-e-suspeito-de-incitar-cachorro-a-atacar-outros-animais-no-sertao-da-paraiba-video.ghtml)_
+
