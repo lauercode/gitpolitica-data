@@ -311,3 +311,6 @@
 - **[2026-12-15 00:10 UTC]** Crise no PL alimenta plano de partido próprio dos Bolsonaro e ambições do Novo
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/vida-e-cidadania/crise-no-pl-alimenta-plano-de-partido-proprio-dos-bolsonaro-e-ambicoes-do-novo/)_
 
+- **[2026-12-15 10:15 UTC]** Novo governo de Israel busca restabelecer relações com a União Europeia
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/mundo/novo-governo-de-israel-busca-restabelecer-relacoes-com-a-uniao-europeia/)_
+
