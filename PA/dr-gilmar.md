@@ -284,3 +284,6 @@
 - **[2026-12-15 15:42 UTC]** Fux adia análise de afastamento de Andrei, critica ausência de Gilmar e cita deferência a Fachin
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fux-adia-analise-de-afastamento-de-andrei-critica-ausencia-de-gilmar-e-cita-deferencia-a-fachin.shtml)_
 
+- **[2026-12-15 22:11 UTC]** Fux adia julgamento sobre cúpula da PF a pedido de Fachin e alfineta Gilmar
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/fux-adia-julgamento-sobre-cupula-da-pf-a-pedido-de-fachin-e-alfineta-gilmar/)_
+
