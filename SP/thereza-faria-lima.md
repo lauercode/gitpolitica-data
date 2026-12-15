@@ -83,3 +83,6 @@
 - **[2026-12-14 19:53 UTC]** O ajuste fiscal que a Faria Lima quer, mas que a política não permite
   _fonte: [Gazeta do Povo - Congresso Nacional](https://www.gazetadopovo.com.br/vozes/guilherme-macalossi/o-ajuste-fiscal-que-a-faria-lima-quer-mas-que-a-politica-nao-permite/)_
 
+- **[2026-12-15 06:00 UTC]** Prefeitura de SP propõe venda de ruas na região da Faria Lima e em Moema por R$ 10 milhões
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/prefeitura-de-sp-propoe-venda-de-ruas-na-regiao-da-faria-lima-e-em-moema-por-r-10-milhoes.shtml)_
+
