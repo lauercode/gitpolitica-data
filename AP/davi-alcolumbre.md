@@ -1040,3 +1040,6 @@
 - **[2026-12-15 00:11 UTC]** Aliados de Alcolumbre articulam manobra regimental para vencer eleição no Senado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/aliados-de-alcolumbre-articulam-manobra-regimental-para-vencer-eleicao-no-senado/)_
 
+- **[2026-12-15 17:48 UTC]** Senado votará nesta semana PEC do fim da reeleição para o Executivo a partir de 2028, indica Alcolumbre
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/senado-votara-nesta-semana-pec-do-fim-da-reeleicao-para-o-executivo-a-partir-de-2028-indica-alcolumbre.shtml)_
+
