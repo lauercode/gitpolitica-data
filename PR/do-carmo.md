@@ -86,3 +86,6 @@
 - **[2026-11-15 00:37 UTC]** Corpo do ator Rogério Fróes será velado em cerimônia será reservada no Memorial do Carmo, no Rio
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/11/14/corpo-do-ator-rogerio-froes-sera-velado-em-cerimonia-sera-reservada-no-memorial-do-carmo-no-rio.ghtml)_
 
+- **[2026-12-15 06:01 UTC]** Previsão do tempo hoje para Monte do Carmo (TO): Sol com algumas nuvens; chove rápido durante o dia e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-monte-do-carmo-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
