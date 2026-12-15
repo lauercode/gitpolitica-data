@@ -47,3 +47,6 @@
 - **[2026-12-06 14:18 UTC]** Sergio Ramos pode reforçar clube sul-americano que passará por eleições; entenda
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/sergio-ramos-pode-reforcar-clube-sul-americano-que-passara-por-eleicoes-entenda/)_
 
+- **[2026-12-15 06:45 UTC]** Previsão do tempo hoje para Paulo Ramos (MA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-paulo-ramos-ma-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml)_
+
