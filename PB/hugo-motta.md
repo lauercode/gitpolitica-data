@@ -170,3 +170,6 @@
 - **[2026-12-15 15:04 UTC]** Hugo Motta destaca avanços na alfabetização e importância dos municípios na educação
   _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1329607-hugo-motta-destaca-avancos-na-alfabetizacao-e-importancia-dos-municipios-na-educacao)_
 
+- **[2026-12-15 15:20 UTC]** Ex-assessor de Hugo Motta é alvo de buscas em investigação sobre BRB e Master
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/15/ex-assessor-de-hugo-motta-e-alvo-da-pf-em-investigacao-sobre-brb-e-master.ghtml)_
+
