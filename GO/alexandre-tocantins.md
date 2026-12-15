@@ -488,3 +488,6 @@
 - **[2026-12-14 18:57 UTC]** Com quatro novos hotéis, Hilton dá primeiros passos na Paraíba,  no Ceará e no Tocantins
   _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/14/com-quatro-novos-hoteis-hilton-da-primeiros-passos-na-paraiba-no-ceara-e-no-tocantins.ghtml)_
 
+- **[2026-12-15 12:44 UTC]** Últimos dias: concurso da Câmara de Paraíso do Tocantins tem 15 vagas e salários de até R$ 6,2 mil
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/15/ultimos-dias-concurso-da-camara-de-paraiso-do-tocantins-tem-15-vagas-e-salarios-de-ate-r-62-mil.ghtml)_
+
