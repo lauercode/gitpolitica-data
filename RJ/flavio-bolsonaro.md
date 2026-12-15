@@ -11374,3 +11374,6 @@
 - **[2026-12-15 01:34 UTC]** Moraes nega pedido de Flávio para suspender ação por suposta calúnia contra Lula
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/moraes-nega-pedido-flavio-para-suspender-acao-por-suposta-calunia-contra-lula/)_
 
+- **[2026-12-15 12:05 UTC]** Moraes mantém ação contra Flávio por calúnia a Lula e manda PGR avaliar acordo
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/moraes-mantem-acao-contra-flavio-por-calunia-a-lula-e-manda-pgr-avaliar-acordo/)_
+
