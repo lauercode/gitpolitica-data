@@ -1046,3 +1046,6 @@
 - **[2026-12-15 21:16 UTC]** Alcolumbre sinaliza querer votar ainda nesta semana PEC do fim da reeleição
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/15/alcolumbre-sinaliza-querer-votar-ainda-nesta-semana-pec-do-fim-da-reeleicao.ghtml)_
 
+- **[2026-12-15 20:07 UTC]** Alcolumbre descarta votar fim dos supersalários ainda neste ano
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/15/alcolumbre-diz-que-nao-ha-tempo-para-votar-fim-dos-supersalarios-neste-ano.ghtml)_
+
