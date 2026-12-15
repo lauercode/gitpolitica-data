@@ -11,3 +11,6 @@
 - **[2026-12-12 13:44 UTC]** Deputado estadual de Rondônia, Jean Oliveira é condenado por corrupção
   _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/12/deputado-estadual-de-ro-e-condenado-por-corrupcao.ghtml)_
 
+- **[2026-12-15 19:28 UTC]** Entenda por que Jean Oliveira ficou inelegível e não poderá assumir novo mandato como deputado em RO
+  _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/15/entenda-por-que-deputado-nao-podera-assumir-novo-mandato-em-ro.ghtml)_
+
