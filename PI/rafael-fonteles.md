@@ -125,3 +125,6 @@
 - **[2026-12-11 16:19 UTC]** Rafael Fonteles define chefias do Detran e do Iaspi e anuncia mais seis nomes para gestão
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/11/rafael-fonteles-detran-iaspi-nomes-para-gestao.ghtml)_
 
+- **[2026-12-14 23:21 UTC]** Rafael Fonteles anuncia mais 15 nomes para secretarias e órgãos do PI em 2027; veja lista
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/14/rafael-fonteles-nomes-governo-do-piaui.ghtml)_
+
