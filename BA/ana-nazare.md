@@ -32,3 +32,6 @@
 - **[2026-11-25 22:00 UTC]** Missa na Catedral Nossa Senhora de Nazaré homenageia vítimas de feminicídio no Acre
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/11/25/missa-na-catedral-nossa-senhora-de-nazare-homenageia-vitimas-de-feminicidios-no-acre.ghtml)_
 
+- **[2026-12-15 10:07 UTC]** Previsão do tempo hoje para Nazaré (TO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-nazare-to-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml)_
+
