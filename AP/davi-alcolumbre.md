@@ -1043,3 +1043,6 @@
 - **[2026-12-15 17:48 UTC]** Senado votará nesta semana PEC do fim da reeleição para o Executivo a partir de 2028, indica Alcolumbre
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/senado-votara-nesta-semana-pec-do-fim-da-reeleicao-para-o-executivo-a-partir-de-2028-indica-alcolumbre.shtml)_
 
+- **[2026-12-15 21:16 UTC]** Alcolumbre sinaliza querer votar ainda nesta semana PEC do fim da reeleição
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/15/alcolumbre-sinaliza-querer-votar-ainda-nesta-semana-pec-do-fim-da-reeleicao.ghtml)_
+
