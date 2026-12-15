@@ -527,3 +527,6 @@
 - **[2026-12-15 06:43 UTC]** Previsão do tempo hoje para São Félix do Tocantins (TO): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-sao-felix-do-tocantins-to-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-15 06:43 UTC]** Previsão do tempo hoje para São Salvador do Tocantins (TO): Sol com algumas nuvens; chove rápido durante o dia e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-sao-salvador-do-tocantins-to-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml)_
+
