@@ -95,3 +95,6 @@
 - **[2026-12-04 13:17 UTC]** Incêndio de grandes proporções destrói madeireira e atinge casas em Santana, no AP; VÍDEO
   _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/noticia/2026/12/04/incendio-atinge-madeireira-e-casas-e-mobiliza-tres-quarteis-em-santana-no-ap-video.ghtml)_
 
+- **[2026-12-15 10:06 UTC]** Previsão do tempo hoje para Santana (AP): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-santana-ap-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml)_
+
