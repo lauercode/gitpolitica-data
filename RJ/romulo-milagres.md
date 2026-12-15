@@ -14,3 +14,6 @@
 - **[2026-11-09 12:51 UTC]** Romaria reúne mais de 30 mil fiéis em Santa Cruz dos Milagres durante encontro dos santos no Piauí
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/11/09/romaria-reune-fieis-piaui.ghtml)_
 
+- **[2026-12-15 19:07 UTC]** Praia pública vira promessa de exclusividade na venda de imóveis em Milagres, em Alagoas
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/15/praia-publica-vira-promessa-de-exclusividade-na-venda-de-imoveis-em-milagres-em-alagoas.ghtml)_
+
