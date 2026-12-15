@@ -14,3 +14,6 @@
 - **[2026-11-30 17:42 UTC]** Alessandro Vieira critica atuação do presidente do Senado no caso Master: 'Com Alcolumbre, não teremos apuração de nada'
   _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/alessandro-vieira-entrevista-estudio-i.ghtml)_
 
+- **[2026-12-15 00:50 UTC]** TRE-SE desaprova contas de campanha do senador Alessandro Vieira por despesa de R$ 320,71
+  _fonte: [G1 - Regiões: Sergipe](https://g1.globo.com/se/sergipe/noticia/2026/12/14/desaprova-contas-campanha-senador-alessandro-vieira.ghtml)_
+
