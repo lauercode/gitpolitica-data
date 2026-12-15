@@ -158,3 +158,6 @@
 - **[2026-12-14 12:45 UTC]** Menino de 11 anos é morto com tiro no peito na zona rural de Quebrangulo, em Alagoas
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/14/menino-de-11-anos-e-morto-com-tiro-no-peito-na-zona-rural-de-quebrangulo-em-alagoas.ghtml)_
 
+- **[2026-12-14 23:37 UTC]** Menino atropelado por caminhonete enquanto atravessava avenida morre em Boa Vista
+  _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2026/12/14/menino-atropelado-por-caminhonete-enquanto-atravessava-avenida-morre-em-boa-vista.ghtml)_
+
