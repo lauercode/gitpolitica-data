@@ -32,3 +32,6 @@
 - **[2026-12-14 18:10 UTC]** Marco Aurélio, do Prerrogativas, vira favorito para Ministério da Justiça, dizem aliados de Lula
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/marco-aurelio-do-prerrogativas-vira-favorito-para-ministerio-da-justica-dizem-aliados-de-lula.shtml)_
 
+- **[2026-12-15 17:03 UTC]** Ex-presidentes da OAB e movimentos sociais defendem Marco Aurélio, do Prerrogativas, para o Ministério da Justiça
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/ex-presidentes-da-oab-e-movimentos-sociais-defendem-marco-aurelio-do-prerrogativas-para-o-ministerio-da-justica.shtml)_
+
