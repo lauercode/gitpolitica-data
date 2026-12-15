@@ -14,3 +14,6 @@
 - **[2026-11-20 20:36 UTC]** Principal rio de Ferreira Gomes enfrenta seca severa e altas temperaturas ameaçam peixes
   _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/noticia/2026/11/20/principal-rio-de-ferreira-gomes-enfrenta-seca-severa-e-altas-temperaturas-ameacam-peixes.ghtml)_
 
+- **[2026-12-15 05:59 UTC]** Previsão do tempo hoje para Ferreira Gomes (AP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-ferreira-gomes-ap-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
+
