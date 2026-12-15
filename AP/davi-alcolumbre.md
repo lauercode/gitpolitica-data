@@ -1049,3 +1049,6 @@
 - **[2026-12-15 20:07 UTC]** Alcolumbre descarta votar fim dos supersalários ainda neste ano
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/15/alcolumbre-diz-que-nao-ha-tempo-para-votar-fim-dos-supersalarios-neste-ano.ghtml)_
 
+- **[2026-12-15 17:40 UTC]** É papel dele buscar votos, diz Marinho sobre investida de Alcolumbre sobre PL
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/15/e-papel-dele-buscar-votos-diz-marinho-sobre-investida-de-alcolumbre-sobre-pl.ghtml)_
+
