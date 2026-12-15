@@ -14,3 +14,6 @@
 - **[2026-12-14 16:18 UTC]** Paraibano adotado por italianos busca ajuda para encontrar família biológica em João Pessoa
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/14/paraibano-adotado-por-italianos-busca-ajuda-para-encontrar-familia-biologica-em-joao-pessoa.ghtml)_
 
+- **[2026-12-12 13:28 UTC]** Paraibano desaparece após naufrágio no RS e irmã relata angústia e buscas: 'Ainda tenho esperança'
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/12/paraibano-desaparece-apos-naufragio-no-rs-e-irma-relata-angustica-e-buscas-ainda-tenho-esperanca.ghtml)_
+
