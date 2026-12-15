@@ -314,3 +314,6 @@
 - **[2026-12-15 10:15 UTC]** Novo governo de Israel busca restabelecer relações com a União Europeia
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/mundo/novo-governo-de-israel-busca-restabelecer-relacoes-com-a-uniao-europeia/)_
 
+- **[2026-12-15 10:12 UTC]** Novo ranking da Conmebol define cabeças de chave da Libertadores e Sul-Americana de 2027
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/novo-ranking-da-conmebol-define-cabecas-de-chave-da-libertadores-e-sul-americana-de-2027/)_
+
