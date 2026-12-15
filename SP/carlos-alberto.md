@@ -35,3 +35,6 @@
 - **[2026-12-15 07:37 UTC]** Paulinho Gogó critica direção do SBT após fim de programa de Carlos Alberto
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/televisao/2026/12/paulinho-gogo-critica-direcao-do-sbt-apos-fim-de-programa-de-carlos-alberto.shtml)_
 
+- **[2026-12-15 15:52 UTC]** SBT mantém contrato de Carlos Alberto até 2028 mesmo após fim de 'A Praça É Nossa'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/sbt-mantem-contrato-de-carlos-alberto-ate-2028-mesmo-apos-fim-de-a-praca-e-nossa.shtml)_
+
