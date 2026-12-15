@@ -8,3 +8,6 @@
 - **[2026-10-26 12:09 UTC]** Sucupira (TO): resultado do local de votação por zonas eleitorais no 2º turno
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/eleicoes/2026/noticia/2026/10/26/sucupira-to-resultado-do-local-de-votacao-por-zonas-eleitorais-no-2o-turno.ghtml)_
 
+- **[2026-12-15 06:47 UTC]** Previsão do tempo hoje para Sucupira do Norte (MA): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulosidade
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-sucupira-do-norte-ma-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml)_
+
