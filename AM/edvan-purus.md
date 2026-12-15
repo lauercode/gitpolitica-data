@@ -14,3 +14,6 @@
 - **[2026-11-20 12:53 UTC]** Mais de uma tonelada de pescado é apreendida na Reserva Piagaçu-Purus, no Amazonas
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/11/20/mais-de-uma-tonelada-de-pescado-e-apreendida-na-reserva-piagacu-purus-no-amazonas.ghtml)_
 
+- **[2026-12-15 10:02 UTC]** Previsão do tempo hoje para Santa Rosa do Purus (AC): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-santa-rosa-do-purus-ac-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
