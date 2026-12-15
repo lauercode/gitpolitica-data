@@ -1031,3 +1031,6 @@
 - **[2026-12-14 20:10 UTC]** Alcolumbre mira brecha no regimento para barrar vitória de Marinho na eleição do Senado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/alcolumbre-mira-brecha-no-regimento-para-barrar-vitoria-de-marinho-na-eleicao-do-senado/)_
 
+- **[2026-12-14 22:26 UTC]** Alckmin se reúne com Motta e Alcolumbre para discutir projeto contra supersalários
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/14/alckmin-se-reune-com-motta-e-alcolumbre-para-discutir-projeto-contra-supersalarios.ghtml)_
+
