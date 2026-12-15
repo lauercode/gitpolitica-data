@@ -53,3 +53,6 @@
 - **[2026-10-26 11:58 UTC]** 29ª zona eleitoral de Rolim de Moura (RO): votos por local de votação no 2º turno
   _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/eleicoes/2026/noticia/2026/10/26/29a-zona-eleitoral-de-rolim-de-moura-ro-votos-por-local-de-votacao-no-2o-turno.ghtml)_
 
+- **[2026-12-15 10:01 UTC]** Previsão do tempo hoje para Rolim de Moura (RO): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-rolim-de-moura-ro-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
