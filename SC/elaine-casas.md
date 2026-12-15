@@ -29,3 +29,6 @@
 - **[2026-12-11 20:15 UTC]** Casas mais frescas no verão: escolha dos materiais de construção pode reduzir a dependência do ar-condicionado
   _fonte: [Valor Econômico](https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/11/casas-mais-frescas-no-verao-escolha-dos-materiais-de-construcao-pode-reduzir-a-dependencia-do-arcondicionado-1.ghtml)_
 
+- **[2026-12-15 22:12 UTC]** Casas de praia devem informar aumento de carga elétrica antes do veraneio no RN; veja orientações
+  _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/15/casas-de-praia-devem-informar-aumento-de-carga-eletrica-antes-do-veraneio-no-rn-veja-orientacoes.ghtml)_
+
