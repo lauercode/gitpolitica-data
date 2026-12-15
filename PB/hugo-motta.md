@@ -173,3 +173,6 @@
 - **[2026-12-15 15:20 UTC]** Ex-assessor de Hugo Motta é alvo de buscas em investigação sobre BRB e Master
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/15/ex-assessor-de-hugo-motta-e-alvo-da-pf-em-investigacao-sobre-brb-e-master.ghtml)_
 
+- **[2026-12-15 17:01 UTC]** Hugo Motta pauta ampliação do Simples, e Fazenda tenta barrar perda estimada em R$ 50 bilhões por ano
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/hugo-motta-pauta-ampliacao-do-simples-e-fazenda-tenta-barrar-perda-de-r-50-bilhoes-por-ano.shtml)_
+
