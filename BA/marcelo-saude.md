@@ -296,3 +296,6 @@
 - **[2026-12-15 17:56 UTC]** Saúde de atingidos por crime da Samarco será monitorada por 15 anos
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/saude-de-atingidos-por-crime-da-samarco-sera-monitorada-por-15-anos)_
 
+- **[2026-12-15 18:15 UTC]** Entidade cobra Ministério da Saúde por falta de remédio para atrofia muscular espinhal
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/entidade-cobra-ministerio-da-saude-por-falta-de-remedio-para-atrofia-muscular-espinhal.shtml)_
+
