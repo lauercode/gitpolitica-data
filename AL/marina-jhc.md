@@ -32,3 +32,6 @@
 - **[2026-12-12 13:25 UTC]** TSE marca julgamento de recurso que pode impedir posse de Marina JHC no Senado
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/12/tse-marca-julgamento-de-recurso-que-pode-impedir-posse-de-marina-jhc-no-senado.ghtml)_
 
+- **[2026-12-15 20:39 UTC]** TSE adia novamente julgamento que pode impedir posse de Marina JHC no Senado
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/15/tse-adia-novamente-julgamento-que-pode-impedir-posse-de-marina-jhc-no-senado.ghtml)_
+
