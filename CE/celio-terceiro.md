@@ -59,3 +59,6 @@
 - **[2026-12-08 18:36 UTC]** Terceiro setor pede apoio na Câmara para participar da elaboração de políticas públicas
   _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1327123-terceiro-setor-pede-apoio-na-camara-para-participar-da-elaboracao-de-politicas-publicas)_
 
+- **[2026-12-16 04:00 UTC]** Terceiro filme de Duna cai na média e enfraquece a trilogia de Villeneuve
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/terceiro-filme-de-duna-cai-na-media-e-enfraquece-a-trilogia-de-villeneuve.shtml)_
+
