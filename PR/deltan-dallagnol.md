@@ -158,3 +158,6 @@
 - **[2026-12-16 09:55 UTC]** Dino suspende a diplomação de Deltan Dallagnol como senador pelo Paraná
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/dino-suspende-a-diplomacao-de-deltan-dallagnol-como-senador-pelo-parana/)_
 
+- **[2026-12-16 11:54 UTC]** Dino suspende diplomação de Deltan Dallagnol como senador pelo PR
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-suspende-diplomacao-de-deltan-dallagnol-como-senador-pelo-pr)_
+
