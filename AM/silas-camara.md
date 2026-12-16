@@ -1574,3 +1574,6 @@ direitos
 - **[2026-12-08 22:57 UTC]** Anúncio de Sidney Leite para comandar Saúde no AM pode devolver à Câmara deputado há mais tempo no cargo no Brasil
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/08/anuncio-de-sidney-leite-para-comandar-saude-no-am-pode-devolver-a-camara-deputado-ha-mais-tempo-no-cargo-no-brasil.ghtml)_
 
+- **[2026-12-15 19:48 UTC]** TCE-AM reprova contas da Câmara de Maués e aplica multa de R$ 48 mil à presidente
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/15/tce-am-reprova-contas-da-camara-de-maues-e-aplica-multa-de-r-48-mil-a-presidente.ghtml)_
+
