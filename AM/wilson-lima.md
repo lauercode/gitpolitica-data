@@ -32,3 +32,6 @@
 - **[2026-12-15 18:47 UTC]** Comandante dos Bombeiros no AM é multado em R$ 20 mil por usar estrutura pública para favorecer Roberto Cidade e Wilson Lima nas eleições
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/15/comandante-dos-bombeiros-e-multado-em-r-20-mil-por-usar-estrutura-publica-para-favorecer-roberto-cidade-e-wilson-lima-nas-eleicoes.ghtml)_
 
+- **[2026-12-15 16:01 UTC]** Após pedido de vista, TCE-AM adia análise das contas do governo Wilson Lima
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/15/conselheiro-pede-vista-e-tce-am-adia-analise-das-contas-do-governo-wilson-lima.ghtml)_
+
