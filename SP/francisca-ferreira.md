@@ -17,3 +17,6 @@
 - **[2026-12-15 05:59 UTC]** Previsão do tempo hoje para Ferreira Gomes (AP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-ferreira-gomes-ap-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
 
+- **[2026-12-16 04:06 UTC]** Previsão do tempo hoje para Ferreira Gomes (AP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
+  _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ferreira-gomes-ap-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
+
