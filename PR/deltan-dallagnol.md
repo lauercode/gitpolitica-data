@@ -143,3 +143,6 @@
 - **[2026-12-09 20:52 UTC]** Ação mira Moro, Dallagnol e Hardt para pedir reparação por perdas atribuídas à Lava Jato
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/acao-mira-moro-dallagnol-e-hardt-para-pedir-reparacao-por-perdas-atribuidas-a-lava-jato/)_
 
+- **[2026-12-16 12:59 UTC]** Flavio Dino suspende diplomação da chapa de Deltan Dallagnol até que TSE julgue a inelegibilidade do candidato
+  _fonte: [G1 - Política:](https://g1.globo.com/pr/parana/noticia/2026/12/16/flavio-dino-suspende-diplomacao-da-chapa-de-deltan-dallagnol-ate-que-tse-julgue-a-inelegibilidade-do-candidato.ghtml)_
+
