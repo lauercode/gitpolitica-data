@@ -176,3 +176,6 @@
 - **[2026-12-16 10:52 UTC]** Erika Hilton, Marina e Janja foram alvo de mais de 40% da violência política de gênero nas eleições
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/erika-hilton-marina-e-janja-foram-alvo-de-mais-de-40-da-violencia-politica-de-genero-nas-eleicoes.shtml)_
 
+- **[2026-12-16 15:00 UTC]** STF rejeita queixa de Ratinho contra Erika Hilton por postagem sobre trabalho escravo
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/stf-rejeita-queixa-de-ratinho-contra-erika-hilton-por-postagem-sobre-trabalho-escravo.shtml)_
+
