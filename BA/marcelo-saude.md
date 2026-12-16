@@ -308,3 +308,6 @@
 - **[2026-12-16 14:04 UTC]** Saúde mental por um fio: os cubanos atingidos pelo endurecimento do bloqueio dos EUA
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/saude-mental-por-um-fio-os-cubanos-atingidos-pelo-endurecimento-do-bloqueio-dos-eua.shtml)_
 
+- **[2026-12-16 12:03 UTC]** Ministério da Saúde homenageia Paulo Hoff com Medalha Oswaldo Cruz
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/ministerio-da-saude-homenageia-paulo-hoff-com-medalha-oswaldo-cruz.shtml)_
+
