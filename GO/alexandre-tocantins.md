@@ -620,3 +620,6 @@
 - **[2026-12-16 04:07 UTC]** Previsão do tempo hoje para Palmeiras do Tocantins (TO): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-palmeiras-do-tocantins-to-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml)_
 
+- **[2026-12-16 04:07 UTC]** Previsão do tempo hoje para Miracema do Tocantins (TO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-miracema-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
