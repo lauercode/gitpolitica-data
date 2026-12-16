@@ -596,3 +596,6 @@
 - **[2026-12-16 04:08 UTC]** Previsão do tempo hoje para Ponte Alta do Tocantins (TO): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ponte-alta-do-tocantins-to-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml)_
 
+- **[2026-12-16 04:08 UTC]** Previsão do tempo hoje para São Salvador do Tocantins (TO): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-salvador-do-tocantins-to-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml)_
+
