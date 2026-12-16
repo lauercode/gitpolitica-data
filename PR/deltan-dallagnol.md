@@ -194,3 +194,6 @@
 - **[2026-12-16 14:17 UTC]** Fux ‘atropela’ Dino e determina a diplomação de Deltan Dallagnol
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/fux-atropela-dino-e-determina-a-diplomacao-de-deltan-dallagnol/)_
 
+- **[2026-12-16 13:21 UTC]** Dallagnol alega ser vítima de ‘fraude eleitoral’ após Dino suspender sua diplomação
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/dallagnol-alega-ser-vitima-de-fraude-eleitoral-apos-dino-suspender-sua-diplomacao/)_
+
