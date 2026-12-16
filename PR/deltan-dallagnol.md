@@ -155,3 +155,6 @@
 - **[2026-12-16 10:09 UTC]** Leia a decisão de Dino que suspende a diplomação de Deltan Dallagnol
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/cartaexpressa/leia-a-decisao-de-dino-que-suspende-a-diplomacao-de-deltan-dallagnol/)_
 
+- **[2026-12-16 09:55 UTC]** Dino suspende a diplomação de Deltan Dallagnol como senador pelo Paraná
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/dino-suspende-a-diplomacao-de-deltan-dallagnol-como-senador-pelo-parana/)_
+
