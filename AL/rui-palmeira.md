@@ -44,3 +44,6 @@
 - **[2026-12-16 04:30 UTC]** Previsão do tempo hoje para Senador Rui Palmeira (AL): Sol com algumas nuvens ao longo do dia; noite de céu limpo
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-senador-rui-palmeira-al-sol-com-algumas-nuvens-ao-longo-do-dia-noite-de-ceu-limpo.ghtml)_
 
+- **[2026-12-16 04:30 UTC]** Previsão do tempo hoje para Palmeira dos Índios (AL): Sol com algumas nuvens; não chove
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-palmeira-dos-indios-al-sol-com-algumas-nuvens-nao-chove.ghtml)_
+
