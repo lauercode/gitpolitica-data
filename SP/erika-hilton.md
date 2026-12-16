@@ -173,3 +173,6 @@
 - **[2026-12-09 16:43 UTC]** Grupo de Boulos e Erika Hilton  anuncia saída do Psol rumo ao PT
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/09/boulos-erika-hilton-e-aliados-anunciam-saida-do-psol-rumo-ao-pt.ghtml)_
 
+- **[2026-12-16 10:52 UTC]** Erika Hilton, Marina e Janja foram alvo de mais de 40% da violência política de gênero nas eleições
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/erika-hilton-marina-e-janja-foram-alvo-de-mais-de-40-da-violencia-politica-de-genero-nas-eleicoes.shtml)_
+
