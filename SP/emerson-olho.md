@@ -32,3 +32,6 @@
 - **[2026-12-16 04:24 UTC]** Previsão do tempo hoje para Olho D' Água (PB): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-olho-d-agua-pb-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml)_
 
+- **[2026-12-16 04:14 UTC]** Previsão do tempo hoje para Olho D'Água do Piauí (PI): Muitas nuvens o dia todo, com aberturas de sol
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-olho-d-agua-do-piaui-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml)_
+
