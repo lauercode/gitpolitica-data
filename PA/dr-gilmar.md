@@ -287,3 +287,6 @@
 - **[2026-12-15 22:11 UTC]** Fux adia julgamento sobre cúpula da PF a pedido de Fachin e alfineta Gilmar
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/fux-adia-julgamento-sobre-cupula-da-pf-a-pedido-de-fachin-e-alfineta-gilmar/)_
 
+- **[2026-12-15 23:45 UTC]** Fachin isola Mendonça e entrega a Gilmar mais uma vitória no caso Master
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/vozes/renan-ramalho/fachin-isola-mendonca-e-entrega-a-gilmar-mais-uma-vitoria-no-caso-master/)_
+
