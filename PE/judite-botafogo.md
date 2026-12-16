@@ -155,3 +155,6 @@
 - **[2026-12-15 17:16 UTC]** Presidente do Botafogo se posiciona sobre Danilo e Vitinho
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/presidente-do-botafogo-se-posiciona-sobre-danilo-e-vitinho/)_
 
+- **[2026-12-16 13:50 UTC]** Botafogo avança em conversas com treinador para substituir Tite
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/botafogo-avanca-em-conversas-com-treinador-para-substituir-tite/)_
+
