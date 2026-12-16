@@ -647,3 +647,6 @@
 - **[2026-12-16 04:07 UTC]** Previsão do tempo hoje para Crixás do Tocantins (TO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-crixas-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-16 13:12 UTC]** Homem é encontrado morto às margens da BR-226 com mochila sobre o peito, no Tocantins
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/16/homem-e-encontrado-morto-as-margens-da-br-226.ghtml)_
+
