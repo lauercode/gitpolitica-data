@@ -8,3 +8,6 @@
 - **[2026-10-26 06:08 UTC]** Torres (RS): resultado do local de votação por zonas eleitorais no 2º turno
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/eleicoes/2026/noticia/2026/10/26/torres-rs-resultado-do-local-de-votacao-por-zonas-eleitorais-no-2o-turno.ghtml)_
 
+- **[2026-12-16 05:26 UTC]** Previsão do tempo hoje para Torres (RS): Sol e chuva rápida de manhã; à tarde, céu nublado com possibilidade de garoa, à noite volta a chover
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-torres-rs-sol-e-chuva-rapida-de-manha-a-tarde-ceu-nublado-com-possibilidade-de-garoa-a-noite-volta-a-chover.ghtml)_
+
