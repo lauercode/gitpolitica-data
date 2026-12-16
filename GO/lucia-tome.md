@@ -14,3 +14,6 @@
 - **[2026-12-15 05:59 UTC]** Previsão do tempo hoje para Tomé-Açú (PA): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-tome-acu-pa-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml)_
 
+- **[2026-12-16 04:06 UTC]** Previsão do tempo hoje para Tomé-Açú (PA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-tome-acu-pa-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml)_
+
