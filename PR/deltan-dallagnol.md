@@ -188,3 +188,6 @@
 - **[2026-12-16 17:22 UTC]** Fux suspende decisão de Dino e libera diplomação de Deltan Dallagnol
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/16/fux-suspende-deciso-de-dino-e-libera-diplomao-de-deltan-dallagnol.ghtml)_
 
+- **[2026-12-16 14:53 UTC]** Mendonça blinda Fux, pede vista e mantém ordem para diplomar Deltan Dallagnol
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/mendonca-blinda-fux-pede-vista-e-mantem-ordem-para-diplomar-deltan-dallagnol/)_
+
