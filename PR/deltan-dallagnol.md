@@ -164,3 +164,6 @@
 - **[2026-12-16 15:27 UTC]** Deltan Dallagnol chama suspensão de diplomação por Flávio Dino de 'fraude eleitoral' e diz que vai recorrer
   _fonte: [G1 - Política:](https://g1.globo.com/pr/parana/noticia/2026/12/16/deltan-dallagnol-chama-suspensao-de-diplomacao-de-fraude-eleitoral.ghtml)_
 
+- **[2026-12-16 14:20 UTC]** Fux suspende decisão de Dino e mantém diplomação de Deltan Dallagnol no Senado
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fux-suspende-decisao-de-dino-e-mantem-diplomacao-de-deltan-dallagnol-no-senado.shtml)_
+
