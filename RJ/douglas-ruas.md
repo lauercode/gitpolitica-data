@@ -209,3 +209,6 @@
 - **[2026-12-10 13:50 UTC]** Douglas Ruas anuncia cinco novos nomes para secretarias do Rio
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/10/douglas-ruas-anuncia-cinco-novos-nomes-para-secretarias-do-rio.ghtml)_
 
+- **[2026-12-16 04:03 UTC]** Douglas Ruas elogia Alckmin e Trabuco e quer se reunir com Lula
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/douglas-ruas-elogia-alckmin-e-trabuco-e-quer-se-reunir-com-lula.shtml)_
+
