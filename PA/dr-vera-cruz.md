@@ -14,3 +14,6 @@
 - **[2026-10-26 11:25 UTC]** Vera Cruz (RN): resultado do local de votação por zonas eleitorais no 2º turno
   _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/eleicoes/2026/noticia/2026/10/26/vera-cruz-rn-resultado-do-local-de-votacao-por-zonas-eleitorais-no-2o-turno.ghtml)_
 
+- **[2026-12-16 04:22 UTC]** Previsão do tempo hoje para Vera Cruz (RN): Sol com algumas nuvens; não chove
+  _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-vera-cruz-rn-sol-com-algumas-nuvens-nao-chove.ghtml)_
+
