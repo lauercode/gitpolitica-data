@@ -410,3 +410,6 @@
 - **[2026-12-13 19:47 UTC]** Lula chama de imbecil jornalista que criticou canal de WhatsApp comandado por Janones
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-chama-de-imbecil-jornalista-que-criticou-canal-de-whatsapp-comandado-por-janones.shtml)_
 
+- **[2026-12-16 14:47 UTC]** Janones sugere que apoiadores processem jornalistas por chamarem 'Exército do Lula' de milícia digital
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/janones-sugere-que-apoiadores-processem-jornalistas-por-chamarem-exercito-do-lula-de-milicia-digital.shtml)_
+
