@@ -263,3 +263,6 @@
 - **[2026-11-28 22:49 UTC]** MPAM investiga contratos de R$ 54,3 milhões entre Segurança Pública e empresa ligada à família do governador Roberto Cidade
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/11/28/mpam-investiga-contratos-de-r-543-milhoes-entre-seguranca-publica-e-empresa-ligada-a-familia-do-governador-roberto-cidade.ghtml)_
 
+- **[2026-12-15 18:47 UTC]** Comandante dos Bombeiros no AM é multado em R$ 20 mil por usar estrutura pública para favorecer Roberto Cidade e Wilson Lima nas eleições
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/15/comandante-dos-bombeiros-e-multado-em-r-20-mil-por-usar-estrutura-publica-para-favorecer-roberto-cidade-e-wilson-lima-nas-eleicoes.ghtml)_
+
