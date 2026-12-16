@@ -182,3 +182,6 @@
 - **[2026-12-16 14:59 UTC]** Deltan Dallagnol acusa Dino de “fraude eleitoral” e promete recorrer para garantir vitória nas urnas
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/parana/deltan-dallagnol-acusa-dino-de-fraude-eleitoral-e-promete-recorrer-para-garantir-vitoria-nas-urnas/)_
 
+- **[2026-12-16 17:56 UTC]** Disputa judicial sobre Deltan Dallagnol vai da campanha suspensa à diplomação liberada; veja a cronologia
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/16/disputa-judicial-sobre-deltan-dallagnol-cronologia.ghtml)_
+
