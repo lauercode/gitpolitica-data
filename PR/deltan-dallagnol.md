@@ -152,3 +152,6 @@
 - **[2026-12-16 13:42 UTC]** Flávio Dino suspende diplomação de Deltan Dallagnol ao Senado
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/16/flavio-dino-suspende-diplomacao-de-deltan-dallagnol-ao-senado.ghtml)_
 
+- **[2026-12-16 10:09 UTC]** Leia a decisão de Dino que suspende a diplomação de Deltan Dallagnol
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/cartaexpressa/leia-a-decisao-de-dino-que-suspende-a-diplomacao-de-deltan-dallagnol/)_
+
