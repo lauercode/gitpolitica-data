@@ -104,3 +104,6 @@
 - **[2026-12-16 04:06 UTC]** Previsão do tempo hoje para Santana (AP): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
   _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-santana-ap-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml)_
 
+- **[2026-12-16 15:22 UTC]** Feto é encontrado em quintal de residência na Ilha de Santana, no AP
+  _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/noticia/2026/12/16/feto-e-encontrado-em-quintal-de-residencia-na-ilha-de-santana-no-ap.ghtml)_
+
