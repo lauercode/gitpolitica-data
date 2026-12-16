@@ -50,3 +50,6 @@
 - **[2026-12-16 06:00 UTC]** Peixe faz 'xixi' após ser capturado por pescador na Amazônia: 'Nem sabia que peixe mijava'
   _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/16/peixe-faz-xixi-apos-ser-capturado-por-pescador-na-amazonia-nem-sabia-que-peixe-mijava.ghtml)_
 
+- **[2026-12-16 04:07 UTC]** Previsão do tempo hoje para Peixe (TO): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-peixe-to-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml)_
+
