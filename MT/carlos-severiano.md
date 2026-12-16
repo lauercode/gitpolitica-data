@@ -5,3 +5,6 @@
 
 ## Histórico
 
+- **[2026-12-16 05:25 UTC]** Previsão do tempo hoje para Severiano de Almeida (RS): Sol com algumas nuvens; chove rápido durante o dia e à noite
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-severiano-de-almeida-rs-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
