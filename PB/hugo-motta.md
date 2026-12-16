@@ -176,3 +176,6 @@
 - **[2026-12-15 17:01 UTC]** Hugo Motta pauta ampliação do Simples, e Fazenda tenta barrar perda estimada em R$ 50 bilhões por ano
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/hugo-motta-pauta-ampliacao-do-simples-e-fazenda-tenta-barrar-perda-de-r-50-bilhoes-por-ano.shtml)_
 
+- **[2026-12-16 15:04 UTC]** Quinze partidos declaram apoio a Hugo Motta na eleição para a Presidência da Câmara
+  _fonte: [Agência Câmara - Política](https://www.camara.leg.br/noticias/1330294-quinze-partidos-declaram-apoio-a-hugo-motta-na-eleicao-para-a-presidencia-da-camara)_
+
