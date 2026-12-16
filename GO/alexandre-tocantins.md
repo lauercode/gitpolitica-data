@@ -707,3 +707,6 @@
 - **[2026-12-16 16:10 UTC]** Jornalista servidor da Universidade Federal do Tocantins morre em Palmas
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/16/jornalista-servidor-da-universidade-federal-do-tocantins-morre-em-palmas.ghtml)_
 
+- **[2026-12-16 15:54 UTC]** Acidente entre carreta e carro deixa quatro mortos no Tocantins
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/16/acidente-entre-carreta-e-caminhao-deixa-mortos-no-tocantins.ghtml)_
+
