@@ -14,3 +14,6 @@
 - **[2026-12-16 11:08 UTC]** Jovem morre após moto colidir com poste em Cruz do Espírito Santo, na PB
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/16/jovem-morre-apos-moto-colidir-com-poste-em-cruz-do-espirito-santo-na-pb.ghtml)_
 
+- **[2026-12-16 04:25 UTC]** Previsão do tempo hoje para São José do Brejo do Cruz (PB): Sol o dia todo sem nuvens no céu, com aumento de nebulosidade à noite; não chove
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-jose-do-brejo-do-cruz-pb-sol-com-algumas-nuvens-nao-chove.ghtml)_
+
