@@ -29,3 +29,6 @@
 - **[2026-12-11 19:30 UTC]** PM é condenado a 21 anos de prisão por matar adolescente com tiro na nuca em São Raimundo Nonato
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/11/pm-morte-adolescente.ghtml)_
 
+- **[2026-12-16 04:15 UTC]** Previsão do tempo hoje para São Raimundo Nonato (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-raimundo-nonato-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
+
