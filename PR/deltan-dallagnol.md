@@ -161,3 +161,6 @@
 - **[2026-12-16 11:54 UTC]** Dino suspende diplomação de Deltan Dallagnol como senador pelo PR
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-suspende-diplomacao-de-deltan-dallagnol-como-senador-pelo-pr)_
 
+- **[2026-12-16 15:27 UTC]** Deltan Dallagnol chama suspensão de diplomação por Flávio Dino de 'fraude eleitoral' e diz que vai recorrer
+  _fonte: [G1 - Política:](https://g1.globo.com/pr/parana/noticia/2026/12/16/deltan-dallagnol-chama-suspensao-de-diplomacao-de-fraude-eleitoral.ghtml)_
+
