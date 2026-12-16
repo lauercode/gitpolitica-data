@@ -11,3 +11,6 @@
 - **[2026-10-26 11:57 UTC]** 4ª zona eleitoral de Riachão do Dantas (SE): votos por local de votação no 2º turno
   _fonte: [G1 - Regiões: Sergipe](https://g1.globo.com/se/sergipe/eleicoes/2026/noticia/2026/10/26/4a-zona-eleitoral-de-riachao-do-dantas-se-votos-por-local-de-votacao-no-2o-turno.ghtml)_
 
+- **[2026-12-16 04:31 UTC]** Previsão do tempo hoje para Riachão do Dantas (SE): Sol com algumas nuvens; não chove
+  _fonte: [G1 - Regiões: Sergipe](https://g1.globo.com/se/sergipe/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-riachao-do-dantas-se-sol-com-algumas-nuvens-nao-chove.ghtml)_
+
