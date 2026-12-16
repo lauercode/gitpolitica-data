@@ -56,3 +56,6 @@
 - **[2026-12-10 15:37 UTC]** Influenciadora relata caso de racismo em escola particular no Espírito Santo: 'Foi um baque'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/voceviu/2026/12/influenciadora-relata-caso-de-racismo-em-escola-particular-no-espirito-santo-foi-um-baque.shtml)_
 
+- **[2026-12-16 11:08 UTC]** Jovem morre após moto colidir com poste em Cruz do Espírito Santo, na PB
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/16/jovem-morre-apos-moto-colidir-com-poste-em-cruz-do-espirito-santo-na-pb.ghtml)_
+
