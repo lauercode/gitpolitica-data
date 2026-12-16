@@ -11,3 +11,6 @@
 - **[2026-12-03 03:19 UTC]** Presidente do Porto de Santos será ministro de Portos e Aeroportos, e Aguinaldo Ribeiro pode assumir o Mdic, dizem fontes
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/03/presidente-do-porto-de-santos-ser-ministro-de-portos-e-aeroportos-e-aguinaldo-ribeiro-pode-assumir-o-mdic-dizem-fontes.ghtml)_
 
+- **[2026-12-16 13:58 UTC]** Indústria endossa escolha de Aguinaldo Ribeiro como ministro do Mdic
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/industria-endossa-escolha-de-aguinaldo-ribeiro-como-ministro-do-mdic.shtml)_
+
