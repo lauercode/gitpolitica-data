@@ -11,3 +11,6 @@
 - **[2026-11-11 11:12 UTC]** Fábio Tyrone, ex-prefeito de Sousa, é alvo de nova busca da PF em investigação sobre compra de votos na PB
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/11/11/fabio-tyrone-ex-prefeito-de-sousa-e-alvo-de-nova-busca-da-pf-em-investigacao-sobre-compra-de-votos-na-pb.ghtml)_
 
+- **[2026-12-16 04:25 UTC]** Previsão do tempo hoje para Sousa (PB): Sol com algumas nuvens; não chove
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sousa-pb-sol-com-algumas-nuvens-nao-chove.ghtml)_
+
