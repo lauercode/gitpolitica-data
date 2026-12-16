@@ -635,3 +635,6 @@
 - **[2026-12-16 04:07 UTC]** Previsão do tempo hoje para Lagoa do Tocantins (TO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-lagoa-do-tocantins-to-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
 
+- **[2026-12-16 04:07 UTC]** Previsão do tempo hoje para Maurilândia do Tocantins (TO): Dia de sol com muitas nuvens à tarde e à noite, mas sem chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-maurilandia-do-tocantins-to-dia-de-sol-com-muitas-nuvens-a-tarde-e-a-noite-mas-sem-chuva.ghtml)_
+
