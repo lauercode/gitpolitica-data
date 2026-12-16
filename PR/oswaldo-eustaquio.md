@@ -29,3 +29,6 @@
 - **[2026-12-02 16:21 UTC]** Moraes manda devolver passaportes da filha e de ex-mulher de Oswaldo Eustáquio
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/moraes-manda-devolver-passaportes-da-filha-e-de-oswaldo-eustaquio/)_
 
+- **[2026-12-16 01:05 UTC]** Lulinha apresenta queixa-crime contra Oswaldo Eustáquio na Espanha
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lulinha-apresenta-queixa-crime-contra-oswaldo-eustaquio-na-espanha/)_
+
