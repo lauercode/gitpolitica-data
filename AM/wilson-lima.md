@@ -29,3 +29,6 @@
 - **[2026-12-02 20:32 UTC]** Aleam aprova contas de 2017 ignorando parecer técnico de irregularidades e valida gestões de Wilson Lima de 2023 e 2024
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/02/aleam-aprova-contas-de-2017-ignorando-parecer-tecnico-de-irregularidades-e-valida-gestoes-de-wilson-lima-de-2023-e-2024.ghtml)_
 
+- **[2026-12-15 18:47 UTC]** Comandante dos Bombeiros no AM é multado em R$ 20 mil por usar estrutura pública para favorecer Roberto Cidade e Wilson Lima nas eleições
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/15/comandante-dos-bombeiros-e-multado-em-r-20-mil-por-usar-estrutura-publica-para-favorecer-roberto-cidade-e-wilson-lima-nas-eleicoes.ghtml)_
+
