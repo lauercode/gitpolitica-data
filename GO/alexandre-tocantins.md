@@ -650,3 +650,6 @@
 - **[2026-12-16 13:12 UTC]** Homem é encontrado morto às margens da BR-226 com mochila sobre o peito, no Tocantins
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/16/homem-e-encontrado-morto-as-margens-da-br-226.ghtml)_
 
+- **[2026-12-16 11:24 UTC]** Justiça anula desapropriação de área para construção de aeroporto em cidade no Tocantins
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/16/justica-anula-desapropriacao-de-area-de-88-hectares-para-construcao-de-aeroporto-no-tocantins.ghtml)_
+
