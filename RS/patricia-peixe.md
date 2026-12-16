@@ -47,3 +47,6 @@
 - **[2026-12-16 04:15 UTC]** Previsão do tempo hoje para São José do Peixe (PI): Sol com muitas nuvens de manhã e pancadas de chuva à tarde; à noite, a chuva para
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-jose-do-peixe-pi-sol-com-muitas-nuvens-de-manha-e-pancadas-de-chuva-a-tarde-a-noite-a-chuva-para.ghtml)_
 
+- **[2026-12-16 06:00 UTC]** Peixe faz 'xixi' após ser capturado por pescador na Amazônia: 'Nem sabia que peixe mijava'
+  _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/16/peixe-faz-xixi-apos-ser-capturado-por-pescador-na-amazonia-nem-sabia-que-peixe-mijava.ghtml)_
+
