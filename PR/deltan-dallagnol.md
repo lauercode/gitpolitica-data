@@ -191,3 +191,6 @@
 - **[2026-12-16 14:53 UTC]** Mendonça blinda Fux, pede vista e mantém ordem para diplomar Deltan Dallagnol
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/mendonca-blinda-fux-pede-vista-e-mantem-ordem-para-diplomar-deltan-dallagnol/)_
 
+- **[2026-12-16 14:17 UTC]** Fux ‘atropela’ Dino e determina a diplomação de Deltan Dallagnol
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/fux-atropela-dino-e-determina-a-diplomacao-de-deltan-dallagnol/)_
+
