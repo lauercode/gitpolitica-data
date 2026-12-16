@@ -17,3 +17,6 @@
 - **[2026-11-09 11:49 UTC]** Pai e filho são mortos a tiros em São Gonçalo do Amarante
   _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/11/09/pai-e-filho-sao-mortos-a-tiros-em-sao-goncalo-do-amarante.ghtml)_
 
+- **[2026-12-16 04:21 UTC]** Previsão do tempo hoje para São Gonçalo do Amarante (RN): Sol com algumas nuvens; não chove
+  _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-goncalo-do-amarante-rn-sol-com-algumas-nuvens-nao-chove.ghtml)_
+
