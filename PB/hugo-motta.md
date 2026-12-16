@@ -179,3 +179,6 @@
 - **[2026-12-16 15:04 UTC]** Quinze partidos declaram apoio a Hugo Motta na eleição para a Presidência da Câmara
   _fonte: [Agência Câmara - Política](https://www.camara.leg.br/noticias/1330294-quinze-partidos-declaram-apoio-a-hugo-motta-na-eleicao-para-a-presidencia-da-camara)_
 
+- **[2026-12-16 15:38 UTC]** Hugo Motta conquista apoio de 15 partidos para reeleição à presidência da Câmara e isola PL
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/16/hugo-motta-conquista-apoio-de-15-partidos-para-reeleio-presidncia-da-cmara-e-isola-pl.ghtml)_
+
