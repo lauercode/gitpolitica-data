@@ -302,3 +302,6 @@
 - **[2026-12-15 23:24 UTC]** Tarcísio anuncia Ricardo Cavalli na Saúde e reduz espaço do PSD no governo de SP
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/15/tarcisio-anuncia-ricardo-cavalli-na-saude-e-reduz-espaco-do-psd-no-governo-de-sp.ghtml)_
 
+- **[2026-12-16 15:06 UTC]** Saúde é prioridade dos brasileiros para o quarto mandato de Lula, aponta Ipsos-Ipec
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/16/lula-4-prioridade-braileiros-ipsos-ipec.ghtml)_
+
