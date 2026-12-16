@@ -134,3 +134,6 @@
 - **[2026-12-15 16:03 UTC]** “Corte sob suspeita”, diz ex-juiz sobre encontro entre Moraes e Vorcaro
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/corte-sob-suspeita-diz-ex-juiz-sobre-reuniao-de-moraes-e-vorcaro/)_
 
+- **[2026-12-15 23:38 UTC]** Toffoli diz que críticos do STF “mentem” e exalta Corte como “modelo para o mundo”
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/toffoli-diz-que-criticos-do-stf-mentem-e-exalta-corte-como-modelo-para-o-mundo/)_
+
