@@ -8,3 +8,6 @@
 - **[2026-11-17 16:49 UTC]** Máscara com as cores do Tigre leva carinho a paciente em tratamento no Hospital São José
   _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/especial-publicitario/hospital-sao-jose/noticia/2026/11/17/mascara-com-as-cores-do-tigre-leva-carinho-a-paciente-em-tratamento-no-hospital-sao-jose.ghtml)_
 
+- **[2026-12-16 04:24 UTC]** Previsão do tempo hoje para São João do Tigre (PB): Sol com algumas nuvens; não chove
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-joao-do-tigre-pb-sol-com-algumas-nuvens-nao-chove.ghtml)_
+
