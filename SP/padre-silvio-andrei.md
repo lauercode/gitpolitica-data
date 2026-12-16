@@ -131,3 +131,6 @@
 - **[2026-12-15 15:42 UTC]** Fux adia análise de afastamento de Andrei, critica ausência de Gilmar e cita deferência a Fachin
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fux-adia-analise-de-afastamento-de-andrei-critica-ausencia-de-gilmar-e-cita-deferencia-a-fachin.shtml)_
 
+- **[2026-12-15 19:09 UTC]** Fux retira de pauta da Segunda Turma afastamento de Andrei do comando da PF
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/15/aps-advertncia-de-fachin-fux-retira-de-pauta-anlise-sobre-afastamento-de-chefe-da-pf.ghtml)_
+
