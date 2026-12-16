@@ -230,3 +230,6 @@
 - **[2026-12-08 21:25 UTC]** Omar Aziz confirma Sidney Leite como secretário de Saúde e promete mutirão de cirurgias nos primeiros 100 dias
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/08/omar-aziz-confirma-sidney-leite-como-secretario-de-saude-e-promete-mutirao-de-cirurgias-nos-primeiros-100-dias.ghtml)_
 
+- **[2026-12-16 01:42 UTC]** Aleam aprova projeto que autoriza Omar Aziz a fazer reforma administrativa no governo do Amazonas
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/15/aleam-aprova-projeto-que-autoriza-omar-aziz-a-fazer-reforma-administrativa-no-governo-do-amazonas.ghtml)_
+
