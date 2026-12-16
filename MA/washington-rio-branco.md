@@ -314,3 +314,6 @@
 - **[2026-12-15 07:46 UTC]** Previsão do tempo hoje para Rio Branco do Ivaí (PR): Sol com algumas nuvens; chove rápido durante o dia e à noite
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-rio-branco-do-ivai-pr-tempo-nublado-com-chuva-forte-durante-o-dia-a-noite-chuva-diminui-de-intensidade-mas-nao-para.ghtml)_
 
+- **[2026-12-16 15:57 UTC]** Após denúncia de atraso, governo faz acordo com Diocese de Rio Branco para pagar dívida de R$ 20 milhões
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/16/apos-denuncia-de-atraso-governo-faz-acordo-com-diocese-de-rio-branco-para-pagar-divida.ghtml)_
+
