@@ -674,3 +674,6 @@
 - **[2026-12-16 04:08 UTC]** Previsão do tempo hoje para Ponte Alta do Tocantins (TO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ponte-alta-do-tocantins-to-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml)_
 
+- **[2026-12-16 04:08 UTC]** Previsão do tempo hoje para Santa Maria do Tocantins (TO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-santa-maria-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
