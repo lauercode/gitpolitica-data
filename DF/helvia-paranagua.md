@@ -14,3 +14,6 @@
 - **[2026-12-14 14:37 UTC]** Morre policial rodoviário atropelado por motociclista bêbado em Paranaguá (PR)
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/morre-policial-rodoviario-atropelado-por-motociclista-bebado-em-paranagua-pr.shtml)_
 
+- **[2026-12-16 05:10 UTC]** Previsão do tempo hoje para Paranaguá (PR): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-paranagua-pr-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
