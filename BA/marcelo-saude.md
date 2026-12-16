@@ -305,3 +305,6 @@
 - **[2026-12-16 15:06 UTC]** Saúde é prioridade dos brasileiros para o quarto mandato de Lula, aponta Ipsos-Ipec
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/16/lula-4-prioridade-braileiros-ipsos-ipec.ghtml)_
 
+- **[2026-12-16 14:04 UTC]** Saúde mental por um fio: os cubanos atingidos pelo endurecimento do bloqueio dos EUA
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/saude-mental-por-um-fio-os-cubanos-atingidos-pelo-endurecimento-do-bloqueio-dos-eua.shtml)_
+
