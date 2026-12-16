@@ -299,3 +299,6 @@
 - **[2026-12-15 18:15 UTC]** Entidade cobra Ministério da Saúde por falta de remédio para atrofia muscular espinhal
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/entidade-cobra-ministerio-da-saude-por-falta-de-remedio-para-atrofia-muscular-espinhal.shtml)_
 
+- **[2026-12-15 23:24 UTC]** Tarcísio anuncia Ricardo Cavalli na Saúde e reduz espaço do PSD no governo de SP
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/15/tarcisio-anuncia-ricardo-cavalli-na-saude-e-reduz-espaco-do-psd-no-governo-de-sp.ghtml)_
+
