@@ -185,3 +185,6 @@
 - **[2026-12-16 17:56 UTC]** Disputa judicial sobre Deltan Dallagnol vai da campanha suspensa à diplomação liberada; veja a cronologia
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/16/disputa-judicial-sobre-deltan-dallagnol-cronologia.ghtml)_
 
+- **[2026-12-16 17:22 UTC]** Fux suspende decisão de Dino e libera diplomação de Deltan Dallagnol
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/16/fux-suspende-deciso-de-dino-e-libera-diplomao-de-deltan-dallagnol.ghtml)_
+
