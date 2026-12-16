@@ -35,3 +35,6 @@
 - **[2026-10-26 12:01 UTC]** Escola Estadual Sao Francisco de Assis Ii, 8ª zona eleitoral: resultado da votação em Senador Guiomard (AC) no 2º turno
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/eleicoes/2026/noticia/2026/10/26/escola-estadual-sao-francisco-de-assis-ii-8a-zona-eleitoral-resultado-da-votacao-em-senador-guiomard-ac-no-2o-turno.ghtml)_
 
+- **[2026-12-16 04:15 UTC]** Previsão do tempo hoje para São Francisco de Assis do Piauí (PI): Muitas nuvens o dia todo, com aberturas de sol
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-francisco-de-assis-do-piaui-pi-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml)_
+
