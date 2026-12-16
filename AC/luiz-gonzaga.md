@@ -11,3 +11,6 @@
 - **[2026-10-29 08:56 UTC]** Escola Estadual de 1º e 2º Graus Dom Luiz Gonzaga Fernandes, 72ª zona eleitoral: resultado da votação em Campina Grande (PB) no 1º turno
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/eleicoes/2026/noticia/2026/10/29/escola-estadual-de-1o-e-2o-graus-dom-luiz-gonzaga-fernandes-72a-zona-eleitoral-resultado-da-votacao-em-campina-grande-pb-no-1o-turno.ghtml)_
 
+- **[2026-12-16 05:24 UTC]** Previsão do tempo hoje para São Luiz Gonzaga (RS): Tempo nublado com chuva de manhã; sol e diminuição de nuvens à tarde, noite com muitas nuvens
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-luiz-gonzaga-rs-tempo-nublado-com-chuva-de-manha-sol-e-diminuicao-de-nuvens-a-tarde-noite-com-muitas-nuvens.ghtml)_
+
