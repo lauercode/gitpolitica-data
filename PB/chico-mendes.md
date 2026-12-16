@@ -35,3 +35,6 @@
 - **[2026-11-28 15:35 UTC]** Estradas sem controle turbinam devastação e crime organizado na Amazônia, diz filha de Chico Mendes
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/estradas-sem-controle-turbinam-devastacao-e-crime-organizado-na-amazonia-diz-filha-de-chico-mendes.shtml)_
 
+- **[2026-12-15 22:40 UTC]** ‘Território vivo, povo em luta’: Semana Chico Mendes debate sobre o futuro da Amazônia no Acre
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/15/territorio-vivo-povo-em-luta-semana-chico-mendes-debate-sobre-o-futuro-da-amazonia-no-acre.ghtml)_
+
