@@ -140,3 +140,6 @@
 - **[2026-12-15 15:51 UTC]** Homem é suspeito de incitar cachorro a atacar outros animais, no Sertão da Paraíba; VÍDEO
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/15/homem-e-suspeito-de-incitar-cachorro-a-atacar-outros-animais-no-sertao-da-paraiba-video.ghtml)_
 
+- **[2026-12-16 05:25 UTC]** Previsão do tempo hoje para Sertão (RS): Sol com algumas nuvens; chove rápido durante o dia e à noite
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sertao-rs-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
