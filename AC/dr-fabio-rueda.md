@@ -11,3 +11,6 @@
 - **[2026-12-15 19:57 UTC]** PF aponta suspeita sobre contrato de escritório de Rueda e Master e suposta articulação com o BRB
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/15/pf-aponta-suspeita-sobre-contrato-de-escritrio-de-rueda-e-master-e-suposta-articulao-com-o-brb.ghtml)_
 
+- **[2026-12-16 15:23 UTC]** PF aponta Rueda como articulador da aproximação entre Vorcaro e ex-presidente do BRB
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/pf-aponta-rueda-como-articulador-da-aproximacao-entre-vorcaro-e-ex-presidente-do-brb/)_
+
