@@ -41,3 +41,6 @@
 - **[2026-10-26 11:36 UTC]** Palmeira dos Índios (AL): resultado do local de votação por zonas eleitorais no 2º turno
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/eleicoes/2026/noticia/2026/10/26/palmeira-dos-indios-al-resultado-do-local-de-votacao-por-zonas-eleitorais-no-2o-turno.ghtml)_
 
+- **[2026-12-16 04:30 UTC]** Previsão do tempo hoje para Senador Rui Palmeira (AL): Sol com algumas nuvens ao longo do dia; noite de céu limpo
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-senador-rui-palmeira-al-sol-com-algumas-nuvens-ao-longo-do-dia-noite-de-ceu-limpo.ghtml)_
+
