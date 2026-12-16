@@ -1055,3 +1055,6 @@
 - **[2026-12-15 18:52 UTC]** Alcolumbre indica que pode pautar PEC do fim da reeleição ainda esta semana
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/alcolumbre-indica-que-pode-pautar-pec-do-fim-da-reeleicao-ainda-esta-semana/)_
 
+- **[2026-12-15 21:16 UTC]** Alcolumbre defende votar PEC do fim da reeleição antes do recesso parlamentar
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/15/alcolumbre-sinaliza-querer-votar-ainda-nesta-semana-pec-do-fim-da-reeleicao.ghtml)_
+
