@@ -233,3 +233,6 @@
 - **[2026-12-14 16:57 UTC]** Tarcísio remaneja R$ 1 bilhão para cobrir Previdência e pagar 13º de aposentados em SP
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/com-deficit-tarcisio-remaneja-r-1-bilhao-para-previdencia-pagar-13o-de-aposentados-em-sp.shtml)_
 
+- **[2026-12-15 23:24 UTC]** Tarcísio anuncia Ricardo Cavalli na Saúde e reduz espaço do PSD no governo de SP
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/15/tarcisio-anuncia-ricardo-cavalli-na-saude-e-reduz-espaco-do-psd-no-governo-de-sp.ghtml)_
+
