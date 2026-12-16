@@ -179,3 +179,6 @@
 - **[2026-12-16 17:08 UTC]** Suspeição de Zanin deu a Dino oportunidade para suspender diplomação de Dallagnol
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/suspeicao-de-zanin-deu-a-dino-oportunidade-para-suspender-diplomacao-de-dallagnol/)_
 
+- **[2026-12-16 14:59 UTC]** Deltan Dallagnol acusa Dino de “fraude eleitoral” e promete recorrer para garantir vitória nas urnas
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/parana/deltan-dallagnol-acusa-dino-de-fraude-eleitoral-e-promete-recorrer-para-garantir-vitoria-nas-urnas/)_
+
