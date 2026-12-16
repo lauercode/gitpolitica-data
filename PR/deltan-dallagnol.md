@@ -173,3 +173,6 @@
 - **[2026-12-16 18:13 UTC]** Mendonça interrompe julgamento sobre diplomação de Dallagnol; decisão de Fux continua válida
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/mendonca-interrompe-julgamento-sobre-diplomacao-de-dallagnol-decisao-de-fux-continua-valida/)_
 
+- **[2026-12-16 18:11 UTC]** Fux suspende decisão de Dino e libera diplomação de Dallagnol
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/fux-suspende-decisao-de-dino-e-libera-diplomacao-de-dallagnol/)_
+
