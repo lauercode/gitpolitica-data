@@ -653,3 +653,6 @@
 - **[2026-12-16 11:24 UTC]** Justiça anula desapropriação de área para construção de aeroporto em cidade no Tocantins
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/16/justica-anula-desapropriacao-de-area-de-88-hectares-para-construcao-de-aeroporto-no-tocantins.ghtml)_
 
+- **[2026-12-16 04:08 UTC]** Previsão do tempo hoje para São Sebastião do Tocantins (TO): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulosidade
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-sebastiao-do-tocantins-to-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml)_
+
