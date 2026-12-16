@@ -608,3 +608,6 @@
 - **[2026-12-16 04:08 UTC]** Previsão do tempo hoje para São Miguel do Tocantins (TO): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulosidade
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-miguel-do-tocantins-to-sol-com-chuva-de-manha-e-diminuicao-de-nuvens-a-tarde-noite-com-muita-nebulosidade.ghtml)_
 
+- **[2026-12-16 04:08 UTC]** Previsão do tempo hoje para Santa Tereza do Tocantins (TO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-santa-tereza-do-tocantins-to-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
+
