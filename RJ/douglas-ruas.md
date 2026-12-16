@@ -212,3 +212,6 @@
 - **[2026-12-16 04:03 UTC]** Douglas Ruas elogia Alckmin e Trabuco e quer se reunir com Lula
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/douglas-ruas-elogia-alckmin-e-trabuco-e-quer-se-reunir-com-lula.shtml)_
 
+- **[2026-12-16 10:26 UTC]** STF rejeita recurso do PSD e mantém vitória de Douglas Ruas no RJ
+  _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/stf-rejeita-recurso-do-psd-e-mantem-vitoria-de-douglas-ruas-no-rj)_
+
