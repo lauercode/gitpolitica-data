@@ -170,3 +170,6 @@
 - **[2026-12-16 13:09 UTC]** Deltan Dallagnol diz que decisão de Flávio Dino de suspender sua diplomação é 'fraude eleitoral' e vai recorrer
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/deltan-dallagnol-diz-que-a-decisao-de-dino-e-fraude-eleitoral-e-vai-recorrer.shtml)_
 
+- **[2026-12-16 18:13 UTC]** Mendonça interrompe julgamento sobre diplomação de Dallagnol; decisão de Fux continua válida
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/mendonca-interrompe-julgamento-sobre-diplomacao-de-dallagnol-decisao-de-fux-continua-valida/)_
+
