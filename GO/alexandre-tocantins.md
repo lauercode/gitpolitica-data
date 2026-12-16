@@ -656,3 +656,6 @@
 - **[2026-12-16 04:08 UTC]** Previsão do tempo hoje para São Sebastião do Tocantins (TO): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulosidade
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-sebastiao-do-tocantins-to-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml)_
 
+- **[2026-12-16 04:08 UTC]** Previsão do tempo hoje para Sítio Novo do Tocantins (TO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sitio-novo-do-tocantins-to-sol-com-chuva-de-manha-e-diminuicao-de-nuvens-a-tarde-noite-com-muita-nebulosidade.ghtml)_
+
