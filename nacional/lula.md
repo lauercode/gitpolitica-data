@@ -2969,3 +2969,6 @@
 - **[2026-12-15 16:55 UTC]** Tarcísio diz ser 'absolutamente contra' presidente do Republicanos assumir ministério no governo Lula
   _fonte: [G1 - Política:](https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/tarcisio-diz-ser-absolutamente-contra-presidente-do-republicanos-assumir-ministerio-no-governo-lula.ghtml)_
 
+- **[2026-12-16 00:14 UTC]** Lula diz que Trump não reconheceu resultado das eleições no Brasil e que presidente americano deu 'guarida' a quem perdeu
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/15/lula-faz-critica-a-trump-por-nao-ter-reconhecido-resultado-das-eleicoes-no-brasil.ghtml)_
+
