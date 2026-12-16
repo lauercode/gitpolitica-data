@@ -665,3 +665,6 @@
 - **[2026-12-16 04:08 UTC]** Previsão do tempo hoje para São Bento do Tocantins (TO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-bento-do-tocantins-to-sol-com-chuva-de-manha-e-diminuicao-de-nuvens-a-tarde-noite-com-muita-nebulosidade.ghtml)_
 
+- **[2026-12-16 04:08 UTC]** Previsão do tempo hoje para São Félix do Tocantins (TO): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-felix-do-tocantins-to-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
+
