@@ -710,3 +710,6 @@
 - **[2026-12-16 15:54 UTC]** Acidente entre carreta e carro deixa quatro mortos no Tocantins
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/16/acidente-entre-carreta-e-caminhao-deixa-mortos-no-tocantins.ghtml)_
 
+- **[2026-12-16 15:13 UTC]** Tocantins deve superar 10 milhões de toneladas de grãos na safra 2026/27, diz Conab
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/16/tocantins-deve-superar-10-milhoes-de-toneladas-de-graos-na-safra-202627-diz-conab.ghtml)_
+
