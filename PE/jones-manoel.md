@@ -17,3 +17,6 @@
 - **[2026-11-28 10:21 UTC]** Lula está cometendo o mesmo erro de Dilma em 2015, diz Jones Manoel
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cmp3e7ke9epzo?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-16 12:46 UTC]** Jones Manoel diz que PL do streaming entrega mercado às plataformas estrangeiras e é política cultural neoliberal
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/jones-manoel-diz-que-pl-do-streaming-entrega-mercado-as-plataformas-estrangeiras-e-e-politica-cultural-neoliberal.shtml)_
+
