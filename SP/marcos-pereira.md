@@ -20,3 +20,6 @@
 - **[2026-12-15 23:00 UTC]** Marcos Pereira rejeita convite, mas governo Lula ainda conta com partido de Tarcísio em ministério
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/marcos-pereira-rejeita-convite-mas-governo-lula-ainda-conta-com-partido-de-tarcisio-em-ministerio.shtml)_
 
+- **[2026-12-16 03:25 UTC]** Marcos Pereira deve rejeitar convite para ministério; Republicanos insistirá em Anderson Pomini
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/16/marcos-pereira-deve-rejeitar-convite-para-ministrio-republicanos-insistir-em-anderson-pomini.ghtml)_
+
