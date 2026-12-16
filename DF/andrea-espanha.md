@@ -530,3 +530,6 @@
 - **[2026-12-15 18:15 UTC]** Lulinha aciona Justiça na Espanha contra blogueiro bolsonarista que filmou condomínio onde mora
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/lulinha-aciona-justica-na-espanha-contra-blogueiro-bolsonarista-que-filmou-condominio-onde-mora/)_
 
+- **[2026-12-16 01:05 UTC]** Lulinha apresenta queixa-crime contra Oswaldo Eustáquio na Espanha
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lulinha-apresenta-queixa-crime-contra-oswaldo-eustaquio-na-espanha/)_
+
