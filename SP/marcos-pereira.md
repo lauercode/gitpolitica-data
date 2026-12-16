@@ -23,3 +23,6 @@
 - **[2026-12-16 03:25 UTC]** Marcos Pereira deve rejeitar convite para ministério; Republicanos insistirá em Anderson Pomini
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/16/marcos-pereira-deve-rejeitar-convite-para-ministrio-republicanos-insistir-em-anderson-pomini.ghtml)_
 
+- **[2026-12-16 12:40 UTC]** Tarcísio gera mal-estar no Republicanos ao se colocar contra ida de Marcos Pereira para ministério
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/16/tarcisio-gera-mal-estar-no-republicanos-ao-se-colocar-contra-ida-de-marcos-pereira-para-ministerio.ghtml)_
+
