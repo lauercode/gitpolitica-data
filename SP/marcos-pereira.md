@@ -17,3 +17,6 @@
 - **[2026-10-09 01:41 UTC]** O que Marcos Pereira pediu a Flávio para apoiá-lo no segundo turno
   _fonte: [Valor Econômico](https://valor.globo.com/politica/eleicoes-2026/noticia/2026/10/08/o-que-marcos-pereira-pediu-a-flavio-para-apoia-lo-no-segundo-turno.ghtml)_
 
+- **[2026-12-15 23:00 UTC]** Marcos Pereira rejeita convite, mas governo Lula ainda conta com partido de Tarcísio em ministério
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/marcos-pereira-rejeita-convite-mas-governo-lula-ainda-conta-com-partido-de-tarcisio-em-ministerio.shtml)_
+
