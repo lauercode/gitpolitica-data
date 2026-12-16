@@ -179,3 +179,6 @@
 - **[2026-12-16 15:00 UTC]** STF rejeita queixa de Ratinho contra Erika Hilton por postagem sobre trabalho escravo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/stf-rejeita-queixa-de-ratinho-contra-erika-hilton-por-postagem-sobre-trabalho-escravo.shtml)_
 
+- **[2026-12-16 14:50 UTC]** Toffoli rejeita queixa-crime de Ratinho contra Erika Hilton por post sobre trabalho escravo
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/toffoli-rejeita-queixa-crime-de-ratinho-contra-erika-hilton-por-post-sobre-trabalho-escravo/)_
+
