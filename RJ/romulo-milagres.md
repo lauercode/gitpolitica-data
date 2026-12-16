@@ -17,3 +17,6 @@
 - **[2026-12-15 19:07 UTC]** Praia pública vira promessa de exclusividade na venda de imóveis em Milagres, em Alagoas
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/15/praia-publica-vira-promessa-de-exclusividade-na-venda-de-imoveis-em-milagres-em-alagoas.ghtml)_
 
+- **[2026-12-16 04:30 UTC]** Previsão do tempo hoje para São Miguel dos Milagres (AL): Sol com algumas nuvens; não chove
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-miguel-dos-milagres-al-sol-com-algumas-nuvens-nao-chove.ghtml)_
+
