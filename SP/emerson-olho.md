@@ -38,3 +38,6 @@
 - **[2026-12-16 04:20 UTC]** Previsão do tempo hoje para Olho D'Água do Borges (RN): Sol com algumas nuvens; não chove
   _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-olho-d-agua-do-borges-rn-sol-com-algumas-nuvens-nao-chove.ghtml)_
 
+- **[2026-12-16 04:30 UTC]** Previsão do tempo hoje para Olho D'Água do Casado (AL): Sol com algumas nuvens ao longo do dia; noite de céu limpo
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-olho-d-agua-do-casado-al-sol-com-algumas-nuvens-nao-chove.ghtml)_
+
