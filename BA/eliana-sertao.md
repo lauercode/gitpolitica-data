@@ -146,3 +146,6 @@
 - **[2026-12-16 14:43 UTC]** Bebê de 1 ano é resgatado em situação de vulnerabilidade no Sertão da PB
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/16/bebe-de-1-ano-e-resgatado-em-situacao-de-vulnerabilidade-no-sertao-da-pb.ghtml)_
 
+- **[2026-12-16 05:25 UTC]** Previsão do tempo hoje para Sertão (RS): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sertao-rs-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
