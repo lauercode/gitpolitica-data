@@ -176,3 +176,6 @@
 - **[2026-12-16 18:11 UTC]** Fux suspende decisão de Dino e libera diplomação de Dallagnol
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/fux-suspende-decisao-de-dino-e-libera-diplomacao-de-dallagnol/)_
 
+- **[2026-12-16 17:08 UTC]** Suspeição de Zanin deu a Dino oportunidade para suspender diplomação de Dallagnol
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/suspeicao-de-zanin-deu-a-dino-oportunidade-para-suspender-diplomacao-de-dallagnol/)_
+
