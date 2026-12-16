@@ -317,3 +317,6 @@
 - **[2026-12-16 15:57 UTC]** Após denúncia de atraso, governo faz acordo com Diocese de Rio Branco para pagar dívida de R$ 20 milhões
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/16/apos-denuncia-de-atraso-governo-faz-acordo-com-diocese-de-rio-branco-para-pagar-divida.ghtml)_
 
+- **[2026-12-16 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Sul (PR): Sol o dia todo; pancadas de chuva de manhã e à noite
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-rio-branco-do-sul-pr-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-ocorre-temporal.ghtml)_
+
