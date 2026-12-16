@@ -17,3 +17,6 @@
 - **[2026-11-09 09:49 UTC]** Motociclista morre após colidir de frente com ambulância na AL-130, em Santana do Ipanema
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/11/09/motociclista-morre-apos-colidir-de-frente-com-ambulancia-na-al-130-em-santana-do-ipanema.ghtml)_
 
+- **[2026-12-16 04:30 UTC]** Previsão do tempo hoje para Santana do Mundaú (AL): Sol com algumas nuvens; não chove
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-santana-do-mundau-al-sol-com-algumas-nuvens-nao-chove.ghtml)_
+
