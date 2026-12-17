@@ -1061,3 +1061,6 @@
 - **[2026-12-16 22:34 UTC]** Bancadas do MDB e PT oficializam apoio à reeleição de Alcolumbre para presidência do Senado
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/16/bancada-do-mdb-no-senado-oficializa-apoio-a-reeleicao-de-alcolumbre-para-presidencia-da-casa.ghtml)_
 
+- **[2026-12-17 09:30 UTC]** Alcolumbre mantém previsão de votar PEC do fim da reeleição nesta semana
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/alcolumbre-mantem-previsao-de-votar-pec-do-fim-da-reeleicao-nesta-semana.ghtml)_
+
