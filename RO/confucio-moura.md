@@ -62,3 +62,6 @@
 - **[2026-12-16 04:02 UTC]** Previsão do tempo hoje para Rolim de Moura (RO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
   _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-rolim-de-moura-ro-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
 
+- **[2026-12-16 19:07 UTC]** Vereadora denuncia assédio na Câmara de Rolim de Moura, RO; parlamentar nega acusação
+  _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/16/vereadora-denuncia-assedio-na-camara-de-rolim-de-moura-ro-parlamentar-nega-acusacao.ghtml)_
+
