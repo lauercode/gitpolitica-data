@@ -71,3 +71,6 @@
 - **[2026-12-08 14:15 UTC]** Rui Costa deve ser o próximo nome confirmado no Lula 4; presidente vai acelerar negociações com Centrão
   _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/08/rui-costa-deve-ser-o-proximo-nome-confirmado-no-lula-4-presidente-vai-acelerar-negociacoes-com-centrao.ghtml)_
 
+- **[2026-12-17 14:14 UTC]** PF amplia investigação do caso Master e mira privatização feita por Rui Costa na Bahia
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/pf-amplia-investigacao-do-caso-master-e-mira-privatizacao-feita-por-rui-costa-na-bahia.ghtml)_
+
