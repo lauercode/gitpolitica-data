@@ -8,3 +8,6 @@
 - **[2026-12-15 10:04 UTC]** Previsão do tempo hoje para Colares (PA): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/15/previsao-do-tempo-hoje-para-colares-pa-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
 
+- **[2026-12-17 04:04 UTC]** Previsão do tempo hoje para Colares (PA): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-colares-pa-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
