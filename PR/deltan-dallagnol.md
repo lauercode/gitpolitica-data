@@ -299,3 +299,6 @@
 - **[2026-12-17 19:37 UTC]** TSE tem maioria para impedir posse de Deltan Dallagnol como senador, mas Mendonça suspende julgamento e parlamentar é diplomado
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-17 19:27 UTC]** VÍDEO: Após incerteza sobre diplomação, Deltan Dallagnol ajoelha e beija documento durante cerimônia do TRE no Paraná
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/17/video-diplomacao-deltan-dallagnol-parana.ghtml)_
+
