@@ -266,3 +266,6 @@
 - **[2026-12-17 00:10 UTC]** Caso Deltan Dallagnol acirra conflito no STF e projeta Fux como contraponto à ala política
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/caso-deltan-dallagnol-acirra-conflito-no-stf-e-coloca-fux-como-contraponto-a-ala-politica/)_
 
+- **[2026-12-17 17:28 UTC]** TSE tem maioria para impedir posse de Deltan Dallagnol no Senado, mas Mendonça suspende julgamento com pedido de vista
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss)_
+
