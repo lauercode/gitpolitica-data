@@ -113,3 +113,6 @@
 - **[2026-12-15 13:07 UTC]** Marina Silva volta a ser defendida para reassumir Meio Ambiente com morte de Raoni
   _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/15/marina-silva-volta-a-ser-defendida-para-reassumir-meio-ambiente-com-morte-de-raoni.ghtml)_
 
+- **[2026-12-17 16:46 UTC]** Wagner Moura e Angélica gravam vídeos para pressionar Lula por Marina Silva no Meio Ambiente
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/wagner-moura-e-angelica-gravam-videos-para-pressionar-lula-por-marina-silva-no-meio-ambiente.shtml)_
+
