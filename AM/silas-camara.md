@@ -1577,3 +1577,6 @@ direitos
 - **[2026-12-15 19:48 UTC]** TCE-AM reprova contas da Câmara de Maués e aplica multa de R$ 48 mil à presidente
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/15/tce-am-reprova-contas-da-camara-de-maues-e-aplica-multa-de-r-48-mil-a-presidente.ghtml)_
 
+- **[2026-12-16 21:57 UTC]** MPE pede cassação de diplomas de Comandante Dan e Silas Câmara por suspeita de uso indevido de verba da cota racial
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/16/mpe-pede-cassacao-de-diplomas-de-comandante-dan-e-silas-camara-por-suspeita-de-uso-indevido-de-verba-da-cota-racial.ghtml)_
+
