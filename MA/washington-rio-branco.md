@@ -329,3 +329,6 @@
 - **[2026-12-17 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Sul (PR): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-rio-branco-do-sul-pr-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-17 17:49 UTC]** 'Vingadores: Doutor Destino' e 'Duna 3' levam fãs ao cinema de Rio Branco; CONFIRA programação
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/17/vingadores-doutor-destino-e-duna-3-levam-fas-ao-cinema-de-rio-branco-confira-programacao.ghtml)_
+
