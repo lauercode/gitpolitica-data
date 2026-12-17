@@ -47,3 +47,6 @@
 - **[2026-12-16 04:08 UTC]** Previsão do tempo hoje para Nazaré (TO): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-nazare-to-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml)_
 
+- **[2026-12-17 04:14 UTC]** Previsão do tempo hoje para Nossa Senhora de Nazaré (PI): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-nossa-senhora-de-nazare-pi-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
+
