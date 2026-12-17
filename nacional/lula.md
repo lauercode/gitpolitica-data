@@ -2981,3 +2981,6 @@
 - **[2026-12-17 10:15 UTC]** TSE multa Nikolas e Flávio em R$ 25 mil por vídeo contra Lula no Dia das Crianças
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/tse-multa-nikolas-e-flavio-em-25-mil-por-video-contra-lula-no-dia-das-criancas/)_
 
+- **[2026-12-17 16:42 UTC]** Lula 4: quem são os ministros confirmados para novo mandato do presidente
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss)_
+
