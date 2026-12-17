@@ -413,3 +413,6 @@
 - **[2026-12-16 14:47 UTC]** Janones sugere que apoiadores processem jornalistas por chamarem 'Exército do Lula' de milícia digital
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/janones-sugere-que-apoiadores-processem-jornalistas-por-chamarem-exercito-do-lula-de-milicia-digital.shtml)_
 
+- **[2026-12-16 19:10 UTC]** Janones diz estar conhecendo melhor Marina Ruy Barbosa: 'Houve uma conexão muito grande'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/janones-diz-ter-conexao-com-marina-ruy-barbosa-parece-que-a-gente-se-conhece-ha-20-anos.shtml)_
+
