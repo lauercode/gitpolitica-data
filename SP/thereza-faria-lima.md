@@ -86,3 +86,6 @@
 - **[2026-12-15 06:00 UTC]** Prefeitura de SP propõe venda de ruas na região da Faria Lima e em Moema por R$ 10 milhões
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/prefeitura-de-sp-propoe-venda-de-ruas-na-regiao-da-faria-lima-e-em-moema-por-r-10-milhoes.shtml)_
 
+- **[2026-12-17 08:00 UTC]** A anos-luz da Faria Lima, onde os brasileiros ‘investem’?
+  _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/17/a-anos-luz-da-faria-lima-onde-os-brasileiros-investem.ghtml)_
+
