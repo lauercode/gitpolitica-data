@@ -533,3 +533,6 @@
 - **[2026-12-16 01:05 UTC]** Lulinha apresenta queixa-crime contra Oswaldo Eustáquio na Espanha
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lulinha-apresenta-queixa-crime-contra-oswaldo-eustaquio-na-espanha/)_
 
+- **[2026-12-17 10:01 UTC]** Foragido desde 2022, suspeito de chefiar venda de MDMA na região de Florianópolis é preso na Espanha
+  _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/17/foragido-suspeito-chefiar-mdma-florianopolis-preso-espanha.ghtml)_
+
