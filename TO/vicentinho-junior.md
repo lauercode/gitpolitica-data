@@ -107,3 +107,6 @@
 - **[2026-12-14 22:06 UTC]** Maiara e Maraisa vão se apresentar na posse de Vicentinho Júnior no governo do TO, diz assessoria
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/14/maiara-e-maraisa-vao-se-apresentar-na-posse-de-vicentinho-junior-no-governo-do-to-diz-assessoria.ghtml)_
 
+- **[2026-12-17 21:26 UTC]** Posse de Vicentinho Júnior no governo do TO terá shows de Maiara e Maraisa, Léo Magalhães e almoço com costelão
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/17/posse-de-vicentinho-junior-no-governo-do-to-tera-shows-de-maiara-e-maraisa-leo-magalhaes-e-almoco-com-costelao.ghtml)_
+
