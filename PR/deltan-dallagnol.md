@@ -260,3 +260,6 @@
 - **[2026-12-17 18:30 UTC]** Fux enfrenta Dino no caso Deltan Dallagnol e expõe fragilidade da justiça eleitoral
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/fux-enfrenta-dino-no-caso-deltan-dallagnol-e-expoe-fragilidade-da-justica-eleitoral/)_
 
+- **[2026-12-17 17:26 UTC]** TRE-PR mantém diplomação de Deltan Dallagnol ao Senado em meio à disputa no STF
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/tre-pr-mantem-diplomacao-de-deltan-dallagnol-ao-senado-em-meio-a-disputa-no-stf/)_
+
