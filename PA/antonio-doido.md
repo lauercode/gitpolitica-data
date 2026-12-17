@@ -17,3 +17,6 @@
 - **[2026-10-05 03:00 UTC]** Eleições 2026: Antonio Doido (MDB) é eleito deputado federal pelo Pará
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/eleicoes/2026/noticia/2026/10/05/eleicoes-2026-antonio-doido-mdb-e-eleito-deputado-federal-pelo-para.ghtml)_
 
+- **[2026-12-17 18:14 UTC]** MP Eleitoral pede cassação dos deputados Antonio Doido e Andrea Dantas por esquema de compra de votos no Pará
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/17/mp-eleitoral-pede-cassacao-dos-deputados-antonio-doido-e-andrea-dantas-por-esquema-de-compra-de-votos-no-para.ghtml)_
+
