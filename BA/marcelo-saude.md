@@ -326,3 +326,6 @@
 - **[2026-12-17 15:25 UTC]** Lula confirma Alexandre Padilha como ministro da Saúde no próximo mandato
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/lula-confirma-alexandre-padilha-como-ministro-da-saude-no-proximo-mandato.ghtml)_
 
+- **[2026-12-17 14:42 UTC]** Lula deve anunciar permanência de Padilha como ministro da Saúde nesta quinta
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/12/17/lula-deve-anunciar-permanencia-de-padilha-como-ministro-da-saude-nesta-quinta.ghtml)_
+
