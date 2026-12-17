@@ -224,3 +224,6 @@
 - **[2026-12-14 20:26 UTC]** Sergio Moro completa escolha de secretariado do Paraná, entre eles a própria esposa, e comenta: 'Pessoas muito preparadas e técnicas'; veja lista de nomes
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/14/lista-secretarios-estaduais-governo-parana-sergio-moro-2027.ghtml)_
 
+- **[2026-12-17 18:42 UTC]** Sergio Moro, vice, senadores e deputados eleitos em 2026 são diplomados no Paraná
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/17/sergio-moro-vice-senadores-e-deputados-eleitos-em-2026-sao-diplomados-no-parana.ghtml)_
+
