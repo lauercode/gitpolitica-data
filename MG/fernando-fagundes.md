@@ -11,3 +11,6 @@
 - **[2026-12-12 20:27 UTC]** Antonio Fagundes se acerta com a Globo e vai gravar mais cenas de 'Quem Ama Cuida'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/televisao/2026/12/antonio-fagundes-se-acerta-com-a-globo-e-vai-gravar-mais-cenas-de-quem-ama-cuida.shtml)_
 
+- **[2026-12-17 15:30 UTC]** Vanessa Giácomo fala sobre entrada em 'Quem Ama Cuida' e reencontro com Antonio Fagundes
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/televisao/2026/12/vanessa-giacomo-fala-sobre-entrada-em-quem-ama-cuida-e-reencontro-com-antonio-fagundes.shtml)_
+
