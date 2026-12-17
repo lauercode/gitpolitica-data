@@ -152,3 +152,6 @@
 - **[2026-12-17 05:25 UTC]** Previsão do tempo hoje para Sertão (RS): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sertao-rs-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml)_
 
+- **[2026-12-17 10:39 UTC]** Cargas de confecções sem nota fiscal avaliadas em R$ 3 milhões são apreendidas no Sertão da PB
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/17/cargas-de-confeccoes-sem-nota-fiscal-avaliadas-em-r-3-milhoes-sao-apreendidas-no-sertao-da-pb.ghtml)_
+
