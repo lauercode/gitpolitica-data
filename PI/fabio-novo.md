@@ -326,3 +326,6 @@
 - **[2026-12-17 08:00 UTC]** Novo fundo deve ser aliado à defesa comercial, diz Mdic
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/17/novo-fundo-deve-ser-aliado-a-defesa-comercial-diz-mdic.ghtml)_
 
+- **[2026-12-17 13:22 UTC]** Após Deltan, Dino suspende diplomação de outro eleito pelo Novo no Maranhão
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/apos-deltan-dino-suspende-diplomacao-de-outro-eleito-pelo-novo-no-maranhao/)_
+
