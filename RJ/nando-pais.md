@@ -113,3 +113,6 @@
 - **[2026-12-15 18:00 UTC]** Pais relatam mais segurança em escolas cívico-militares de SP, mas registros de casos crescem
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/educacao/2026/12/pais-relatam-mais-seguranca-em-escolas-civico-militares-de-sp-mas-registros-de-casos-crescem.shtml)_
 
+- **[2026-12-17 12:14 UTC]** Pais de criança de 8 anos resgatada após ser encontrada sozinha em rua de Teresina são presos
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/17/pais-crianca-resgatada-presos-teresina.ghtml)_
+
