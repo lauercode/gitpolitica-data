@@ -782,3 +782,6 @@
 - **[2026-12-17 04:07 UTC]** Previsão do tempo hoje para Bom Jesus do Tocantins (TO): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-bom-jesus-do-tocantins-to-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml)_
 
+- **[2026-12-17 04:07 UTC]** Previsão do tempo hoje para Dois Irmãos do Tocantins (TO): Sol com algumas nuvens; não chove
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-dois-irmaos-do-tocantins-to-sol-com-algumas-nuvens-nao-chove.ghtml)_
+
