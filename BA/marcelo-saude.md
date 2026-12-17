@@ -344,3 +344,6 @@
 - **[2026-12-17 18:39 UTC]** Lula confirma Padilha na Saúde e diz que ministério do quarto mandato está 99% definido
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-confirma-padilha-saude-quarto-mandato-99-definido/)_
 
+- **[2026-12-17 18:57 UTC]** Lula anuncia recondução de Alexandre Padilha como ministro da Saúde
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/lula-anuncia-reconducao-de-alexandre-padilha-como-ministro-da-saude.ghtml)_
+
