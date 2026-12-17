@@ -2972,3 +2972,6 @@
 - **[2026-12-16 00:14 UTC]** Lula diz que Trump não reconheceu resultado das eleições no Brasil e que presidente americano deu 'guarida' a quem perdeu
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/15/lula-faz-critica-a-trump-por-nao-ter-reconhecido-resultado-das-eleicoes-no-brasil.ghtml)_
 
+- **[2026-12-16 22:01 UTC]** Nunes Marques arquiva ação de Flávio contra Lula por fala sobre “enforcar traidores”
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/nunes-marques-arquiva-acao-de-flavio-contra-lula-por-fala-sobre-enforcar-traidores/)_
+
