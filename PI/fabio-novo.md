@@ -320,3 +320,6 @@
 - **[2026-12-15 10:03 UTC]** Novo trabalho dos Racionais evoca São Paulo, a cruel e antimeritocrática ‘selva de pedra’
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/blogs/augusto-diniz/novo-trabalho-dos-racionais-evoca-sao-paulo-a-cruel-e-antimeritocratica-selva-de-pedra/)_
 
+- **[2026-12-16 23:47 UTC]** Novo vê perseguição política de Flávio Dino contra senadores eleitos pelo partido
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/novo-ve-perseguicao-politica-de-flavio-dino-contra-senadores-eleitos-pelo-partido/)_
+
