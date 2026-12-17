@@ -338,3 +338,6 @@
 - **[2026-12-17 17:31 UTC]** Lula confirma permanência de Alexandre Padilha na Saúde
   _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/lula-confirma-permanencia-de-alexandre-padilha-na-saude)_
 
+- **[2026-12-17 17:09 UTC]** Ministério da Saúde inicia distribuição de 25 mil doses contra mpox e pede compra de mais 127 mil
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/ministerio-da-saude-inicia-distribuicao-de-25-mil-doses-contra-mpox-e-pede-compra-de-mais-127-mil.shtml)_
+
