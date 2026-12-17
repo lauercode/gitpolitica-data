@@ -233,3 +233,6 @@
 - **[2026-12-06 11:03 UTC]** Jair Bolsonaro recebe alta hospitalar e volta à prisão domiciliar
   _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/jair-bolsonaro-recebe-alta-hospitalar-e-volta-prisao-domiciliar)_
 
+- **[2026-12-17 03:23 UTC]** Defesa pede ao STF redução de pena do ex-presidente Jair Bolsonaro
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/defesa-pede-ao-stf-reducao-de-pena-do-ex-presidente-jair-bolsonaro.ghtml)_
+
