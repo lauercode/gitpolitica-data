@@ -305,3 +305,6 @@
 - **[2026-12-17 16:49 UTC]** Gilmar acusa Fux de desvario no caso Andrei e propõe regras contra decisões conflitantes após impasse com Deltan
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gilmar-diz-que-fux-comete-desvario-e-que-nao-cabe-a-2a-turma-julgar-afastamento-de-andrei.shtml)_
 
+- **[2026-12-17 20:41 UTC]** Gilmar sobe o tom contra Fux e critica “desvarios” na condução da Segunda Turma
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-sobe-o-tom-contra-fux-e-critica-desvarios-na-conducao-da-segunda-turma/)_
+
