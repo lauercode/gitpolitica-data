@@ -305,3 +305,6 @@
 - **[2026-12-17 22:22 UTC]** Flávio Dino dá 24 horas para TRE do Paraná explicar diplomação de Dallagnol
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/flavio-dino-da-24-horas-para-tre-do-parana-explicar-diplomacao-de-dallagnol.ghtml)_
 
+- **[2026-12-17 21:26 UTC]** Ministro do TSE suspende diplomação de Deltan Dallagnol, e Dino cobra explicações do TRE-PR
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/ministro-do-tse-suspende-diplomacao-de-deltan-dallagnol.ghtml)_
+
