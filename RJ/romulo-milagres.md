@@ -41,3 +41,6 @@
 - **[2026-12-17 04:15 UTC]** Previsão do tempo hoje para Santa Cruz dos Milagres (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-santa-cruz-dos-milagres-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml)_
 
+- **[2026-12-17 09:00 UTC]** Piscinas naturais e água cristalina: como é a praia em Milagres onde condomínio de luxo tenta restringir acesso
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/17/piscinas-naturais-e-agua-cristalina-como-e-a-praia-em-milagres-onde-condominio-de-luxo-tenta-restringir-acesso.ghtml)_
+
