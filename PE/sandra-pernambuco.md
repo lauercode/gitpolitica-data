@@ -104,3 +104,6 @@
 - **[2026-12-16 17:47 UTC]** Porto de Suape retoma importação de veículos em Pernambuco
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/porto-de-suape-retoma-importacao-de-veiculos-em-pernambuco.shtml)_
 
+- **[2026-12-17 15:50 UTC]** Manchas de óleo são encontradas em praias de Goiana, em Pernambuco
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/manchas-de-oleo-sao-encontradas-em-praias-de-goiana-em-pernambuco.shtml)_
+
