@@ -293,3 +293,6 @@
 - **[2026-12-17 00:05 UTC]** Gilmar critica “guerra de liminares” em meio à escalada de conflitos no STF
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-critica-guerra-de-liminares-em-meio-a-escalada-de-conflitos-no-stf/)_
 
+- **[2026-12-16 21:28 UTC]** PGR vê provas suficientes contra Moro em ação por suposta calúnia contra Gilmar
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/pgr-ve-provas-suficientes-contra-moro-em-acao-por-suposta-calunia-contra-gilmar/)_
+
