@@ -17,3 +17,6 @@
 - **[2026-12-16 04:25 UTC]** Previsão do tempo hoje para Sousa (PB): Dia de sol com névoa fraca ao amanhecer e à noite
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sousa-pb-sol-com-algumas-nuvens-nao-chove.ghtml)_
 
+- **[2026-12-17 04:25 UTC]** Previsão do tempo hoje para Sousa (PB): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sousa-pb-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml)_
+
