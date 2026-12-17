@@ -827,3 +827,6 @@
 - **[2026-12-17 04:07 UTC]** Previsão do tempo hoje para Jaú do Tocantins (TO): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-jau-do-tocantins-to-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-17 04:07 UTC]** Previsão do tempo hoje para Miracema do Tocantins (TO): Sol com algumas nuvens; chove rápido durante o dia e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-miracema-do-tocantins-to-sol-com-algumas-nuvens-nao-chove.ghtml)_
+
