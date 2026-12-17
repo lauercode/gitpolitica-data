@@ -332,3 +332,6 @@
 - **[2026-12-17 12:56 UTC]** Lula anuncia permanência de Padilha na Saúde e diz que equipe está 99% decidida
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-anuncia-permanencia-de-padilha-na-saude-e-diz-que-equipe-esta-99-decidida.shtml)_
 
+- **[2026-12-17 16:30 UTC]** Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta)_
+
