@@ -23,3 +23,6 @@
 - **[2026-10-05 17:00 UTC]** Lahesio Bonfim diz que atuação no Senado será em defesa da Constituição e da democracia
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/eleicoes/2026/noticia/2026/10/05/lahesio-bonfim-diz-que-atuacao-no-senado-sera-em-defesa-da-constituicao-e-da-democracia.ghtml)_
 
+- **[2026-12-17 12:03 UTC]** Ministro Flávio Dino suspende diplomação do 1º suplente de Lahesio Bonfim ao Senado pelo Maranhão
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/eleicoes/2026/noticia/2026/12/17/ministro-flavio-dino-suspende-diplomacao-de-1o-suplente-de-lahesio-bonfim-ao-senado-pelo-maranhao.ghtml)_
+
