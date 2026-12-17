@@ -86,3 +86,6 @@
 - **[2026-11-27 18:34 UTC]** MP Eleitoral investiga se servidores da Prefeitura de Boa Vista foram ameaçados a ir em bandeiradas de Arthur Henrique
   _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2026/11/27/mp-eleitoral-investiga-se-servidores-da-prefeitura-de-boa-vista-foram-coagidos-a-ir-em-bandeiradas-de-arthur-henrique.ghtml)_
 
+- **[2026-12-17 01:46 UTC]** Arthur Henrique pretende revogar lei sobre promoção de coronéis criada por Sampaio
+  _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2026/12/16/arthur-henrique-pretende-revogar-lei-sobre-promocao-de-coroneis-criada-por-sampaio.ghtml)_
+
