@@ -50,3 +50,6 @@
 - **[2026-12-16 04:30 UTC]** Previsão do tempo hoje para Senador Rui Palmeira (AL): Sol com algumas nuvens; não chove
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-senador-rui-palmeira-al-sol-com-algumas-nuvens-ao-longo-do-dia-noite-de-ceu-limpo.ghtml)_
 
+- **[2026-12-17 04:30 UTC]** Previsão do tempo hoje para Senador Rui Palmeira (AL): Sol o dia todo sem nuvens no céu, com aumento de nebulosidade à noite; não chove
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-senador-rui-palmeira-al-sol-o-dia-todo-sem-nuvens-no-ceu-com-aumento-de-nebulosidade-a-noite-nao-chove.ghtml)_
+
