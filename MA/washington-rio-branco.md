@@ -332,3 +332,6 @@
 - **[2026-12-17 17:49 UTC]** 'Vingadores: Doutor Destino' e 'Duna 3' levam fãs ao cinema de Rio Branco; CONFIRA programação
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/17/vingadores-doutor-destino-e-duna-3-levam-fas-ao-cinema-de-rio-branco-confira-programacao.ghtml)_
 
+- **[2026-12-17 19:55 UTC]** Réveillon 2027: veja festas para celebrar o ano novo em Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/17/reveillon-2027-veja-festas-para-celebrar-o-ano-novo-em-rio-branco.ghtml)_
+
