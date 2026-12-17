@@ -11386,3 +11386,6 @@
 - **[2026-12-17 10:15 UTC]** TSE multa Nikolas e Flávio em R$ 25 mil por vídeo contra Lula no Dia das Crianças
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/tse-multa-nikolas-e-flavio-em-25-mil-por-video-contra-lula-no-dia-das-criancas/)_
 
+- **[2026-12-17 18:39 UTC]** Dono de empresa citada em investigação de desvios é amigo de Flávio Bolsonaro
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/dono-de-empresa-citada-em-investigacao-de-desvios-e-amigo-de-flavio-bolsonaro.shtml)_
+
