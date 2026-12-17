@@ -713,3 +713,6 @@
 - **[2026-12-16 15:13 UTC]** Tocantins deve superar 10 milhões de toneladas de grãos na safra 2026/27, diz Conab
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/16/tocantins-deve-superar-10-milhoes-de-toneladas-de-graos-na-safra-202627-diz-conab.ghtml)_
 
+- **[2026-12-17 04:09 UTC]** Previsão do tempo hoje para São Miguel do Tocantins (TO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-miguel-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
