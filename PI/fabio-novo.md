@@ -329,3 +329,6 @@
 - **[2026-12-17 13:22 UTC]** Após Deltan, Dino suspende diplomação de outro eleito pelo Novo no Maranhão
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/apos-deltan-dino-suspende-diplomacao-de-outro-eleito-pelo-novo-no-maranhao/)_
 
+- **[2026-12-17 13:41 UTC]** Novo ministro da Defesa é celebrado pelas Forças Armadas
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/17/novo-ministro-da-defesa-e-celebrado-pelas-forcas-armadas.ghtml)_
+
