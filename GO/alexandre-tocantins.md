@@ -848,3 +848,6 @@
 - **[2026-12-17 17:03 UTC]** Comissão aprova projeto que federaliza trecho da rodovia TO-080 no Tocantins
   _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1331011-comissao-aprova-projeto-que-federaliza-trecho-da-rodovia-to-080-no-tocantins)_
 
+- **[2026-12-17 16:53 UTC]** Desmatamento ilegal em fazenda no Tocantins gera multa de quase R$ 1 milhão
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/17/desmatamento-ilegal-em-fazenda-no-tocantins-gera-multa-de-quase-r-1-milhao.ghtml)_
+
