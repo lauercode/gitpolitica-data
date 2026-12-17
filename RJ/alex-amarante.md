@@ -23,3 +23,6 @@
 - **[2026-12-16 04:21 UTC]** Previsão do tempo hoje para São Gonçalo do Amarante (RN): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde, à noite o tempo fica aberto
   _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-sao-goncalo-do-amarante-rn-sol-com-algumas-nuvens-nao-chove.ghtml)_
 
+- **[2026-12-17 04:21 UTC]** Previsão do tempo hoje para São Gonçalo do Amarante (RN): Sol com algumas nuvens; chove rápido durante o dia e à noite
+  _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-goncalo-do-amarante-rn-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
