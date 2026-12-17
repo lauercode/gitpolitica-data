@@ -845,3 +845,6 @@
 - **[2026-12-17 04:07 UTC]** Previsão do tempo hoje para Conceição do Tocantins (TO): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-conceicao-do-tocantins-to-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
 
+- **[2026-12-17 17:03 UTC]** Comissão aprova projeto que federaliza trecho da rodovia TO-080 no Tocantins
+  _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1331011-comissao-aprova-projeto-que-federaliza-trecho-da-rodovia-to-080-no-tocantins)_
+
