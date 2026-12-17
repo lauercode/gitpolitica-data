@@ -416,3 +416,6 @@
 - **[2026-12-16 19:10 UTC]** Janones diz estar conhecendo melhor Marina Ruy Barbosa: 'Houve uma conexão muito grande'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/janones-diz-ter-conexao-com-marina-ruy-barbosa-parece-que-a-gente-se-conhece-ha-20-anos.shtml)_
 
+- **[2026-12-16 23:26 UTC]** Marina Ruy Barbosa nega romance com deputado André Janones
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/marina-ruy-barbosa-nega-romance-com-deputado-andre-janones.shtml)_
+
