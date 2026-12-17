@@ -329,3 +329,6 @@
 - **[2026-12-17 14:42 UTC]** Lula deve anunciar permanência de Padilha como ministro da Saúde nesta quinta
   _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/12/17/lula-deve-anunciar-permanencia-de-padilha-como-ministro-da-saude-nesta-quinta.ghtml)_
 
+- **[2026-12-17 12:56 UTC]** Lula anuncia permanência de Padilha na Saúde e diz que equipe está 99% decidida
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-anuncia-permanencia-de-padilha-na-saude-e-diz-que-equipe-esta-99-decidida.shtml)_
+
