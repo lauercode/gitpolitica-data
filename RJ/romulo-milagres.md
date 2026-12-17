@@ -38,3 +38,6 @@
 - **[2026-12-17 04:15 UTC]** Previsão do tempo hoje para Santo Antônio dos Milagres (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-santo-antonio-dos-milagres-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml)_
 
+- **[2026-12-17 04:15 UTC]** Previsão do tempo hoje para Santa Cruz dos Milagres (PI): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-santa-cruz-dos-milagres-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml)_
+
