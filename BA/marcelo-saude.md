@@ -317,3 +317,6 @@
 - **[2026-12-16 23:44 UTC]** Intensificação de vacinação contra a Covid-19 é recomendada pela Secretaria de Saúde na Paraíba
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/16/intensificacao-de-vacinacao-contra-a-covid-19-e-recomendada-pela-secretaria-de-saude-na-paraiba.ghtml)_
 
+- **[2026-12-17 13:39 UTC]** Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude)_
+
