@@ -341,3 +341,6 @@
 - **[2026-12-17 17:09 UTC]** Ministério da Saúde inicia distribuição de 25 mil doses contra mpox e pede compra de mais 127 mil
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/ministerio-da-saude-inicia-distribuicao-de-25-mil-doses-contra-mpox-e-pede-compra-de-mais-127-mil.shtml)_
 
+- **[2026-12-17 18:39 UTC]** Lula confirma Padilha na Saúde e diz que ministério do quarto mandato está 99% definido
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-confirma-padilha-saude-quarto-mandato-99-definido/)_
+
