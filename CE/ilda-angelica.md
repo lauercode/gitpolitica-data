@@ -26,3 +26,6 @@
 - **[2026-12-09 08:20 UTC]** Angélica muda o visual e resgata franja que usou na estreia de programa
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/angelica-muda-o-visual-e-resgata-franja-que-usou-na-estreia-de-programa.shtml)_
 
+- **[2026-12-17 16:46 UTC]** Wagner Moura e Angélica gravam vídeos para pressionar Lula por Marina Silva no Meio Ambiente
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/wagner-moura-e-angelica-gravam-videos-para-pressionar-lula-por-marina-silva-no-meio-ambiente.shtml)_
+
