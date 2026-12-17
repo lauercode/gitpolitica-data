@@ -236,3 +236,6 @@
 - **[2026-12-17 08:00 UTC]** Após divergências no Supremo, TSE julga hoje caso de Deltan Dallagnol
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/apos-divergencias-no-supremo-tse-julga-hoje-caso-de-deltan-dallagnol.ghtml)_
 
+- **[2026-12-17 10:18 UTC]** TSE decide hoje se Dallagnol poderá assumir mandato no Senado
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-12/tse-decide-hoje-se-dallagnol-podera-assumir-mandato-no-senado)_
+
