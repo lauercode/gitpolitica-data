@@ -290,3 +290,6 @@
 - **[2026-12-15 23:45 UTC]** Fachin isola Mendonça e entrega a Gilmar mais uma vitória no caso Master
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/vozes/renan-ramalho/fachin-isola-mendonca-e-entrega-a-gilmar-mais-uma-vitoria-no-caso-master/)_
 
+- **[2026-12-17 00:05 UTC]** Gilmar critica “guerra de liminares” em meio à escalada de conflitos no STF
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-critica-guerra-de-liminares-em-meio-a-escalada-de-conflitos-no-stf/)_
+
