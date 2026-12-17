@@ -11380,3 +11380,6 @@
 - **[2026-12-16 22:01 UTC]** Nunes Marques arquiva ação de Flávio contra Lula por fala sobre “enforcar traidores”
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/nunes-marques-arquiva-acao-de-flavio-contra-lula-por-fala-sobre-enforcar-traidores/)_
 
+- **[2026-12-16 20:21 UTC]** Nunes Marques extingue ação de Flávio Bolsonaro contra Lula por fala sobre enforcar traidores
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/16/nunes-marques-extingue-acao-de-flavio-bolsonaro-contra-lula-por-fala-sobre-enforcar-traidores.ghtml)_
+
