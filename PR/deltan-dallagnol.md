@@ -242,3 +242,6 @@
 - **[2026-12-17 03:00 UTC]** Após pedido de Fachin, TSE deve julgar inelegibilidade de Deltan Dallagnol nesta quinta
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/apos-pedido-de-fachin-tse-deve-julgar-inegibilidade-de-deltan-dallagnol-nesta-quinta.ghtml)_
 
+- **[2026-12-17 12:41 UTC]** Acompanhe ao vivo: TSE julga diplomação do senador eleito Deltan Dallagnol
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/acompanhe-ao-vivo-tse-julga-diplomacao-do-senador-eleito-deltan-dallagnol/)_
+
