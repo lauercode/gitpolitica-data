@@ -284,3 +284,6 @@
 - **[2026-12-17 18:08 UTC]** TSE forma maioria para negar registro de candidatura de Dallagnol
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-12/tse-forma-maioria-para-negar-registro-de-candidatura-de-dallagnol)_
 
+- **[2026-12-17 21:19 UTC]** Dino pede ao TRE-PR explicações sobre diplomação e 'documento' entregue a Deltan Dallagnol
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/dino-pede-que-tre-pr-explique-documento-entregue-a-dallagnol-apos-decisoes-sobre-diplomacao.ghtml)_
+
