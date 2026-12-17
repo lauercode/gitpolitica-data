@@ -767,3 +767,6 @@
 - **[2026-12-17 04:07 UTC]** Previsão do tempo hoje para Miracema do Tocantins (TO): Sol com algumas nuvens; não chove
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-miracema-do-tocantins-to-sol-com-algumas-nuvens-nao-chove.ghtml)_
 
+- **[2026-12-17 04:07 UTC]** Previsão do tempo hoje para Monte Santo do Tocantins (TO): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-monte-santo-do-tocantins-to-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml)_
+
