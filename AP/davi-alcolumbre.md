@@ -1067,3 +1067,6 @@
 - **[2026-12-17 14:39 UTC]** Alcolumbre articula pautas para garantir apoio à reeleição no Senado no apagar das luzes
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/alcolumbre-articula-pautas-para-garantir-apoio-a-reeleicao-no-senado-no-apagar-das-luzes/)_
 
+- **[2026-12-17 18:39 UTC]** Alcolumbre acelera votações de interesse dos parlamentares para se fortalecer
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/alcolumbre-acelera-votacoes-de-interesse-dos-parlamentares-para-se-fortalecer/)_
+
