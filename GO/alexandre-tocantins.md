@@ -797,3 +797,6 @@
 - **[2026-12-17 09:00 UTC]** Mais de 70 cidades do Tocantins estão sob alerta de tempestade nesta quinta-feira (17)
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/17/mais-de-70-cidades-do-tocantins-estao-sob-alerta-de-tempestade-nesta-quinta-feira-17.ghtml)_
 
+- **[2026-12-17 04:09 UTC]** Previsão do tempo hoje para São Miguel do Tocantins (TO): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-miguel-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
