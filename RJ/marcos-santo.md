@@ -59,3 +59,6 @@
 - **[2026-12-16 11:08 UTC]** Jovem morre após moto colidir com poste em Cruz do Espírito Santo, na PB
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/16/jovem-morre-apos-moto-colidir-com-poste-em-cruz-do-espirito-santo-na-pb.ghtml)_
 
+- **[2026-12-17 17:15 UTC]** Polícia prende 34 suspeitos de integrar facção Primeiro Comando de Vitória, no Espírito Santo
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/policia-prende-34-suspeitos-de-integrar-faccao-primeiro-comando-de-vitoria-no-espirito-santo.shtml)_
+
