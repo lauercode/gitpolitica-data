@@ -17,3 +17,6 @@
 - **[2026-12-12 13:28 UTC]** Paraibano desaparece após naufrágio no RS e irmã relata angústia e buscas: 'Ainda tenho esperança'
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/12/paraibano-desaparece-apos-naufragio-no-rs-e-irma-relata-angustica-e-buscas-ainda-tenho-esperanca.ghtml)_
 
+- **[2026-12-17 04:11 UTC]** Previsão do tempo hoje para Paraibano (MA): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-paraibano-ma-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml)_
+
