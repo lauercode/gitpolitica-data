@@ -296,3 +296,6 @@
 - **[2026-12-16 21:28 UTC]** PGR vê provas suficientes contra Moro em ação por suposta calúnia contra Gilmar
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/pgr-ve-provas-suficientes-contra-moro-em-acao-por-suposta-calunia-contra-gilmar/)_
 
+- **[2026-12-17 03:49 UTC]** STF: Mendonça autoriza auditor que acessou dados de ex-mulher de Gilmar a voltar à Receita Federal
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/stf-mendona-autoriza-auditor-que-acessou-dados-de-ex-mulher-de-gilmar-a-voltar-receita-federal.ghtml)_
+
