@@ -23,3 +23,6 @@
 - **[2026-10-07 02:11 UTC]** Resultado das eleições 2026 em São José do Norte (RS): votação para presidente no Sede Social do Liberal Foot-Ball Club, na 130ª zona eleitoral
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/eleicoes/2026/noticia/2026/10/06/resultado-das-eleicoes-2026-em-sao-jose-do-norte-rs-votacao-para-presidente-no-sede-social-do-liberal-foot-ball-club-na-130a-zona-eleitoral.ghtml)_
 
+- **[2026-12-17 05:25 UTC]** Previsão do tempo hoje para São José do Norte (RS): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-jose-do-norte-rs-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml)_
+
