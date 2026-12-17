@@ -206,3 +206,6 @@
 - **[2026-12-16 20:25 UTC]** TRE-PR diz que cumprirá decisão de Fux que determina diplomação de Deltan Dallagnol
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/16/tre-pr-diz-que-cumprira-decisao-dallagnol.ghtml)_
 
+- **[2026-12-16 23:23 UTC]** Partido de Dallagnol reage após veto à diplomação e critica 'perseguição política'
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/16/partido-de-dallagnol-reage-apos-veto-a-diplomacao-e-critica-perseguicao-politica.ghtml)_
+
