@@ -23,3 +23,6 @@
 - **[2026-12-16 04:12 UTC]** Previsão do tempo hoje para Trizidela do Vale (MA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-trizidela-do-vale-ma-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml)_
 
+- **[2026-12-17 04:12 UTC]** Previsão do tempo hoje para Trizidela do Vale (MA): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-trizidela-do-vale-ma-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml)_
+
