@@ -269,3 +269,6 @@
 - **[2026-12-17 17:28 UTC]** TSE tem maioria para impedir posse de Deltan Dallagnol no Senado, mas Mendonça suspende julgamento com pedido de vista
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-17 18:36 UTC]** Em meio a disputa judicial, Deltan Dallagnol é diplomado senador do Paraná
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/17/em-meio-a-disputa-judicial-deltan-dallagnol-e-diplomado-senador-do-parana.ghtml)_
+
