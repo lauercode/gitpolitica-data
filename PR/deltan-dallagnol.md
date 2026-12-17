@@ -251,3 +251,6 @@
 - **[2026-12-17 16:08 UTC]** TSE forma maioria contra candidatura de Deltan Dallagnol, mas pedido de vista suspende julgamento
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/tse-mendonca-pede-vista-e-suspende-julgamento-da-candidatura-de-deltan-dallagnol.ghtml)_
 
+- **[2026-12-17 15:08 UTC]** Nunes Marques nega que postura do TSE tenha causado 'briga de liminares' no caso Dallagnol
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/nunes-marques-nega-que-postura-do-tse-tenha-causado-briga-de-liminares-no-caso-dallagnol.ghtml)_
+
