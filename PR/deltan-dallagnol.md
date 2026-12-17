@@ -245,3 +245,6 @@
 - **[2026-12-17 12:41 UTC]** Acompanhe ao vivo: TSE julga diplomação do senador eleito Deltan Dallagnol
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/acompanhe-ao-vivo-tse-julga-diplomacao-do-senador-eleito-deltan-dallagnol/)_
 
+- **[2026-12-17 14:33 UTC]** TSE: maioria vota contra candidatura de Dallagnol; Mendonça pede vista
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-maioria-vota-contra-candidatura-de-dallagnol-mendonca-pede-vista)_
+
