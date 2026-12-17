@@ -14,3 +14,6 @@
 - **[2026-10-30 12:13 UTC]** Rali Dakar é transferido para Portugal e Marrocos após ataques no Golfo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/10/rali-dakar-e-transferido-para-portugal-e-marrocos-apos-ataques-no-golfo.shtml)_
 
+- **[2026-12-17 09:29 UTC]** Tribunal rejeita recurso do Marrocos que contestava decisão sobre Copa Africana
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/tribunal-rejeita-recurso-do-marrocos-que-contestava-decisao-sobre-copa-africana.shtml)_
+
