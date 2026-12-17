@@ -8,3 +8,6 @@
 - **[2026-10-26 13:14 UTC]** Escola Municipal Luis Gomes de Oliveira, 14ª zona eleitoral: resultado da votação em Touros (RN) no 2º turno
   _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/eleicoes/2026/noticia/2026/10/26/escola-municipal-luis-gomes-de-oliveira-14a-zona-eleitoral-resultado-da-votacao-em-touros-rn-no-2o-turno-1.ghtml)_
 
+- **[2026-12-17 04:20 UTC]** Previsão do tempo hoje para Luís Gomes (RN): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva
+  _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-luis-gomes-rn-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
+
