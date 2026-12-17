@@ -14,3 +14,6 @@
 - **[2026-12-16 04:05 UTC]** Previsão do tempo hoje para Porto de Moz (PA): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-porto-de-moz-pa-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml)_
 
+- **[2026-12-17 04:05 UTC]** Previsão do tempo hoje para Porto de Moz (PA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-porto-de-moz-pa-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
+
