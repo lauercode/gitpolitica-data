@@ -20,3 +20,6 @@
 - **[2026-12-17 13:25 UTC]** Sarney é internado pela quarta vez com pneumonia e insuficiência cardíaca
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/sarney-e-internado-pela-quarta-vez-com-pneumonia-e-insuficiencia-cardiaca.shtml)_
 
+- **[2026-12-17 14:18 UTC]** Três dias após alta, Sarney volta a ser internado no Maranhão
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/cartaexpressa/tres-dias-apos-alta-sarney-volta-a-ser-internado-no-maranhao/)_
+
