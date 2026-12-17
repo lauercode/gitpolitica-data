@@ -254,3 +254,6 @@
 - **[2026-12-17 15:08 UTC]** Nunes Marques nega que postura do TSE tenha causado 'briga de liminares' no caso Dallagnol
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/nunes-marques-nega-que-postura-do-tse-tenha-causado-briga-de-liminares-no-caso-dallagnol.ghtml)_
 
+- **[2026-12-17 14:38 UTC]** TRE do Paraná mantém diplomação de Deltan Dallagnol após pedido de vista de André Mendonça
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tre-do-parana-mantem-diplomacao-de-deltan-dallagnol-apos-pedido-de-vista-de-andre-mendonca.shtml)_
+
