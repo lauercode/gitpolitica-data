@@ -191,3 +191,6 @@
 - **[2026-12-14 20:53 UTC]** Após reunião com Durigan e Trabuco, Celina Leão diz que 'solução definitiva' para o BRB está encaminhada
   _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/14/apos-reuniao-com-durigan-e-trabuco-celina-leao-diz-que-solucao-definitiva-para-o-brb-esta-encaminhada.ghtml)_
 
+- **[2026-12-17 15:38 UTC]** Celina Leão diz que há acordo com governo federal sobre BRB e que banco seguirá estatal
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/celina-leao-diz-que-ha-acordo-com-governo-federal-sobre-brb-e-que-banco-seguira-estatal.shtml)_
+
