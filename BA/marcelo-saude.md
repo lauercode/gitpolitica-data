@@ -311,3 +311,6 @@
 - **[2026-12-16 12:03 UTC]** Ministério da Saúde homenageia Paulo Hoff com Medalha Oswaldo Cruz
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/ministerio-da-saude-homenageia-paulo-hoff-com-medalha-oswaldo-cruz.shtml)_
 
+- **[2026-12-16 17:07 UTC]** Ministério da Saúde e Anvisa conversam com laboratório japonês para adquirir mais uma vacina contra mpox
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/ministerio-da-saude-e-anvisa-conversam-com-laboratorio-japones-para-adquirir-vacina-contra-mpox.shtml)_
+
