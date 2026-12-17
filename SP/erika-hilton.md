@@ -185,3 +185,6 @@
 - **[2026-12-17 15:02 UTC]** Erika Hilton diz que contará com Lula 'nas lutas e loucuras' da nova vida no PT
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/erika-hilton-diz-que-contara-com-lula-nas-lutas-e-loucuras-da-nova-vida-no-pt.shtml)_
 
+- **[2026-12-17 22:07 UTC]** Erika Hilton confirma filiação ao PT após encontro com Lula: 'O futuro é nosso'
+  _fonte: [G1 - Política:](https://g1.globo.com/sp/sao-paulo/noticia/2026/12/17/erika-hilton-confirma-filiacao-ao-pt-apos-encontro-com-lula-o-futuro-e-nosso.ghtml)_
+
