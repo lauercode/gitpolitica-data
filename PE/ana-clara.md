@@ -50,3 +50,6 @@
 - **[2026-12-01 11:27 UTC]** Globo muda Show da Virada e Kenya Sade substitui Ana Clara em programa de Réveillon
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/globo-muda-show-da-virada-e-kenya-sade-substitui-ana-clara-em-programa-de-reveillon.shtml)_
 
+- **[2026-12-17 16:36 UTC]** Ana Clara Lima volta a comandar Bate-Papo BBB após cinco anos afastada
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/televisao/2026/12/ana-clara-lima-volta-a-comandar-bate-papo-bbb-apos-cinco-anos-afastada.shtml)_
+
