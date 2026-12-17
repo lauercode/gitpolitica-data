@@ -335,3 +335,6 @@
 - **[2026-12-17 16:30 UTC]** Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta)_
 
+- **[2026-12-17 17:31 UTC]** Lula confirma permanência de Alexandre Padilha na Saúde
+  _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/lula-confirma-permanencia-de-alexandre-padilha-na-saude)_
+
