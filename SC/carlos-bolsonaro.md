@@ -59,3 +59,6 @@
 - **[2026-11-29 18:20 UTC]** Carlos Bolsonaro reage a Edinho Silva e critica veto do PT à anistia
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/carlos-bolsonaro-reage-edinho-silva-critica-veto-pt-anistia/)_
 
+- **[2026-12-16 15:58 UTC]** Carlos Bolsonaro diz que Eduardo 'fez Fux se movimentar de um jeito diferente' no STF
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/carlos-bolsonaro-diz-que-eduardo-fez-fux-se-movimentar-de-um-jeito-diferente-no-stf.shtml)_
+
