@@ -14,3 +14,6 @@
 - **[2026-12-15 17:48 UTC]** Simone Mendes e 'Uma Pitada de Açúcar': o que ver na TV e no streaming quarta
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/simone-mendes-e-uma-pitada-de-acucar-o-que-ver-na-tv-e-no-streaming-na-quarta.shtml)_
 
+- **[2026-12-17 13:50 UTC]** Marido de Simone Mendes diz que paga mais de 260 influenciadores para divulgar músicas dela
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/musica/2026/12/marido-de-simone-mendes-diz-que-paga-mais-de-260-influenciadores-para-divulgar-musicas-dela.shtml)_
+
