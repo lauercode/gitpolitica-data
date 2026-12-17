@@ -137,3 +137,6 @@
 - **[2026-12-16 20:45 UTC]** Disputa sobre Andrei Rodrigues no STF expõe tentativa de conter possível queda do chefe da PF
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/disputa-sobre-andrei-rodrigues-no-stf-expoe-tentativa-de-conter-possivel-queda-do-chefe-da-pf/)_
 
+- **[2026-12-17 16:49 UTC]** Gilmar acusa Fux de desvario no caso Andrei e propõe regras contra decisões conflitantes após impasse com Deltan
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gilmar-diz-que-fux-comete-desvario-e-que-nao-cabe-a-2a-turma-julgar-afastamento-de-andrei.shtml)_
+
