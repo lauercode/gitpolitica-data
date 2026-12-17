@@ -230,3 +230,6 @@
 - **[2026-12-17 04:11 UTC]** Luiz Fux derruba decisão de Flávio Dino e garante diplomação de Deltan Dallagnol
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/luiz-fux-derruba-decisao-de-flavio-dino-e-garante-diplomacao-de-deltan-dallagnol/)_
 
+- **[2026-12-17 03:00 UTC]** Mesmo com diplomação autorizada, Deltan Dallagnol pode ter registro de candidatura cassado e diploma anulado; entenda
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/17/mesmo-com-diplomacao-autorizada-deltan-dallagnol-pode-ter-registro-de-candidatura-cassado-e-diploma-anulado-entenda.ghtml)_
+
