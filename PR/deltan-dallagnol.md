@@ -203,3 +203,6 @@
 - **[2026-12-16 21:14 UTC]** Oposição pede que Fachin não tire férias para evitar novas decisões sobre Dallagnol
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/oposicao-pede-que-fachin-nao-tire-ferias-para-evitar-novas-decisoes-sobre-dallagnol/)_
 
+- **[2026-12-16 20:25 UTC]** TRE-PR diz que cumprirá decisão de Fux que determina diplomação de Deltan Dallagnol
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/16/tre-pr-diz-que-cumprira-decisao-dallagnol.ghtml)_
+
