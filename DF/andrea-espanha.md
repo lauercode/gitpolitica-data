@@ -536,3 +536,6 @@
 - **[2026-12-17 10:01 UTC]** Foragido desde 2022, suspeito de chefiar venda de MDMA na região de Florianópolis é preso na Espanha
   _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/17/foragido-suspeito-chefiar-mdma-florianopolis-preso-espanha.ghtml)_
 
+- **[2026-12-17 15:59 UTC]** Sede do partido de ultradireita da Espanha é alvo de buscas em investigação da UE
+  _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/17/sede-do-partido-de-ultradireita-da-espanha-alvo-de-buscas-em-investigao-da-ue.ghtml)_
+
