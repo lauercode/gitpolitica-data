@@ -233,3 +233,6 @@
 - **[2026-12-17 03:00 UTC]** Mesmo com diplomação autorizada, Deltan Dallagnol pode ter registro de candidatura cassado e diploma anulado; entenda
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/17/mesmo-com-diplomacao-autorizada-deltan-dallagnol-pode-ter-registro-de-candidatura-cassado-e-diploma-anulado-entenda.ghtml)_
 
+- **[2026-12-17 08:00 UTC]** Após divergências no Supremo, TSE julga hoje caso de Deltan Dallagnol
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/apos-divergencias-no-supremo-tse-julga-hoje-caso-de-deltan-dallagnol.ghtml)_
+
