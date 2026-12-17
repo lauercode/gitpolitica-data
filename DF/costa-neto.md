@@ -59,3 +59,6 @@
 - **[2026-12-08 04:55 UTC]** Valdemar Costa Neto gera crise no PL ao sinalizar aproximação com Lula
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/valdemar-costa-neto-gera-crise-no-pl-ao-sinalizar-aproximacao-com-lula/)_
 
+- **[2026-12-16 19:06 UTC]** Jantar para Motta reúne ministros do Lula 4, Costa Neto e Eduardo Cunha
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/16/jantar-para-motta-reune-ministros-do-lula-4-costa-neto-e-eduardo-cunha.ghtml)_
+
