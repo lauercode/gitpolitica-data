@@ -175,3 +175,6 @@
 - **[2026-12-15 17:33 UTC]** Gonet é contra insistência de Rogério Marinho para visitar Bolsonaro
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/gonet-e-contra-insistencia-de-rogerio-marinho-para-visitar-bolsonaro/)_
 
+- **[2026-12-17 21:46 UTC]** Michelle Bolsonaro declara apoio à candidatura de Rogério Marinho para presidência do Senado
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/michelle-bolsonaro-declara-apoio-a-candidatura-de-rogerio-marinho-para-presidencia-do-senado.ghtml)_
+
