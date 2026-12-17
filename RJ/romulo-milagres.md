@@ -44,3 +44,6 @@
 - **[2026-12-17 09:00 UTC]** Piscinas naturais e água cristalina: como é a praia em Milagres onde condomínio de luxo tenta restringir acesso
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/17/piscinas-naturais-e-agua-cristalina-como-e-a-praia-em-milagres-onde-condominio-de-luxo-tenta-restringir-acesso.ghtml)_
 
+- **[2026-12-17 04:30 UTC]** Previsão do tempo hoje para São Miguel dos Milagres (AL): Dia de sol, com muitas nuvens à tarde; à noite a nebulosidade diminui
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-miguel-dos-milagres-al-sol-com-algumas-nuvens-nao-chove.ghtml)_
+
