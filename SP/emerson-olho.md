@@ -68,3 +68,6 @@
 - **[2026-12-17 04:30 UTC]** Previsão do tempo hoje para Olho D'Água do Casado (AL): Sol o dia todo sem nuvens no céu, com aumento de nebulosidade à noite; não chove
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-olho-d-agua-do-casado-al-sol-o-dia-todo-sem-nuvens-no-ceu-noite-de-tempo-aberto-ainda-sem-nuvens.ghtml)_
 
+- **[2026-12-17 04:11 UTC]** Previsão do tempo hoje para Olho D'Água das Cunhãs (MA): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-olho-d-agua-das-cunhas-ma-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
+
