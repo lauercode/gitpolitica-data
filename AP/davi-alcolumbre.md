@@ -1064,3 +1064,6 @@
 - **[2026-12-17 09:30 UTC]** Alcolumbre mantém previsão de votar PEC do fim da reeleição nesta semana
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/alcolumbre-mantem-previsao-de-votar-pec-do-fim-da-reeleicao-nesta-semana.ghtml)_
 
+- **[2026-12-17 14:39 UTC]** Alcolumbre articula pautas para garantir apoio à reeleição no Senado no apagar das luzes
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/alcolumbre-articula-pautas-para-garantir-apoio-a-reeleicao-no-senado-no-apagar-das-luzes/)_
+
