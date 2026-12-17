@@ -89,3 +89,6 @@
 - **[2026-12-17 08:00 UTC]** A anos-luz da Faria Lima, onde os brasileiros ‘investem’?
   _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/17/a-anos-luz-da-faria-lima-onde-os-brasileiros-investem.ghtml)_
 
+- **[2026-12-17 10:26 UTC]** BC decreta liquidação de fintech alvo de operação contra PCC na Faria Lima
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/bc-decreta-liquidacao-de-fintech-alvo-de-operacao-contra-pcc-na-faria-lima.shtml)_
+
