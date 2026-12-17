@@ -14,3 +14,6 @@
 - **[2026-12-17 15:30 UTC]** Vanessa Giácomo fala sobre entrada em 'Quem Ama Cuida' e reencontro com Antonio Fagundes
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/televisao/2026/12/vanessa-giacomo-fala-sobre-entrada-em-quem-ama-cuida-e-reencontro-com-antonio-fagundes.shtml)_
 
+- **[2026-12-17 15:30 UTC]** Vanessa Giacomo fala sobre entrada em 'Quem Ama Cuida' e reencontro com Antonio Fagundes
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/televisao/2026/12/vanessa-giacomo-fala-sobre-entrada-em-quem-ama-cuida-e-reencontro-com-antonio-fagundes.shtml)_
+
