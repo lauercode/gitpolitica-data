@@ -263,3 +263,6 @@
 - **[2026-12-17 17:26 UTC]** TRE-PR mantém diplomação de Deltan Dallagnol ao Senado em meio à disputa no STF
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/tre-pr-mantem-diplomacao-de-deltan-dallagnol-ao-senado-em-meio-a-disputa-no-stf/)_
 
+- **[2026-12-17 00:10 UTC]** Caso Deltan Dallagnol acirra conflito no STF e projeta Fux como contraponto à ala política
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/caso-deltan-dallagnol-acirra-conflito-no-stf-e-coloca-fux-como-contraponto-a-ala-politica/)_
+
