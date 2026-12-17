@@ -290,3 +290,6 @@
 - **[2026-12-17 21:13 UTC]** TSE suspende diplomação de Deltan Dallagnol após ministros formarem maioria para rejeitar candidatura
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/tse-barra-diplomacao-de-deltan-dallagnol-apos-ministros-formarem-maioria-para-rejeitar-candidatura.ghtml)_
 
+- **[2026-12-17 20:22 UTC]** 'Vamos lutar até o fim por esse mandato', diz Deltan Dallagnol após diplomação no Paraná
+  _fonte: [G1 - Política:](https://g1.globo.com/pr/parana/noticia/2026/12/17/vamos-lutar-ate-o-fim-por-esse-mandato-diz-deltan-dallagnol-apos-diplomacao-no-parana.ghtml)_
+
