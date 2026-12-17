@@ -11377,3 +11377,6 @@
 - **[2026-12-15 12:05 UTC]** Moraes mantém ação contra Flávio por calúnia a Lula e manda PGR avaliar acordo
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/moraes-mantem-acao-contra-flavio-por-calunia-a-lula-e-manda-pgr-avaliar-acordo/)_
 
+- **[2026-12-16 22:01 UTC]** Nunes Marques arquiva ação de Flávio contra Lula por fala sobre “enforcar traidores”
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/nunes-marques-arquiva-acao-de-flavio-contra-lula-por-fala-sobre-enforcar-traidores/)_
+
