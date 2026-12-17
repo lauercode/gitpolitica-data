@@ -281,3 +281,6 @@
 - **[2026-12-17 18:54 UTC]** TSE suspende diplomação de Deltan Dallagnol
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-suspende-diplomacao-de-deltan-dallagnol)_
 
+- **[2026-12-17 18:08 UTC]** TSE forma maioria para negar registro de candidatura de Dallagnol
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-12/tse-forma-maioria-para-negar-registro-de-candidatura-de-dallagnol)_
+
