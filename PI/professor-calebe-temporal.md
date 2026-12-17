@@ -71,3 +71,6 @@
 - **[2026-12-14 16:30 UTC]** Temporal destrói casa, deixa ilhados e mobiliza assistência para mais de 60 famílias no Oeste de SC
   _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/14/temporal-destroi-casa-deixa-ilhados-assistencia-oeste-sc-veja-previsao.ghtml)_
 
+- **[2026-12-17 10:09 UTC]** Temporal no RJ derruba casa, mata mulher e faz cinco rios transbordarem
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/temporal-no-rj-derruba-casa-mata-mulher-e-faz-cinco-rios-transbordarem.shtml)_
+
