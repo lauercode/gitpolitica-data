@@ -41,3 +41,6 @@
 - **[2026-11-28 20:10 UTC]** Cabo da PM passou por duas cirurgias após ser diagnosticado com Síndrome de Fournier; morreu após infarto
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/11/28/pm-morreu-infarto.ghtml)_
 
+- **[2026-12-16 22:55 UTC]** Cabo da PM suspeito de exigir dinheiro de organizações criminosas em troca de proteção é preso no Paraná
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/16/cabo-da-pm-suspeito-de-exigir-dinheiro-de-organizacoes-criminosas-em-troca-de-protecao-e-preso-no-parana.ghtml)_
+
