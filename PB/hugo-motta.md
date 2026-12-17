@@ -182,3 +182,6 @@
 - **[2026-12-16 15:38 UTC]** Hugo Motta conquista apoio de 15 partidos para reeleição à presidência da Câmara e isola PL
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/16/hugo-motta-conquista-apoio-de-15-partidos-para-reeleio-presidncia-da-cmara-e-isola-pl.ghtml)_
 
+- **[2026-12-16 18:13 UTC]** Hugo Motta recebe apoio de 15 partidos para reeleição na Câmara
+  _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/hugo-motta-recebe-apoio-de-15-partidos-para-reeleicao-na-camara)_
+
