@@ -275,3 +275,6 @@
 - **[2026-12-17 17:18 UTC]** TRE-PR confirma diplomação de Deltan Dallagnol como senador do Paraná, após julgamento no TSE ter sido suspenso
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/17/deltan-dallagnol-diplomacao-senador-parana-tre-pr.ghtml)_
 
+- **[2026-12-17 14:37 UTC]** TSE forma maioria contra Dallagnol, mas não conclui a votação; saiba os próximos passos
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/tse-forma-maioria-contra-dallagnol-mas-nao-conclui-a-votacao-saiba-os-proximos-passos/)_
+
