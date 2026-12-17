@@ -215,3 +215,6 @@
 - **[2026-12-16 10:26 UTC]** STF rejeita recurso do PSD e mantém vitória de Douglas Ruas no RJ
   _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/stf-rejeita-recurso-do-psd-e-mantem-vitoria-de-douglas-ruas-no-rj)_
 
+- **[2026-12-17 04:04 UTC]** Douglas Ruas critica contratos da gestão do desembargador Ricardo Couto
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/douglas-ruas-critica-contratos-da-gestao-do-desembargador-ricardo-couto.shtml)_
+
