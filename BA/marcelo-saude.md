@@ -323,3 +323,6 @@
 - **[2026-12-17 15:25 UTC]** Quem é Alexandre Padilha, ministro da Saúde que permanecerá no cargo no próximo mandato
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/quem-e-alexandre-padilha-ministro-da-saude-que-permanecera-no-cargo-no-proximo-mandato.ghtml)_
 
+- **[2026-12-17 15:25 UTC]** Lula confirma Alexandre Padilha como ministro da Saúde no próximo mandato
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/lula-confirma-alexandre-padilha-como-ministro-da-saude-no-proximo-mandato.ghtml)_
+
