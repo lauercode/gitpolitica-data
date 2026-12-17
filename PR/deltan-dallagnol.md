@@ -311,3 +311,6 @@
 - **[2026-12-17 19:48 UTC]** Após caso Dallagnol, Gilmar Mendes propõe que ministros sejam proibidos de derrubar liminares de colegas no STF
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/apos-caso-dallagnol-gilmar-mendes-propoe-que-ministros-sejam-proibidos-de-derrubar-liminares-de-colegas-no-stf.ghtml)_
 
+- **[2026-12-17 18:51 UTC]** Deltan Dallagnol é diplomado pelo TRE do Paraná
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/deltan-dallagnol-diplomado-pelo-tre-do-paran.ghtml)_
+
