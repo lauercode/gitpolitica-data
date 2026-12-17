@@ -320,3 +320,6 @@
 - **[2026-12-17 13:39 UTC]** Lula anuncia que Padilha permanecerá à frente do Ministério da Saúde
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/lula-anuncia-que-padilha-permanecera-frente-do-ministerio-da-saude)_
 
+- **[2026-12-17 15:25 UTC]** Quem é Alexandre Padilha, ministro da Saúde que permanecerá no cargo no próximo mandato
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/quem-e-alexandre-padilha-ministro-da-saude-que-permanecera-no-cargo-no-proximo-mandato.ghtml)_
+
