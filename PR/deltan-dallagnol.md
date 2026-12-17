@@ -209,3 +209,6 @@
 - **[2026-12-16 23:23 UTC]** Partido de Dallagnol reage após veto à diplomação e critica 'perseguição política'
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/16/partido-de-dallagnol-reage-apos-veto-a-diplomacao-e-critica-perseguicao-politica.ghtml)_
 
+- **[2026-12-16 22:43 UTC]** Pré-candidatos à Presidência do Senado de oposição veem perseguição política no caso Dallagnol
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/16/pr-candidatos-de-oposio-presidncia-do-senado-veem-perseguio-poltica-no-caso-dallagnol.ghtml)_
+
