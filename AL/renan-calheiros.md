@@ -32,3 +32,6 @@
 - **[2026-11-24 18:31 UTC]** Senador há 32 anos, Calheiros apela ao TSE após perder eleição para ex-primeira-dama de Maceió
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/brasil/renan-calheiros-apela-tse-apos-perder-eleicao/)_
 
+- **[2026-12-17 15:36 UTC]** Renan Calheiros tenta cassar o mandato de Lira por suposta fraude em declaração racial
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/renan-calheiros-tenta-cassar-o-mandato-de-lira-por-suposta-fraude-em-declaracao-racial/)_
+
