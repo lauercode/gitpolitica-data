@@ -239,3 +239,6 @@
 - **[2026-12-17 10:18 UTC]** TSE decide hoje se Dallagnol poderá assumir mandato no Senado
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-12/tse-decide-hoje-se-dallagnol-podera-assumir-mandato-no-senado)_
 
+- **[2026-12-17 03:00 UTC]** Após pedido de Fachin, TSE deve julgar inelegibilidade de Deltan Dallagnol nesta quinta
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/apos-pedido-de-fachin-tse-deve-julgar-inegibilidade-de-deltan-dallagnol-nesta-quinta.ghtml)_
+
