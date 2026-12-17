@@ -323,3 +323,6 @@
 - **[2026-12-16 23:47 UTC]** Novo vê perseguição política de Flávio Dino contra senadores eleitos pelo partido
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/novo-ve-perseguicao-politica-de-flavio-dino-contra-senadores-eleitos-pelo-partido/)_
 
+- **[2026-12-17 08:00 UTC]** Novo fundo deve ser aliado à defesa comercial, diz Mdic
+  _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/17/novo-fundo-deve-ser-aliado-a-defesa-comercial-diz-mdic.ghtml)_
+
