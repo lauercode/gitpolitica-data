@@ -32,3 +32,6 @@
 - **[2026-12-11 12:23 UTC]** Irmão de Ciro Gomes desidrata PL da filha de Eduardo Cunha contra “discriminação bancária”
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/irmao-de-ciro-gomes-desidrata-pl-da-filha-de-eduardo-cunha-contra-discriminacao-bancaria/)_
 
+- **[2026-12-16 19:06 UTC]** Jantar para Motta reúne ministros do Lula 4, Costa Neto e Eduardo Cunha
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/16/jantar-para-motta-reune-ministros-do-lula-4-costa-neto-e-eduardo-cunha.ghtml)_
+
