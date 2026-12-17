@@ -107,3 +107,6 @@
 - **[2026-12-09 10:19 UTC]** TRE-SP contraria Ministério Público e aprova contas de Michelle Bolsonaro com ressalvas
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/tre-sp-contraria-ministerio-publico-e-aprova-contas-de-michelle-bolsonaro-com-ressalvas/)_
 
+- **[2026-12-17 18:16 UTC]** Michelle Bolsonaro declara apoio a Marinho para a presidência do Senado
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/michelle-bolsonaro-declara-apoio-a-marinho-para-a-presidencia-do-senado.shtml)_
+
