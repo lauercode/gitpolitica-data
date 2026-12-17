@@ -302,3 +302,6 @@
 - **[2026-12-17 18:16 UTC]** Gilmar pede sessão urgente para limitar decisões individuais no STF
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gilmar-pede-sess%C3%A3o-urgente-para-limitar-decisoes-individuais-no-stf)_
 
+- **[2026-12-17 16:49 UTC]** Gilmar acusa Fux de desvario no caso Andrei e propõe regras contra decisões conflitantes após impasse com Deltan
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gilmar-diz-que-fux-comete-desvario-e-que-nao-cabe-a-2a-turma-julgar-afastamento-de-andrei.shtml)_
+
