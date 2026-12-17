@@ -182,3 +182,6 @@
 - **[2026-12-16 14:50 UTC]** Toffoli rejeita queixa-crime de Ratinho contra Erika Hilton por post sobre trabalho escravo
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/toffoli-rejeita-queixa-crime-de-ratinho-contra-erika-hilton-por-post-sobre-trabalho-escravo/)_
 
+- **[2026-12-17 15:02 UTC]** Erika Hilton diz que contará com Lula 'nas lutas e loucuras' da nova vida no PT
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/erika-hilton-diz-que-contara-com-lula-nas-lutas-e-loucuras-da-nova-vida-no-pt.shtml)_
+
