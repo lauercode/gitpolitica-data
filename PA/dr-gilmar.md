@@ -299,3 +299,6 @@
 - **[2026-12-17 03:49 UTC]** STF: Mendonça autoriza auditor que acessou dados de ex-mulher de Gilmar a voltar à Receita Federal
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/stf-mendona-autoriza-auditor-que-acessou-dados-de-ex-mulher-de-gilmar-a-voltar-receita-federal.ghtml)_
 
+- **[2026-12-17 18:16 UTC]** Gilmar pede sessão urgente para limitar decisões individuais no STF
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/gilmar-pede-sess%C3%A3o-urgente-para-limitar-decisoes-individuais-no-stf)_
+
