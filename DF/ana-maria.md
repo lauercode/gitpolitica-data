@@ -35,3 +35,6 @@
 - **[2026-11-30 16:11 UTC]** Ana Maria Braga comemora título do Palmeiras na Libertadores durante o Mais Você
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/11/ana-maria-braga-comemora-titulo-do-palmeiras-na-libertadores-durante-o-mais-voce.shtml)_
 
+- **[2026-12-17 08:01 UTC]** De Leila Diniz a Glauber Rocha, Ana Maria Magalhães relembra a história cultural e política do Brasil
+  _fonte: [Valor Econômico](https://valor.globo.com/eu-e/noticia/2026/12/17/de-leila-diniz-a-glauber-rocha-ana-maria-magalhaes-relembra-a-historia-cultural-e-politica-do-brasil.ghtml)_
+
