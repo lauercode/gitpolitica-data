@@ -197,3 +197,6 @@
 - **[2026-12-16 13:21 UTC]** Dallagnol alega ser vítima de ‘fraude eleitoral’ após Dino suspender sua diplomação
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/dallagnol-alega-ser-vitima-de-fraude-eleitoral-apos-dino-suspender-sua-diplomacao/)_
 
+- **[2026-12-17 00:10 UTC]** Caso Deltan Dallagnol acirra conflito no STF e coloca Fux como contraponto à ala política
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/caso-deltan-dallagnol-acirra-conflito-no-stf-e-coloca-fux-como-contraponto-a-ala-politica/)_
+
