@@ -248,3 +248,6 @@
 - **[2026-12-17 14:33 UTC]** TSE: maioria vota contra candidatura de Dallagnol; Mendonça pede vista
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-maioria-vota-contra-candidatura-de-dallagnol-mendonca-pede-vista)_
 
+- **[2026-12-17 16:08 UTC]** TSE forma maioria contra candidatura de Deltan Dallagnol, mas pedido de vista suspende julgamento
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/tse-mendonca-pede-vista-e-suspende-julgamento-da-candidatura-de-deltan-dallagnol.ghtml)_
+
