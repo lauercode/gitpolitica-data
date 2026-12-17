@@ -17,3 +17,6 @@
 - **[2026-12-17 04:25 UTC]** Previsão do tempo hoje para São José dos Ramos (PB): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-jose-dos-ramos-pb-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
 
+- **[2026-12-17 04:25 UTC]** Previsão do tempo hoje para São José dos Ramos (PB): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-jose-dos-ramos-pb-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
