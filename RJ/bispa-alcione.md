@@ -20,3 +20,6 @@
 - **[2026-12-11 10:00 UTC]** Alcione, Circo Celestia, Mostra de Teatro e mais: veja a agenda cultural do fim de semana na Paraíba
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/11/alcione-circo-celestia-mostra-de-teatro-e-mais-veja-a-agenda-cultural-do-fim-de-semana-na-paraiba.ghtml)_
 
+- **[2026-12-17 11:03 UTC]** Alcione, Péricles, Joelma e Jão se apresentam no Réveillon na avenida Paulista
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://guia.folha.uol.com.br/shows/2026/12/alcione-pericles-joelma-e-jao-se-apresentam-no-reveillon-na-avenida-paulista.shtml)_
+
