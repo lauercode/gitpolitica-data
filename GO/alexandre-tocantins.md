@@ -740,3 +740,6 @@
 - **[2026-12-17 04:08 UTC]** Previsão do tempo hoje para Santa Rita do Tocantins (TO): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-santa-rita-do-tocantins-to-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
 
+- **[2026-12-17 04:08 UTC]** Previsão do tempo hoje para São Bento do Tocantins (TO): Muitas nuvens o dia todo, com aberturas de sol
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-bento-do-tocantins-to-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml)_
+
