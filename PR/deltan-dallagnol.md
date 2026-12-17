@@ -287,3 +287,6 @@
 - **[2026-12-17 21:19 UTC]** Dino pede ao TRE-PR explicações sobre diplomação e 'documento' entregue a Deltan Dallagnol
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/dino-pede-que-tre-pr-explique-documento-entregue-a-dallagnol-apos-decisoes-sobre-diplomacao.ghtml)_
 
+- **[2026-12-17 21:13 UTC]** TSE suspende diplomação de Deltan Dallagnol após ministros formarem maioria para rejeitar candidatura
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/tse-barra-diplomacao-de-deltan-dallagnol-apos-ministros-formarem-maioria-para-rejeitar-candidatura.ghtml)_
+
