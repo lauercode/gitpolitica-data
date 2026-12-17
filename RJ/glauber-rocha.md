@@ -17,3 +17,6 @@
 - **[2026-12-09 13:41 UTC]** Glauber Rocha tem legado relembrado com cinebiografia e novas edições de livros
   _fonte: [Valor Econômico](https://valor.globo.com/eu-e/noticia/2026/12/09/glauber-rocha-tem-legado-relembrado-com-cinebiografia-e-novas-edicoes-de-livros.ghtml)_
 
+- **[2026-12-17 08:01 UTC]** De Leila Diniz a Glauber Rocha, Ana Maria Magalhães relembra a história cultural e política do Brasil
+  _fonte: [Valor Econômico](https://valor.globo.com/eu-e/noticia/2026/12/17/de-leila-diniz-a-glauber-rocha-ana-maria-magalhaes-relembra-a-historia-cultural-e-politica-do-brasil.ghtml)_
+
