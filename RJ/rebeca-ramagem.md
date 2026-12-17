@@ -32,3 +32,6 @@
 - **[2026-10-29 03:15 UTC]** Flávio Bolsonaro se encontra com Eduardo e Ramagem nos EUA
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-se-encontra-com-eduardo-e-ramagem-nos-eua/)_
 
+- **[2026-12-17 11:35 UTC]** PGR denuncia ex-assessor e empresário do garimpo por participação na fuga de Ramagem para os EUA
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/pgr-denuncia-ex-assessor-e-empresario-do-garimpo-por-participacao-na-fuga-de-ramagem-para-os-eua.ghtml)_
+
