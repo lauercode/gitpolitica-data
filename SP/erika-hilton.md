@@ -188,3 +188,6 @@
 - **[2026-12-17 22:07 UTC]** Erika Hilton confirma filiação ao PT após encontro com Lula: 'O futuro é nosso'
   _fonte: [G1 - Política:](https://g1.globo.com/sp/sao-paulo/noticia/2026/12/17/erika-hilton-confirma-filiacao-ao-pt-apos-encontro-com-lula-o-futuro-e-nosso.ghtml)_
 
+- **[2026-12-17 22:29 UTC]** De olho em 2028, Erika Hilton acerta filiação com Lula no PT
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/de-olho-em-2028-erika-hilton-acerta-filiao-com-lula-no-pt.ghtml)_
+
