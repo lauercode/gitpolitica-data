@@ -308,3 +308,6 @@
 - **[2026-12-17 20:41 UTC]** Gilmar sobe o tom contra Fux e critica “desvarios” na condução da Segunda Turma
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-sobe-o-tom-contra-fux-e-critica-desvarios-na-conducao-da-segunda-turma/)_
 
+- **[2026-12-17 20:44 UTC]** Com citação a Machado de Assis, Gilmar rebate crítica de Fux por ausências em sessões
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/com-citacao-a-machado-de-assis-gilmar-rebate-critica-de-fux-por-ausencias-em-sessoes.ghtml)_
+
