@@ -302,3 +302,6 @@
 - **[2026-12-17 19:27 UTC]** VÍDEO: Após incerteza sobre diplomação, Deltan Dallagnol ajoelha e beija documento durante cerimônia do TRE no Paraná
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/17/video-diplomacao-deltan-dallagnol-parana.ghtml)_
 
+- **[2026-12-17 22:22 UTC]** Flávio Dino dá 24 horas para TRE do Paraná explicar diplomação de Dallagnol
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/flavio-dino-da-24-horas-para-tre-do-parana-explicar-diplomacao-de-dallagnol.ghtml)_
+
