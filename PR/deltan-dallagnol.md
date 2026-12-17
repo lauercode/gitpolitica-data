@@ -215,3 +215,6 @@
 - **[2026-12-16 22:24 UTC]** Fachin intervém e Nunes Marques pauta julgamento sobre Dallagnol no TSE para esta quinta-feira
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/16/fachin-intervem-e-nunes-marques-pauta-julgamento-sobre-dallagnol-no-tse-para-esta-quinta-feira.ghtml)_
 
+- **[2026-12-16 20:00 UTC]** Nunes Marques pode empurrar para 2027 decisão do TSE sobre Dallagnol
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/16/nunes-marques-pode-empurrar-para-2027-decisao-do-tse-sobre-dallagnol.ghtml)_
+
