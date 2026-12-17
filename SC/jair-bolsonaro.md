@@ -236,3 +236,6 @@
 - **[2026-12-17 03:23 UTC]** Defesa pede ao STF redução de pena do ex-presidente Jair Bolsonaro
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/defesa-pede-ao-stf-reducao-de-pena-do-ex-presidente-jair-bolsonaro.ghtml)_
 
+- **[2026-12-17 04:05 UTC]** Após validação da dosimetria pelo STF, defesa pede redução de pena de Jair Bolsonaro
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/aps-validao-da-dosimetria-pelo-stf-defesa-pede-reduo-de-pena-de-jair-bolsonaro.ghtml)_
+
