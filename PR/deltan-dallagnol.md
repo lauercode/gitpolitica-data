@@ -308,3 +308,6 @@
 - **[2026-12-17 21:26 UTC]** Ministro do TSE suspende diplomação de Deltan Dallagnol, e Dino cobra explicações do TRE-PR
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/ministro-do-tse-suspende-diplomacao-de-deltan-dallagnol.ghtml)_
 
+- **[2026-12-17 19:48 UTC]** Após caso Dallagnol, Gilmar Mendes propõe que ministros sejam proibidos de derrubar liminares de colegas no STF
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/apos-caso-dallagnol-gilmar-mendes-propoe-que-ministros-sejam-proibidos-de-derrubar-liminares-de-colegas-no-stf.ghtml)_
+
