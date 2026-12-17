@@ -212,3 +212,6 @@
 - **[2026-12-16 22:43 UTC]** Pré-candidatos à Presidência do Senado de oposição veem perseguição política no caso Dallagnol
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/16/pr-candidatos-de-oposio-presidncia-do-senado-veem-perseguio-poltica-no-caso-dallagnol.ghtml)_
 
+- **[2026-12-16 22:24 UTC]** Fachin intervém e Nunes Marques pauta julgamento sobre Dallagnol no TSE para esta quinta-feira
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/16/fachin-intervem-e-nunes-marques-pauta-julgamento-sobre-dallagnol-no-tse-para-esta-quinta-feira.ghtml)_
+
