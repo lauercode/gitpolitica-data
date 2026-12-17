@@ -32,3 +32,6 @@
 - **[2026-12-15 18:14 UTC]** Suzano espera ano volátil e será 'ainda mais cirúrgica' na alocação de capital, afirma presidente
   _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/15/suzano-espera-ano-volatil-e-sera-ainda-mais-cirurgica-na-alocacao-de-capital-afirma-presidente.ghtml)_
 
+- **[2026-12-17 22:10 UTC]** Suzano projeta investimento de R$ 10 bilhões para 2027
+  _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/17/suzano-projeta-investimento-de-r-10-bilhes-para-2027.ghtml)_
+
