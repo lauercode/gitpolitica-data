@@ -278,3 +278,6 @@
 - **[2026-12-17 14:37 UTC]** TSE forma maioria contra Dallagnol, mas não conclui a votação; saiba os próximos passos
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/tse-forma-maioria-contra-dallagnol-mas-nao-conclui-a-votacao-saiba-os-proximos-passos/)_
 
+- **[2026-12-17 18:54 UTC]** TSE suspende diplomação de Deltan Dallagnol
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-suspende-diplomacao-de-deltan-dallagnol)_
+
