@@ -218,3 +218,6 @@
 - **[2026-12-16 20:00 UTC]** Nunes Marques pode empurrar para 2027 decisão do TSE sobre Dallagnol
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/16/nunes-marques-pode-empurrar-para-2027-decisao-do-tse-sobre-dallagnol.ghtml)_
 
+- **[2026-12-16 19:17 UTC]** Nunes Marques marca julgamento sobre candidatura de Dallagnol no TSE
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/nunes-marques-pauta-julgamento-sobre-candidatura-de-dallagnol-no-tse/)_
+
