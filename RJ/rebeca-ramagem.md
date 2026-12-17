@@ -35,3 +35,6 @@
 - **[2026-12-17 11:35 UTC]** PGR denuncia ex-assessor e empresário do garimpo por participação na fuga de Ramagem para os EUA
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/pgr-denuncia-ex-assessor-e-empresario-do-garimpo-por-participacao-na-fuga-de-ramagem-para-os-eua.ghtml)_
 
+- **[2026-12-17 19:51 UTC]** Empresário e filho denunciados ao STF por ajudar Ramagem a fugir do país são acusados de garimpo ilegal na Terra Yanomami
+  _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2026/12/17/empresario-e-filho-denunciados-ao-stf-por-ajudar-ramagem-a-fugir-do-pais-sao-acusados-de-garimpo-ilegal-na-terra-yanomami.ghtml)_
+
