@@ -221,3 +221,6 @@
 - **[2026-12-16 19:17 UTC]** Nunes Marques marca julgamento sobre candidatura de Dallagnol no TSE
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/nunes-marques-pauta-julgamento-sobre-candidatura-de-dallagnol-no-tse/)_
 
+- **[2026-12-17 03:00 UTC]** Após pedido de Fachin, TSE deve julgar inegibilidade de Deltan Dallagnol nesta quinta
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/apos-pedido-de-fachin-tse-deve-julgar-inegibilidade-de-deltan-dallagnol-nesta-quinta.ghtml)_
+
