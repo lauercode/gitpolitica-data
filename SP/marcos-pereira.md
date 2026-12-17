@@ -26,3 +26,6 @@
 - **[2026-12-16 12:40 UTC]** Tarcísio gera mal-estar no Republicanos ao se colocar contra ida de Marcos Pereira para ministério
   _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/16/tarcisio-gera-mal-estar-no-republicanos-ao-se-colocar-contra-ida-de-marcos-pereira-para-ministerio.ghtml)_
 
+- **[2026-12-17 12:14 UTC]** De olho em 2030, Marcos Pereira tende a recusar convite de Lula para assumir ministério
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/17/marcos-pereira-republicanos-lula-ministerio.ghtml)_
+
