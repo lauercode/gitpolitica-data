@@ -794,3 +794,6 @@
 - **[2026-12-17 04:07 UTC]** Previsão do tempo hoje para Buriti do Tocantins (TO): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-buriti-do-tocantins-to-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml)_
 
+- **[2026-12-17 09:00 UTC]** Mais de 70 cidades do Tocantins estão sob alerta de tempestade nesta quinta-feira (17)
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/17/mais-de-70-cidades-do-tocantins-estao-sob-alerta-de-tempestade-nesta-quinta-feira-17.ghtml)_
+
