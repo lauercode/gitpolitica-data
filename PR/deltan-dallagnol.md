@@ -224,3 +224,6 @@
 - **[2026-12-17 03:00 UTC]** Após pedido de Fachin, TSE deve julgar inegibilidade de Deltan Dallagnol nesta quinta
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/apos-pedido-de-fachin-tse-deve-julgar-inegibilidade-de-deltan-dallagnol-nesta-quinta.ghtml)_
 
+- **[2026-12-16 22:00 UTC]** 'Decidir contra a vontade do eleitor não é democracia', diz leitora sobre diplomação de Dallagnol
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/raquelcozer/2026/12/decidir-contra-a-vontade-do-eleitor-nao-e-democracia-diz-leitora-sobre-diplomacao-de-dallagnol.shtml)_
+
