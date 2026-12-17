@@ -332,3 +332,6 @@
 - **[2026-12-17 13:41 UTC]** Novo ministro da Defesa é celebrado pelas Forças Armadas
   _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/17/novo-ministro-da-defesa-e-celebrado-pelas-forcas-armadas.ghtml)_
 
+- **[2026-12-17 18:27 UTC]** Dino relata caso de ex-prefeito que sua defesa chamou de "inimigo" e partido Novo protesta
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/dino-relata-caso-de-ex-prefeito-que-sua-defesa-chamou-de-inimigo-e-partido-novo-protesta.shtml)_
+
