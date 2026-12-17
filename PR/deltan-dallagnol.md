@@ -257,3 +257,6 @@
 - **[2026-12-17 14:38 UTC]** TRE do Paraná mantém diplomação de Deltan Dallagnol após pedido de vista de André Mendonça
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tre-do-parana-mantem-diplomacao-de-deltan-dallagnol-apos-pedido-de-vista-de-andre-mendonca.shtml)_
 
+- **[2026-12-17 18:30 UTC]** Fux enfrenta Dino no caso Deltan Dallagnol e expõe fragilidade da justiça eleitoral
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/fux-enfrenta-dino-no-caso-deltan-dallagnol-e-expoe-fragilidade-da-justica-eleitoral/)_
+
