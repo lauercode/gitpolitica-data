@@ -320,3 +320,6 @@
 - **[2026-12-17 19:24 UTC]** Dino dá 24 horas para TRE-PR explicar diplomação de Deltan Dallagnol
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/dino-da-24-horas-para-tre-pr-explicar-diplomacao-de-deltan-dallagnol/)_
 
+- **[2026-12-17 18:27 UTC]** TSE suspende diplomação de Deltan Dallagnol após maioria contra candidatura
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/tse-suspende-diplomacao-de-deltan-dallagnol-apos-maioria-contra-candidatura/)_
+
