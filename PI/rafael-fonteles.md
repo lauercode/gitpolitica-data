@@ -128,3 +128,6 @@
 - **[2026-12-14 23:21 UTC]** Rafael Fonteles anuncia mais 15 nomes para secretarias e órgãos do PI em 2027; veja lista
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/14/rafael-fonteles-nomes-governo-do-piaui.ghtml)_
 
+- **[2026-12-16 22:08 UTC]** Rafael Fonteles e outros eleitos em 2026 participam de diplomação em Teresina
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/eleicoes/2026/noticia/2026/12/16/diplomacao-piaui.ghtml)_
+
