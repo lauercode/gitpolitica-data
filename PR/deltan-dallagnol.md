@@ -272,3 +272,6 @@
 - **[2026-12-17 18:36 UTC]** Em meio a disputa judicial, Deltan Dallagnol é diplomado senador do Paraná
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/17/em-meio-a-disputa-judicial-deltan-dallagnol-e-diplomado-senador-do-parana.ghtml)_
 
+- **[2026-12-17 17:18 UTC]** TRE-PR confirma diplomação de Deltan Dallagnol como senador do Paraná, após julgamento no TSE ter sido suspenso
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/17/deltan-dallagnol-diplomacao-senador-parana-tre-pr.ghtml)_
+
