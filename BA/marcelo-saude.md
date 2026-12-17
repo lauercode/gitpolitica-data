@@ -314,3 +314,6 @@
 - **[2026-12-16 17:07 UTC]** Ministério da Saúde e Anvisa conversam com laboratório japonês para adquirir mais uma vacina contra mpox
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/ministerio-da-saude-e-anvisa-conversam-com-laboratorio-japones-para-adquirir-vacina-contra-mpox.shtml)_
 
+- **[2026-12-16 23:44 UTC]** Intensificação de vacinação contra a Covid-19 é recomendada pela Secretaria de Saúde na Paraíba
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/16/intensificacao-de-vacinacao-contra-a-covid-19-e-recomendada-pela-secretaria-de-saude-na-paraiba.ghtml)_
+
