@@ -314,3 +314,6 @@
 - **[2026-12-17 18:51 UTC]** Deltan Dallagnol é diplomado pelo TRE do Paraná
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/deltan-dallagnol-diplomado-pelo-tre-do-paran.ghtml)_
 
+- **[2026-12-17 17:07 UTC]** TSE forma maioria para barrar candidatura de Deltan Dallagnol; Mendonça interrompe julgamento
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/mendona-pede-vista-mas-tse-j-tem-4-votos-contra-candidatura-de-dallagnol.ghtml)_
+
