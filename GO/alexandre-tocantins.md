@@ -803,3 +803,6 @@
 - **[2026-12-17 04:08 UTC]** Previsão do tempo hoje para Sítio Novo do Tocantins (TO): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sitio-novo-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-17 04:08 UTC]** Previsão do tempo hoje para Santa Maria do Tocantins (TO): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-santa-maria-do-tocantins-to-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
+
