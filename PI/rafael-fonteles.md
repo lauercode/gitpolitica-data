@@ -131,3 +131,6 @@
 - **[2026-12-16 22:08 UTC]** Rafael Fonteles e outros eleitos em 2026 participam de diplomação em Teresina
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/eleicoes/2026/noticia/2026/12/16/diplomacao-piaui.ghtml)_
 
+- **[2026-12-16 21:24 UTC]** Cotado para o MEC, Rafael Fonteles é diplomado como governador do Piauí
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/cotado-para-o-mec-rafael-fonteles-e-diplomado-como-governador-do-piaui/)_
+
