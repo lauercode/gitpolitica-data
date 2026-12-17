@@ -812,3 +812,6 @@
 - **[2026-12-17 04:08 UTC]** Previsão do tempo hoje para Taipas do Tocantins (TO): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-taipas-do-tocantins-to-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
 
+- **[2026-12-17 04:08 UTC]** Previsão do tempo hoje para São Bento do Tocantins (TO): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-bento-do-tocantins-to-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml)_
+
