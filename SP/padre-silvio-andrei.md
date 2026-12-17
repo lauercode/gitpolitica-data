@@ -134,3 +134,6 @@
 - **[2026-12-15 19:09 UTC]** Fux retira de pauta da Segunda Turma afastamento de Andrei do comando da PF
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/15/aps-advertncia-de-fachin-fux-retira-de-pauta-anlise-sobre-afastamento-de-chefe-da-pf.ghtml)_
 
+- **[2026-12-16 20:45 UTC]** Disputa sobre Andrei Rodrigues no STF expõe tentativa de conter possível queda do chefe da PF
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/disputa-sobre-andrei-rodrigues-no-stf-expoe-tentativa-de-conter-possivel-queda-do-chefe-da-pf/)_
+
