@@ -17,3 +17,6 @@
 - **[2026-12-17 13:50 UTC]** Marido de Simone Mendes diz que paga mais de 260 influenciadores para divulgar músicas dela
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/musica/2026/12/marido-de-simone-mendes-diz-que-paga-mais-de-260-influenciadores-para-divulgar-musicas-dela.shtml)_
 
+- **[2026-12-18 10:45 UTC]** Renata Lo Prete solta a voz em karaokê e canta hit de Simone Mendes com colegas; veja
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/renata-lo-prete-solta-a-voz-em-karaoke-e-canta-hit-de-simone-mendes-com-colegas-veja.shtml)_
+
