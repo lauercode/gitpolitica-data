@@ -233,3 +233,6 @@
 - **[2026-12-16 01:42 UTC]** Aleam aprova projeto que autoriza Omar Aziz a fazer reforma administrativa no governo do Amazonas
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/15/aleam-aprova-projeto-que-autoriza-omar-aziz-a-fazer-reforma-administrativa-no-governo-do-amazonas.ghtml)_
 
+- **[2026-12-18 21:43 UTC]** Omar Aziz, senadores e deputados eleitos no Amazonas são diplomados pelo TRE-AM
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/18/omar-aziz-senadores-e-deputados-eleitos-no-amazonas-sao-diplomados-pelo-tre-am.ghtml)_
+
