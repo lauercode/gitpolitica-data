@@ -326,3 +326,6 @@
 - **[2026-12-17 21:34 UTC]** Fux manda restabelecer validade de diplomação de Deltan Dallagnol
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-restabelecer-validade-de-diplomacao-de-deltan-dallagnol)_
 
+- **[2026-12-17 19:59 UTC]** Dino pede explicações ao TRE do Paraná sobre diplomação de Dallagnol
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-explicacoes-ao-tre-do-parana-sobre-diplomacao-de-dallagnol)_
+
