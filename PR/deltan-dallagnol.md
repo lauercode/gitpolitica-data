@@ -338,3 +338,6 @@
 - **[2026-12-17 19:46 UTC]** Primeira Turma do STF confirma suspensão da diplomação de Dallagnol
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-12/primeira-turma-do-stf-confirma-suspensao-da-diplomacao-de-dallagnol)_
 
+- **[2026-12-17 23:55 UTC]** Guerra de liminares: Fux suspende decisão do TSE e restabelece diplomação de Deltan Dallagnol
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/guerra-de-liminares-fux-suspende-decisao-do-tse-e-restabelece-diplomacao-de-deltan-dallagnol.ghtml)_
+
