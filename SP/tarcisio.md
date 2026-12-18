@@ -236,3 +236,6 @@
 - **[2026-12-15 23:24 UTC]** Tarcísio anuncia Ricardo Cavalli na Saúde e reduz espaço do PSD no governo de SP
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/15/tarcisio-anuncia-ricardo-cavalli-na-saude-e-reduz-espaco-do-psd-no-governo-de-sp.ghtml)_
 
+- **[2026-12-18 13:01 UTC]** Tarcísio é diplomado governador eleito de SP; Derrite e André do Prado, senadores eleitos
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tarcisio-e-diplomado-governador-eleito-de-sp-derrite-e-andre-do-prado-senadores-eleitos.shtml)_
+
