@@ -221,3 +221,6 @@
 - **[2026-12-18 12:16 UTC]** Douglas Ruas é diplomado governador eleito do Rio após STF rejeitar ação sobre 2ª turno
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/douglas-ruas-e-diplomado-governador-eleito-do-rj-apos-stf-rejeitar-acao-sobre-2a-turno.shtml)_
 
+- **[2026-12-18 15:51 UTC]** Douglas Ruas é diplomado como governador eleito no Rio em meio a impasse sobre 2º turno
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/18/douglas-ruas-e-diplomado-como-governador-eleito-no-rio-em-meio-a-impasse-sobre-2o-turno.ghtml)_
+
