@@ -332,3 +332,6 @@
 - **[2026-12-17 22:45 UTC]** Fux determina restabelecimento de validade da diplomação de Dallagnol
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-12/fux-determina-restabelecimento-de-validade-da-diplomacao-de-dallagnol)_
 
+- **[2026-12-17 20:00 UTC]** Ministro do TSE suspende efeitos da diplomação de Deltan Dallagnol
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-12/ministro-do-tse-suspende-efeitos-da-diplomacao-de-deltan-dallagnol)_
+
