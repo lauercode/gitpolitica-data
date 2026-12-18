@@ -17,3 +17,6 @@
 - **[2026-12-17 04:31 UTC]** Previsão do tempo hoje para Riachão do Dantas (SE): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens
   _fonte: [G1 - Regiões: Sergipe](https://g1.globo.com/se/sergipe/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-riachao-do-dantas-se-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml)_
 
+- **[2026-12-18 04:30 UTC]** Previsão do tempo hoje para Riachão do Dantas (SE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens
+  _fonte: [G1 - Regiões: Sergipe](https://g1.globo.com/se/sergipe/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-riachao-do-dantas-se-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml)_
+
