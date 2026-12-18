@@ -383,3 +383,6 @@
 - **[2026-12-18 11:02 UTC]** Após guerra de liminares sobre Dallagnol, Fachin cobra solução do TSE e pede freio a decisões individuais no STF
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/apos-guerra-de-liminares-sobre-dallagnol-fachin-cobra-solucao-do-tse-e-pede-freio-a-decisoes-individuais-no-stf/)_
 
+- **[2026-12-18 22:36 UTC]** Questionado por Flávio Dino, TRE do Paraná explica motivo de ter diplomado Deltan Dallagnol como senador do Paraná
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/18/tre-pr-explica-diplomacao-deltan-dallagnol-senador-parana.ghtml)_
+
