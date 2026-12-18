@@ -347,3 +347,6 @@
 - **[2026-12-18 12:30 UTC]** Novo recebe aprovação para injeção de nova geração mais potente contra obesidade
   _fonte: [Valor Econômico](https://valor.globo.com/inovacao/noticia/2026/12/18/novo-recebe-aprovacao-para-injecao-de-nova-geracao-mais-potente-contra-obesidade.ghtml)_
 
+- **[2026-12-18 19:08 UTC]** Novo primeiro-ministro diz que Israel vai ficar em Gaza por muito tempo
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/novo-primeiro-ministro-diz-que-israel-vai-ficar-em-gaza-por-muito-tempo.shtml)_
+
