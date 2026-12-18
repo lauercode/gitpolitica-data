@@ -935,3 +935,6 @@
 - **[2026-12-18 04:07 UTC]** Previsão do tempo hoje para Jaú do Tocantins (TO): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-jau-do-tocantins-to-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
 
+- **[2026-12-18 04:07 UTC]** Previsão do tempo hoje para Maurilândia do Tocantins (TO): Sol com algumas nuvens; chove rápido durante o dia e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-maurilandia-do-tocantins-to-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
