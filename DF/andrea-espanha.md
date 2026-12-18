@@ -539,3 +539,6 @@
 - **[2026-12-17 15:59 UTC]** Sede do partido de ultradireita da Espanha é alvo de buscas em investigação da UE
   _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/17/sede-do-partido-de-ultradireita-da-espanha-alvo-de-buscas-em-investigao-da-ue.ghtml)_
 
+- **[2026-12-18 11:54 UTC]** Como transplante de pulmão de 8 cm de doador de apenas 3 dias salvou uma bebê na Espanha
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cqj9mmk4pvggo?at_medium=RSS&at_campaign=rss)_
+
