@@ -23,3 +23,6 @@
 - **[2026-12-08 04:00 UTC]** Menor praia do Brasil? Faixa de areia de 2 metros 'escondida' entre costões em SC só pode ser acessada a pé
   _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/08/menor-praia-brasil-faixa-areia-2-metros-escondida-costoes-sc-acessada-pe.ghtml)_
 
+- **[2026-12-18 13:25 UTC]** Bilionário dono de Ferrari F80 vai pagar IPVA mais caro de SC — e um dos maiores do Brasil; valor supera R$ 1 milhão
+  _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/18/bilionario-dono-ferrari-f80-ipva-mais-caro-de-sc-1-milhao.ghtml)_
+
