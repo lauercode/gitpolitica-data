@@ -62,3 +62,6 @@
 - **[2026-12-17 17:15 UTC]** Polícia prende 34 suspeitos de integrar facção Primeiro Comando de Vitória, no Espírito Santo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/policia-prende-34-suspeitos-de-integrar-faccao-primeiro-comando-de-vitoria-no-espirito-santo.shtml)_
 
+- **[2026-12-18 04:19 UTC]** Previsão do tempo hoje para Espírito Santo (RN): Sol com algumas nuvens; chove rápido durante o dia e à noite
+  _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-espirito-santo-rn-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
