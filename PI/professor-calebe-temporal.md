@@ -74,3 +74,6 @@
 - **[2026-12-17 10:09 UTC]** Temporal no RJ derruba casa, mata mulher e faz cinco rios transbordarem
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/temporal-no-rj-derruba-casa-mata-mulher-e-faz-cinco-rios-transbordarem.shtml)_
 
+- **[2026-12-18 15:31 UTC]** Temporal derruba árvores, postes e destelha casas em cidade no Tocantins
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/18/temporal-derruba-arvores-postes-e-destelha-casas-em-cidade-no-tocantins.ghtml)_
+
