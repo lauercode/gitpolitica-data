@@ -380,3 +380,6 @@
 - **[2026-12-18 12:31 UTC]** Fachin cobra do TSE conclusão sobre caso Dallagnol e pede que ministros do STF evitem novas decisões individuais
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/18/fachin-cobra-do-tse-conclusao-sobre-caso-dallagnol-e-pede-que-ministros-do-stf-evitem-novas-decisoes-individuais.ghtml)_
 
+- **[2026-12-18 11:02 UTC]** Após guerra de liminares sobre Dallagnol, Fachin cobra solução do TSE e pede freio a decisões individuais no STF
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/apos-guerra-de-liminares-sobre-dallagnol-fachin-cobra-solucao-do-tse-e-pede-freio-a-decisoes-individuais-no-stf/)_
+
