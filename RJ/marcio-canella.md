@@ -26,3 +26,6 @@
 - **[2026-12-18 18:46 UTC]** Márcio Canella é solto de Bangu 8 após conseguir habeas corpus
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/18/mrcio-canella-solto-de-bangu-8-aps-conseguir-habeas-corpus.ghtml)_
 
+- **[2026-12-18 16:23 UTC]** Márcio Canella é diplomado como deputado por procuração no mesmo dia em que sai da prisão no RJ
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/marcio-canella-e-diplomado-como-deputado-por-procuracao-no-mesmo-dia-em-sai-da-prisao-no-rj.shtml)_
+
