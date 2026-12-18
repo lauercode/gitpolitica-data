@@ -77,3 +77,6 @@
 - **[2026-12-18 15:31 UTC]** Temporal derruba árvores, postes e destelha casas em cidade no Tocantins
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/18/temporal-derruba-arvores-postes-e-destelha-casas-em-cidade-no-tocantins.ghtml)_
 
+- **[2026-12-18 20:38 UTC]** Temporal com granizo e ventos fortes atinge cidades do Piauí
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/18/temporal-granizo-cidades-piaui.ghtml)_
+
