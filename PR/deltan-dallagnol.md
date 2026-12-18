@@ -374,3 +374,6 @@
 - **[2026-12-18 09:43 UTC]** Fachin faz apelo para TSE definir situação de Dallagnol
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-faz-apelo-para-tse-definir-situacao-de-dallagnol)_
 
+- **[2026-12-18 09:54 UTC]** Fux restabelece diplomação de Deltan Dallagnol
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-12/fux-restabelece-diplomacao-de-deltan-dallagnol)_
+
