@@ -926,3 +926,6 @@
 - **[2026-12-18 04:08 UTC]** Previsão do tempo hoje para Santa Terezinha do Tocantins (TO): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-santa-terezinha-do-tocantins-to-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-18 04:07 UTC]** Previsão do tempo hoje para Pindorama do Tocantins (TO): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-pindorama-do-tocantins-to-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
