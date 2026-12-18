@@ -17,3 +17,6 @@
 - **[2026-12-18 14:00 UTC]** Caso Master: Mendonça determina o bloqueio de bens de Ibaneis e Rueda
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-mendonca-determina-o-bloqueio-de-bens-de-ibaneis-e-rueda)_
 
+- **[2026-12-18 19:22 UTC]** STF determina bloqueio de bens de Ibaneis Rocha e Rueda
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-12/stf-determina-bloqueio-de-bens-de-ibaneis-rocha-e-rueda)_
+
