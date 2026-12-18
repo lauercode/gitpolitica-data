@@ -35,3 +35,6 @@
 - **[2026-12-17 22:10 UTC]** Suzano projeta investimento de R$ 10 bilhões para 2027
   _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/17/suzano-projeta-investimento-de-r-10-bilhes-para-2027.ghtml)_
 
+- **[2026-12-18 11:39 UTC]** Moody’s eleva nota de crédito global da Suzano por maior diversificação geográfica e de produtos
+  _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/18/moodys-eleva-nota-de-crdito-global-da-suzano-por-maior-diversificao-geogrfica-e-de-produtos.ghtml)_
+
