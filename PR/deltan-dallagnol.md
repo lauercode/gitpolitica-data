@@ -368,3 +368,6 @@
 - **[2026-12-18 04:51 UTC]** Conflito entre STF e TSE trava posse de Deltan Dallagnol no Senado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/conflito-entre-stf-e-tse-trava-posse-de-deltan-dallagnol-no-senado/)_
 
+- **[2026-12-18 03:00 UTC]** Paraná pode ter nova eleição para o Senado? Entenda o que acontece caso Deltan Dallagnol tenha candidatura invalidada
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/18/parana-pode-ter-nova-eleicao-para-o-senado-entenda-o-que-acontece-caso-deltan-dallagnol-tenha-candidatura-invalidada.ghtml)_
+
