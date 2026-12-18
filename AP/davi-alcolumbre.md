@@ -1076,3 +1076,6 @@
 - **[2026-12-18 00:03 UTC]** Alcolumbre vai propor a Motta votar marco regulatório da inteligência artificial na próxima semana
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/motta-convoca-para-esta-sexta-feira-sessao-para-votar-marco-regulatorio-da-inteligencia-artificial.ghtml)_
 
+- **[2026-12-18 03:23 UTC]** Alcolumbre descarta votação este ano do fim da reeleição e de mudanças nas indicações para agências reguladoras
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/18/alcolumbre-descarta-votacao-este-ano-do-fim-da-reeleicao-e-de-mudancas-nas-indicacoes-para-agencias-reguladoras.ghtml)_
+
