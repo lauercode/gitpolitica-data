@@ -89,3 +89,6 @@
 - **[2026-12-14 06:00 UTC]** Ciro Nogueira deve ficar pouco tempo como secretário em Teresina e planeja se basear em SP
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ciro-nogueira-deve-ficar-pouco-tempo-como-secretario-em-teresina-e-planeja-se-basear-em-sp.shtml)_
 
+- **[2026-12-18 22:27 UTC]** Ciro Nogueira deve deixar secretaria de Teresina 11 dias após nomeação, diz Silvio Mendes
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/18/ciro-nogueira-secretaria-de-teresina.ghtml)_
+
