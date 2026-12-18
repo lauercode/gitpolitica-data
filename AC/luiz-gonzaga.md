@@ -17,3 +17,6 @@
 - **[2026-12-17 08:28 UTC]** Ocupação Luiz Gonzaga é aberta ao público nesta quinta-feira em SP
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ocupacao-luiz-gonzaga-e-aberta-ao-publico-nesta-quinta-feira-em-sp)_
 
+- **[2026-12-18 05:23 UTC]** Previsão do tempo hoje para São Luiz Gonzaga (RS): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-luiz-gonzaga-rs-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
