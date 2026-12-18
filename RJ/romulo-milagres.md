@@ -47,3 +47,6 @@
 - **[2026-12-17 04:30 UTC]** Previsão do tempo hoje para São Miguel dos Milagres (AL): Dia de sol, com muitas nuvens à tarde; à noite a nebulosidade diminui
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-sao-miguel-dos-milagres-al-sol-com-algumas-nuvens-nao-chove.ghtml)_
 
+- **[2026-12-18 04:29 UTC]** Previsão do tempo hoje para São Miguel dos Milagres (AL): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-miguel-dos-milagres-al-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml)_
+
