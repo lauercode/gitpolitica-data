@@ -338,3 +338,6 @@
 - **[2026-12-18 11:00 UTC]** Rio Branco tem aumento de 52% no atendimento educacional especializado em 2026, aponta relatório
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/18/rio-branco-tem-aumento-de-52percent-no-atendimento-educacional-especializado-em-2026-aponta-relatorio.ghtml)_
 
+- **[2026-12-18 15:30 UTC]** Governo decide implodir Passarela Joaquim Macedo em Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/18/demolicao-passarela-joaquim-macedo-acre.ghtml)_
+
