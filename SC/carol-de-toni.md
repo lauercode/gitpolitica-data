@@ -32,3 +32,6 @@
 - **[2026-10-05 02:31 UTC]** Carol de Toni (PL) se torna a senadora mais votada da história de SC: 'Fomos surpreendidos'
   _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/eleicoes/2026/noticia/2026/10/04/carol-de-toni-pl-senadora-mais-votada-da-historia-de-sc.ghtml)_
 
+- **[2026-12-18 22:21 UTC]** Jorginho Mello, Carol de Toni, Carlos Bolsonaro e deputados eleitos por SC são diplomados
+  _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/18/governador-senador-deputados-diplomados-tre-sc.ghtml)_
+
