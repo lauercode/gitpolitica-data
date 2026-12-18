@@ -149,3 +149,6 @@
 - **[2026-12-09 16:51 UTC]** Briga entre Nikolas Ferreira e filhos de Bolsonaro expõe disputa pelo futuro da direita
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/briga-entre-nikolas-ferreira-e-filhos-de-bolsonaro-expoe-disputa-pelo-futuro-da-direita/)_
 
+- **[2026-12-17 22:16 UTC]** Partidos pedem cassação de Nikolas Ferreira por abuso nas redes sociais durante campanha
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/partidos-pedem-cassacao-de-nikolas-ferreira-por-abuso-nas-redes-sociais-durante-campanha.shtml)_
+
