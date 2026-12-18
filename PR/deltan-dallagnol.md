@@ -377,3 +377,6 @@
 - **[2026-12-18 09:54 UTC]** Fux restabelece diplomação de Deltan Dallagnol
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-12/fux-restabelece-diplomacao-de-deltan-dallagnol)_
 
+- **[2026-12-18 12:31 UTC]** Fachin cobra do TSE conclusão sobre caso Dallagnol e pede que ministros do STF evitem novas decisões individuais
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/18/fachin-cobra-do-tse-conclusao-sobre-caso-dallagnol-e-pede-que-ministros-do-stf-evitem-novas-decisoes-individuais.ghtml)_
+
