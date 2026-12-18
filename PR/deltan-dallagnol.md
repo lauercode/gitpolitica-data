@@ -341,3 +341,6 @@
 - **[2026-12-17 23:55 UTC]** Guerra de liminares: Fux suspende decisão do TSE e restabelece diplomação de Deltan Dallagnol
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/17/guerra-de-liminares-fux-suspende-decisao-do-tse-e-restabelece-diplomacao-de-deltan-dallagnol.ghtml)_
 
+- **[2026-12-17 20:59 UTC]** Fux reverte decisão do TSE e devolve diploma de senador a Deltan Dallagnol
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fux-reverte-decisao-do-tse-e-devolve-diploma-de-senador-a-deltan-dallagnol.shtml)_
+
