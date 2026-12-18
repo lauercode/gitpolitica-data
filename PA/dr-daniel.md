@@ -86,3 +86,6 @@
 - **[2026-12-14 21:36 UTC]** Dr. Daniel anuncia jornalista Inara Soares para comandar Secretaria de Comunicação do Pará
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/14/dr-daniel-anuncia-jornalista-inara-soares-para-comandar-secretaria-de-comunicacao-do-para.ghtml)_
 
+- **[2026-12-17 23:28 UTC]** Dr. Daniel anuncia Sandro Queiroz para comandar Casa Militar do governo do Pará
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/17/dr-daniel-anuncia-sandro-queiroz-para-comandar-casa-militar-do-governo-do-para.ghtml)_
+
