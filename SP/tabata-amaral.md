@@ -26,3 +26,6 @@
 - **[2026-11-24 03:14 UTC]** Eduardo Bolsonaro recorre de condenação por suposta difamação a Tabata Amaral
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/eduardo-bolsonaro-recorre-de-condenacao-por-suposta-difamacao-a-tabata-amaral/)_
 
+- **[2026-12-18 08:26 UTC]** Tabata Amaral: 'Tem desembargador que recebe R$ 500 mil por mês, mas a culpa é de quem ganha um salário mínimo?'
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cm4gnxe5zl62o?at_medium=RSS&at_campaign=rss)_
+
