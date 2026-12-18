@@ -347,3 +347,6 @@
 - **[2026-12-17 18:57 UTC]** Lula anuncia recondução de Alexandre Padilha como ministro da Saúde
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/lula-anuncia-reconducao-de-alexandre-padilha-como-ministro-da-saude.ghtml)_
 
+- **[2026-12-18 08:00 UTC]** Saúde mental: o novo desafio da produtividade
+  _fonte: [Valor Econômico](https://valor.globo.com/empresas/coluna/saude-mental-o-novo-desafio-da-produtividade.ghtml)_
+
