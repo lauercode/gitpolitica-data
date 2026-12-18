@@ -38,3 +38,6 @@
 - **[2026-12-15 15:52 UTC]** SBT mantém contrato de Carlos Alberto até 2028 mesmo após fim de 'A Praça É Nossa'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/sbt-mantem-contrato-de-carlos-alberto-ate-2028-mesmo-apos-fim-de-a-praca-e-nossa.shtml)_
 
+- **[2026-12-17 22:19 UTC]** Carlos Alberto de Nóbrega comenta demissões no SBT: 'Não é falta de qualidade, é falta de dinheiro'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/televisao/2026/12/carlos-alberto-de-nobrega-comenta-demissoes-no-sbt-nao-e-falta-de-qualidade-e-falta-de-dinheiro.shtml)_
+
