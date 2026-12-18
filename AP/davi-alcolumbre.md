@@ -1073,3 +1073,6 @@
 - **[2026-12-18 00:20 UTC]** Intervenções da ala política do STF na eleição do Senado podem ajudar Alcolumbre
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/intervencoes-da-ala-politica-do-stf-na-eleicao-do-senado-podem-ajudar-alcolumbre/)_
 
+- **[2026-12-18 00:03 UTC]** Alcolumbre vai propor a Motta votar marco regulatório da inteligência artificial na próxima semana
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/motta-convoca-para-esta-sexta-feira-sessao-para-votar-marco-regulatorio-da-inteligencia-artificial.ghtml)_
+
