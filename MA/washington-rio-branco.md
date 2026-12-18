@@ -335,3 +335,6 @@
 - **[2026-12-17 19:55 UTC]** Réveillon 2027: veja festas para celebrar o ano novo em Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/17/reveillon-2027-veja-festas-para-celebrar-o-ano-novo-em-rio-branco.ghtml)_
 
+- **[2026-12-18 11:00 UTC]** Rio Branco tem aumento de 52% no atendimento educacional especializado em 2026, aponta relatório
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/18/rio-branco-tem-aumento-de-52percent-no-atendimento-educacional-especializado-em-2026-aponta-relatorio.ghtml)_
+
