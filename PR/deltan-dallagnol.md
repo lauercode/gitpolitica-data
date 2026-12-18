@@ -335,3 +335,6 @@
 - **[2026-12-17 20:00 UTC]** Ministro do TSE suspende efeitos da diplomação de Deltan Dallagnol
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-12/ministro-do-tse-suspende-efeitos-da-diplomacao-de-deltan-dallagnol)_
 
+- **[2026-12-17 19:46 UTC]** Primeira Turma do STF confirma suspensão da diplomação de Dallagnol
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-12/primeira-turma-do-stf-confirma-suspensao-da-diplomacao-de-dallagnol)_
+
