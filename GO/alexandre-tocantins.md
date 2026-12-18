@@ -890,3 +890,6 @@
 - **[2026-12-18 04:07 UTC]** Previsão do tempo hoje para Miracema do Tocantins (TO): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-miracema-do-tocantins-to-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml)_
 
+- **[2026-12-18 04:07 UTC]** Previsão do tempo hoje para Maurilândia do Tocantins (TO): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-maurilandia-do-tocantins-to-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
