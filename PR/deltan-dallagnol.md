@@ -350,3 +350,6 @@
 - **[2026-12-18 01:40 UTC]** Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-18 00:22 UTC]** Fux derruba decisão de ministro do TSE e restabelece diplomação de Deltan Dallagnol
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/fux-derruba-decisao-de-ministro-do-tse-e-restabelece-diplomacao-de-deltan-dallagnol.ghtml)_
+
