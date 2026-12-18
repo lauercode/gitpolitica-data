@@ -38,3 +38,6 @@
 - **[2026-12-02 20:00 UTC]** Jensen Huang promete 'manter segurança nacional em mente' após interrogatório em Washington
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/jensen-huang-promete-manter-seguranca-nacional-em-mente-apos-interrogatorio-em-washington.shtml)_
 
+- **[2026-12-18 11:49 UTC]** Aliados de Trump se voltam uns contra os outros enquanto presidente perde controle sobre Washington
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/aliados-de-trump-se-voltam-uns-contra-os-outros-enquanto-presidente-perde-controle-sobre-washington.shtml)_
+
