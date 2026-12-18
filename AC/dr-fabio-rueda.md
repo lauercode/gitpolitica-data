@@ -14,3 +14,6 @@
 - **[2026-12-16 15:23 UTC]** PF aponta Rueda como articulador da aproximação entre Vorcaro e ex-presidente do BRB
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/pf-aponta-rueda-como-articulador-da-aproximacao-entre-vorcaro-e-ex-presidente-do-brb/)_
 
+- **[2026-12-18 14:00 UTC]** Caso Master: Mendonça determina o bloqueio de bens de Ibaneis e Rueda
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-mendonca-determina-o-bloqueio-de-bens-de-ibaneis-e-rueda)_
+
