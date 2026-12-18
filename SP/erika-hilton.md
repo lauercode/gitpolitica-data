@@ -191,3 +191,6 @@
 - **[2026-12-17 22:29 UTC]** De olho em 2028, Erika Hilton acerta filiação com Lula no PT
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/de-olho-em-2028-erika-hilton-acerta-filiao-com-lula-no-pt.ghtml)_
 
+- **[2026-12-18 06:00 UTC]** Lula recebe Erika Hilton e diz que PT 'saberá lidar com tamanho dela'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-recebe-erika-hilton-e-diz-que-pt-sabera-lidar-com-tamanho-dela.shtml)_
+
