@@ -163,3 +163,6 @@
 - **[2026-12-15 22:01 UTC]** Marcos Rogério e Rodrigo Camargo são diplomados pelo TRE-RO
   _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/15/marcos-rogerio-e-rodrigo-camargo-sao-diplomados-pelo-tre-ro.ghtml)_
 
+- **[2026-12-18 13:52 UTC]** Marcos Rogério deve ter 'supersecretaria' de infraestrutura em Rondônia com a fusão de quatro pastas
+  _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/18/marcos-rogerio-deve-ter-supersecretaria-de-infraestrutura-em-rondonia-com-a-fusao-de-quatro-pastas.ghtml)_
+
