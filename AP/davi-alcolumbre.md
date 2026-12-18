@@ -1079,3 +1079,6 @@
 - **[2026-12-18 03:23 UTC]** Alcolumbre descarta votação este ano do fim da reeleição e de mudanças nas indicações para agências reguladoras
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/18/alcolumbre-descarta-votacao-este-ano-do-fim-da-reeleicao-e-de-mudancas-nas-indicacoes-para-agencias-reguladoras.ghtml)_
 
+- **[2026-12-18 04:22 UTC]** Ministros do STF articulam apoio para reeleger Davi Alcolumbre no Senado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/ministros-do-stf-articulam-apoio-para-reeleger-davi-alcolumbre-no-senado/)_
+
