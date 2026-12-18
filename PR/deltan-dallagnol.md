@@ -365,3 +365,6 @@
 - **[2026-12-17 20:49 UTC]** ‘Sabia que não podia e concorreu mesmo assim’, diz Gleisi sobre Dallagnol após decisão do TSE
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/sabia-que-nao-podia-e-concorreu-mesmo-assim-diz-gleisi-sobre-dallagnol-apos-decisao-do-tse/)_
 
+- **[2026-12-18 04:51 UTC]** Conflito entre STF e TSE trava posse de Deltan Dallagnol no Senado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/conflito-entre-stf-e-tse-trava-posse-de-deltan-dallagnol-no-senado/)_
+
