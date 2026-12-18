@@ -1088,3 +1088,6 @@
 - **[2026-12-18 08:00 UTC]** Campanhas de reeleições de Alcolumbre e Motta favorecem pautas corporativas
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/18/campanhas-de-reeleicoes-de-alcolumbre-e-motta-favorecem-pautas-corporativas.ghtml)_
 
+- **[2026-12-18 13:55 UTC]** Rui Costa, Alcolumbre e Silveira atuam para emplacar indicados na Agência Nacional de Mineração
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/rui-costa-alcolumbre-e-silveira-atuam-para-emplacar-indicados-na-agencia-nacional-de-mineracao.shtml)_
+
