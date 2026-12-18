@@ -341,3 +341,6 @@
 - **[2026-12-18 08:00 UTC]** Novo ciclo de investimentos em redes impulsiona negócios do grupo Alubar
   _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/18/novo-ciclo-de-investimentos-em-redes-impulsiona-negocios-do-grupo-alubar.ghtml)_
 
+- **[2026-12-18 08:00 UTC]** Novo app do Valor ganha áudio, cotações e mais recursos
+  _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/18/novo-app-do-valor-ganha-audio-cotacoes-e-mais-recursos.ghtml)_
+
