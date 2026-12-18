@@ -338,3 +338,6 @@
 - **[2026-12-17 18:27 UTC]** Dino relata caso de ex-prefeito que sua defesa chamou de 'inimigo' e partido Novo protesta
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/dino-relata-caso-de-ex-prefeito-que-sua-defesa-chamou-de-inimigo-e-partido-novo-protesta.shtml)_
 
+- **[2026-12-18 08:00 UTC]** Novo ciclo de investimentos em redes impulsiona negócios do grupo Alubar
+  _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/18/novo-ciclo-de-investimentos-em-redes-impulsiona-negocios-do-grupo-alubar.ghtml)_
+
