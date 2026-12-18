@@ -110,3 +110,6 @@
 - **[2026-12-17 04:06 UTC]** Previsão do tempo hoje para Santana (AP): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/previsao-do-tempo/noticia/2026/12/17/previsao-do-tempo-hoje-para-santana-ap-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
 
+- **[2026-12-18 04:06 UTC]** Previsão do tempo hoje para Santana (AP): Sol com algumas nuvens; chove rápido durante o dia e à noite
+  _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-santana-ap-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
