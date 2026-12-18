@@ -11,3 +11,6 @@
 - **[2026-10-06 17:31 UTC]** Resultado das eleições 2026 em Tobias Barreto (SE): votação para presidente no Emef Professor Paulo Freire, na 23ª zona eleitoral
   _fonte: [G1 - Regiões: Sergipe](https://g1.globo.com/se/sergipe/eleicoes/2026/noticia/2026/10/06/resultado-das-eleicoes-2026-em-tobias-barreto-se-votacao-para-presidente-no-emef-professor-paulo-freire-na-23a-zona-eleitoral.ghtml)_
 
+- **[2026-12-18 19:26 UTC]** Professor Paulo Sidney vai comandar Fapern no governo Cadu Xavier
+  _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/18/professor-paulo-sidney-vai-comandar-fapern-no-governo-cadu-xavier.ghtml)_
+
