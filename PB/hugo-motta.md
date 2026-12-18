@@ -188,3 +188,6 @@
 - **[2026-12-18 00:21 UTC]** Hugo Motta adia análise do PLP que atualiza o Simples Nacional
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/hugo-motta-anuncia-adiamento-da-analise-do-plp-que-atualiza-o-simples-nacional.ghtml)_
 
+- **[2026-12-18 07:00 UTC]** Hugo Motta propõe ao PSOL isolar PL em troca de apoio à reeleição na Câmara
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/hugo-motta-propoe-ao-psol-isolar-pl-em-troca-de-apoio-a-reeleicao-na-camara.shtml)_
+
