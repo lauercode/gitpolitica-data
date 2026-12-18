@@ -362,3 +362,6 @@
 - **[2026-12-17 20:59 UTC]** ‘Que País é esse?’: Dallagnol reage a decisão do TSE que suspendeu diplomação
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/que-pais-e-esse-dallagnol-reage-a-decisao-do-tse-que-suspendeu-diplomacao/)_
 
+- **[2026-12-17 20:49 UTC]** ‘Sabia que não podia e concorreu mesmo assim’, diz Gleisi sobre Dallagnol após decisão do TSE
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/sabia-que-nao-podia-e-concorreu-mesmo-assim-diz-gleisi-sobre-dallagnol-apos-decisao-do-tse/)_
+
