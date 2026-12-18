@@ -323,3 +323,6 @@
 - **[2026-12-17 18:27 UTC]** TSE suspende diplomação de Deltan Dallagnol após maioria contra candidatura
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/tse-suspende-diplomacao-de-deltan-dallagnol-apos-maioria-contra-candidatura/)_
 
+- **[2026-12-17 21:34 UTC]** Fux manda restabelecer validade de diplomação de Deltan Dallagnol
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-restabelecer-validade-de-diplomacao-de-deltan-dallagnol)_
+
