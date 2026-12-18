@@ -143,3 +143,6 @@
 - **[2026-12-13 01:47 UTC]** Michelle responde a cobrança de Flávio sobre não apoiar Rogério Marinho: 'minha aliança é com meu marido'
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/12/michelle-responde-a-cobrana-de-flvio-sobre-no-apoiar-rogrio-marinho-minha-aliana-com-meu-marido.ghtml)_
 
+- **[2026-12-18 19:00 UTC]** Bolsonaro e Michelle redefinem estratégia para enfrentar Alcolumbre na disputa pelo Senado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/bolsonaro-e-michelle-redefinem-estrategia-para-enfrentar-alcolumbre-na-disputa-pelo-senado/)_
+
