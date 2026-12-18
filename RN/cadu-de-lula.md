@@ -230,3 +230,6 @@
 - **[2026-11-16 08:00 UTC]** Governador da Paraíba atuará por governabilidade de Lula 4
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/16/governador-da-paraiba-atuara-por-governabilidade-de-lula-4.ghtml)_
 
+- **[2026-12-18 20:55 UTC]** Em entrega de casas em São Paulo e sem citar Tarcísio, Lula chama governador de ‘plagiador de projetos’
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/18/em-entrega-de-casas-em-sao-paulo-e-sem-citar-tarcisio-lula-chama-governador-de-plagiador-de-projetos.ghtml)_
+
