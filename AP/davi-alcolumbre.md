@@ -1091,3 +1091,6 @@
 - **[2026-12-18 13:55 UTC]** Rui Costa, Alcolumbre e Silveira atuam para emplacar indicados na Agência Nacional de Mineração
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/rui-costa-alcolumbre-e-silveira-atuam-para-emplacar-indicados-na-agencia-nacional-de-mineracao.shtml)_
 
+- **[2026-12-18 19:00 UTC]** Bolsonaro e Michelle redefinem estratégia para enfrentar Alcolumbre na disputa pelo Senado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/bolsonaro-e-michelle-redefinem-estrategia-para-enfrentar-alcolumbre-na-disputa-pelo-senado/)_
+
