@@ -11,3 +11,6 @@
 - **[2026-12-12 17:51 UTC]** Marcelo Teixeira é reeleito presidente do Santos para triênio 2027-2029
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/marcelo-teixeira-e-reeleito-presidente-do-santos-para-trienio-2027-2029/)_
 
+- **[2026-12-17 23:50 UTC]** Após reeleição de Marcelo Teixeira, Santos anuncia segunda renovação da equipe para 2027
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/apos-reeleicao-de-marcelo-teixeira-santos-anuncia-segunda-renovacao-da-equipe-para-2027/)_
+
