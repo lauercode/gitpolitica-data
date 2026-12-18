@@ -14,3 +14,6 @@
 - **[2026-12-16 04:30 UTC]** Previsão do tempo hoje para Amparo de São Francisco (SE): Sol com algumas nuvens; não chove
   _fonte: [G1 - Regiões: Sergipe](https://g1.globo.com/se/sergipe/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-amparo-de-sao-francisco-se-sol-com-algumas-nuvens-nao-chove.ghtml)_
 
+- **[2026-12-18 04:30 UTC]** Previsão do tempo hoje para Amparo de São Francisco (SE): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva
+  _fonte: [G1 - Regiões: Sergipe](https://g1.globo.com/se/sergipe/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-amparo-de-sao-francisco-se-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
+
