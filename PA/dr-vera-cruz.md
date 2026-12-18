@@ -41,3 +41,6 @@
 - **[2026-12-18 05:24 UTC]** Previsão do tempo hoje para Vera Cruz (RS): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-vera-cruz-rs-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-18 04:21 UTC]** Previsão do tempo hoje para Vera Cruz (RN): Sol com muitas nuvens de manhã e pancadas de chuva à tarde; à noite, a chuva para
+  _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-vera-cruz-rn-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
