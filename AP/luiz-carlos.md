@@ -68,3 +68,6 @@
 - **[2026-12-15 11:00 UTC]** Luiz Carlos ‘Traxa’: o pacote fiscal de Lula e a conta que pode chegar ao crédito
   _fonte: [Gazeta do Povo - Governo Federal](https://www.gazetadopovo.com.br/opiniao/artigos/luiz-carlos-traxa-e-o-novo-pacote-fiscal-do-governo-lula/)_
 
+- **[2026-12-18 21:47 UTC]** Luiz Carlos Trabuco renuncia ao cargo de presidente do conselho de administração do Bradesco
+  _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/18/luiz-carlos-trabuco-renuncia-ao-cargo-de-presidente-do-conselho-de-administracao-do-bradesco.ghtml)_
+
