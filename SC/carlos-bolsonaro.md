@@ -62,3 +62,6 @@
 - **[2026-12-16 15:58 UTC]** Carlos Bolsonaro diz que Eduardo 'fez Fux se movimentar de um jeito diferente' no STF
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/carlos-bolsonaro-diz-que-eduardo-fez-fux-se-movimentar-de-um-jeito-diferente-no-stf.shtml)_
 
+- **[2026-12-18 22:21 UTC]** Jorginho Mello, Carol de Toni, Carlos Bolsonaro e deputados eleitos por SC são diplomados
+  _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/18/governador-senador-deputados-diplomados-tre-sc.ghtml)_
+
