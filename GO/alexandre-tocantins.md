@@ -851,3 +851,6 @@
 - **[2026-12-17 16:53 UTC]** Desmatamento ilegal em fazenda no Tocantins gera multa de quase R$ 1 milhão
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/17/desmatamento-ilegal-em-fazenda-no-tocantins-gera-multa-de-quase-r-1-milhao.ghtml)_
 
+- **[2026-12-18 04:04 UTC]** Previsão do tempo hoje para Bom Jesus do Tocantins (PA): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-bom-jesus-do-tocantins-pa-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
+
