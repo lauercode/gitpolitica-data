@@ -356,3 +356,6 @@
 - **[2026-12-17 21:45 UTC]** Leia a decisão de Fux que restabeleceu diplomação de Deltan Dallagnol
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/leia-a-decisao-de-fux-que-restabeleceu-diplomacao-de-deltan-dallagnol/)_
 
+- **[2026-12-17 21:07 UTC]** Fux ‘atropela’ o TSE e restabelece diplomação de Deltan Dallagnol
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/fux-atropela-o-tse-e-restabelece-diplomacao-de-deltan-dallagnol/)_
+
