@@ -14,3 +14,6 @@
 - **[2026-12-18 04:28 UTC]** Previsão do tempo hoje para Coité do Nóia (AL): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-coite-do-noia-al-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
 
+- **[2026-12-18 04:28 UTC]** Previsão do tempo hoje para Coité do Nóia (AL): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-coite-do-noia-al-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
