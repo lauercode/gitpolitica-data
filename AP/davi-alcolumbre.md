@@ -1094,3 +1094,6 @@
 - **[2026-12-18 19:00 UTC]** Bolsonaro e Michelle redefinem estratégia para enfrentar Alcolumbre na disputa pelo Senado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/bolsonaro-e-michelle-redefinem-estrategia-para-enfrentar-alcolumbre-na-disputa-pelo-senado/)_
 
+- **[2026-12-18 14:39 UTC]** Alcolumbre adia para 2027 votação do fim da reeleição e indicações para agências reguladoras
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/alcolumbre-adia-2027-fim-reeleicao-indicacoes-agencias-reguladoras/)_
+
