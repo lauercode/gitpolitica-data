@@ -1082,3 +1082,6 @@
 - **[2026-12-18 04:22 UTC]** Ministros do STF articulam apoio para reeleger Davi Alcolumbre no Senado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/ministros-do-stf-articulam-apoio-para-reeleger-davi-alcolumbre-no-senado/)_
 
+- **[2026-12-18 02:44 UTC]** Alcolumbre: PEC do fim da reeleição e PL da quarentena de agências ficarão para 2027
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/alcolumbre-pec-do-fim-da-reeleio-e-pl-da-quarentena-de-agncias-ficaro-para-2027.ghtml)_
+
