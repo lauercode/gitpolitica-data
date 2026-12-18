@@ -17,3 +17,6 @@
 - **[2026-11-17 20:37 UTC]** Ainda temos trabalho a fazer para levar a inflação de volta a 2% em tempo hábil, diz Williams, do Fed
   _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/11/17/ainda-temos-trabalho-a-fazer-para-levar-a-inflacao-de-volta-a-2percent-em-tempo-habil-diz-williams-do-fed.ghtml)_
 
+- **[2026-12-18 14:31 UTC]** Williams, do Fed, diz que inflação impulsionada pela demanda exige juros mais altos
+  _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/18/williams-do-fed-diz-que-inflao-impulsionada-pela-demanda-exige-juros-mais-altos.ghtml)_
+
