@@ -80,3 +80,6 @@
 - **[2026-12-18 04:05 UTC]** Previsão do tempo hoje para Peixe-Boi (PA): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-peixe-boi-pa-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
 
+- **[2026-12-18 04:07 UTC]** Previsão do tempo hoje para Peixe (TO): Sol com algumas nuvens; chove rápido durante o dia e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-peixe-to-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
