@@ -353,3 +353,6 @@
 - **[2026-12-18 00:22 UTC]** Fux derruba decisão de ministro do TSE e restabelece diplomação de Deltan Dallagnol
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/fux-derruba-decisao-de-ministro-do-tse-e-restabelece-diplomacao-de-deltan-dallagnol.ghtml)_
 
+- **[2026-12-17 21:45 UTC]** Leia a decisão de Fux que restabeleceu diplomação de Deltan Dallagnol
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/leia-a-decisao-de-fux-que-restabeleceu-diplomacao-de-deltan-dallagnol/)_
+
