@@ -119,3 +119,6 @@
 - **[2026-11-28 17:41 UTC]** TRE-SP e Ministério Público recomendam rejeição das contas de campanha de Derrite
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/28/tre-sp-e-ministerio-publico-recomendam-rejeicao-das-contas-de-campanha-de-derrite.ghtml)_
 
+- **[2026-12-18 13:01 UTC]** Tarcísio é diplomado governador eleito de SP; Derrite e André do Prado, senadores eleitos
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tarcisio-e-diplomado-governador-eleito-de-sp-derrite-e-andre-do-prado-senadores-eleitos.shtml)_
+
