@@ -1070,3 +1070,6 @@
 - **[2026-12-17 18:39 UTC]** Alcolumbre acelera votações de interesse dos parlamentares para se fortalecer
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/alcolumbre-acelera-votacoes-de-interesse-dos-parlamentares-para-se-fortalecer/)_
 
+- **[2026-12-18 00:20 UTC]** Intervenções da ala política do STF na eleição do Senado podem ajudar Alcolumbre
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/intervencoes-da-ala-politica-do-stf-na-eleicao-do-senado-podem-ajudar-alcolumbre/)_
+
