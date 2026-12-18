@@ -347,3 +347,6 @@
 - **[2026-12-18 00:50 UTC]** Reviravoltas no caso de Deltan Dallagnol agravam crise interna no STF e chegam ao TSE
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/reviravoltas-no-caso-de-deltan-dallagnol-agravam-crise-interna-no-stf-e-chegam-ao-tse/)_
 
+- **[2026-12-18 01:40 UTC]** Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss)_
+
