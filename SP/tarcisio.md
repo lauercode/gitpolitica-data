@@ -239,3 +239,6 @@
 - **[2026-12-18 13:01 UTC]** Tarcísio é diplomado governador eleito de SP; Derrite e André do Prado, senadores eleitos
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tarcisio-e-diplomado-governador-eleito-de-sp-derrite-e-andre-do-prado-senadores-eleitos.shtml)_
 
+- **[2026-12-18 20:55 UTC]** Em entrega de casas em São Paulo e sem citar Tarcísio, Lula chama governador de ‘plagiador de projetos’
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/18/em-entrega-de-casas-em-sao-paulo-e-sem-citar-tarcisio-lula-chama-governador-de-plagiador-de-projetos.ghtml)_
+
