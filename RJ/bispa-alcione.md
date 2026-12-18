@@ -23,3 +23,6 @@
 - **[2026-12-17 11:03 UTC]** Alcione, Péricles, Joelma e Jão se apresentam no Réveillon na avenida Paulista
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://guia.folha.uol.com.br/shows/2026/12/alcione-pericles-joelma-e-jao-se-apresentam-no-reveillon-na-avenida-paulista.shtml)_
 
+- **[2026-12-17 20:06 UTC]** Réveillon da Paulista terá shows de Joelma, Alcione, Péricles e Jão
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-da-paulista-tera-shows-de-joelma-alcione-pericles-e-jao)_
+
