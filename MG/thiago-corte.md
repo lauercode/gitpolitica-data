@@ -137,3 +137,6 @@
 - **[2026-12-15 23:38 UTC]** Toffoli diz que críticos do STF “mentem” e exalta Corte como “modelo para o mundo”
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/toffoli-diz-que-criticos-do-stf-mentem-e-exalta-corte-como-modelo-para-o-mundo/)_
 
+- **[2026-12-18 13:58 UTC]** Gilmar Mendes critica excesso de decisões individuais no STF: 'Comprometem seriedade da Corte'
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/18/gilmar-critica-guerra-de-decisoes-individuais-e-diz-que-embates-comprometem-seriedade-da-corte.ghtml)_
+
