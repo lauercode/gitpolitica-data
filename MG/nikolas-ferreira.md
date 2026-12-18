@@ -152,3 +152,6 @@
 - **[2026-12-17 22:16 UTC]** Partidos pedem cassação de Nikolas Ferreira por abuso nas redes sociais durante campanha
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/partidos-pedem-cassacao-de-nikolas-ferreira-por-abuso-nas-redes-sociais-durante-campanha.shtml)_
 
+- **[2026-12-18 18:28 UTC]** Esquerda e centrão pedem cassação de Nikolas Ferreira por suposto abuso de poder político
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/esquerda-e-centrao-pedem-cassacao-de-nikolas-ferreira-por-suposto-abuso-nas-redes-sociais/)_
+
