@@ -329,3 +329,6 @@
 - **[2026-12-17 19:59 UTC]** Dino pede explicações ao TRE do Paraná sobre diplomação de Dallagnol
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-explicacoes-ao-tre-do-parana-sobre-diplomacao-de-dallagnol)_
 
+- **[2026-12-17 22:45 UTC]** Fux determina restabelecimento de validade da diplomação de Dallagnol
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-12/fux-determina-restabelecimento-de-validade-da-diplomacao-de-dallagnol)_
+
