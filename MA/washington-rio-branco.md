@@ -344,3 +344,6 @@
 - **[2026-12-18 22:16 UTC]** Entrega do Mercado Elias Mansour é adiada pela 3ª vez em Rio Branco; novo prazo é maio de 2027
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/18/entrega-do-mercado-elias-mansour-e-adiada-pela-3a-vez-em-rio-branco-novo-prazo-e-maio-de-2027.ghtml)_
 
+- **[2026-12-18 19:45 UTC]** Rio Branco enfrenta desafios históricos no abastecimento de água e drenagem, diz prefeito
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/18/rio-branco-enfrenta-desafios-historicos-no-abastecimento-de-agua-e-drenagem-diz-prefeito.ghtml)_
+
