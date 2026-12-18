@@ -359,3 +359,6 @@
 - **[2026-12-17 21:07 UTC]** Fux ‘atropela’ o TSE e restabelece diplomação de Deltan Dallagnol
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/fux-atropela-o-tse-e-restabelece-diplomacao-de-deltan-dallagnol/)_
 
+- **[2026-12-17 20:59 UTC]** ‘Que País é esse?’: Dallagnol reage a decisão do TSE que suspendeu diplomação
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/que-pais-e-esse-dallagnol-reage-a-decisao-do-tse-que-suspendeu-diplomacao/)_
+
