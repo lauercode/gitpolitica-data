@@ -2984,3 +2984,6 @@
 - **[2026-12-17 16:42 UTC]** Lula 4: quem são os ministros confirmados para novo mandato do presidente
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-18 08:00 UTC]** Lula mira exterior, e Alckmin terá mais tempo como presidente
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/coluna/lula-mira-exterior-e-alckmin-tera-mais-tempo-como-presidente.ghtml)_
+
