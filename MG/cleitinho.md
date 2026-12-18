@@ -296,3 +296,6 @@
 - **[2026-12-17 12:00 UTC]** Cleitinho ensaia conciliação política diante de desafios da gestão em Minas
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/cleitinho-ensaia-conciliacao-politica-diante-de-desafios-da-gestao-em-minas.shtml)_
 
+- **[2026-12-18 00:17 UTC]** Sempre que precisar eu vou no Lula e ele vai ser muito bem recebido aqui, diz Cleitinho
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/sempre-que-precisar-eu-vou-no-lula-e-ele-vai-ser-muito-bem-recebido-aqui-diz-cleitinho.ghtml)_
+
