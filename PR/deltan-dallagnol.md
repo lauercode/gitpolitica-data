@@ -371,3 +371,6 @@
 - **[2026-12-18 03:00 UTC]** Paraná pode ter nova eleição para o Senado? Entenda o que acontece caso Deltan Dallagnol tenha candidatura invalidada
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/18/parana-pode-ter-nova-eleicao-para-o-senado-entenda-o-que-acontece-caso-deltan-dallagnol-tenha-candidatura-invalidada.ghtml)_
 
+- **[2026-12-18 09:43 UTC]** Fachin faz apelo para TSE definir situação de Dallagnol
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-faz-apelo-para-tse-definir-situacao-de-dallagnol)_
+
