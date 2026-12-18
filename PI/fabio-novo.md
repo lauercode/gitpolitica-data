@@ -344,3 +344,6 @@
 - **[2026-12-18 08:00 UTC]** Novo app do Valor ganha áudio, cotações e mais recursos
   _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/18/novo-app-do-valor-ganha-audio-cotacoes-e-mais-recursos.ghtml)_
 
+- **[2026-12-18 12:30 UTC]** Novo recebe aprovação para injeção de nova geração mais potente contra obesidade
+  _fonte: [Valor Econômico](https://valor.globo.com/inovacao/noticia/2026/12/18/novo-recebe-aprovacao-para-injecao-de-nova-geracao-mais-potente-contra-obesidade.ghtml)_
+
