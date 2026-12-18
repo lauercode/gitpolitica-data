@@ -29,3 +29,6 @@
 - **[2026-12-03 20:00 UTC]** 'Por Você': Vanessa conta a Sílvia sobre segredo de Iracema
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://aovivo.folha.uol.com.br/f5/2026/08/10/6557-por-voce-acompanhe-aqui-todos-os-resumos-da-novela.shtml#post468090)_
 
+- **[2026-12-17 23:00 UTC]** Vanessa da Mata faz show grátis em inauguração do Sesc Parque Dom Pedro 2º
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://guia.folha.uol.com.br/passeios/2026/12/vanessa-da-mata-faz-show-gratis-em-inauguracao-do-sesc-parque-dom-pedro-2o.shtml)_
+
