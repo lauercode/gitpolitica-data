@@ -11389,3 +11389,6 @@
 - **[2026-12-17 18:39 UTC]** Dono de empresa citada em investigação de desvios é amigo de Flávio Bolsonaro
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/dono-de-empresa-citada-em-investigacao-de-desvios-e-amigo-de-flavio-bolsonaro.shtml)_
 
+- **[2026-12-18 14:02 UTC]** Lula diz que Flávio Bolsonaro 'perdeu e se escafedeu' para os EUA por causa de caso 'Dark Horse'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-flavio-bolsonaro-perdeu-e-se-escafedeu-para-os-eua-por-causa-de-caso-dark-horse.shtml)_
+
