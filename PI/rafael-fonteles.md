@@ -134,3 +134,6 @@
 - **[2026-12-16 21:24 UTC]** Cotado para o MEC, Rafael Fonteles é diplomado como governador do Piauí
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/cotado-para-o-mec-rafael-fonteles-e-diplomado-como-governador-do-piaui/)_
 
+- **[2026-12-18 15:51 UTC]** Sindicatos protestam contra Rafael Fonteles no MEC por 'projeto privatista' na educação pública
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/sindicatos-protestam-contra-rafael-fonteles-no-mec-por-projeto-privatista-na-educacao-publica.shtml)_
+
