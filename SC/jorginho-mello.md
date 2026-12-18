@@ -143,3 +143,6 @@
 - **[2026-12-15 19:56 UTC]** Deputados aprovam aumento de 37% no salário de Jorginho Mello, do vice-governador e de secretários
   _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/deputados-aprovam-aumento-salario-jorginho-mello-vice-secretarios.ghtml)_
 
+- **[2026-12-18 22:21 UTC]** Jorginho Mello, Carol de Toni, Carlos Bolsonaro e deputados eleitos por SC são diplomados
+  _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/18/governador-senador-deputados-diplomados-tre-sc.ghtml)_
+
