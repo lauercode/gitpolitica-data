@@ -26,3 +26,6 @@
 - **[2026-12-07 13:28 UTC]** Lancha pega fogo e explode em Barreirinhas, no MA; seis pessoas ficam feridas
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/07/lancha-pega-fogo-e-explode-deixa-feridos-em-barreirinhas-no-ma.ghtml)_
 
+- **[2026-12-18 22:46 UTC]** Lancha que naufragou no Amazonas não tinha equipamentos de segurança nem autorização para transportar passageiros, diz Polícia Civil
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/18/lancha-que-naufragou-no-amazonas-nao-tinha-equipamentos-de-seguranca-nem-autorizacao-para-transportar-passageiros-diz-policia-civil.ghtml)_
+
