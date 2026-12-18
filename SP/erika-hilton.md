@@ -194,3 +194,6 @@
 - **[2026-12-18 06:00 UTC]** Lula recebe Erika Hilton e diz que PT 'saberá lidar com tamanho dela'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-recebe-erika-hilton-e-diz-que-pt-sabera-lidar-com-tamanho-dela.shtml)_
 
+- **[2026-12-18 08:00 UTC]** Filiação de Erika Hilton e Boulos no PT abre disputa na esquerda sobre 2028 em SP
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/18/filiacao-de-erika-hilton-e-boulos-no-pt-abre-disputa-na-esquerda-sobre-2028-em-sp.ghtml)_
+
