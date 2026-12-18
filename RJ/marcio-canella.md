@@ -23,3 +23,6 @@
 - **[2026-10-16 17:11 UTC]** Justiça mantém prisão de Márcio Canella após audiência de custódia
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/10/16/justica-mantem-prisao-de-marcio-canella-apos-audiencia-de-custodia.ghtml)_
 
+- **[2026-12-18 18:46 UTC]** Márcio Canella é solto de Bangu 8 após conseguir habeas corpus
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/18/mrcio-canella-solto-de-bangu-8-aps-conseguir-habeas-corpus.ghtml)_
+
