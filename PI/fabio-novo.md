@@ -350,3 +350,6 @@
 - **[2026-12-18 19:08 UTC]** Novo primeiro-ministro diz que Israel vai ficar em Gaza por muito tempo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/novo-primeiro-ministro-diz-que-israel-vai-ficar-em-gaza-por-muito-tempo.shtml)_
 
+- **[2026-12-18 18:09 UTC]** Novo treinador do Flamengo visita o Ninho em seu primeiro dia no clube
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/novo-treinador-do-flamengo-visita-o-ninho-em-seu-primeiro-dia-no-clube/)_
+
