@@ -146,3 +146,6 @@
 - **[2026-12-18 19:00 UTC]** Bolsonaro e Michelle redefinem estratégia para enfrentar Alcolumbre na disputa pelo Senado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/bolsonaro-e-michelle-redefinem-estrategia-para-enfrentar-alcolumbre-na-disputa-pelo-senado/)_
 
+- **[2026-12-18 22:43 UTC]** Bolsonaro pede autorização para ceia de Natal com Jair Renan e parentes de Michelle
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/bolsonaro-pede-autorizacao-para-ceia-de-natal-com-jair-renan-e-parentes-de-michelle/)_
+
