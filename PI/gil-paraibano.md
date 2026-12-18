@@ -23,3 +23,6 @@
 - **[2026-12-17 16:01 UTC]** Paraibano é o primeiro aprovado no ITA por cotas indígenas: 'A educação abre muitas portas'
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/17/paraibano-e-o-primeiro-aprovado-no-ita-por-cotas-indigenas-a-educacao-abre-muitas-portas.ghtml)_
 
+- **[2026-12-18 04:10 UTC]** Previsão do tempo hoje para Paraibano (MA): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-paraibano-ma-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
+
