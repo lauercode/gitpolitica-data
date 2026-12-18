@@ -29,3 +29,6 @@
 - **[2026-12-18 08:26 UTC]** Tabata Amaral: 'Tem desembargador que recebe R$ 500 mil por mês, mas a culpa é de quem ganha um salário mínimo?'
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cm4gnxe5zl62o?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-18 19:41 UTC]** Tabata Amaral defende mais mulheres no governo e no STF: 'Você não corrompe uma mulher com charuto e prostituta'
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cm4gnxe5zl62o?at_medium=RSS&at_campaign=rss)_
+
