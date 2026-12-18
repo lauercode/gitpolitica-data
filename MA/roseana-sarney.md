@@ -23,3 +23,6 @@
 - **[2026-12-17 14:18 UTC]** Três dias após alta, Sarney volta a ser internado no Maranhão
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/cartaexpressa/tres-dias-apos-alta-sarney-volta-a-ser-internado-no-maranhao/)_
 
+- **[2026-12-18 15:36 UTC]** Boletim médico informa que estado de saúde de Sarney é estável
+  _fonte: [Agência Brasil - Política](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/boletim-medico-informa-que-estado-de-saude-de-sarney-e-estavel)_
+
