@@ -185,3 +185,6 @@
 - **[2026-12-16 18:13 UTC]** Hugo Motta recebe apoio de 15 partidos para reeleição na Câmara
   _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/hugo-motta-recebe-apoio-de-15-partidos-para-reeleicao-na-camara)_
 
+- **[2026-12-18 00:21 UTC]** Hugo Motta adia análise do PLP que atualiza o Simples Nacional
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/hugo-motta-anuncia-adiamento-da-analise-do-plp-que-atualiza-o-simples-nacional.ghtml)_
+
