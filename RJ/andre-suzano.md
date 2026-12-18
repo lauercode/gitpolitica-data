@@ -38,3 +38,6 @@
 - **[2026-12-18 11:39 UTC]** Moody’s eleva nota de crédito global da Suzano por maior diversificação geográfica e de produtos
   _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/18/moodys-eleva-nota-de-crdito-global-da-suzano-por-maior-diversificao-geogrfica-e-de-produtos.ghtml)_
 
+- **[2026-12-18 11:15 UTC]** Agenda de empresas: Suzano espera investir R$ 10 bi em 2027; governo leiloa rodovias na Bahia
+  _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/18/agenda-de-empresas-suzano-espera-investir-r-10-bi-em-2027-governo-leiloa-rodovias-na-bahia.ghtml)_
+
