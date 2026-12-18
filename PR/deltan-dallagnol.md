@@ -386,3 +386,6 @@
 - **[2026-12-18 22:36 UTC]** Questionado por Flávio Dino, TRE do Paraná explica motivo de ter diplomado Deltan Dallagnol como senador do Paraná
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/18/tre-pr-explica-diplomacao-deltan-dallagnol-senador-parana.ghtml)_
 
+- **[2026-12-18 20:45 UTC]** Fachin conversa com Nunes Marques e Mendonça para caso Dallagnol ser resolvido antes da posse
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/18/fachin-conversa-com-nunes-marques-e-mendonca-para-caso-dallagnol-ser-resolvido-antes-da-posse.ghtml)_
+
