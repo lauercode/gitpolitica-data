@@ -341,3 +341,6 @@
 - **[2026-12-18 15:30 UTC]** Governo decide implodir Passarela Joaquim Macedo em Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/18/demolicao-passarela-joaquim-macedo-acre.ghtml)_
 
+- **[2026-12-18 22:16 UTC]** Entrega do Mercado Elias Mansour é adiada pela 3ª vez em Rio Branco; novo prazo é maio de 2027
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/18/entrega-do-mercado-elias-mansour-e-adiada-pela-3a-vez-em-rio-branco-novo-prazo-e-maio-de-2027.ghtml)_
+
