@@ -218,3 +218,6 @@
 - **[2026-12-17 04:04 UTC]** Douglas Ruas critica contratos da gestão do desembargador Ricardo Couto
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/douglas-ruas-critica-contratos-da-gestao-do-desembargador-ricardo-couto.shtml)_
 
+- **[2026-12-18 12:16 UTC]** Douglas Ruas é diplomado governador eleito do Rio após STF rejeitar ação sobre 2ª turno
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/douglas-ruas-e-diplomado-governador-eleito-do-rj-apos-stf-rejeitar-acao-sobre-2a-turno.shtml)_
+
