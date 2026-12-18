@@ -77,3 +77,6 @@
 - **[2026-12-18 04:29 UTC]** Previsão do tempo hoje para Olho D'Água Grande (AL): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-olho-d-agua-grande-al-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-18 04:10 UTC]** Previsão do tempo hoje para Olho D'Água das Cunhãs (MA): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-olho-d-agua-das-cunhas-ma-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
+
