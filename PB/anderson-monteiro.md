@@ -17,3 +17,6 @@
 - **[2026-12-09 15:24 UTC]** Agricultor morre após ser atingido por boi enquanto alimentava animal em Monteiro, na PB
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/09/agricultor-morre-apos-ser-atingido-por-boi-enquanto-alimentava-animal-em-monteiro-na-pb.ghtml)_
 
+- **[2026-12-18 04:23 UTC]** Previsão do tempo hoje para Monteiro (PB): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-monteiro-pb-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
+
