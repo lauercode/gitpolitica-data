@@ -113,3 +113,6 @@
 - **[2026-12-18 13:47 UTC]** MPT resgata 19 trabalhadores em condições análogas à escravidão em Alagoas e Pernambuco
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/18/prf-resgata-19-trabalhadores-em-condicoes-analogas-a-escravidao-em-alagoas-e-pernambuco.ghtml)_
 
+- **[2026-12-18 20:26 UTC]** Mancha de óleo atinge praias de Pernambuco, Paraíba e Rio Grande do Norte
+  _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/18/manchas-de-oleo-atingem-litoral-do-nordeste-anp-nao-identifica-incidente-em-exploracao.ghtml)_
+
