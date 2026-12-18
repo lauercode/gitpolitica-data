@@ -419,3 +419,6 @@
 - **[2026-12-16 23:26 UTC]** Marina Ruy Barbosa nega romance com deputado André Janones
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/marina-ruy-barbosa-nega-romance-com-deputado-andre-janones.shtml)_
 
+- **[2026-12-17 23:00 UTC]** Sugestão de Janones de ações contra críticos de 'Exército do Lula ' pode levar a assédio judicial
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/sugestao-de-janones-de-acoes-contra-criticos-de-exercito-do-lula-pode-levar-a-assedio-judicial.shtml)_
+
