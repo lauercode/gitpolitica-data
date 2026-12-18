@@ -32,3 +32,6 @@
 - **[2026-12-10 19:05 UTC]** Lula nomeará Gleisi para ministério do Bolsa Família e Reginaldo Lopes para Secom, dizem aliados
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-nomeara-gleisi-para-ministerio-do-bolsa-familia-e-reginaldo-lopes-para-secom-dizem-aliados.shtml)_
 
+- **[2026-12-17 20:49 UTC]** ‘Sabia que não podia e concorreu mesmo assim’, diz Gleisi sobre Dallagnol após decisão do TSE
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/sabia-que-nao-podia-e-concorreu-mesmo-assim-diz-gleisi-sobre-dallagnol-apos-decisao-do-tse/)_
+
