@@ -158,3 +158,6 @@
 - **[2026-12-18 05:24 UTC]** Previsão do tempo hoje para Sertão (RS): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sertao-rs-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-18 13:09 UTC]** Jovem é presa suspeita de matar adolescente de 17 anos em São Bento, no Sertão da PB
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/18/jovem-e-presa-suspeita-de-matar-adolescente-de-17-anos-em-sao-bento-no-sertao-da-pb.ghtml)_
+
