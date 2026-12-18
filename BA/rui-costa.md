@@ -74,3 +74,6 @@
 - **[2026-12-17 14:14 UTC]** PF amplia investigação do caso Master e mira privatização feita por Rui Costa na Bahia
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/pf-amplia-investigacao-do-caso-master-e-mira-privatizacao-feita-por-rui-costa-na-bahia.ghtml)_
 
+- **[2026-12-18 13:55 UTC]** Rui Costa, Alcolumbre e Silveira atuam para emplacar indicados na Agência Nacional de Mineração
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/rui-costa-alcolumbre-e-silveira-atuam-para-emplacar-indicados-na-agencia-nacional-de-mineracao.shtml)_
+
