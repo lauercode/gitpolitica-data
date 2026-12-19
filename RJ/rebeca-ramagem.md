@@ -38,3 +38,6 @@
 - **[2026-12-17 19:51 UTC]** Empresário e filho denunciados ao STF por ajudar Ramagem a fugir do país são acusados de garimpo ilegal na Terra Yanomami
   _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2026/12/17/empresario-e-filho-denunciados-ao-stf-por-ajudar-ramagem-a-fugir-do-pais-sao-acusados-de-garimpo-ilegal-na-terra-yanomami.ghtml)_
 
+- **[2026-12-19 09:00 UTC]** Ramagem ficou 'igual pinto no lixo' ao fugir para os EUA por Roraima, cita trecho de denúncia ao STF
+  _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2026/12/19/ramagem-ficou-igual-pinto-no-lixo-ao-fugir-para-os-eua-por-roraima-cita-trecho-de-denuncia-ao-stf.ghtml)_
+
