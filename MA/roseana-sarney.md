@@ -29,3 +29,6 @@
 - **[2026-12-18 16:38 UTC]** Sarney é transferido para hospital em SP; quadro é estável, aponta boletim
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/sarney-e-transferido-para-hospital-em-sp-quadro-e-estavel-aponta-boletim.shtml)_
 
+- **[2026-12-19 20:19 UTC]** Sarney continua na UTI e tem quadro clínico estável, segundo boletim
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/19/sarney-continua-na-uti-e-est-clinicamente-estvel-segundo-boletim.ghtml)_
+
