@@ -86,3 +86,6 @@
 - **[2026-12-19 11:41 UTC]** MPF processa influenciador e redes sociais por ataques a Ana Elisa
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mpf-processa-influenciador-e-redes-sociais-por-ataques-ana-elisa)_
 
+- **[2026-12-19 15:40 UTC]** MPF aciona influenciador e redes por ataques a deputada Ana Elisa
+  _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/mpf-aciona-influenciador-e-redes-por-ataques-deputada-ana-elisa)_
+
