@@ -80,3 +80,6 @@
 - **[2026-12-18 20:38 UTC]** Temporal com granizo e ventos fortes atinge cidades do Piauí
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/18/temporal-granizo-cidades-piaui.ghtml)_
 
+- **[2026-12-19 06:35 UTC]** Temporal alaga ruas e arrasta carros em Jaú, no interior de SP
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/temporal-alaga-ruas-e-arrasta-carros-em-jau-no-interior-de-sp.shtml)_
+
