@@ -92,3 +92,6 @@
 - **[2026-12-17 10:26 UTC]** BC decreta liquidação de fintech alvo de operação contra PCC na Faria Lima
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/bc-decreta-liquidacao-de-fintech-alvo-de-operacao-contra-pcc-na-faria-lima.shtml)_
 
+- **[2026-12-19 13:02 UTC]** A persistente apreensão na Faria Lima com as indicações ao BC
+  _fonte: [Valor Econômico](https://valor.globo.com/financas/intraday/post/2026/12/a-persistente-apreensao-na-faria-lima-com-as-indicacoes-ao-bc.ghtml)_
+
