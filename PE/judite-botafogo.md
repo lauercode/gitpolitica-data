@@ -158,3 +158,6 @@
 - **[2026-12-16 13:50 UTC]** Botafogo avança em conversas com treinador para substituir Tite
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/botafogo-avanca-em-conversas-com-treinador-para-substituir-tite/)_
 
+- **[2026-12-19 14:40 UTC]** Botafogo define termos para possível venda de Vitinho, alvo de gigante mineiro
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/botafogo-define-termos-para-possivel-venda-de-vitinho-alvo-de-gigante-mineiro/)_
+
