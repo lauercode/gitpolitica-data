@@ -353,3 +353,6 @@
 - **[2026-12-18 20:42 UTC]** Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox)_
 
+- **[2026-12-19 17:41 UTC]** Futuro secretário de Saúde do AM aponta 'caos' na rede estadual e promete auditar contratos
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/19/futuro-secretario-de-saude-do-am-aponta-caos-na-rede-estadual-e-promete-auditar-contratos.ghtml)_
+
