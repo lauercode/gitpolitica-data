@@ -395,3 +395,6 @@
 - **[2026-12-19 19:46 UTC]** Alcolumbre deixa Dallagnol sem gabinete enquanto busca votos para reeleição
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/alcolumbre-deltan-dallagnol-gabinete/)_
 
+- **[2026-12-19 22:50 UTC]** Transparência Internacional critica insegurança jurídica sobre direitos políticos de Dallagnol
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/transparencia-internacional-critica-inseguranca-juridica-sobre-direitos-politicos-de-dallagnol/)_
+
