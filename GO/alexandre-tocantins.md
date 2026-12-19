@@ -989,3 +989,6 @@
 - **[2026-12-19 11:53 UTC]** Travessia gratuita de balsa entre Tocantins e Pará é suspensa após fim de contrato
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/19/travessia-gratuita-de-balsa-entre-tocantins-e-para-e-suspensa-apos-fim-de-contrato.ghtml)_
 
+- **[2026-12-19 16:47 UTC]** Morre José Freire, ex-deputado federal que participou da criação do Tocantins
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/19/morre-jose-freire-ex-deputado-federal-que-participou-da-criacao-do-tocantins.ghtml)_
+
