@@ -44,3 +44,6 @@
 - **[2026-12-18 20:20 UTC]** 'A Praça É Nossa' vai continuar, diz filho de Carlos Alberto de Nóbrega
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/a-praca-e-nossa-vai-para-outro-canal-diz-filho-de-carlos-alberto-de-nobrega.shtml)_
 
+- **[2026-12-19 16:23 UTC]** Carlos Alberto de Nóbrega diz que faltou diálogo com SBT no fim de 'A Praça É Nossa'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/carlos-alberto-de-nobrega-diz-que-faltou-dialogo-com-sbt-no-fim-de-a-praca-e-nossa.shtml)_
+
