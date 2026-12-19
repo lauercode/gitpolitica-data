@@ -95,3 +95,6 @@
 - **[2026-12-19 04:11 UTC]** Previsão do tempo hoje para Olho D'Água das Cunhãs (MA): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-olho-d-agua-das-cunhas-ma-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
 
+- **[2026-12-19 04:15 UTC]** Previsão do tempo hoje para Olho D'Água do Piauí (PI): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-olho-d-agua-do-piaui-pi-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
