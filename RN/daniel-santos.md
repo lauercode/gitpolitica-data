@@ -35,3 +35,6 @@
 - **[2026-12-15 22:09 UTC]** Governador e vice eleitos do Pará, Daniel Santos e Elayne D'Almeida, são diplomados junto com parlamentares
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/15/governador-e-vice-eleitos-do-para-daniel-santos-e-elayne-dalmeida-sao-diplomados-junto-com-parlamentares.ghtml)_
 
+- **[2026-12-19 13:08 UTC]** Ivelane Catarini vai comandar a Codec no novo governo de Dr. Daniel Santos, no Pará
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/19/ivelane-catarini-vai-comandar-a-codec-no-novo-governo-de-dr-daniel-santos-no-para.ghtml)_
+
