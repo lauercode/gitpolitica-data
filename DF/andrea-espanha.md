@@ -548,3 +548,6 @@
 - **[2026-12-18 20:20 UTC]** A batalha por justiça após a morte de moderadora de redes sociais na Espanha
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/c6vg220rmm19o?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-19 11:22 UTC]** Ataque cibernético atinge dados de passageiros da empresa pública de trens da Espanha
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/ataque-cibernetico-atinge-dados-de-passageiros-da-empresa-publica-de-trens-da-espanha.shtml)_
+
