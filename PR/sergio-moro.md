@@ -227,3 +227,6 @@
 - **[2026-12-17 18:42 UTC]** Sergio Moro, vice, senadores e deputados eleitos em 2026 são diplomados no Paraná
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2026/12/17/sergio-moro-vice-senadores-e-deputados-eleitos-em-2026-sao-diplomados-no-parana.ghtml)_
 
+- **[2026-12-19 12:30 UTC]** Resumo da semana: Sérgio Moro enfrenta nova ofensiva no caso envolvendo Gilmar Mendes
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/resumo-da-semana-sergio-moro-enfrenta-nova-ofensiva-no-caso-envolvendo-gilmar-mendes/)_
+
