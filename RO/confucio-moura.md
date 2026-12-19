@@ -65,3 +65,6 @@
 - **[2026-12-16 19:07 UTC]** Vereadora denuncia assédio na Câmara de Rolim de Moura, RO; parlamentar nega acusação
   _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/16/vereadora-denuncia-assedio-na-camara-de-rolim-de-moura-ro-parlamentar-nega-acusacao.ghtml)_
 
+- **[2026-12-19 04:02 UTC]** Previsão do tempo hoje para Rolim de Moura (RO): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva
+  _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-rolim-de-moura-ro-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
+
