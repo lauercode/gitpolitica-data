@@ -89,3 +89,6 @@
 - **[2026-12-19 15:40 UTC]** MPF aciona influenciador e redes por ataques a deputada Ana Elisa
   _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/mpf-aciona-influenciador-e-redes-por-ataques-deputada-ana-elisa)_
 
+- **[2026-12-19 16:38 UTC]** MPF pede R$ 6,5 milhões a influenciador e plataformas por ataques a Ana Elisa
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/mpf-pede-r-65-milhoes-a-influenciador-e-plataformas-por-ataques-a-ana-elisa/)_
+
