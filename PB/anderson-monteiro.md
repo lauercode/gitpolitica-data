@@ -20,3 +20,6 @@
 - **[2026-12-18 04:23 UTC]** Previsão do tempo hoje para Monteiro (PB): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-monteiro-pb-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
 
+- **[2026-12-19 13:45 UTC]** Homem é encontrado morto a tiros na zona rural de Monteiro, na PB
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/19/homem-e-encontrado-morto-a-tiros-em-estrada-na-zona-rural-de-monteiro-na-pb.ghtml)_
+
