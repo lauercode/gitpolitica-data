@@ -152,3 +152,6 @@
 - **[2026-12-18 20:40 UTC]** Michelle é liderança feminina que diz 'sim, senhor' para homens do partido
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/adriana-fernandes/2026/12/michele-e-lideranca-feminina-que-diz-sim-senhor-para-os-homens-do-partido.shtml)_
 
+- **[2026-12-19 11:26 UTC]** Bolsonaro pede a Moares para receber família de Michelle e Jair Renan na ceia de Natal
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/bolsonaro-pede-a-moares-para-receber-familia-de-michelle-e-jair-renan-na-ceia-de-natal/)_
+
