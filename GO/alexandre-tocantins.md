@@ -959,3 +959,6 @@
 - **[2026-12-19 04:08 UTC]** Previsão do tempo hoje para Pindorama do Tocantins (TO): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-pindorama-do-tocantins-to-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml)_
 
+- **[2026-12-19 04:08 UTC]** Previsão do tempo hoje para Monte Santo do Tocantins (TO): Sol e muitas nuvens de manhã, com chuva; à tarde, céu nublado com possibilidade de garoa, à noite volta a chover
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-monte-santo-do-tocantins-to-sol-e-muitas-nuvens-de-manha-com-chuva-a-tarde-ceu-nublado-com-possibilidade-de-garoa-a-noite-volta-a-chover.ghtml)_
+
