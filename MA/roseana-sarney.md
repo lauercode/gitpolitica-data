@@ -32,3 +32,6 @@
 - **[2026-12-19 20:19 UTC]** Sarney continua na UTI e tem quadro clínico estável, segundo boletim
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/19/sarney-continua-na-uti-e-est-clinicamente-estvel-segundo-boletim.ghtml)_
 
+- **[2026-12-19 22:11 UTC]** Sarney permanece na UTI, mas quadro é considerado estável
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/sarney-boletim-medico-19-12-2026/)_
+
