@@ -992,3 +992,6 @@
 - **[2026-12-19 16:47 UTC]** Morre José Freire, ex-deputado federal que participou da criação do Tocantins
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/19/morre-jose-freire-ex-deputado-federal-que-participou-da-criacao-do-tocantins.ghtml)_
 
+- **[2026-12-19 15:11 UTC]** Homem morre durante ocorrência da PM no interior do Tocantins, diz SSP
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/19/homem-morre-durante-ocorrencia-da-policia-militar-no-interior-do-to.ghtml)_
+
