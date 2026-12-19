@@ -92,3 +92,6 @@
 - **[2026-12-18 04:21 UTC]** Previsão do tempo hoje para Olho D'Água do Borges (RN): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove
   _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-olho-d-agua-do-borges-rn-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-19 04:11 UTC]** Previsão do tempo hoje para Olho D'Água das Cunhãs (MA): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-olho-d-agua-das-cunhas-ma-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
