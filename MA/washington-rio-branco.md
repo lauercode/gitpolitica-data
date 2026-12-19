@@ -353,3 +353,6 @@
 - **[2026-12-19 12:00 UTC]** Sorotipo da dengue que pode aumentar risco de casos graves é identificado em Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/19/sorotipo-da-dengue-que-pode-aumentar-risco-de-casos-graves-e-identificado-em-rio-branco.ghtml)_
 
+- **[2026-12-19 15:04 UTC]** Entregador de 34 anos é morto a tiros em ramal no Segundo Distrito de Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/19/entregador-de-34-anos-e-morto-a-tiros-em-ramal-no-segundo-distrito-de-rio-branco.ghtml)_
+
