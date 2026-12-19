@@ -941,3 +941,6 @@
 - **[2026-12-19 04:09 UTC]** Previsão do tempo hoje para São Sebastião do Tocantins (TO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-sao-sebastiao-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-19 04:09 UTC]** Previsão do tempo hoje para Taipas do Tocantins (TO): Sol e muitas nuvens de manhã, com chuva; à tarde, céu nublado com possibilidade de garoa, à noite o tempo abre
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-taipas-do-tocantins-to-sol-e-muitas-nuvens-de-manha-com-chuva-a-tarde-ceu-nublado-com-possibilidade-de-garoa-a-noite-o-tempo-abre.ghtml)_
+
