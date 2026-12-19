@@ -1097,3 +1097,6 @@
 - **[2026-12-18 14:39 UTC]** Alcolumbre adia para 2027 votação do fim da reeleição e indicações para agências reguladoras
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/alcolumbre-adia-2027-fim-reeleicao-indicacoes-agencias-reguladoras/)_
 
+- **[2026-12-19 19:46 UTC]** Alcolumbre deixa Dallagnol sem gabinete enquanto busca votos para reeleição
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/alcolumbre-deltan-dallagnol-gabinete/)_
+
