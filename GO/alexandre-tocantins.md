@@ -1028,3 +1028,6 @@
 - **[2026-12-19 04:07 UTC]** Previsão do tempo hoje para Jaú do Tocantins (TO): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-jau-do-tocantins-to-sol-e-muitas-nuvens-de-manha-com-chuva-a-tarde-ceu-nublado-com-possibilidade-de-garoa-a-noite-volta-a-chover.ghtml)_
 
+- **[2026-12-19 20:30 UTC]** Tocantins recebe 100 doses da vacina contra a mpox; veja quem pode se imunizar
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/19/tocantins-recebe-100-doses-da-vacina-contra-a-mpox-veja-quem-pode-se-imunizar.ghtml)_
+
