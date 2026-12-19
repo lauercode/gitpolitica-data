@@ -356,3 +356,6 @@
 - **[2026-12-19 15:04 UTC]** Entregador de 34 anos é morto a tiros em ramal no Segundo Distrito de Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/19/entregador-de-34-anos-e-morto-a-tiros-em-ramal-no-segundo-distrito-de-rio-branco.ghtml)_
 
+- **[2026-12-19 05:12 UTC]** Previsão do tempo hoje para Rio Branco do Sul (PR): Sol com muitas nuvens a nublado com chuva de manhã; tarde com temporal e noite chuvosa
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-rio-branco-do-sul-pr-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-ocorre-temporal.ghtml)_
+
