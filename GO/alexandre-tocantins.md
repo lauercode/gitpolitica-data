@@ -995,3 +995,6 @@
 - **[2026-12-19 15:11 UTC]** Homem morre durante ocorrência da PM no interior do Tocantins, diz SSP
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/19/homem-morre-durante-ocorrencia-da-policia-militar-no-interior-do-to.ghtml)_
 
+- **[2026-12-19 04:09 UTC]** Previsão do tempo hoje para São Sebastião do Tocantins (TO): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-sao-sebastiao-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
