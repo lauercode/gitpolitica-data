@@ -389,3 +389,6 @@
 - **[2026-12-18 20:45 UTC]** Fachin conversa com Nunes Marques e Mendonça para caso Dallagnol ser resolvido antes da posse
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/18/fachin-conversa-com-nunes-marques-e-mendonca-para-caso-dallagnol-ser-resolvido-antes-da-posse.ghtml)_
 
+- **[2026-12-18 23:02 UTC]** TRE responde Dino e justifica diplomação de Deltan Dallagnol
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/tre-responde-dino-e-justifica-diplomacao-de-deltan-dallagnol/)_
+
