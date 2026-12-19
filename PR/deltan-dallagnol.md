@@ -392,3 +392,6 @@
 - **[2026-12-18 23:02 UTC]** TRE responde Dino e justifica diplomação de Deltan Dallagnol
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/tre-responde-dino-e-justifica-diplomacao-de-deltan-dallagnol/)_
 
+- **[2026-12-19 19:46 UTC]** Alcolumbre deixa Dallagnol sem gabinete enquanto busca votos para reeleição
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/alcolumbre-deltan-dallagnol-gabinete/)_
+
