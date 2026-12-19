@@ -35,3 +35,6 @@
 - **[2026-12-19 04:05 UTC]** Previsão do tempo hoje para Oeiras do Pará (PA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-oeiras-do-para-pa-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
 
+- **[2026-12-19 04:14 UTC]** Previsão do tempo hoje para Oeiras (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-oeiras-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
+
