@@ -89,3 +89,6 @@
 - **[2026-12-17 01:46 UTC]** Arthur Henrique pretende revogar lei sobre promoção de coronéis criada por Sampaio
   _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2026/12/16/arthur-henrique-pretende-revogar-lei-sobre-promocao-de-coroneis-criada-por-sampaio.ghtml)_
 
+- **[2026-12-18 23:46 UTC]** Arthur Henrique pretende revisar todas as obras de Roraima nos primeiros 100 dias de governo
+  _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/eleicoes/2026/noticia/2026/12/18/arthur-henrique-pretende-revisar-todas-as-obras-de-roraima-nos-primeiros-100-dias-de-governo.ghtml)_
+
