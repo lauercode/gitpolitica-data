@@ -422,3 +422,6 @@
 - **[2026-12-17 23:00 UTC]** Sugestão de Janones de ações contra críticos de 'Exército do Lula ' pode levar a assédio judicial
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/sugestao-de-janones-de-acoes-contra-criticos-de-exercito-do-lula-pode-levar-a-assedio-judicial.shtml)_
 
+- **[2026-12-18 21:20 UTC]** Luana Piovani ironiza Janones após Marina Ruy Barbosa negar romance: 'Alguém bota coleira'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/luana-piovani-ironiza-janones-apos-marina-ruy-barbosa-negar-romance-alguem-bota-coleira.shtml)_
+
