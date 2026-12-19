@@ -164,3 +164,6 @@
 - **[2026-12-19 05:25 UTC]** Previsão do tempo hoje para Sertão (RS): Tempo nublado com chuva forte durante o dia; à noite, chuva diminui de intensidade, mas não para
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-sertao-rs-tempo-nublado-com-chuva-forte-durante-o-dia-a-noite-chuva-diminui-de-intensidade-mas-nao-para.ghtml)_
 
+- **[2026-12-19 11:30 UTC]** Chefe de facção e outras cinco pessoas são presas por tráfico de drogas no Sertão da PB, diz polícia
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/19/chefe-de-faccao-e-outras-cinco-pessoas-sao-presas-por-trafico-de-drogas-no-sertao-da-pb-diz-policia.ghtml)_
+
