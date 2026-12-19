@@ -23,3 +23,6 @@
 - **[2026-12-19 04:02 UTC]** Previsão do tempo hoje para Ouro Preto do Oeste (RO): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva
   _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-ouro-preto-do-oeste-ro-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-19 04:02 UTC]** Previsão do tempo hoje para Ouro Preto do Oeste (RO): Sol com aumento de nuvens à tarde e pancadas de chuva à noite
+  _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-ouro-preto-do-oeste-ro-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
+
