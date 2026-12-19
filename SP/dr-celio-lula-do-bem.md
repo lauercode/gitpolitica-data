@@ -209,3 +209,6 @@
 - **[2026-12-05 19:05 UTC]** Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP
   _fonte: [Agência Brasil - Política](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-retira-lesao-no-braco-e-passa-por-cirurgia-nas-palpebras-em-sp)_
 
+- **[2026-12-19 01:15 UTC]** Lula anuncia Alencar Santana (PT-SP) como líder do governo na Câmara
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/18/lula-anuncia-alencar-santana-pt-sp-como-lder-do-governo-da-cmara.ghtml)_
+
