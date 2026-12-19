@@ -1010,3 +1010,6 @@
 - **[2026-12-19 04:08 UTC]** Previsão do tempo hoje para Santa Terezinha do Tocantins (TO): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-santa-terezinha-do-tocantins-to-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
 
+- **[2026-12-19 04:08 UTC]** Previsão do tempo hoje para Paraíso do Tocantins (TO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-paraiso-do-tocantins-to-sol-com-muitas-nuvens-pancadas-de-chuva-pela-manha-e-a-noite.ghtml)_
+
