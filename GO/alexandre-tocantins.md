@@ -944,3 +944,6 @@
 - **[2026-12-19 04:09 UTC]** Previsão do tempo hoje para Taipas do Tocantins (TO): Sol e muitas nuvens de manhã, com chuva; à tarde, céu nublado com possibilidade de garoa, à noite o tempo abre
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-taipas-do-tocantins-to-sol-e-muitas-nuvens-de-manha-com-chuva-a-tarde-ceu-nublado-com-possibilidade-de-garoa-a-noite-o-tempo-abre.ghtml)_
 
+- **[2026-12-19 04:08 UTC]** Previsão do tempo hoje para Ponte Alta do Tocantins (TO): Sol com muitas nuvens; pancadas de chuva pela manhã e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-ponte-alta-do-tocantins-to-sol-com-muitas-nuvens-pancadas-de-chuva-pela-manha-e-a-noite.ghtml)_
+
