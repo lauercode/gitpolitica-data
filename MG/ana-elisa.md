@@ -83,3 +83,6 @@
 - **[2026-11-22 16:50 UTC]** Cleitinho elogia e diz ter orgulho de Ana Elisa, deputada eleita do PT
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/cleitinho-elogia-e-diz-ter-orgulho-de-ana-elisa-deputada-eleita-do-pt/)_
 
+- **[2026-12-19 11:41 UTC]** MPF processa influenciador e redes sociais por ataques a Ana Elisa
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/mpf-processa-influenciador-e-redes-sociais-por-ataques-ana-elisa)_
+
