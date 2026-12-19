@@ -431,3 +431,6 @@
 - **[2026-12-19 14:12 UTC]** Catadora diz que Lula repetiu promessa de 2005; Janones convoca “Exército” para defender presidente
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/catadora-lula-promessa-2005-janones-convoca-exercito/)_
 
+- **[2026-12-19 15:55 UTC]** Janones apela a assédio judicial para manter viva a tropa
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/janones-apela-a-assedio-judicial-para-manter-viva-a-tropa.shtml)_
+
