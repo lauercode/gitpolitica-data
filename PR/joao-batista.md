@@ -68,3 +68,6 @@
 - **[2026-12-18 05:15 UTC]** Previsão do tempo hoje para São João Batista (SC): Muitas nuvens o dia todo, com aberturas de sol
   _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-joao-batista-sc-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
 
+- **[2026-12-19 05:17 UTC]** Previsão do tempo hoje para São João Batista (SC): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-sao-joao-batista-sc-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
