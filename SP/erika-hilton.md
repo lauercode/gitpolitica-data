@@ -200,3 +200,6 @@
 - **[2026-12-18 22:57 UTC]** Ao lado de Lula, Guilherme Boulos e Erika Hilton oficializam filiação ao PT em evento em São Bernardo do Campo
   _fonte: [G1 - Política:](https://g1.globo.com/sp/sao-paulo/noticia/2026/12/18/ao-lado-de-lula-guilherme-boulos-e-erika-hilton-oficializam-filiacao-ao-pt-em-evento-em-sao-bernardo-do-campo.ghtml)_
 
+- **[2026-12-18 20:51 UTC]** Em ato com Lula, Boulos e Erika Hilton se filiam ao PT
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/em-ato-com-lula-boulos-e-erika-hilton-se-filiam-ao-pt/)_
+
