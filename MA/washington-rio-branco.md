@@ -350,3 +350,6 @@
 - **[2026-12-19 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Ivaí (PR): Sol e muitas nuvens de manhã; chuva forte à tarde e à noite
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-rio-branco-do-ivai-pr-sol-e-muitas-nuvens-de-manha-chuva-forte-a-tarde-e-a-noite.ghtml)_
 
+- **[2026-12-19 12:00 UTC]** Sorotipo da dengue que pode aumentar risco de casos graves é identificado em Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/19/sorotipo-da-dengue-que-pode-aumentar-risco-de-casos-graves-e-identificado-em-rio-branco.ghtml)_
+
