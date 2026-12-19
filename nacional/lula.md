@@ -2990,3 +2990,6 @@
 - **[2026-12-18 14:02 UTC]** Lula diz que Flávio Bolsonaro 'perdeu e se escafedeu' para os EUA por causa de caso 'Dark Horse'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-flavio-bolsonaro-perdeu-e-se-escafedeu-para-os-eua-por-causa-de-caso-dark-horse.shtml)_
 
+- **[2026-12-19 14:12 UTC]** Catadora diz que Lula repetiu promessa de 2005; Janones convoca “Exército” para defender presidente
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/catadora-lula-promessa-2005-janones-convoca-exercito/)_
+
