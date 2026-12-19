@@ -26,3 +26,6 @@
 - **[2026-12-18 13:25 UTC]** Bilionário dono de Ferrari F80 vai pagar IPVA mais caro de SC — e um dos maiores do Brasil; valor supera R$ 1 milhão
   _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/18/bilionario-dono-ferrari-f80-ipva-mais-caro-de-sc-1-milhao.ghtml)_
 
+- **[2026-12-19 19:05 UTC]** Única Ferrari F80 do Brasil puxa lista de IPVAs mais caros de SC com imposto de R$ 1 milhão; veja ranking
+  _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/19/ferrari-f80-puxa-lista-ipvas-mais-caros-sc-r-1-milhao-veja-ranking.ghtml)_
+
