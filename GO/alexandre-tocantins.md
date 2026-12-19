@@ -968,3 +968,6 @@
 - **[2026-12-19 04:07 UTC]** Previsão do tempo hoje para Marianópolis do Tocantins (TO): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-marianopolis-do-tocantins-to-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml)_
 
+- **[2026-12-19 04:07 UTC]** Previsão do tempo hoje para Miracema do Tocantins (TO): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-miracema-do-tocantins-to-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml)_
+
