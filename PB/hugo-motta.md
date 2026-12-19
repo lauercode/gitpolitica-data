@@ -191,3 +191,6 @@
 - **[2026-12-18 07:00 UTC]** Hugo Motta propõe ao PSOL isolar PL em troca de apoio à reeleição na Câmara
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/hugo-motta-propoe-ao-psol-isolar-pl-em-troca-de-apoio-a-reeleicao-na-camara.shtml)_
 
+- **[2026-12-19 04:05 UTC]** Blocão de Hugo Motta exclui PL da cúpula da Câmara e isola partido
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/blocao-de-hugo-motta-exclui-pl-da-cupula-da-camara-e-isola-partido/)_
+
