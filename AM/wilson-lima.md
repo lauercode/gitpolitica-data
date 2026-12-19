@@ -35,3 +35,6 @@
 - **[2026-12-15 16:01 UTC]** Após pedido de vista, TCE-AM adia análise das contas do governo Wilson Lima
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/15/conselheiro-pede-vista-e-tce-am-adia-analise-das-contas-do-governo-wilson-lima.ghtml)_
 
+- **[2026-12-19 00:48 UTC]** MPE pede inelegibilidade de Wilson Lima e Roberto Cidade por suspeita de uso do IPVA para beneficiar candidaturas
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/18/mpe-pede-inelegibilidade-de-wilson-lima-e-roberto-cidade-por-suspeita-de-uso-do-ipva-para-beneficiar-candidaturas.ghtml)_
+
