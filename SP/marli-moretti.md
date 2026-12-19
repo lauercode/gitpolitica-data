@@ -209,3 +209,6 @@
 - **[2026-12-15 14:17 UTC]** Medidas elevam superávit a R$ 86 bi em 2027, acima do centro da meta, diz Moretti
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/medidas-elevam-superavit-a-r-86-bi-em-2027-acima-do-centro-da-meta-diz-moretti.shtml)_
 
+- **[2026-12-19 14:34 UTC]** Lula blinda Rouanet de ajuste do plano Moretti com sanção de lei complementar
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/lula-blinda-rouanet-de-ajuste-do-plano-moretti-com-sancao-de-lei-complementar.shtml)_
+
