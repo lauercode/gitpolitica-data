@@ -161,3 +161,6 @@
 - **[2026-12-18 13:09 UTC]** Jovem é presa suspeita de matar adolescente de 17 anos em São Bento, no Sertão da PB
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/18/jovem-e-presa-suspeita-de-matar-adolescente-de-17-anos-em-sao-bento-no-sertao-da-pb.ghtml)_
 
+- **[2026-12-19 05:25 UTC]** Previsão do tempo hoje para Sertão (RS): Tempo nublado com chuva forte durante o dia; à noite, chuva diminui de intensidade, mas não para
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-sertao-rs-tempo-nublado-com-chuva-forte-durante-o-dia-a-noite-chuva-diminui-de-intensidade-mas-nao-para.ghtml)_
+
