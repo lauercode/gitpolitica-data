@@ -89,3 +89,6 @@
 - **[2026-12-17 23:28 UTC]** Dr. Daniel anuncia Sandro Queiroz para comandar Casa Militar do governo do Pará
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/17/dr-daniel-anuncia-sandro-queiroz-para-comandar-casa-militar-do-governo-do-para.ghtml)_
 
+- **[2026-12-19 13:08 UTC]** Ivelane Catarini vai comandar a Codec no novo governo de Dr. Daniel Santos, no Pará
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/19/ivelane-catarini-vai-comandar-a-codec-no-novo-governo-de-dr-daniel-santos-no-para.ghtml)_
+
