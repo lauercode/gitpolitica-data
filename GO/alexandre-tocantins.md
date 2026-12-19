@@ -998,3 +998,6 @@
 - **[2026-12-19 04:09 UTC]** Previsão do tempo hoje para São Sebastião do Tocantins (TO): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-sao-sebastiao-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-19 04:09 UTC]** Previsão do tempo hoje para Santa Tereza do Tocantins (TO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-santa-tereza-do-tocantins-to-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml)_
+
