@@ -116,3 +116,6 @@
 - **[2026-12-17 16:46 UTC]** Wagner Moura e Angélica gravam vídeos para pressionar Lula por Marina Silva no Meio Ambiente
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/wagner-moura-e-angelica-gravam-videos-para-pressionar-lula-por-marina-silva-no-meio-ambiente.shtml)_
 
+- **[2026-12-19 17:39 UTC]** Wagner Moura, Porchat e  Angélica pressionam Lula por Marina Silva no Meio Ambiente
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/artistas-video-marina-silva-ministerio-meio-ambiente/)_
+
