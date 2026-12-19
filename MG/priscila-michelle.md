@@ -149,3 +149,6 @@
 - **[2026-12-18 22:43 UTC]** Bolsonaro pede autorização para ceia de Natal com Jair Renan e parentes de Michelle
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/bolsonaro-pede-autorizacao-para-ceia-de-natal-com-jair-renan-e-parentes-de-michelle/)_
 
+- **[2026-12-18 20:40 UTC]** Michelle é liderança feminina que diz 'sim, senhor' para homens do partido
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/adriana-fernandes/2026/12/michele-e-lideranca-feminina-que-diz-sim-senhor-para-os-homens-do-partido.shtml)_
+
