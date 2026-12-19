@@ -17,3 +17,6 @@
 - **[2026-11-13 11:54 UTC]** João Vicente manda retirar fotos de Antonio Tabet da sede do Porta dos Fundos após indireta
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/11/joao-vicente-manda-retirar-fotos-de-antonio-tabet-da-sede-do-porta-dos-fundos-apos-indireta.shtml)_
 
+- **[2026-12-19 14:43 UTC]** Mourinho dispara sobre possível saída de Endrick do Real Madrid: “Porta ainda mais fechada”
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/mourinho-dispara-sobre-possivel-saida-de-endrick-do-real-madrid-porta-ainda-mais-fechada/)_
+
