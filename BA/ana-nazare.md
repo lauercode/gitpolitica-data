@@ -74,3 +74,6 @@
 - **[2026-12-19 04:14 UTC]** Previsão do tempo hoje para Nazaré do Piauí (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-nazare-do-piaui-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
 
+- **[2026-12-19 04:08 UTC]** Previsão do tempo hoje para Nazaré (TO): Sol com algumas nuvens; chove rápido durante o dia e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-nazare-to-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
