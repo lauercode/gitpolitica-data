@@ -20,3 +20,6 @@
 - **[2026-12-18 05:24 UTC]** Previsão do tempo hoje para Torres (RS): Sol com aumento de nuvens à tarde; muitas nuvens à noite, mas não chove
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-torres-rs-sol-com-aumento-de-nuvens-a-tarde-muitas-nuvens-a-noite-mas-nao-chove.ghtml)_
 
+- **[2026-12-19 05:26 UTC]** Previsão do tempo hoje para Torres (RS): Sol com muitas nuvens a nublado com chuva de manhã; tarde com temporal e noite chuvosa
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-torres-rs-sol-com-muitas-nuvens-a-nublado-com-chuva-de-manha-tarde-com-temporal-e-noite-chuvosa.ghtml)_
+
