@@ -11,3 +11,6 @@
 - **[2026-09-01 11:00 UTC]** Adaptação de Dario Fo transforma tragédia real em comédia corrosiva
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/mise-en-scene/2026/09/adaptacao-de-dario-fo-transforma-tragedia-real-em-comedia-corrosiva.shtml)_
 
+- **[2026-12-19 04:00 UTC]** Financial Times elege Dario e Daniela Amodei como Pessoas do Ano
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/financial-times-elege-dario-e-daniela-amodei-como-pessoas-do-ano.shtml)_
+
