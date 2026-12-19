@@ -161,3 +161,6 @@
 - **[2026-12-14 23:37 UTC]** Menino atropelado por caminhonete enquanto atravessava avenida morre em Boa Vista
   _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2026/12/14/menino-atropelado-por-caminhonete-enquanto-atravessava-avenida-morre-em-boa-vista.ghtml)_
 
+- **[2026-12-19 21:17 UTC]** Menino é atropelado ao atravessar rua para encontrar irmã em Rorainópolis, no Sul de Roraima
+  _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2026/12/19/menino-e-atropelado-ao-atravessar-rua-para-encontrar-irma-em-rorainopolis-no-sul-de-roraima.ghtml)_
+
