@@ -116,3 +116,6 @@
 - **[2026-12-18 20:26 UTC]** Mancha de óleo atinge praias de Pernambuco, Paraíba e Rio Grande do Norte
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/18/manchas-de-oleo-atingem-litoral-do-nordeste-anp-nao-identifica-incidente-em-exploracao.ghtml)_
 
+- **[2026-12-19 13:09 UTC]** Foragido da Justiça de Pernambuco condenado por matar ex-namorada é preso em Timon, no MA
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/19/foragido-da-justica-de-pernambuco-condenado-por-matar-ex-namorada-e-preso-em-timon-no-ma.ghtml)_
+
