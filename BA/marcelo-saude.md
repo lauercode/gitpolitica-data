@@ -350,3 +350,6 @@
 - **[2026-12-18 08:00 UTC]** Saúde mental: o novo desafio da produtividade
   _fonte: [Valor Econômico](https://valor.globo.com/empresas/coluna/saude-mental-o-novo-desafio-da-produtividade.ghtml)_
 
+- **[2026-12-18 20:42 UTC]** Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox)_
+
