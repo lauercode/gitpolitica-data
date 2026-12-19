@@ -224,3 +224,6 @@
 - **[2026-12-18 15:51 UTC]** Douglas Ruas é diplomado como governador eleito no Rio em meio a impasse sobre 2º turno
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/18/douglas-ruas-e-diplomado-como-governador-eleito-no-rio-em-meio-a-impasse-sobre-2o-turno.ghtml)_
 
+- **[2026-12-18 19:54 UTC]** Douglas Ruas e parlamentares eleitos são diplomados no Rio
+  _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/douglas-ruas-e-parlamentares-eleitos-sao-diplomados-no-rio)_
+
