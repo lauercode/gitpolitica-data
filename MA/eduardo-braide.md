@@ -95,3 +95,6 @@
 - **[2026-12-07 12:47 UTC]** Eduardo Braide define nomes para nova secretaria de desenvolvimento econômico e Iprev no MA
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/07/eduardo-braide-define-nomes-desenvolvimento-economico-iprev-ma.ghtml)_
 
+- **[2026-12-19 18:46 UTC]** Eduardo Braide anuncia novos titulares da Educação e da Defesa Agropecuária no MA
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/19/braide-anuncia-nomes-para-educacao-e-defesa-agropecuaria-no-maranhao.ghtml)_
+
