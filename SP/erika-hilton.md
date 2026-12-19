@@ -197,3 +197,6 @@
 - **[2026-12-18 08:00 UTC]** Filiação de Erika Hilton e Boulos no PT abre disputa na esquerda sobre 2028 em SP
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/18/filiacao-de-erika-hilton-e-boulos-no-pt-abre-disputa-na-esquerda-sobre-2028-em-sp.ghtml)_
 
+- **[2026-12-18 22:57 UTC]** Ao lado de Lula, Guilherme Boulos e Erika Hilton oficializam filiação ao PT em evento em São Bernardo do Campo
+  _fonte: [G1 - Política:](https://g1.globo.com/sp/sao-paulo/noticia/2026/12/18/ao-lado-de-lula-guilherme-boulos-e-erika-hilton-oficializam-filiacao-ao-pt-em-evento-em-sao-bernardo-do-campo.ghtml)_
+
