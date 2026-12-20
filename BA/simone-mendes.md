@@ -20,3 +20,6 @@
 - **[2026-12-18 10:45 UTC]** Renata Lo Prete solta a voz em karaokê e canta hit de Simone Mendes com colegas; veja
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/renata-lo-prete-solta-a-voz-em-karaoke-e-canta-hit-de-simone-mendes-com-colegas-veja.shtml)_
 
+- **[2026-12-20 16:06 UTC]** 'Tem café?': Simone Mendes e Gusttavo Lima protagonizam cena divertida e conversam pelas paredes de festival no RS
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/20/simone-mendes-gusttavo-lima-conversam-camarins-festival-universo-alegria-porto-alegre.ghtml)_
+
