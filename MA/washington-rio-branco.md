@@ -371,3 +371,6 @@
 - **[2026-12-20 16:24 UTC]** Mulher de 36 anos é morta a tiros em Rio Branco; dupla foge de moto
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/20/mulher-de-36-anos-e-morta-a-tiros-em-rio-branco-dupla-foge-de-moto.ghtml)_
 
+- **[2026-12-20 15:33 UTC]** Adolescente de 15 anos é morto a tiros por dupla no Segundo Distrito de Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/20/adolescente-de-15-anos-e-morto-a-tiros-por-dupla-no-segundo-distrito-de-rio-branco.ghtml)_
+
