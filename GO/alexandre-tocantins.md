@@ -1097,3 +1097,6 @@
 - **[2026-12-20 04:07 UTC]** Previsão do tempo hoje para Divinópolis do Tocantins (TO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-divinopolis-do-tocantins-to-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml)_
 
+- **[2026-12-20 14:21 UTC]** Moradores conseguem na Justiça direito de passagem por estrada em fazenda particular no Tocantins
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/20/moradores-conseguem-na-justica-direito-de-passagem-por-estrada-dentro-de-fazenda-particular-no-tocantins.ghtml)_
+
