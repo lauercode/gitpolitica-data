@@ -1070,3 +1070,6 @@
 - **[2026-12-20 04:07 UTC]** Previsão do tempo hoje para Dois Irmãos do Tocantins (TO): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-dois-irmaos-do-tocantins-to-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml)_
 
+- **[2026-12-20 04:07 UTC]** Previsão do tempo hoje para Divinópolis do Tocantins (TO): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-divinopolis-do-tocantins-to-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml)_
+
