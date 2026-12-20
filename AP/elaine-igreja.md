@@ -65,3 +65,6 @@
 - **[2026-12-08 19:45 UTC]** Igreja de Porto da Folha é elevada a Santuário Mariano Diocesano
   _fonte: [G1 - Regiões: Sergipe](https://g1.globo.com/se/sergipe/noticia/2026/12/08/igreja-de-porto-da-folha-e-elevada-a-santuario-mariano-diocesano.ghtml)_
 
+- **[2026-12-20 15:21 UTC]** Igreja cita regras internas ao se manifestar sobre troca de música de religião de matriz africana em formatura no RS
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/20/igreja-manifestar-musica-religiao-matriz-africana-formatura-rs.ghtml)_
+
