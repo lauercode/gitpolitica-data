@@ -1100,3 +1100,6 @@
 - **[2026-12-20 14:21 UTC]** Moradores conseguem na Justiça direito de passagem por estrada em fazenda particular no Tocantins
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/20/moradores-conseguem-na-justica-direito-de-passagem-por-estrada-dentro-de-fazenda-particular-no-tocantins.ghtml)_
 
+- **[2026-12-20 11:50 UTC]** Tocantins tem alerta de tempestade para 34 cidades e calor de até 36°C neste domingo (20)
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/20/tocantins-tem-alerta-de-tempestade-para-34-cidades-e-calor-de-ate-36c-neste-domingo-20.ghtml)_
+
