@@ -2993,3 +2993,6 @@
 - **[2026-12-19 14:12 UTC]** Catadora diz que Lula repetiu promessa de 2005; Janones convoca “Exército” para defender presidente
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/catadora-lula-promessa-2005-janones-convoca-exercito/)_
 
+- **[2026-12-20 04:06 UTC]** Lula deve repetir regras de indulto de Natal com restrição a Bolsonaro, 8/1 e integrantes de facções
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-deve-repetir-regras-de-indulto-de-natal-com-restricao-a-bolsonaro-81-e-integrantes-de-faccoes.shtml)_
+
