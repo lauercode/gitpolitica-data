@@ -113,3 +113,6 @@
 - **[2026-12-20 03:00 UTC]** Tereza Cristina diz que pode atrair senadores que não votariam em Marinho na disputa pelo comando do Senado; leia entrevista
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/20/tereza-cristina-diz-que-pode-atrair-senadores-que-nao-votariam-em-marinho-na-disputa-pelo-comando-do-senado-leia-entrevista.ghtml)_
 
+- **[2026-12-20 12:57 UTC]** Tereza Cristina aposta em votos da esquerda para superar “direita raiz” na disputa pelo Senado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/tereza-cristina-aposta-em-votos-da-esquerda-para-superar-direita-raiz-na-disputa-pelo-senado/)_
+
