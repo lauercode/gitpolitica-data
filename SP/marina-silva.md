@@ -119,3 +119,6 @@
 - **[2026-12-19 17:39 UTC]** Wagner Moura, Porchat e  Angélica pressionam Lula por Marina Silva no Meio Ambiente
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/artistas-video-marina-silva-ministerio-meio-ambiente/)_
 
+- **[2026-12-20 06:00 UTC]** Marina Silva não foge à luta
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/marina-silva-nao-foge-a-luta.shtml)_
+
