@@ -41,3 +41,6 @@
 - **[2026-12-19 04:30 UTC]** Previsão do tempo hoje para Santana do Mundaú (AL): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-santana-do-mundau-al-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml)_
 
+- **[2026-12-20 04:30 UTC]** Previsão do tempo hoje para Santana do Mundaú (AL): Muitas nuvens o dia todo, com aberturas de sol
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-santana-do-mundau-al-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml)_
+
