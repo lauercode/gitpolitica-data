@@ -17,3 +17,6 @@
 - **[2026-12-03 23:03 UTC]** 'Pablo e Luisão' volta com seu puro suco de Brasil para segunda temporada
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/lucianacoelho/2026/12/pablo-e-luisao-volta-com-seu-puro-suco-de-brasil-para-segunda-temporada.shtml)_
 
+- **[2026-12-20 16:03 UTC]** Série 'Pablo e Luisão' transforma escassez familiar em retrato de resiliência
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/morte-sem-tabu/2026/12/serie-pablo-e-luisao-transforma-escassez-familiar-em-retrato-de-resiliencia.shtml)_
+
