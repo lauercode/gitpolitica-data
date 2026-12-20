@@ -356,3 +356,6 @@
 - **[2026-12-19 17:41 UTC]** Futuro secretário de Saúde do AM aponta 'caos' na rede estadual e promete auditar contratos
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/19/futuro-secretario-de-saude-do-am-aponta-caos-na-rede-estadual-e-promete-auditar-contratos.ghtml)_
 
+- **[2026-12-20 19:48 UTC]** Concurso público da Saúde no AP recebe mais de 50 mil inscrições; salários chegam a R$ 11 mil
+  _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/noticia/2026/12/20/concurso-publico-da-saude-no-ap-recebe-mais-de-50-mil-inscricoes-salarios-chegam-a-r-11-mil.ghtml)_
+
