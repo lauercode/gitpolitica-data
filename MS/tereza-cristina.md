@@ -110,3 +110,6 @@
 - **[2026-12-13 13:12 UTC]** Tereza Cristina diz que não rejeitará votos do PT na disputa pela presidência do Senado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/tereza-cristina-diz-aceitar-votos-do-pt-para-a-presidencia-do-senado/)_
 
+- **[2026-12-20 03:00 UTC]** Tereza Cristina diz que pode atrair senadores que não votariam em Marinho na disputa pelo comando do Senado; leia entrevista
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/20/tereza-cristina-diz-que-pode-atrair-senadores-que-nao-votariam-em-marinho-na-disputa-pelo-comando-do-senado-leia-entrevista.ghtml)_
+
