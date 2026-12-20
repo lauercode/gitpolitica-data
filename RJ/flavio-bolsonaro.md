@@ -11392,3 +11392,6 @@
 - **[2026-12-18 14:02 UTC]** Lula diz que Flávio Bolsonaro 'perdeu e se escafedeu' para os EUA por causa de caso 'Dark Horse'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-flavio-bolsonaro-perdeu-e-se-escafedeu-para-os-eua-por-causa-de-caso-dark-horse.shtml)_
 
+- **[2026-12-20 04:06 UTC]** Lula deve repetir regras de indulto de Natal com restrição a Bolsonaro, 8/1 e integrantes de facções
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-deve-repetir-regras-de-indulto-de-natal-com-restricao-a-bolsonaro-81-e-integrantes-de-faccoes.shtml)_
+
