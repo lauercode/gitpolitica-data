@@ -77,3 +77,6 @@
 - **[2026-12-20 04:15 UTC]** Previsão do tempo hoje para Santa Cruz dos Milagres (PI): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-santa-cruz-dos-milagres-pi-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml)_
 
+- **[2026-12-20 04:30 UTC]** Previsão do tempo hoje para São Miguel dos Milagres (AL): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-sao-miguel-dos-milagres-al-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-a-noite-o-tempo-fica-aberto.ghtml)_
+
