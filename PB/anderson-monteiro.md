@@ -23,3 +23,6 @@
 - **[2026-12-19 13:45 UTC]** Homem é encontrado morto a tiros na zona rural de Monteiro, na PB
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/19/homem-e-encontrado-morto-a-tiros-em-estrada-na-zona-rural-de-monteiro-na-pb.ghtml)_
 
+- **[2026-12-20 04:24 UTC]** Previsão do tempo hoje para Monteiro (PB): Sol com algumas nuvens; não chove
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-monteiro-pb-sol-com-algumas-nuvens-nao-chove.ghtml)_
+
