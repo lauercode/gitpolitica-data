@@ -83,3 +83,6 @@
 - **[2026-12-19 06:35 UTC]** Temporal alaga ruas e arrasta carros em Jaú, no interior de SP
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/temporal-alaga-ruas-e-arrasta-carros-em-jau-no-interior-de-sp.shtml)_
 
+- **[2026-12-19 22:56 UTC]** Temporal com rajadas de vento de até 112 km/h derruba árvores e deixa moradores sem luz no Rio
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/temporal-com-rajadas-de-vento-de-ate-112-kmh-derruba-arvores-e-deixa-moradores-sem-luz-no-rio.shtml)_
+
