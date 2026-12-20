@@ -17,3 +17,6 @@
 - **[2026-11-09 21:16 UTC]** Victoria colombiana: a fascinante descoberta de uma vitória-régia gigante na América do Sul que pode ser vista do espaço
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cmdx3xz3x6x9o?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-20 10:00 UTC]** Victoria's Secret volta a apostar na sensualidade para recuperar vendas
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/victorias-secret-volta-a-apostar-na-sensualidade-para-recuperar-vendas.shtml)_
+
