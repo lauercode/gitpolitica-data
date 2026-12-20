@@ -353,3 +353,6 @@
 - **[2026-12-18 18:09 UTC]** Novo treinador do Flamengo visita o Ninho em seu primeiro dia no clube
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/novo-treinador-do-flamengo-visita-o-ninho-em-seu-primeiro-dia-no-clube/)_
 
+- **[2026-12-19 23:00 UTC]** Congressistas enviam R$ 8,1 mihões em emendas Pix para festas de Natal e Ano-Novo
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/congressistas-enviam-r-81-mihoes-em-emendas-pix-para-festas-de-natal-e-ano-novo.shtml)_
+
