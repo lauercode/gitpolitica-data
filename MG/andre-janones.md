@@ -434,3 +434,6 @@
 - **[2026-12-19 15:55 UTC]** Janones apela a assédio judicial para manter viva a tropa
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/janones-apela-a-assedio-judicial-para-manter-viva-a-tropa.shtml)_
 
+- **[2026-12-20 14:59 UTC]** Lula anuncia nomes para ministérios durante live com Janones
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/lula-anuncia-nomes-para-ministerios-durante-live-com-janones)_
+
