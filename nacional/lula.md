@@ -2996,3 +2996,6 @@
 - **[2026-12-20 04:06 UTC]** Lula deve repetir regras de indulto de Natal com restrição a Bolsonaro, 8/1 e integrantes de facções
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-deve-repetir-regras-de-indulto-de-natal-com-restricao-a-bolsonaro-81-e-integrantes-de-faccoes.shtml)_
 
+- **[2026-12-20 14:48 UTC]** Lula diz que não tem nada contra Trump, mas critica 'lambeção' entre presidentes
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/20/lula-diz-que-nao-tem-nada-contra-trump-mas-critica-lambecao-entre-presidentes.ghtml)_
+
