@@ -35,3 +35,6 @@
 - **[2026-12-19 22:11 UTC]** Sarney permanece na UTI, mas quadro é considerado estável
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/sarney-boletim-medico-19-12-2026/)_
 
+- **[2026-12-20 14:41 UTC]** Vc viu? Suspeitas de fraude na folha de servidores estaduais, nova internação de Sarney, morte de vereador e outras notícias da semana no g1 MA
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/20/vc-viu-suspeitas-de-fraude-na-folha-de-servidores-estaduais-nova-internacao-de-sarney-morte-de-vereador-e-outras-noticias-da-semana-no-g1-ma.ghtml)_
+
