@@ -437,3 +437,6 @@
 - **[2026-12-20 14:59 UTC]** Lula anuncia nomes para ministérios durante live com Janones
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/lula-anuncia-nomes-para-ministerios-durante-live-com-janones)_
 
+- **[2026-12-20 16:01 UTC]** Em live de Lula com Janones, Janja anuncia novas atrações da posse presidencial
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/20/em-live-de-lula-com-janones-janja-anuncia-novas-atraes-da-posse-presidencial.ghtml)_
+
