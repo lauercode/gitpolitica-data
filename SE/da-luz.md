@@ -17,3 +17,6 @@
 - **[2026-12-10 13:33 UTC]** Programação da Festa da Luz 2027, em Guarabira, é divulgada; confira
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/10/programacao-da-festa-da-luz-2027-em-guarabira-e-divulgada-confira.ghtml)_
 
+- **[2026-12-20 12:46 UTC]** Gestão Nunes destina R$ 588 mil a exposição com sete manequins fantasiados no Jardim da Luz
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/gestao-nunes-destina-r-588-mil-a-exposicao-com-sete-manequins-fantasiados-no-jardim-da-luz.shtml)_
+
