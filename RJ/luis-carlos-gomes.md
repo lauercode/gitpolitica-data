@@ -17,3 +17,6 @@
 - **[2026-12-18 04:20 UTC]** Previsão do tempo hoje para Luís Gomes (RN): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove
   _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-luis-gomes-rn-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-20 04:20 UTC]** Previsão do tempo hoje para Luís Gomes (RN): Sol com algumas nuvens; não chove
+  _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-luis-gomes-rn-sol-com-algumas-nuvens-nao-chove.ghtml)_
+
