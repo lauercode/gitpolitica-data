@@ -398,3 +398,6 @@
 - **[2026-12-19 22:50 UTC]** Transparência Internacional critica insegurança jurídica sobre direitos políticos de Dallagnol
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/transparencia-internacional-critica-inseguranca-juridica-sobre-direitos-politicos-de-dallagnol/)_
 
+- **[2026-12-20 08:00 UTC]** Diplomado, mas com maioria no TSE para ser cassado: como fica o mandato de Deltan Dallagnol no Paraná?
+  _fonte: [G1 - Política:](https://g1.globo.com/pr/parana/noticia/2026/12/20/diplomado-mas-com-maioria-no-tse-para-ser-cassado-como-fica-o-mandato-de-deltan-dallagnol-no-parana.ghtml)_
+
