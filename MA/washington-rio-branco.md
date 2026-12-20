@@ -362,3 +362,6 @@
 - **[2026-12-19 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Ivaí (PR): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-rio-branco-do-ivai-pr-sol-e-muitas-nuvens-de-manha-chuva-forte-a-tarde-e-a-noite.ghtml)_
 
+- **[2026-12-20 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Ivaí (PR): Sol com muitas nuvens a nublado com chuva de manhã; tarde e noite com temporal
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-rio-branco-do-ivai-pr-sol-com-muitas-nuvens-a-nublado-com-chuva-de-manha-tarde-e-noite-com-temporal.ghtml)_
+
