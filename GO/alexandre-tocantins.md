@@ -1034,3 +1034,6 @@
 - **[2026-12-20 04:08 UTC]** Previsão do tempo hoje para Santa Tereza do Tocantins (TO): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-santa-tereza-do-tocantins-to-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml)_
 
+- **[2026-12-20 04:08 UTC]** Previsão do tempo hoje para Santa Maria do Tocantins (TO): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-santa-maria-do-tocantins-to-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml)_
+
