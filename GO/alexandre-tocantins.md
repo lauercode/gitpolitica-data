@@ -1052,3 +1052,6 @@
 - **[2026-12-20 04:08 UTC]** Previsão do tempo hoje para Santa Rosa do Tocantins (TO): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-santa-rosa-do-tocantins-to-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml)_
 
+- **[2026-12-20 04:08 UTC]** Previsão do tempo hoje para Ponte Alta do Tocantins (TO): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-ponte-alta-do-tocantins-to-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml)_
+
