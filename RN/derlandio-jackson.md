@@ -17,3 +17,6 @@
 - **[2026-12-05 21:36 UTC]** 'Todo mundo tem uma camiseta com alguma frase minha', diz Samuel L. Jackson na CCXP
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/todo-mundo-tem-uma-camiseta-com-alguma-frase-minha-diz-samuel-l-jackson-na-ccxp.shtml)_
 
+- **[2026-12-20 15:30 UTC]** Em transição para a TV, Samuel L. Jackson aposta no humor ácido e na atitude em 'Frisco King'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/cinema-e-series/2026/12/em-transicao-para-a-tv-samuel-l-jackson-aposta-no-humor-acido-e-na-atitude-em-frisco-king.shtml)_
+
