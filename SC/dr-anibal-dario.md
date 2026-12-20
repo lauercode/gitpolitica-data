@@ -14,3 +14,6 @@
 - **[2026-12-19 04:00 UTC]** Financial Times elege Dario e Daniela Amodei como Pessoas do Ano
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/financial-times-elege-dario-e-daniela-amodei-como-pessoas-do-ano.shtml)_
 
+- **[2026-12-20 17:10 UTC]** Financial Times elege Dario e Daniela Amodei, cofundadores da Anthropic, como 'Personalidades do Ano'
+  _fonte: [Valor Econômico](https://valor.globo.com/empresas/inteligencia-artificial/noticia/2026/12/20/financial-times-elege-dario-e-daniela-amodei-cofundadores-da-anthropic-como-personalidades-do-ano.ghtml)_
+
