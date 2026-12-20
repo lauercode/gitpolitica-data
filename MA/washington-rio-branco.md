@@ -368,3 +368,6 @@
 - **[2026-12-20 12:00 UTC]** Ceia de Natal: preços de produtos variam mais de 130% em mercados de Rio Branco, aponta pesquisa
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/20/ceia-de-natal-precos-de-produtos-variam-mais-de-130percent-em-mercados-de-rio-branco-aponta-pesquisa.ghtml)_
 
+- **[2026-12-20 16:24 UTC]** Mulher de 36 anos é morta a tiros em Rio Branco; dupla foge de moto
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/20/mulher-de-36-anos-e-morta-a-tiros-em-rio-branco-dupla-foge-de-moto.ghtml)_
+
