@@ -32,3 +32,6 @@
 - **[2026-12-19 05:25 UTC]** Previsão do tempo hoje para Tavares (RS): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens, mas com tempo firme
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-tavares-rs-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml)_
 
+- **[2026-12-20 05:26 UTC]** Previsão do tempo hoje para Tavares (RS): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-tavares-rs-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
