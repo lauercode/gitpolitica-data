@@ -38,3 +38,6 @@
 - **[2026-12-19 13:08 UTC]** Ivelane Catarini vai comandar a Codec no novo governo de Dr. Daniel Santos, no Pará
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/19/ivelane-catarini-vai-comandar-a-codec-no-novo-governo-de-dr-daniel-santos-no-para.ghtml)_
 
+- **[2026-12-20 21:56 UTC]** Daniel Santos anuncia Katiane Cunha para secretaria de Articulação da Cidadania
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/20/daniel-santos-anuncia-katiane-cunha-para-secretaria-de-articulacao-da-cidadania.ghtml)_
+
