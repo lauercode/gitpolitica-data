@@ -176,3 +176,6 @@
 - **[2026-12-21 14:00 UTC]** Homem é preso suspeito de incendiar pertences do cunhado em Teixeira, no Sertão da PB
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/21/homem-e-preso-suspeito-de-incendiar-pertences-do-cunhado-em-teixeira-no-sertao-da-pb.ghtml)_
 
+- **[2026-12-21 11:01 UTC]** Idosos ficam feridos após serem atropelados por carro no Sertão da Paraíba
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/21/idosos-ficam-feridos-apos-serem-atropelados-por-carro-no-sertao-da-paraiba.ghtml)_
+
