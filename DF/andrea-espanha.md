@@ -554,3 +554,6 @@
 - **[2026-12-21 15:11 UTC]** Conservadores comandarão Parlamento da Espanha após acordo com extrema direita
   _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/21/conservadores-comandaro-parlamento-da-espanha-aps-acordo-com-extrema-direita.ghtml)_
 
+- **[2026-12-21 16:21 UTC]** Partido conservador da Espanha faz acordo com ultradireita para comandar Câmara e Senado
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/partido-conservador-da-espanha-faz-acordo-com-ultradireita-para-comandar-camara-e-senado.shtml)_
+
