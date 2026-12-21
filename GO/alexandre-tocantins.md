@@ -1160,3 +1160,6 @@
 - **[2026-12-21 04:07 UTC]** Previsão do tempo hoje para Cariri do Tocantins (TO): Sol com muitas nuvens; pancadas de chuva pela manhã e à noite
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-cariri-do-tocantins-to-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml)_
 
+- **[2026-12-21 10:59 UTC]** Concursos no Tocantins têm vagas abertas e edital publicado com salários de até R$ 21,9 mil
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/21/concursos-no-tocantins-tem-vagas-abertas-e-edital-publicado-com-salarios-de-ate-r-219-mil.ghtml)_
+
