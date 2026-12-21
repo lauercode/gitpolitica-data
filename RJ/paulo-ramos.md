@@ -68,3 +68,6 @@
 - **[2026-12-20 04:11 UTC]** Previsão do tempo hoje para Paulo Ramos (MA): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-paulo-ramos-ma-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml)_
 
+- **[2026-12-21 04:10 UTC]** Previsão do tempo hoje para Paulo Ramos (MA): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens, mas com tempo firme
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-paulo-ramos-ma-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
+
