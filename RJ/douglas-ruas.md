@@ -227,3 +227,6 @@
 - **[2026-12-18 19:54 UTC]** Douglas Ruas e parlamentares eleitos são diplomados no Rio
   _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/douglas-ruas-e-parlamentares-eleitos-sao-diplomados-no-rio)_
 
+- **[2026-12-21 04:02 UTC]** Douglas Ruas importa secretários da 3ª via, promove 2º escalão e rejeita filtro ideológico
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/douglas-ruas-importa-secretarios-da-3a-via-promove-2o-escalao-e-rejeita-filtro-ideologico.shtml)_
+
