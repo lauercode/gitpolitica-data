@@ -35,3 +35,6 @@
 - **[2026-12-17 15:36 UTC]** Renan Calheiros tenta cassar o mandato de Lira por suposta fraude em declaração racial
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/renan-calheiros-tenta-cassar-o-mandato-de-lira-por-suposta-fraude-em-declaracao-racial/)_
 
+- **[2026-12-21 21:44 UTC]** Renan Calheiros pede cassação de Arthur Lira por suposta fraude racial
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/renan-calheiros-pede-cassacao-de-arthur-lira-por-suposta-fraude-racial/)_
+
