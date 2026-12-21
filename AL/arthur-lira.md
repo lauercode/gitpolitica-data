@@ -68,3 +68,6 @@
 - **[2026-12-13 06:00 UTC]** Senador eleito pelo Novo aposta em lei que beneficiou filho de Arthur Lira para garantir diplomação
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/senador-eleito-pelo-novo-aposta-em-lei-que-beneficiou-filho-de-arthur-lira-para-garantir-diplomacao.shtml)_
 
+- **[2026-12-21 21:44 UTC]** Renan Calheiros pede cassação de Arthur Lira por suposta fraude racial
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/renan-calheiros-pede-cassacao-de-arthur-lira-por-suposta-fraude-racial/)_
+
