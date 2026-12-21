@@ -317,3 +317,6 @@
 - **[2026-12-21 09:56 UTC]** STF começa julgamento, e Gilmar vota para vedar decisões de ministro contra ordens de colegas
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-convoca-sessao-extraordinaria-para-decidir-se-ministro-pode-anular-decisao-de-colega.shtml)_
 
+- **[2026-12-21 15:38 UTC]** Gilmar vota para impedir que ministros do STF derrubem decisões de colegas
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-vota-impedir-ministros-stf-derrubem-decisoes-colegas/)_
+
