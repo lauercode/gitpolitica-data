@@ -29,3 +29,6 @@
 - **[2026-12-18 22:46 UTC]** Lancha que naufragou no Amazonas não tinha equipamentos de segurança nem autorização para transportar passageiros, diz Polícia Civil
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/18/lancha-que-naufragou-no-amazonas-nao-tinha-equipamentos-de-seguranca-nem-autorizacao-para-transportar-passageiros-diz-policia-civil.ghtml)_
 
+- **[2026-12-21 09:27 UTC]** Lancha com quatro pessoas pega fogo no Litoral Norte de SC; VÍDEO
+  _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/21/lancha-com-quatro-pessoas-pega-fogo-no-litoral-norte-de-sc-video.ghtml)_
+
