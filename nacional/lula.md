@@ -3002,3 +3002,6 @@
 - **[2026-12-21 16:19 UTC]** Lula deve excluir Bolsonaro e condenados pelos atos golpistas do indulto de Natal
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/21/lula-deve-excluir-bolsonaro-e-condenados-pelos-atos-golpistas-do-indulto-de-natal.ghtml)_
 
+- **[2026-12-21 19:19 UTC]** Presidente do MDB confirma quatro nomes para ministérios e liderança do governo Lula
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/presidente-do-mdb-confirma-quatro-nomes-para-ministerios-e-lideranca-do-governo-lula/)_
+
