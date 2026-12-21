@@ -194,3 +194,6 @@
 - **[2026-12-19 04:05 UTC]** Blocão de Hugo Motta exclui PL da cúpula da Câmara e isola partido
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/blocao-de-hugo-motta-exclui-pl-da-cupula-da-camara-e-isola-partido/)_
 
+- **[2026-12-21 23:25 UTC]** Mendonça autoriza abertura de inquérito para investigar Hugo Motta, presidente da Câmara, no caso Master
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/21/mendonca-autoriza-abertura-de-inquerito-para-investigar-hugo-motta-presidente-da-camara-e-vorcaro.ghtml)_
+
