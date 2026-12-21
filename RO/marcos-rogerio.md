@@ -166,3 +166,6 @@
 - **[2026-12-18 13:52 UTC]** Marcos Rogério deve ter 'supersecretaria' de infraestrutura em Rondônia com a fusão de quatro pastas
   _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/18/marcos-rogerio-deve-ter-supersecretaria-de-infraestrutura-em-rondonia-com-a-fusao-de-quatro-pastas.ghtml)_
 
+- **[2026-12-21 18:38 UTC]** Marcos Rogério confirma primeira-dama para a Secretaria de Assistência Social em Rondônia
+  _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/21/marcos-rogerio-confirma-primeira-dama-para-a-secretaria-de-assistencia-social-em-rondonia.ghtml)_
+
