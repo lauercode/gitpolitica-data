@@ -479,3 +479,6 @@
 - **[2026-12-12 17:51 UTC]** Marcelo Teixeira é reeleito presidente do Santos para triênio 2027-2029
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/marcelo-teixeira-e-reeleito-presidente-do-santos-para-trienio-2027-2029/)_
 
+- **[2026-12-21 18:05 UTC]** Presidente do MDB confirma Renan, Jader Filho e Isnaldo Bulhões como ministros do Lula 4
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/21/presidente-do-mdb-confirma-renan-jader-filho-e-isnaldo-bulhoes-como-ministros-no-lula-4.ghtml)_
+
