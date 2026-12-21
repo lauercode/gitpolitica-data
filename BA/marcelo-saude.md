@@ -359,3 +359,6 @@
 - **[2026-12-20 19:48 UTC]** Concurso público da Saúde no AP recebe mais de 50 mil inscrições; salários chegam a R$ 11 mil
   _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/noticia/2026/12/20/concurso-publico-da-saude-no-ap-recebe-mais-de-50-mil-inscricoes-salarios-chegam-a-r-11-mil.ghtml)_
 
+- **[2026-12-21 04:00 UTC]** Saúde da mulher deve ir além da reprodução, dizem revistas científicas que pedem estudos mais amplos
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/saude-da-mulher-deve-ir-alem-da-reproducao-dizem-revistas-cientificas-que-pedem-estudos-mais-amplos.shtml)_
+
