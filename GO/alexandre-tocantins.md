@@ -1109,3 +1109,6 @@
 - **[2026-12-21 04:08 UTC]** Previsão do tempo hoje para São Bento do Tocantins (TO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-sao-bento-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-21 04:08 UTC]** Previsão do tempo hoje para Porto Alegre do Tocantins (TO): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-porto-alegre-do-tocantins-to-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml)_
+
