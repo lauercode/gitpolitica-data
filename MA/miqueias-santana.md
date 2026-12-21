@@ -20,3 +20,6 @@
 - **[2026-12-19 04:11 UTC]** Previsão do tempo hoje para Santana do Maranhão (MA): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-santana-do-maranhao-ma-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-21 04:11 UTC]** Previsão do tempo hoje para Santana do Maranhão (MA): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-santana-do-maranhao-ma-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
+
