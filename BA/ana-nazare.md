@@ -83,3 +83,6 @@
 - **[2026-12-20 04:14 UTC]** Previsão do tempo hoje para Nazaré do Piauí (PI): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-nazare-do-piaui-pi-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml)_
 
+- **[2026-12-21 04:07 UTC]** Previsão do tempo hoje para Brejinho de Nazaré (TO): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-brejinho-de-nazare-to-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
