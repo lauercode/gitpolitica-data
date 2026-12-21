@@ -11,3 +11,6 @@
 - **[2026-12-12 15:16 UTC]** Quem assume a vaga de Isnaldo Bulhões na Câmara caso ele vire ministro de Lula?
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/12/quem-assume-a-vaga-de-isnaldo-bulhoes-na-camara-caso-ele-vire-ministro-de-lula.ghtml)_
 
+- **[2026-12-21 14:19 UTC]** Lula fecha acordo com MDB e convida Jader Filho, Renan Filho e Isnaldo Bulhões para ministérios
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-fecha-acordo-com-mdb-e-convida-jader-filho-renan-filho-e-isnaldo-bulhoes-para-ministerios.shtml)_
+
