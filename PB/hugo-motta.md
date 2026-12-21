@@ -203,3 +203,6 @@
 - **[2026-12-21 20:03 UTC]** Mendonça autoriza inquérito da PF contra Hugo Motta no Caso Master
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/cartaexpressa/mendonca-autoriza-inquerito-da-pf-contra-hugo-motta-no-caso-master/)_
 
+- **[2026-12-21 16:37 UTC]** Hugo Motta deixa regulamentação da IA para fevereiro
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/hugo-motta-deixa-regulamentacao-da-ia-para-fevereiro/)_
+
