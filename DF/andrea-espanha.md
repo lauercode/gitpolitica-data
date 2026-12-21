@@ -551,3 +551,6 @@
 - **[2026-12-19 11:22 UTC]** Ataque cibernético atinge dados de passageiros da empresa pública de trens da Espanha
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/ataque-cibernetico-atinge-dados-de-passageiros-da-empresa-publica-de-trens-da-espanha.shtml)_
 
+- **[2026-12-21 15:11 UTC]** Conservadores comandarão Parlamento da Espanha após acordo com extrema direita
+  _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/21/conservadores-comandaro-parlamento-da-espanha-aps-acordo-com-extrema-direita.ghtml)_
+
