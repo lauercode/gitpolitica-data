@@ -35,3 +35,6 @@
 - **[2026-12-15 20:39 UTC]** TSE adia novamente julgamento que pode impedir posse de Marina JHC no Senado
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/15/tse-adia-novamente-julgamento-que-pode-impedir-posse-de-marina-jhc-no-senado.ghtml)_
 
+- **[2026-12-21 21:38 UTC]** Moraes nega suspensão da diplomação de Marina JHC e se afasta da guerra de liminares
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/moraes-rejeita-pedido-contra-rival-de-calheiros-e-se-afasta-da-guerra-de-liminares/)_
+
