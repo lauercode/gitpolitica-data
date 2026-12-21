@@ -11398,3 +11398,6 @@
 - **[2026-12-20 14:02 UTC]** TSE abre ação para apurar frota de ônibus em Salvador no 2º turno; Flávio Bolsonaro e prefeito são alvos
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tse-abre-acao-para-apurar-frota-de-onibus-em-salvador-no-2o-turno-flavio-bolsonaro-e-prefeito-sao-alvos.shtml)_
 
+- **[2026-12-20 22:22 UTC]** TSE admite ação contra prefeito de Salvador e Flávio Bolsonaro por redução de frota de ônibus no 2º turno
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/20/tse-admite-ao-contra-prefeito-de-salvador-e-flvio-bolsonaro-por-reduo-de-frota-de-nibus-no-2-turno.ghtml)_
+
