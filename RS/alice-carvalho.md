@@ -17,3 +17,6 @@
 - **[2026-12-14 09:42 UTC]** Filme sobre a jogadora Marta, com Alice Carvalho, ganha trailer; veja
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/filme-sobre-a-jogadora-marta-com-alice-carvalho-ganha-trailer-veja.shtml)_
 
+- **[2026-12-21 11:05 UTC]** Sophie Charlotte e Alice Carvalho estão confirmadas na posse de Lula; veja outros nomes
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/sophie-charlotte-e-alice-carvalho-estao-confirmadas-na-posse-de-lula-veja-outros-nomes.shtml)_
+
