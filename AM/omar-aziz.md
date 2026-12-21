@@ -239,3 +239,6 @@
 - **[2026-12-21 14:52 UTC]** Omar Aziz anuncia novos secretários e prepara reforma na estrutura do Governo do Amazonas
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/21/omar-aziz-anuncia-novos-secretarios-e-prepara-reforma-na-estrutura-do-governo-do-amazonas.ghtml)_
 
+- **[2026-12-21 14:04 UTC]** Déficit de R$ 14 bilhões, fila de 496 mil pacientes e falta de medicamentos: equipe de transição de Omar Aziz aponta 'colapso' em contas do Amazonas
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/21/deficit-de-r-14-bilhoes-fila-de-496-mil-pacientes-e-falta-de-medicamentos-equipe-de-transicao-de-omar-aziz-aponta-colapso-em-contas-do-amazonas.ghtml)_
+
