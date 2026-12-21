@@ -104,3 +104,6 @@
 - **[2026-12-03 19:37 UTC]** MDB indicou Renan Filho para voltar à pasta, diz ministro dos Transportes
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/03/mdb-indicou-renan-filho-para-voltar-pasta-diz-ministro-dos-transportes.ghtml)_
 
+- **[2026-12-21 14:19 UTC]** Lula fecha acordo com MDB e convida Jader Filho, Renan Filho e Isnaldo Bulhões para ministérios
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-fecha-acordo-com-mdb-e-convida-jader-filho-renan-filho-e-isnaldo-bulhoes-para-ministerios.shtml)_
+
