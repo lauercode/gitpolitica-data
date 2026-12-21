@@ -197,3 +197,6 @@
 - **[2026-12-21 23:25 UTC]** Mendonça autoriza abertura de inquérito para investigar Hugo Motta, presidente da Câmara, no caso Master
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/21/mendonca-autoriza-abertura-de-inquerito-para-investigar-hugo-motta-presidente-da-camara-e-vorcaro.ghtml)_
 
+- **[2026-12-21 22:21 UTC]** Mendonça autoriza abertura de inquérito contra Hugo Motta no caso Master
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/21/mendonca-autoriza-abertura-de-inquerito-contra-hugo-motta-no-caso-master.ghtml)_
+
