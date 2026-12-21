@@ -167,3 +167,6 @@
 - **[2026-12-21 15:53 UTC]** Menino de 3 anos é resgatado por casal após sair sozinho de casa durante a madrugada; VÍDEO
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/21/menino-de-3-anos-e-resgatado-por-casal-apos-sair-sozinho-de-casa-durante-a-madrugada-video.ghtml)_
 
+- **[2026-12-21 23:06 UTC]** Menino de 6 anos é atropelado na porta de casa e motorista foge sem prestar socorro, em Capanema
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/21/menino-de-6-anos-e-atropelado-na-porta-de-casa-na-frente-do-pai-em-capanema.ghtml)_
+
