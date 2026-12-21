@@ -41,3 +41,6 @@
 - **[2026-12-18 04:01 UTC]** Previsão do tempo hoje para Feijó (AC): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-feijo-ac-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-21 04:02 UTC]** Previsão do tempo hoje para Feijó (AC): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-feijo-ac-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
