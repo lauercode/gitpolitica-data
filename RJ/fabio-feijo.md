@@ -47,3 +47,6 @@
 - **[2026-12-21 16:44 UTC]** ‘Capital do açaí’, Feijó comemora 88 anos com corrida, festa e mais; VEJA programação
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/21/capital-do-acai-feijo-comemora-88-anos-com-corrida-festa-e-mais-veja-programacao.ghtml)_
 
+- **[2026-12-21 16:44 UTC]** ‘Capital do açaí': Feijó comemora 88 anos com corrida, festa e mais; VEJA programação
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/21/capital-do-acai-feijo-comemora-88-anos-com-corrida-festa-e-mais-veja-programacao.ghtml)_
+
