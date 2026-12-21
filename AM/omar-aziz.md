@@ -236,3 +236,6 @@
 - **[2026-12-18 21:43 UTC]** Omar Aziz, senadores e deputados eleitos no Amazonas são diplomados pelo TRE-AM
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/18/omar-aziz-senadores-e-deputados-eleitos-no-amazonas-sao-diplomados-pelo-tre-am.ghtml)_
 
+- **[2026-12-21 14:52 UTC]** Omar Aziz anuncia novos secretários e prepara reforma na estrutura do Governo do Amazonas
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/21/omar-aziz-anuncia-novos-secretarios-e-prepara-reforma-na-estrutura-do-governo-do-amazonas.ghtml)_
+
