@@ -26,3 +26,6 @@
 - **[2026-11-26 08:00 UTC]** Alcolumbre, Tereza e Marinho intensificam campanha
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/11/26/alcolumbre-tereza-e-marinho-intensificam-campanha.ghtml)_
 
+- **[2026-12-21 10:41 UTC]** Bolsonaristas pressionam Marinho e Tereza por definição sobre presidência do Senado
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/bolsonaristas-pressionam-marinho-e-tereza-por-definicao-sobre-presidencia-do-senado.shtml)_
+
