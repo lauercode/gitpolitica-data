@@ -80,3 +80,6 @@
 - **[2026-12-20 04:30 UTC]** Previsão do tempo hoje para São Miguel dos Milagres (AL): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-sao-miguel-dos-milagres-al-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-a-noite-o-tempo-fica-aberto.ghtml)_
 
+- **[2026-12-21 13:08 UTC]** Prefeitura de São Miguel dos Milagres demite servidor contratado suspeito de agredir duas mulheres
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/21/prefeitura-de-sao-miguel-dos-milagres-demite-servidor-contratado-suspeito-de-agredir-duas-mulheres.ghtml)_
+
