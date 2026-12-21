@@ -26,3 +26,6 @@
 - **[2026-12-19 05:25 UTC]** Previsão do tempo hoje para São Luiz Gonzaga (RS): Sol com algumas nuvens; chove rápido durante o dia e à noite
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/19/previsao-do-tempo-hoje-para-sao-luiz-gonzaga-rs-tempo-nublado-com-chuva-forte-durante-o-dia-a-noite-chuva-diminui-de-intensidade-mas-nao-para.ghtml)_
 
+- **[2026-12-21 05:24 UTC]** Previsão do tempo hoje para São Luiz Gonzaga (RS): Sol e muitas nuvens à tarde; à noite o céu fica nublado e pode chuviscar
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-sao-luiz-gonzaga-rs-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-fica-nublado-e-pode-chuviscar.ghtml)_
+
