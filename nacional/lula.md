@@ -2999,3 +2999,6 @@
 - **[2026-12-20 14:48 UTC]** Lula diz que não tem nada contra Trump, mas critica 'lambeção' entre presidentes
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/20/lula-diz-que-nao-tem-nada-contra-trump-mas-critica-lambecao-entre-presidentes.ghtml)_
 
+- **[2026-12-21 16:19 UTC]** Lula deve excluir Bolsonaro e condenados pelos atos golpistas do indulto de Natal
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/21/lula-deve-excluir-bolsonaro-e-condenados-pelos-atos-golpistas-do-indulto-de-natal.ghtml)_
+
