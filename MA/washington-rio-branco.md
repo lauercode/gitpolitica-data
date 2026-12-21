@@ -386,3 +386,6 @@
 - **[2026-12-21 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Ivaí (PR): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-rio-branco-do-ivai-pr-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml)_
 
+- **[2026-12-21 22:55 UTC]** Concurso de ornamentação natalina em Rio Branco terá prêmios de até R$ 64 mil; entenda
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/21/concurso-de-ornamentacao-natalina-em-rio-branco-tera-premios-de-ate-r-64-mil-entenda.ghtml)_
+
