@@ -179,3 +179,6 @@
 - **[2026-12-21 11:01 UTC]** Idosos ficam feridos após serem atropelados por carro no Sertão da Paraíba
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/21/idosos-ficam-feridos-apos-serem-atropelados-por-carro-no-sertao-da-paraiba.ghtml)_
 
+- **[2026-12-21 05:25 UTC]** Previsão do tempo hoje para Sertão (RS): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-sertao-rs-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
