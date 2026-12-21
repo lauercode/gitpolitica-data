@@ -41,3 +41,6 @@
 - **[2026-12-13 10:00 UTC]** Fã acreano conhece Henrique & Juliano após gravar e postar 97 vídeos com músicas da dupla; VÍDEO
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/13/fa-acreano-conhece-henrique-and-juliano-apos-gravar-e-postar-97-videos-com-musicas-da-dupla-video.ghtml)_
 
+- **[2026-12-21 16:46 UTC]** Henrique, da dupla com Juliano, leva susto ao tentar soltar fogos de artifício; veja vídeo
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/21/henrique-da-dupla-com-juliano-leva-susto-ao-tentar-soltar-fogos-de-artificio-veja-video.ghtml)_
+
