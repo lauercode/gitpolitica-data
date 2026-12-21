@@ -26,3 +26,6 @@
 - **[2026-12-18 04:24 UTC]** Previsão do tempo hoje para São José do Brejo do Cruz (PB): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-sao-jose-do-brejo-do-cruz-pb-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-21 04:24 UTC]** Previsão do tempo hoje para São José do Brejo do Cruz (PB): Dia de sol com aumento de nuvens a partir da tarde; não chove
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-sao-jose-do-brejo-do-cruz-pb-dia-de-sol-com-aumento-de-nuvens-a-partir-da-tarde-nao-chove.ghtml)_
+
