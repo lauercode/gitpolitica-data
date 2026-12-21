@@ -3005,3 +3005,6 @@
 - **[2026-12-21 19:19 UTC]** Presidente do MDB confirma quatro nomes para ministérios e liderança do governo Lula
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/presidente-do-mdb-confirma-quatro-nomes-para-ministerios-e-lideranca-do-governo-lula/)_
 
+- **[2026-12-21 18:05 UTC]** Presidente do MDB confirma Renan, Jader Filho e Isnaldo Bulhões como ministros do Lula 4
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/21/presidente-do-mdb-confirma-renan-jader-filho-e-isnaldo-bulhoes-como-ministros-no-lula-4.ghtml)_
+
