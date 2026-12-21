@@ -164,3 +164,6 @@
 - **[2026-12-19 21:17 UTC]** Menino é atropelado ao atravessar rua para encontrar irmã em Rorainópolis, no Sul de Roraima
   _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2026/12/19/menino-e-atropelado-ao-atravessar-rua-para-encontrar-irma-em-rorainopolis-no-sul-de-roraima.ghtml)_
 
+- **[2026-12-21 15:53 UTC]** Menino de 3 anos é resgatado por casal após sair sozinho de casa durante a madrugada; VÍDEO
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/21/menino-de-3-anos-e-resgatado-por-casal-apos-sair-sozinho-de-casa-durante-a-madrugada-video.ghtml)_
+
