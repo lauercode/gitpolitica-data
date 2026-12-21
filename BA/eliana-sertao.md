@@ -173,3 +173,6 @@
 - **[2026-12-20 05:25 UTC]** Previsão do tempo hoje para Sertão (RS): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-sertao-rs-sol-com-muitas-nuvens-a-nublado-com-chuva-de-manha-tarde-com-temporal-e-noite-chuvosa.ghtml)_
 
+- **[2026-12-21 14:00 UTC]** Homem é preso suspeito de incendiar pertences do cunhado em Teixeira, no Sertão da PB
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/21/homem-e-preso-suspeito-de-incendiar-pertences-do-cunhado-em-teixeira-no-sertao-da-pb.ghtml)_
+
