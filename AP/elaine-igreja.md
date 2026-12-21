@@ -68,3 +68,6 @@
 - **[2026-12-20 15:21 UTC]** Igreja cita regras internas ao se manifestar sobre troca de música de religião de matriz africana em formatura no RS
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/20/igreja-manifestar-musica-religiao-matriz-africana-formatura-rs.ghtml)_
 
+- **[2026-12-20 23:00 UTC]** Nova plataforma reúne casos de abusos sexuais cometidos por membros da Igreja
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/nova-plataforma-reune-casos-de-abusos-sexuais-cometidos-por-membros-da-igreja.shtml)_
+
