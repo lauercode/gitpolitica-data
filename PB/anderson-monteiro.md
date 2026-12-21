@@ -26,3 +26,6 @@
 - **[2026-12-20 04:24 UTC]** Previsão do tempo hoje para Monteiro (PB): Sol com algumas nuvens; não chove
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-monteiro-pb-sol-com-algumas-nuvens-nao-chove.ghtml)_
 
+- **[2026-12-21 04:25 UTC]** Previsão do tempo hoje para Monteiro (PB): Dia de sol com aumento de nuvens a partir da tarde; não chove
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-monteiro-pb-sol-com-algumas-nuvens-nao-chove.ghtml)_
+
