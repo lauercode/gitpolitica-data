@@ -314,3 +314,6 @@
 - **[2026-12-18 01:07 UTC]** Gilmar pede convocação urgente do plenário para conter “guerra de liminares” no STF
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-pede-convocacao-urgente-do-plenario-para-conter-guerra-de-liminares-no-stf/)_
 
+- **[2026-12-21 09:56 UTC]** STF começa julgamento, e Gilmar vota para vedar decisões de ministro contra ordens de colegas
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-convoca-sessao-extraordinaria-para-decidir-se-ministro-pode-anular-decisao-de-colega.shtml)_
+
