@@ -11401,3 +11401,6 @@
 - **[2026-12-20 22:22 UTC]** TSE admite ação contra prefeito de Salvador e Flávio Bolsonaro por redução de frota de ônibus no 2º turno
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/20/tse-admite-ao-contra-prefeito-de-salvador-e-flvio-bolsonaro-por-reduo-de-frota-de-nibus-no-2-turno.ghtml)_
 
+- **[2026-12-20 23:00 UTC]** Inquéritos de Lulinha e Flávio no STF chegam a 2027 com pendências e conclusão indefinida
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/inqueritos-de-lulinha-e-flavio-no-stf-chegam-a-2027-com-pendencias-e-conclusao-indefinida.shtml)_
+
