@@ -23,3 +23,6 @@
 - **[2026-10-06 22:37 UTC]** Escola Estadual Maria Helena Cordeiro, 11ª zona eleitoral: resultado da votação em Pedra Branca do Amapari (AP) no 1º turno
   _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/eleicoes/2026/noticia/2026/10/06/resultado-das-eleicoes-2026-em-pedra-branca-do-amapari-ap-votacao-para-presidente-na-escola-estadual-maria-helena-cordeiro-na-11a-zona-eleitoral.ghtml)_
 
+- **[2026-12-21 13:20 UTC]** Maria Helena, Maria Cecília e Maria Alice são os nomes mais registrados na PB em 2026
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/21/maria-helena-maria-cecilia-e-maria-alice-sao-os-nomes-mais-registrados-na-pb-em-2026.ghtml)_
+
