@@ -119,3 +119,6 @@
 - **[2026-12-19 13:09 UTC]** Foragido da Justiça de Pernambuco condenado por matar ex-namorada é preso em Timon, no MA
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/19/foragido-da-justica-de-pernambuco-condenado-por-matar-ex-namorada-e-preso-em-timon-no-ma.ghtml)_
 
+- **[2026-12-21 16:22 UTC]** Justiça dá 15 dias para proprietário remover muro na praia de Maracaípe, em Pernambuco
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/justica-da-15-dias-para-proprietario-remover-muro-na-praia-de-maracaipe-em-pernambuco.shtml)_
+
