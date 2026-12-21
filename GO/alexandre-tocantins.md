@@ -1127,3 +1127,6 @@
 - **[2026-12-21 04:09 UTC]** Previsão do tempo hoje para Pindorama do Tocantins (TO): Céu nublado com possibilidade de garoa de manhã; à tarde o sol aparece, com pancadas de chuva, tempo firme à noite
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-pindorama-do-tocantins-to-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
 
+- **[2026-12-21 04:09 UTC]** Previsão do tempo hoje para Maurilândia do Tocantins (TO): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-maurilandia-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
