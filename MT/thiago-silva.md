@@ -11,3 +11,6 @@
 - **[2026-11-27 20:43 UTC]** Vai ficar? Fluminense e Thiago Silva definem futuro do zagueiro para 2027
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/vai-ficar-fluminense-e-thiago-silva-definem-futuro-do-zagueiro-para-2027/)_
 
+- **[2026-12-21 11:43 UTC]** Thiago Silva abre o jogo sobre desistência da aposentadoria
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/thiago-silva-abre-o-jogo-sobre-desistencia-da-aposentadoria/)_
+
