@@ -299,3 +299,6 @@
 - **[2026-12-18 00:17 UTC]** Sempre que precisar eu vou no Lula e ele vai ser muito bem recebido aqui, diz Cleitinho
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/17/sempre-que-precisar-eu-vou-no-lula-e-ele-vai-ser-muito-bem-recebido-aqui-diz-cleitinho.ghtml)_
 
+- **[2026-12-21 18:06 UTC]** Secretários estaduais de Comunicação pedem manutenção das pastas após Cleitinho sugerir extinção
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/secretarios-estaduais-de-comunicacao-pedem-manutencao-das-pastas-apos-cleitinho-sugerir-extincao.shtml)_
+
