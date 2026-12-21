@@ -320,3 +320,6 @@
 - **[2026-12-21 15:38 UTC]** Gilmar vota para impedir que ministros do STF derrubem decisões de colegas
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-vota-impedir-ministros-stf-derrubem-decisoes-colegas/)_
 
+- **[2026-12-21 19:43 UTC]** Gilmar valida critério usado por Motta para adiar CPI do Master
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-valida-criterio-usado-por-motta-para-adiar-cpi-do-master/)_
+
