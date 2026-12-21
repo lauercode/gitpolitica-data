@@ -200,3 +200,6 @@
 - **[2026-12-21 22:21 UTC]** Mendonça autoriza abertura de inquérito contra Hugo Motta no caso Master
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/21/mendonca-autoriza-abertura-de-inquerito-contra-hugo-motta-no-caso-master.ghtml)_
 
+- **[2026-12-21 20:03 UTC]** Mendonça autoriza inquérito da PF contra Hugo Motta no Caso Master
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/cartaexpressa/mendonca-autoriza-inquerito-da-pf-contra-hugo-motta-no-caso-master/)_
+
