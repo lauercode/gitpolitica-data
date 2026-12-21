@@ -365,3 +365,6 @@
 - **[2026-12-21 09:23 UTC]** Saúde planeja construção de novos complexos da Fiocruz e Inca
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/saude/audio/2026-12/saude-planeja-construcao-de-novos-complexos-da-fiocruz-e-inca)_
 
+- **[2026-12-21 11:29 UTC]** Ex-secretário de Saúde de Boa Vista e médico são alvos de operação da PF contra desvio de R$ 20 milhões
+  _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2026/12/21/ex-secretario-de-saude-de-boa-vista-medico-alvos-da-pf-desvio.ghtml)_
+
