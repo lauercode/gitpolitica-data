@@ -362,3 +362,6 @@
 - **[2026-12-21 04:00 UTC]** Saúde da mulher deve ir além da reprodução, dizem revistas científicas que pedem estudos mais amplos
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/saude-da-mulher-deve-ir-alem-da-reproducao-dizem-revistas-cientificas-que-pedem-estudos-mais-amplos.shtml)_
 
+- **[2026-12-21 09:23 UTC]** Saúde planeja construção de novos complexos da Fiocruz e Inca
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/saude/audio/2026-12/saude-planeja-construcao-de-novos-complexos-da-fiocruz-e-inca)_
+
