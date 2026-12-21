@@ -1100,3 +1100,6 @@
 - **[2026-12-19 19:46 UTC]** Alcolumbre deixa Dallagnol sem gabinete enquanto busca votos para reeleição
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/alcolumbre-deltan-dallagnol-gabinete/)_
 
+- **[2026-12-21 20:52 UTC]** Alcolumbre diz que sugeriu adiamento de marco da IA após pedido de relator no Senado
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/21/alcolumbre-diz-que-sugeriu-adiamento-de-marco-da-ia-aps-pedido-de-relator-no-senado.ghtml)_
+
