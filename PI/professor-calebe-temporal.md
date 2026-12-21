@@ -86,3 +86,6 @@
 - **[2026-12-19 22:56 UTC]** Temporal com rajadas de vento de até 112 km/h derruba árvores e deixa moradores sem luz no Rio
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/temporal-com-rajadas-de-vento-de-ate-112-kmh-derruba-arvores-e-deixa-moradores-sem-luz-no-rio.shtml)_
 
+- **[2026-12-21 11:34 UTC]** Temporal deixa um morto, derruba árvores e imóveis ficam sem luz no RJ
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/temporal-deixa-um-morto-derruba-arvores-e-imoveis-ficam-sem-luz-no-rj.shtml)_
+
