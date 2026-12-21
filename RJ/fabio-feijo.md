@@ -44,3 +44,6 @@
 - **[2026-12-21 04:02 UTC]** Previsão do tempo hoje para Feijó (AC): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-feijo-ac-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
 
+- **[2026-12-21 16:44 UTC]** ‘Capital do açaí’, Feijó comemora 88 anos com corrida, festa e mais; VEJA programação
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/21/capital-do-acai-feijo-comemora-88-anos-com-corrida-festa-e-mais-veja-programacao.ghtml)_
+
