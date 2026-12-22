@@ -29,3 +29,6 @@
 - **[2026-12-17 12:14 UTC]** De olho em 2030, Marcos Pereira tende a recusar convite de Lula para assumir ministério
   _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/17/marcos-pereira-republicanos-lula-ministerio.ghtml)_
 
+- **[2026-12-22 16:22 UTC]** Marcos Pereira diz que recusou convite para ser ministro de Lula 'por respeito ao eleitor de centro-direita'
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/22/marcos-pereira-diz-que-recusou-convite-para-ministro-de-lula-fui-convidado-mas-nao-pude-aceitar.ghtml)_
+
