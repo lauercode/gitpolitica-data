@@ -50,3 +50,6 @@
 - **[2026-10-05 16:01 UTC]** 'Roraima está acima de qualquer disputa', diz Soldado Sampaio após derrota nas Eleições 2026
   _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/eleicoes/2026/noticia/2026/10/05/roraima-esta-acima-de-qualquer-disputa-diz-soldado-sampaio-apos-derrota-nas-eleicoes-2026.ghtml)_
 
+- **[2026-12-22 14:33 UTC]** Quaest: governador de Roraima Soldado Sampaio tem 6° menor índice de aprovação do Brasil
+  _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2026/12/22/quaest-governador-interino-de-rr-soldado-sampaio-tem-6-menor-indice-de-aprovacao-do-brasil.ghtml)_
+
