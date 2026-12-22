@@ -137,3 +137,6 @@
 - **[2026-12-18 15:51 UTC]** Sindicatos protestam contra Rafael Fonteles no MEC por 'projeto privatista' na educação pública
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/sindicatos-protestam-contra-rafael-fonteles-no-mec-por-projeto-privatista-na-educacao-publica.shtml)_
 
+- **[2026-12-22 11:12 UTC]** Rafael Fonteles é o governador mais bem avaliado do Brasil, com 77% de aprovação, aponta Quaest
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/22/rafael-fonteles-avaliacao-aprovacao-quaest.ghtml)_
+
