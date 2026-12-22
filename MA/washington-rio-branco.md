@@ -410,3 +410,6 @@
 - **[2026-12-21 23:53 UTC]** Adolescente de 15 anos é morto a tiros em parada de ônibus no Segundo Distrito de Rio Branco; VÍDEO
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/21/adolescente-de-15-anos-e-morto-a-tiros-em-parada-de-onibus-no-segundo-distrito-de-rio-branco.ghtml)_
 
+- **[2026-12-21 22:55 UTC]** Com premiação que soma R$ 64 mil, concurso vai premiar fotos natalinas em Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/21/concurso-de-ornamentacao-natalina-em-rio-branco-tera-premios-de-ate-r-64-mil-entenda.ghtml)_
+
