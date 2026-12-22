@@ -401,3 +401,6 @@
 - **[2026-12-22 19:23 UTC]** Jovem é morto a tiros no Segundo Distrito de Rio Branco enquanto voltava do trabalho
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/22/jovem-e-morto-a-tiros-no-segundo-distrito-de-rio-branco-enquanto-voltava-do-trabalho.ghtml)_
 
+- **[2026-12-22 18:11 UTC]** Ação judicial questiona implosão de passarela em Rio Branco e MP pede suspensão da demolição
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/22/acao-judicial-questiona-implosao-de-passarela-em-rio-branco-e-mp-pede-suspensao-da-demolicao.ghtml)_
+
