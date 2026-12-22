@@ -557,3 +557,6 @@
 - **[2026-12-21 16:21 UTC]** Partido conservador da Espanha faz acordo com ultradireita para comandar Câmara e Senado
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/partido-conservador-da-espanha-faz-acordo-com-ultradireita-para-comandar-camara-e-senado.shtml)_
 
+- **[2026-12-22 17:02 UTC]** Quase 4.000 menores desacompanhados permanecem em Ceuta, diz governo da Espanha
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/quase-4000-menores-desacompanhados-permanecem-em-ceuta-diz-governo-da-espanha.shtml)_
+
