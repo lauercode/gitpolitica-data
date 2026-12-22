@@ -119,3 +119,6 @@
 - **[2026-12-17 23:20 UTC]** Em discurso de diplomação, Lucas Ribeiro fala em democracia, problemas da PB e parceria com Lula: 'Cumprir compromissos'
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/17/diplomacao-lucas-ribeiro-democracia-problemas-pb-lula.ghtml)_
 
+- **[2026-12-22 11:52 UTC]** Lucas Ribeiro é o sétimo governador mais bem avaliado do país, com 64% de aprovação na PB, aponta Quaest
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/22/lucas-ribeiro-e-o-setimo-governador-mais-bem-avaliado-do-pais-com-64percent-de-aprovacao-na-pb-aponta-quaest.ghtml)_
+
