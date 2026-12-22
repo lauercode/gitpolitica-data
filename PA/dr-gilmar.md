@@ -335,3 +335,6 @@
 - **[2026-12-22 15:20 UTC]** Zanin acompanha Gilmar para restringir decisões monocráticas apesar de vista de Mendonça
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/zanin-acompanha-gilmar-decisoes-monocraticas-vista-mendonca/)_
 
+- **[2026-12-22 14:30 UTC]** Voto de Gilmar contra Fux ignora decisões anteriores
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/voto-gilmar-fux-stf/)_
+
