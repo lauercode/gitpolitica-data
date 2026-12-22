@@ -242,3 +242,6 @@
 - **[2026-12-18 20:55 UTC]** Em entrega de casas em São Paulo e sem citar Tarcísio, Lula chama governador de ‘plagiador de projetos’
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/18/em-entrega-de-casas-em-sao-paulo-e-sem-citar-tarcisio-lula-chama-governador-de-plagiador-de-projetos.ghtml)_
 
+- **[2026-12-22 13:36 UTC]** Quaest: 19 governadores têm aprovação acima de 50%; Fonteles marca 77%, e Tarcísio, 65%
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/quaest-19-governadores-tem-aprovacao-acima-de-50-fonteles-marca-77-e-tarcisio-65.shtml)_
+
