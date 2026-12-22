@@ -74,3 +74,6 @@
 - **[2026-11-11 12:41 UTC]** Moraes deve manter poder após inquérito das fake news com ações sobre crime organizado no RJ e Willer
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/moraes-deve-manter-poder-apos-inquerito-das-fake-news-com-acoes-sobre-crime-organizado-no-rj-e-willer.shtml)_
 
+- **[2026-12-22 13:04 UTC]** PF mira Flávio, Willer e Loterj em operação contra lavagem de dinheiro
+  _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/pf-mira-flavio-willer-e-loterj-em-operacao-contra-lavagem-de-dinheiro)_
+
