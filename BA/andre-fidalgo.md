@@ -29,3 +29,6 @@
 - **[2026-12-21 04:15 UTC]** Previsão do tempo hoje para Campo Alegre do Fidalgo (PI): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-campo-alegre-do-fidalgo-pi-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
 
+- **[2026-12-22 04:16 UTC]** Previsão do tempo hoje para São Miguel do Fidalgo (PI): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulosidade
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-sao-miguel-do-fidalgo-pi-sol-com-chuva-de-manha-e-diminuicao-de-nuvens-a-tarde-noite-com-muita-nebulosidade.ghtml)_
+
