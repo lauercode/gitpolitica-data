@@ -14,3 +14,6 @@
 - **[2026-10-26 19:09 UTC]** 'Só se ele está se referindo à Meta', diz Celso Amorim sobre acusação de fraude de Trump contra eleição
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/10/so-se-ele-esta-se-referindo-a-meta-diz-celso-amorim-sobre-acusacao-de-fraude-de-trump-contra-eleicao.shtml)_
 
+- **[2026-12-22 03:00 UTC]** Celso Amorim diz que troca no MRE é 'renovação normal', muda estilo e ênfase, mas não deve alterar política externa
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/22/celso-amorim-diz-que-troca-no-mre-e-renovacao-normal-muda-estilo-e-enfase-mas-nao-deve-alterar-politica-externa.ghtml)_
+
