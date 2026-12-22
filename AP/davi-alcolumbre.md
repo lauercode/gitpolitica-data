@@ -1103,3 +1103,6 @@
 - **[2026-12-21 20:52 UTC]** Alcolumbre diz que sugeriu adiamento de marco da IA após pedido de relator no Senado
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/21/alcolumbre-diz-que-sugeriu-adiamento-de-marco-da-ia-aps-pedido-de-relator-no-senado.ghtml)_
 
+- **[2026-12-22 15:00 UTC]** Adesão de Michelle pode consolidar candidatura de Marinho contra Alcolumbre
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/adesao-de-michelle-pode-consolidar-candidatura-de-marinho-contra-alcolumbre/)_
+
