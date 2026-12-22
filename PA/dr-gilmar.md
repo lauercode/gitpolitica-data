@@ -326,3 +326,6 @@
 - **[2026-12-22 02:50 UTC]** Mendonça suspende julgamento sobre guerra de liminares após troca de farpas entre Fux e Gilmar
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/mendonca-suspende-julgamento-sobre-guerra-de-liminares-apos-contronto-direto-entre-fux-e-gilmar/)_
 
+- **[2026-12-22 02:27 UTC]** Fux sobe o tom contra Gilmar em caso sobre guerra de liminares: “com o indevido respeito”
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/fux-sobe-o-tom-contra-gilmar-em-caso-sobre-guerra-de-liminares-com-o-indevido-respeito/)_
+
