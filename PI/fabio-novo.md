@@ -368,3 +368,6 @@
 - **[2026-12-22 22:33 UTC]** Novo acordo é firmado entre prefeitura de Macapá e sindicatos de rodoviários, mas greve continua
   _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/noticia/2026/12/22/novo-acordo-e-firmado-entre-prefeitura-de-macapa-e-sindicatos-de-rodoviarios-mas-greve-continua.ghtml)_
 
+- **[2026-12-22 22:48 UTC]** Feriado de Natal e Ano-Novo: veja o que abre e o que fecha em Belém
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/22/feriado-de-natal-e-ano-novo-veja-o-que-abre-e-o-que-fecha-em-belem.ghtml)_
+
