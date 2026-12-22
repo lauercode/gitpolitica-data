@@ -11419,3 +11419,6 @@
 - **[2026-12-22 11:37 UTC]** PF mira Flávio Bolsonaro e o advogado Willer Tomaz em operação contra lavagem de dinheiro
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/22/pf-mira-flvio-bolsonaro-e-o-advogado-willer-tomaz-em-operao-contra-lavagem-de-dinheiro.ghtml)_
 
+- **[2026-12-22 08:28 UTC]** PF mira Flávio Bolsonaro e Willer Tomaz em operação contra lavagem de dinheiro
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/pf-mira-flavio-bolsonaro-e-willer-tomaz-em-operacao-contra-lavagem-de-dinheiro/)_
+
