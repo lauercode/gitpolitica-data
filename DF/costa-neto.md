@@ -62,3 +62,6 @@
 - **[2026-12-16 19:06 UTC]** Jantar para Motta reúne ministros do Lula 4, Costa Neto e Eduardo Cunha
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/16/jantar-para-motta-reune-ministros-do-lula-4-costa-neto-e-eduardo-cunha.ghtml)_
 
+- **[2026-12-22 00:16 UTC]** Nova força da direita amplia pressão sobre grupo de Costa Neto dentro do PL
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/nova-forca-da-direita-amplia-pressao-sobre-grupo-de-costa-neto-dentro-do-pl/)_
+
