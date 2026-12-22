@@ -140,3 +140,6 @@
 - **[2026-12-22 11:12 UTC]** Rafael Fonteles é o governador mais bem avaliado do Brasil, com 77% de aprovação, aponta Quaest
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/22/rafael-fonteles-avaliacao-aprovacao-quaest.ghtml)_
 
+- **[2026-12-22 09:09 UTC]** Rafael Fonteles, do Piauí, é o governador mais popular do Brasil, aponta Quaest; veja o ranking
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/rafael-fonteles-do-piaui-e-o-governador-mais-popular-do-brasil-aponta-quaest-veja-o-ranking/)_
+
