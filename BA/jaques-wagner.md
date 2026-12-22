@@ -110,3 +110,6 @@
 - **[2026-12-15 11:28 UTC]** PF decide adiar depoimento de Vorcaro em investigação sobre Jaques Wagner
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/pf-decide-adiar-depoimento-de-vorcaro-em-investigacao-sobre-jaques-wagner/)_
 
+- **[2026-12-22 14:22 UTC]** Jaques Wagner vê 'momento de ciúme' em fala de Haddad sobre PT do Nordeste
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/jaques-wagner-ve-momento-de-ciume-em-fala-de-haddad-sobre-pt-do-nordeste.shtml)_
+
