@@ -11440,3 +11440,6 @@
 - **[2026-12-22 10:43 UTC]** Entenda as conexões de Flávio Bolsonaro e Willer Tomaz, investigados pela PF
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/entenda-as-conexoes-de-flavio-bolsonaro-e-willer-tomaz-investigados-pela-pf.shtml)_
 
+- **[2026-12-22 15:12 UTC]** Os elos entre Flávio Bolsonaro e Willer Tomaz, alvos de operação da PF sobre lavagem de dinheiro
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/c6800rk1d9e2o?at_medium=RSS&at_campaign=rss)_
+
