@@ -365,3 +365,6 @@
 - **[2026-12-22 17:57 UTC]** Abandone as metas para o Ano-Novo e faça um Plano de Contentamento
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/socorro-acioli/2026/12/abandone-as-metas-para-o-ano-novo-e-faca-um-plano-de-contentamento.shtml)_
 
+- **[2026-12-22 22:33 UTC]** Novo acordo é firmado entre prefeitura de Macapá e sindicatos de rodoviários, mas greve continua
+  _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/noticia/2026/12/22/novo-acordo-e-firmado-entre-prefeitura-de-macapa-e-sindicatos-de-rodoviarios-mas-greve-continua.ghtml)_
+
