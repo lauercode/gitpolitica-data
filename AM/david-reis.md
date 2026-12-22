@@ -11,3 +11,6 @@
 - **[2026-12-14 21:49 UTC]** Presidente da Câmara de Manaus, David Reis assume prefeitura durante viagem de Renato Junior
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/14/presidente-da-camara-de-manaus-david-reis-assume-prefeitura-durante-viagem-de-renato-junior.ghtml)_
 
+- **[2026-12-22 23:14 UTC]** Colunista social David Reis morre em Manaus
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/22/colunista-social-david-reis-morre-em-manaus-nesta-terca-feira.ghtml)_
+
