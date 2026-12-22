@@ -3017,3 +3017,6 @@
 - **[2026-12-22 14:36 UTC]** Presidente do Republicanos diz recusar convite de Lula em respeito a eleitor de centro-direita
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/presidente-do-republicanos-diz-recusar-convite-de-lula-em-respeito-a-eleitor-de-centro-direita.shtml)_
 
+- **[2026-12-22 10:30 UTC]** Lula convida vice-presidente da Argentina para a posse em vez de Milei
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-convida-vice-presidente-da-argentina-para-a-posse-em-vez-de-milei.shtml)_
+
