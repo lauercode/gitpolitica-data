@@ -323,3 +323,6 @@
 - **[2026-12-21 19:43 UTC]** Gilmar valida critério usado por Motta para adiar CPI do Master
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-valida-criterio-usado-por-motta-para-adiar-cpi-do-master/)_
 
+- **[2026-12-22 02:50 UTC]** Mendonça suspende julgamento sobre guerra de liminares após troca de farpas entre Fux e Gilmar
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/mendonca-suspende-julgamento-sobre-guerra-de-liminares-apos-contronto-direto-entre-fux-e-gilmar/)_
+
