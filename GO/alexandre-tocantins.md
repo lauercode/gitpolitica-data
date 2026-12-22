@@ -1202,3 +1202,6 @@
 - **[2026-12-22 04:07 UTC]** Previsão do tempo hoje para Lagoa do Tocantins (TO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-lagoa-do-tocantins-to-sol-com-chuva-de-manha-e-diminuicao-de-nuvens-a-tarde-noite-com-muita-nebulosidade.ghtml)_
 
+- **[2026-12-22 17:45 UTC]** TRF1 vê 'risco irreversível' e suspende licença para explosão de rochas do Pedral do Lourenção no rio Tocantins, no Pará
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/22/trf1-ve-risco-irreversivel-e-suspende-licenca-para-explosao-de-rochas-no-pedral-do-lourencao-no-rio-tocantins-no-para.ghtml)_
+
