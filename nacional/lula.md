@@ -3026,3 +3026,6 @@
 - **[2026-12-22 16:15 UTC]** Presidente do Republicanos recusa convite de Lula e diz que não se move por pressões, mas por respeito ao eleitor
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/22/presidente-do-republicanos-confirma-recusa-a-lula-e-diz-que-no-se-move-por-presses.ghtml)_
 
+- **[2026-12-22 14:34 UTC]** Presidente do partido de Tarcísio diz ter recusado convite de Lula para ser ministro
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/presidente-do-partido-de-tarcisio-diz-ter-recusado-convite-de-lula-para-ser-ministro/)_
+
