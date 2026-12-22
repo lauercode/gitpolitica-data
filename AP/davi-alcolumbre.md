@@ -1106,3 +1106,6 @@
 - **[2026-12-22 15:00 UTC]** Adesão de Michelle pode consolidar candidatura de Marinho contra Alcolumbre
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/adesao-de-michelle-pode-consolidar-candidatura-de-marinho-contra-alcolumbre/)_
 
+- **[2026-12-22 23:50 UTC]** O que Lula ganha e perde se Alcolumbre continuar no comando do Senado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/o-que-lula-ganha-e-perde-se-alcolumbre-continuar-no-comando-do-senado/)_
+
