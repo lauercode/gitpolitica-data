@@ -11425,3 +11425,6 @@
 - **[2026-12-22 13:04 UTC]** PF mira Flávio, Willer e Loterj em operação contra lavagem de dinheiro
   _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/pf-mira-flavio-willer-e-loterj-em-operacao-contra-lavagem-de-dinheiro)_
 
+- **[2026-12-22 15:53 UTC]** Advogado do Paraná é alvo de operação contra lavagem de dinheiro que também investiga escritório de Flávio Bolsonaro
+  _fonte: [G1 - Política:](https://g1.globo.com/pr/parana/noticia/2026/12/22/operacao-lavagem-dinheiro-parana.ghtml)_
+
