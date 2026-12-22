@@ -11428,3 +11428,6 @@
 - **[2026-12-22 15:53 UTC]** Advogado do Paraná é alvo de operação contra lavagem de dinheiro que também investiga escritório de Flávio Bolsonaro
   _fonte: [G1 - Política:](https://g1.globo.com/pr/parana/noticia/2026/12/22/operacao-lavagem-dinheiro-parana.ghtml)_
 
+- **[2026-12-22 13:25 UTC]** O que liga Flávio Bolsonaro a Willer Tomaz, segundo as investigações até o momento
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/22/flavio-bolsonaro-willer-tomaz-investigacoes.ghtml)_
+
