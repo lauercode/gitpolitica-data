@@ -125,3 +125,6 @@
 - **[2026-12-22 10:00 UTC]** Nenhuma praia de Pernambuco esteve o ano todo própria para banho
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/nenhuma-praia-de-pernambuco-esteve-o-ano-todo-propria-para-banho.shtml)_
 
+- **[2026-12-22 09:42 UTC]** Turista de São Paulo morre após se afogar em Fernando de Noronha, em Pernambuco
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/turista-de-sao-paulo-morre-apos-se-afogar-em-fernando-de-noronha-em-pernambuco.shtml)_
+
