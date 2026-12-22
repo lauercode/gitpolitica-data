@@ -392,3 +392,6 @@
 - **[2026-12-22 04:02 UTC]** Previsão do tempo hoje para Rio Branco (AC): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-rio-branco-ac-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-21 23:53 UTC]** Adolescente de 15 anos é morto a tiros em parada de ônibus no Segundo Distrito de Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/21/adolescente-de-15-anos-e-morto-a-tiros-em-parada-de-onibus-no-segundo-distrito-de-rio-branco.ghtml)_
+
