@@ -47,3 +47,6 @@
 - **[2026-12-19 16:23 UTC]** Carlos Alberto de Nóbrega diz que faltou diálogo com SBT no fim de 'A Praça É Nossa'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/carlos-alberto-de-nobrega-diz-que-faltou-dialogo-com-sbt-no-fim-de-a-praca-e-nossa.shtml)_
 
+- **[2026-12-22 11:15 UTC]** SBT terá Carlos Alberto de Nóbrega como conselheiro após fim de 'A Praça É Nossa'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/sbt-tera-carlos-alberto-de-nobrega-como-conselheiro-apos-fim-de-a-praca-e-nossa.shtml)_
+
