@@ -11443,3 +11443,6 @@
 - **[2026-12-22 15:12 UTC]** Os elos entre Flávio Bolsonaro e Willer Tomaz, alvos de operação da PF sobre lavagem de dinheiro
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/c6800rk1d9e2o?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-22 16:22 UTC]** Entenda a investigação contra Flávio Bolsonaro e o advogado Willer Tomaz
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/crgqq830yglqo?at_medium=RSS&at_campaign=rss)_
+
