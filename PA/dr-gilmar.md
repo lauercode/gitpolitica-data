@@ -332,3 +332,6 @@
 - **[2026-12-22 08:00 UTC]** Gilmar e Fux divergem sobre poderes no Supremo
   _fonte: [Valor Econômico](https://valor.globo.com/impresso/noticia/2026/12/22/gilmar-e-fux-divergem-sobre-poderes-no-supremo.ghtml)_
 
+- **[2026-12-22 15:20 UTC]** Zanin acompanha Gilmar para restringir decisões monocráticas apesar de vista de Mendonça
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/zanin-acompanha-gilmar-decisoes-monocraticas-vista-mendonca/)_
+
