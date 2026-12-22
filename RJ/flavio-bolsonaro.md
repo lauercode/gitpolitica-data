@@ -11455,3 +11455,6 @@
 - **[2026-12-22 21:38 UTC]** Líder da oposição critica seletividade da Justiça após operação da PF contra Flávio Bolsonaro
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lider-da-oposicao-critica-seletividade-da-justica-apos-operacao-da-pf-contra-flavio-bolsonaro/)_
 
+- **[2026-12-22 20:06 UTC]** Flávio Bolsonaro deverá manter foro privilegiado em processos no STF mesmo após fim do mandato, dizem juristas
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/ck5yyj34wl58o?at_medium=RSS&at_campaign=rss)_
+
