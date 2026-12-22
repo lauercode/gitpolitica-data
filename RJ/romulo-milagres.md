@@ -83,3 +83,6 @@
 - **[2026-12-21 13:08 UTC]** Prefeitura de São Miguel dos Milagres demite servidor contratado suspeito de agredir duas mulheres
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/21/prefeitura-de-sao-miguel-dos-milagres-demite-servidor-contratado-suspeito-de-agredir-duas-mulheres.ghtml)_
 
+- **[2026-12-22 04:15 UTC]** Previsão do tempo hoje para Santo Antônio dos Milagres (PI): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-santo-antonio-dos-milagres-pi-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml)_
+
