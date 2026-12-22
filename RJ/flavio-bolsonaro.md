@@ -11449,3 +11449,6 @@
 - **[2026-12-22 19:22 UTC]** TSE aceita abrir investigação contra Lula e Alckmin após pedido de Flávio sobre medidas eleitoreiras
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tse-aceita-abrir-investigacao-contra-lula-e-alckmin-apos-pedido-de-flavio-sobre-medidas-eleitoreiras.shtml)_
 
+- **[2026-12-22 23:52 UTC]** TSE admite ação de Flávio contra Lula e Alckmin por uso eleitoral de benefícios sociais
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/tse-admite-acao-de-flavio-contra-lula-e-alckmin-por-uso-eleitoral-de-beneficios-sociais/)_
+
