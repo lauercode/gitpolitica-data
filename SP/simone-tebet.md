@@ -53,3 +53,6 @@
 - **[2026-12-12 20:30 UTC]** Marina e Tebet sem ministérios?
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/marina-e-tebet-sem-ministerios.shtml)_
 
+- **[2026-12-22 17:42 UTC]** Tebet e Marina na Consolação?
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/tebet-e-marina-na-consolacao.shtml)_
+
