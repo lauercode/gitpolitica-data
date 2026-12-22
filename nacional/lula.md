@@ -3011,3 +3011,6 @@
 - **[2026-12-22 08:52 UTC]** Presidente do Corinthians defende a Lula indicação de Carvalho para Ministério da Justiça
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/presidente-do-corinthians-defende-a-lula-indicacao-de-carvalho-para-ministerio-da-justica.shtml)_
 
+- **[2026-12-22 12:04 UTC]** Lula esnoba Milei e convida vice desafeta do presidente argentino para posse, diz portal
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/mundo/lula-esnoba-milei-convida-vice-desafeta-presidente-argentino-posse-diz-portal/)_
+
