@@ -11458,3 +11458,6 @@
 - **[2026-12-22 20:06 UTC]** Flávio Bolsonaro deverá manter foro privilegiado em processos no STF mesmo após fim do mandato, dizem juristas
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/ck5yyj34wl58o?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-22 21:28 UTC]** Entenda a investigação contra Flávio e advogado Willer Tomaz
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/crgqq830yglqo?at_medium=RSS&at_campaign=rss)_
+
