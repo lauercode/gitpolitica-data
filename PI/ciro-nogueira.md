@@ -92,3 +92,6 @@
 - **[2026-12-18 22:27 UTC]** Ciro Nogueira deve deixar secretaria de Teresina 11 dias após nomeação, diz Silvio Mendes
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/18/ciro-nogueira-secretaria-de-teresina.ghtml)_
 
+- **[2026-12-22 11:54 UTC]** Ciro Nogueira deixa Secretaria de Articulação Institucional de Teresina após 11 dias no cargo
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/22/ciro-nogueira-deixa-secretaria-em-teresina.ghtml)_
+
