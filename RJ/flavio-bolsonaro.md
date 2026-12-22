@@ -11416,3 +11416,6 @@
 - **[2026-12-22 11:18 UTC]** Flávio Bolsonaro é alvo da PF por suspeita de lavagem de dinheiro no setor de apostas
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-alvo-pf-suspeita-lavagem-dinheiro-setor-apostas/)_
 
+- **[2026-12-22 11:37 UTC]** PF mira Flávio Bolsonaro e o advogado Willer Tomaz em operação contra lavagem de dinheiro
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/22/pf-mira-flvio-bolsonaro-e-o-advogado-willer-tomaz-em-operao-contra-lavagem-de-dinheiro.ghtml)_
+
