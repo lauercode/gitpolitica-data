@@ -11431,3 +11431,6 @@
 - **[2026-12-22 13:25 UTC]** O que liga Flávio Bolsonaro a Willer Tomaz, segundo as investigações até o momento
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/22/flavio-bolsonaro-willer-tomaz-investigacoes.ghtml)_
 
+- **[2026-12-22 12:14 UTC]** Quem é Willer Tomaz, advogado ligado a empresas alvo da PF em operação que também atinge escritório de Flávio Bolsonaro
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/22/quem-e-willer-tomaz-advogado-alvo-operacao-pf.ghtml)_
+
