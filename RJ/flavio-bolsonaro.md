@@ -11407,3 +11407,6 @@
 - **[2026-12-21 16:19 UTC]** Lula deve excluir Bolsonaro e condenados pelos atos golpistas do indulto de Natal
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/21/lula-deve-excluir-bolsonaro-e-condenados-pelos-atos-golpistas-do-indulto-de-natal.ghtml)_
 
+- **[2026-12-22 10:45 UTC]** PF mira Willer Tomaz e escritório de Flávio Bolsonaro em operação contra lavagem de dinheiro
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/22/pf-faz-operacao-contra-esquema-de-lavagem-de-dinheiro-que-envolve-empresas-e-plataformas-de-apostas.ghtml)_
+
