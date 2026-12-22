@@ -113,3 +113,6 @@
 - **[2026-12-22 14:22 UTC]** Jaques Wagner vê 'momento de ciúme' em fala de Haddad sobre PT do Nordeste
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/jaques-wagner-ve-momento-de-ciume-em-fala-de-haddad-sobre-pt-do-nordeste.shtml)_
 
+- **[2026-12-22 15:11 UTC]** ‘Ciúme’ e ‘infeliz’: Jaques Wagner e Jerônimo Rodrigues reagem a declaração de Haddad sobre 2018
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/ciume-e-infeliz-jaques-wagner-e-jeronimo-rodrigues-reagem-a-declaracao-de-haddad-sobre-2018/)_
+
