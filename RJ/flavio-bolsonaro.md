@@ -11410,3 +11410,6 @@
 - **[2026-12-22 10:45 UTC]** PF mira Willer Tomaz e escritório de Flávio Bolsonaro em operação contra lavagem de dinheiro
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/22/pf-faz-operacao-contra-esquema-de-lavagem-de-dinheiro-que-envolve-empresas-e-plataformas-de-apostas.ghtml)_
 
+- **[2026-12-22 08:00 UTC]** PF faz buscas em operação contra Flávio Bolsonaro e Willer Tomaz
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/pf-faz-buscas-em-operacao-contra-flavio-bolsonaro-e-willer-tomaz.shtml)_
+
