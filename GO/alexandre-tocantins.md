@@ -1205,3 +1205,6 @@
 - **[2026-12-22 17:45 UTC]** TRF1 vê 'risco irreversível' e suspende licença para explosão de rochas do Pedral do Lourenção no rio Tocantins, no Pará
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/22/trf1-ve-risco-irreversivel-e-suspende-licenca-para-explosao-de-rochas-no-pedral-do-lourencao-no-rio-tocantins-no-para.ghtml)_
 
+- **[2026-12-22 17:12 UTC]** Justiça nega pedidos de delegado afastado por suspeita de violência doméstica para voltar ao cargo no Tocantins
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/22/delegado-afastado-por-caso-de-violencia-domestica-tenta-reverter-decisao-na-justica.ghtml)_
+
