@@ -272,3 +272,6 @@
 - **[2026-12-19 00:48 UTC]** MPE pede inelegibilidade de Wilson Lima e Roberto Cidade por suspeita de uso do IPVA para beneficiar candidaturas
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/18/mpe-pede-inelegibilidade-de-wilson-lima-e-roberto-cidade-por-suspeita-de-uso-do-ipva-para-beneficiar-candidaturas.ghtml)_
 
+- **[2026-12-22 10:30 UTC]** Quaest: Roberto Cidade tem o pior índice de aprovação entre governadores do Brasil
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/22/quaest-roberto-cidade-tem-o-pior-indice-de-aprovacao-entre-governadores-do-brasil.ghtml)_
+
