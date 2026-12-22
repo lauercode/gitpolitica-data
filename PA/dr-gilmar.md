@@ -329,3 +329,6 @@
 - **[2026-12-22 02:27 UTC]** Fux sobe o tom contra Gilmar em caso sobre guerra de liminares: “com o indevido respeito”
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/fux-sobe-o-tom-contra-gilmar-em-caso-sobre-guerra-de-liminares-com-o-indevido-respeito/)_
 
+- **[2026-12-22 08:00 UTC]** Gilmar e Fux divergem sobre poderes no Supremo
+  _fonte: [Valor Econômico](https://valor.globo.com/impresso/noticia/2026/12/22/gilmar-e-fux-divergem-sobre-poderes-no-supremo.ghtml)_
+
