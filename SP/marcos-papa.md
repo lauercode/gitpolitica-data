@@ -50,3 +50,6 @@
 - **[2026-12-11 09:39 UTC]** Papa incentiva católicos a denunciarem suspeitas de abuso sexual
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/papa-incentiva-catolicos-denunciarem-suspeitas-de-abuso-sexual)_
 
+- **[2026-12-22 08:52 UTC]** Papa nomeia cardeal Sérgio da Rocha arcebispo metropolitano de São Paulo
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/papa-nomeia-cardeal-sergio-da-rocha-arcebispo-metropolitano-de-sao-paulo.shtml)_
+
