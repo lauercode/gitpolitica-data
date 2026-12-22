@@ -14,3 +14,6 @@
 - **[2026-11-09 23:22 UTC]** Presidente da Assembleia assume governo de Rondônia durante viagem de Marcos Rocha
   _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/11/09/presidente-da-assembleia-assume-governo-de-rondonia-durante-viagem-de-marcos-rocha.ghtml)_
 
+- **[2026-12-22 13:14 UTC]** Pesquisa Quaest: Coronel Marcos Rocha tem o segundo pior índice de aprovação do Brasil
+  _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/22/pesquisa-quaest-coronel-marcos-rocha-aprovacao.ghtml)_
+
