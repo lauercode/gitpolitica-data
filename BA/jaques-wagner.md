@@ -116,3 +116,6 @@
 - **[2026-12-22 15:11 UTC]** ‘Ciúme’ e ‘infeliz’: Jaques Wagner e Jerônimo Rodrigues reagem a declaração de Haddad sobre 2018
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/ciume-e-infeliz-jaques-wagner-e-jeronimo-rodrigues-reagem-a-declaracao-de-haddad-sobre-2018/)_
 
+- **[2026-12-22 20:37 UTC]** Jaques Wagner reage à crítica de Haddad ao PT do Nordeste: “Momento de ciúme”
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/jaques-wagner-reage-a-critica-de-haddad-ao-pt-do-nordeste-momento-de-ciumes/)_
+
