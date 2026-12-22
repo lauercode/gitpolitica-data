@@ -29,3 +29,6 @@
 - **[2026-12-22 05:25 UTC]** Previsão do tempo hoje para São José do Norte (RS): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-sao-jose-do-norte-rs-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
 
+- **[2026-12-22 05:25 UTC]** Previsão do tempo hoje para São José do Norte (RS): Sol e muitas nuvens de manhã e chuva forte à tarde; noite com pancadas de chuva
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-sao-jose-do-norte-rs-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
