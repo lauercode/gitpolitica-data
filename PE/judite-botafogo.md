@@ -161,3 +161,6 @@
 - **[2026-12-19 14:40 UTC]** Botafogo define termos para possível venda de Vitinho, alvo de gigante mineiro
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/botafogo-define-termos-para-possivel-venda-de-vitinho-alvo-de-gigante-mineiro/)_
 
+- **[2026-12-22 14:40 UTC]** Botafogo encaminha contratação de Paulo Pezzolano para a temporada 2027
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/botafogo-encaminha-contratacao-de-paulo-pezzolano-para-a-temporada-2027/)_
+
