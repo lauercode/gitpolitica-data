@@ -3023,3 +3023,6 @@
 - **[2026-12-22 18:03 UTC]** Após crítica de Tarcísio, presidente do Republicanos nega convite para ministério de Lula
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/apos-critica-tarcisio-republicanos-nega-convite-ministerio-lula/)_
 
+- **[2026-12-22 16:15 UTC]** Presidente do Republicanos recusa convite de Lula e diz que não se move por pressões, mas por respeito ao eleitor
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/22/presidente-do-republicanos-confirma-recusa-a-lula-e-diz-que-no-se-move-por-presses.ghtml)_
+
