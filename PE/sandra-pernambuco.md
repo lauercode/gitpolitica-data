@@ -122,3 +122,6 @@
 - **[2026-12-21 16:22 UTC]** Justiça dá 15 dias para proprietário remover muro na praia de Maracaípe, em Pernambuco
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/justica-da-15-dias-para-proprietario-remover-muro-na-praia-de-maracaipe-em-pernambuco.shtml)_
 
+- **[2026-12-22 10:00 UTC]** Nenhuma praia de Pernambuco esteve o ano todo própria para banho
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/nenhuma-praia-de-pernambuco-esteve-o-ano-todo-propria-para-banho.shtml)_
+
