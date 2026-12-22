@@ -1169,3 +1169,6 @@
 - **[2026-12-22 04:09 UTC]** Previsão do tempo hoje para São Bento do Tocantins (TO): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-sao-bento-do-tocantins-to-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-22 04:08 UTC]** Previsão do tempo hoje para São Salvador do Tocantins (TO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-sao-salvador-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
