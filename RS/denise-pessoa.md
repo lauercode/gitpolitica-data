@@ -8,3 +8,6 @@
 - **[2026-10-05 01:33 UTC]** Eleições 2026: Denise Pessôa (PT) é eleita deputada federal pelo Rio Grande do Sul
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/eleicoes/2026/noticia/2026/10/04/eleicoes-2026-denise-pessoa-pt-e-eleita-deputada-federal-pelo-rio-grande-do-sul.ghtml)_
 
+- **[2026-12-22 16:02 UTC]** Trabuco levará a Lula nomes de Santoro e Pessôa para equipe na Fazenda
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trabuco-levara-a-lula-nomes-de-santoro-e-pessoa-para-equipe-na-fazenda.shtml)_
+
