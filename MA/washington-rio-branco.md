@@ -389,3 +389,6 @@
 - **[2026-12-21 22:55 UTC]** Concurso de ornamentação natalina em Rio Branco terá prêmios de até R$ 64 mil; entenda
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/21/concurso-de-ornamentacao-natalina-em-rio-branco-tera-premios-de-ate-r-64-mil-entenda.ghtml)_
 
+- **[2026-12-22 04:02 UTC]** Previsão do tempo hoje para Rio Branco (AC): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-rio-branco-ac-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
