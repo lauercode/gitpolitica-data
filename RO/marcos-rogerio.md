@@ -169,3 +169,6 @@
 - **[2026-12-21 18:38 UTC]** Marcos Rogério confirma primeira-dama para a Secretaria de Assistência Social em Rondônia
   _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/21/marcos-rogerio-confirma-primeira-dama-para-a-secretaria-de-assistencia-social-em-rondonia.ghtml)_
 
+- **[2026-12-22 15:30 UTC]** Marcos Rogério, PL, anuncia nomes que vão compor secretariado em Rondônia a partir de 2027
+  _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/22/marcos-rogerio-anuncia-secretariado.ghtml)_
+
