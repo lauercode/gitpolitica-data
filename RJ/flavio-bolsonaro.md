@@ -11452,3 +11452,6 @@
 - **[2026-12-22 23:52 UTC]** TSE admite ação de Flávio contra Lula e Alckmin por uso eleitoral de benefícios sociais
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/tse-admite-acao-de-flavio-contra-lula-e-alckmin-por-uso-eleitoral-de-beneficios-sociais/)_
 
+- **[2026-12-22 21:38 UTC]** Líder da oposição critica seletividade da Justiça após operação da PF contra Flávio Bolsonaro
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lider-da-oposicao-critica-seletividade-da-justica-apos-operacao-da-pf-contra-flavio-bolsonaro/)_
+
