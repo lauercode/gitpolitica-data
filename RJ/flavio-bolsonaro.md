@@ -11446,3 +11446,6 @@
 - **[2026-12-22 16:22 UTC]** Entenda a investigação contra Flávio Bolsonaro e o advogado Willer Tomaz
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/crgqq830yglqo?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-22 19:22 UTC]** TSE aceita abrir investigação contra Lula e Alckmin após pedido de Flávio sobre medidas eleitoreiras
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tse-aceita-abrir-investigacao-contra-lula-e-alckmin-apos-pedido-de-flavio-sobre-medidas-eleitoreiras.shtml)_
+
