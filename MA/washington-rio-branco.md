@@ -407,3 +407,6 @@
 - **[2026-12-22 16:59 UTC]** Ataque a tiros deixa dois feridos no Segundo Distrito de Rio Branco; VÍDEO
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/22/ataque-a-tiros-deixa-feridos-no-segundo-distrito-de-rio-branco.ghtml)_
 
+- **[2026-12-21 23:53 UTC]** Adolescente de 15 anos é morto a tiros em parada de ônibus no Segundo Distrito de Rio Branco; VÍDEO
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/21/adolescente-de-15-anos-e-morto-a-tiros-em-parada-de-onibus-no-segundo-distrito-de-rio-branco.ghtml)_
+
