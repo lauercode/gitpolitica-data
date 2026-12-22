@@ -395,3 +395,6 @@
 - **[2026-12-21 23:53 UTC]** Adolescente de 15 anos é morto a tiros em parada de ônibus no Segundo Distrito de Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/21/adolescente-de-15-anos-e-morto-a-tiros-em-parada-de-onibus-no-segundo-distrito-de-rio-branco.ghtml)_
 
+- **[2026-12-22 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Ivaí (PR): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-rio-branco-do-ivai-pr-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
+
