@@ -35,3 +35,6 @@
 - **[2026-12-15 17:03 UTC]** Ex-presidentes da OAB e movimentos sociais defendem Marco Aurélio, do Prerrogativas, para o Ministério da Justiça
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/ex-presidentes-da-oab-e-movimentos-sociais-defendem-marco-aurelio-do-prerrogativas-para-o-ministerio-da-justica.shtml)_
 
+- **[2026-12-21 23:41 UTC]** Marco Aurélio de Carvalho concentra 93,7% das menções sobre disputa pelo Ministério da Justiça
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/marco-aurelio-de-carvalho-concentra-937-das-mencoes-sobre-disputa-pelo-ministerio-da-justica.shtml)_
+
