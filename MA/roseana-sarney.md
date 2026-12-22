@@ -38,3 +38,6 @@
 - **[2026-12-20 14:41 UTC]** Vc viu? Suspeitas de fraude na folha de servidores estaduais, nova internação de Sarney, morte de vereador e outras notícias da semana no g1 MA
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/20/vc-viu-suspeitas-de-fraude-na-folha-de-servidores-estaduais-nova-internacao-de-sarney-morte-de-vereador-e-outras-noticias-da-semana-no-g1-ma.ghtml)_
 
+- **[2026-12-22 23:51 UTC]** Internado em São Paulo, José Sarney está 'bem melhor', diz Roseana Sarney
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/22/internado-em-sao-paulo-jose-sarney-esta-bem-melhor-diz-roseana-sarney.ghtml)_
+
