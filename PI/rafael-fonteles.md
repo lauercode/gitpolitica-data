@@ -146,3 +146,6 @@
 - **[2026-12-22 13:36 UTC]** Quaest: 19 governadores têm aprovação acima de 50%; Fonteles marca 77%, e Tarcísio, 65%
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/quaest-19-governadores-tem-aprovacao-acima-de-50-fonteles-marca-77-e-tarcisio-65.shtml)_
 
+- **[2026-12-22 13:04 UTC]** Quaest: Rafael Fonteles lidera ranking de aprovação de governadores
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/22/quaest-rafael-fonteles-lidera-ranking-de-aprovacao-de-governadores.ghtml)_
+
