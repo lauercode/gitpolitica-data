@@ -188,3 +188,6 @@
 - **[2026-12-22 05:25 UTC]** Previsão do tempo hoje para Sertão (RS): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-sertao-rs-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-22 10:02 UTC]** Operação prende sete pessoas suspeitas de integrar facção que busca domínio de região no Sertão da Paraíba
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/22/operacao-prende-sete-pessoas-suspeitas-de-integrar-faccao-que-busca-dominio-de-regiao-no-sertao-da-paraiba.ghtml)_
+
