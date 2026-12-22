@@ -11437,3 +11437,6 @@
 - **[2026-12-22 11:32 UTC]** Flávio Bolsonaro quase indicou novo presidente da Cedae
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/flavio-bolsonaro-quase-indicou-novo-presidente-da-cedae.shtml)_
 
+- **[2026-12-22 10:43 UTC]** Entenda as conexões de Flávio Bolsonaro e Willer Tomaz, investigados pela PF
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/entenda-as-conexoes-de-flavio-bolsonaro-e-willer-tomaz-investigados-pela-pf.shtml)_
+
