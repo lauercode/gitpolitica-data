@@ -101,3 +101,6 @@
 - **[2026-11-04 15:17 UTC]** Marido de Mailza Assis é escolhido para coordenar transição governamental no Acre
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/11/04/marido-de-mailza-assis-e-escolhido-para-coordenar-transicao-governamental-no-acre.ghtml)_
 
+- **[2026-12-22 13:41 UTC]** Mailza Assis é a 10ª governadora mais bem avaliada do Brasil, aponta Quaest
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/22/mailza-assis-e-a-10a-governadora-mais-bem-avaliada-do-brasil-aponta-quaest.ghtml)_
+
