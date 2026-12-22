@@ -404,3 +404,6 @@
 - **[2026-12-22 18:11 UTC]** Ação judicial questiona implosão de passarela em Rio Branco e MP pede suspensão da demolição
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/22/acao-judicial-questiona-implosao-de-passarela-em-rio-branco-e-mp-pede-suspensao-da-demolicao.ghtml)_
 
+- **[2026-12-22 16:59 UTC]** Ataque a tiros deixa dois feridos no Segundo Distrito de Rio Branco; VÍDEO
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/22/ataque-a-tiros-deixa-feridos-no-segundo-distrito-de-rio-branco.ghtml)_
+
