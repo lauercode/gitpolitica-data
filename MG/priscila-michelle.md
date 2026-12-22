@@ -155,3 +155,6 @@
 - **[2026-12-19 11:26 UTC]** Bolsonaro pede a Moares para receber família de Michelle e Jair Renan na ceia de Natal
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/justica/bolsonaro-pede-a-moares-para-receber-familia-de-michelle-e-jair-renan-na-ceia-de-natal/)_
 
+- **[2026-12-22 15:00 UTC]** Adesão de Michelle pode consolidar candidatura de Marinho contra Alcolumbre
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/adesao-de-michelle-pode-consolidar-candidatura-de-marinho-contra-alcolumbre/)_
+
