@@ -371,3 +371,6 @@
 - **[2026-12-22 09:00 UTC]** Médico usava instituto como 'ponte' em esquema alvo da PF por desvio de R$ 20 milhões na Saúde de Boa Vista
   _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2026/12/22/medico-usava-instituto-como-ponte-em-esquema-alvo-da-pf-por-desvio-de-r-20-milhoes-na-saude-de-boa-vista.ghtml)_
 
+- **[2026-12-22 18:09 UTC]** Acre recebe 50 doses de imunizantes contra mpox do Ministério da Saúde
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/22/acre-recebe-50-doses-de-imunizantes-contra-mpox-do-ministerio-da-saude.ghtml)_
+
