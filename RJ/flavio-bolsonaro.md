@@ -11413,3 +11413,6 @@
 - **[2026-12-22 08:00 UTC]** PF faz buscas em operação contra Flávio Bolsonaro e Willer Tomaz
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/pf-faz-buscas-em-operacao-contra-flavio-bolsonaro-e-willer-tomaz.shtml)_
 
+- **[2026-12-22 11:18 UTC]** Flávio Bolsonaro é alvo da PF por suspeita de lavagem de dinheiro no setor de apostas
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-alvo-pf-suspeita-lavagem-dinheiro-setor-apostas/)_
+
