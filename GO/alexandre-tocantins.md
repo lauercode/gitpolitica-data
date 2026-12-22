@@ -1190,3 +1190,6 @@
 - **[2026-12-22 04:09 UTC]** Previsão do tempo hoje para Santa Rosa do Tocantins (TO): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-santa-rosa-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-22 04:08 UTC]** Previsão do tempo hoje para Pindorama do Tocantins (TO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-pindorama-do-tocantins-to-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
+
