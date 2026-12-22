@@ -482,3 +482,6 @@
 - **[2026-12-21 18:05 UTC]** Presidente do MDB confirma Renan, Jader Filho e Isnaldo Bulhões como ministros do Lula 4
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/21/presidente-do-mdb-confirma-renan-jader-filho-e-isnaldo-bulhoes-como-ministros-no-lula-4.ghtml)_
 
+- **[2026-12-21 22:11 UTC]** Renan pede cassação de Lira por uso de cota para negros, e ex-presidente da Câmara diz que tentativa é ridícula
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/renan-pede-cassacao-de-lira-por-uso-de-cota-para-negros-e-ex-presidente-da-camara-diz-que-tentativa-e-ridicula.shtml)_
+
