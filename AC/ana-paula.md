@@ -44,3 +44,6 @@
 - **[2026-11-11 16:34 UTC]** Milena Moreira diz sofrer ataques racistas de fãs de Ana Paula Renault
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/11/milena-moreira-diz-sofrer-ataques-racistas-de-fas-de-ana-paula-renault.shtml)_
 
+- **[2026-12-22 14:21 UTC]** Globo cancela programa de Ana Paula Renault, que deixa de ter contrato com emissora
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/globo-cancela-programa-de-ana-paula-renault-que-deixa-de-ter-contrato-com-emissora.shtml)_
+
