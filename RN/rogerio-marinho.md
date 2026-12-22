@@ -181,3 +181,6 @@
 - **[2026-12-17 23:09 UTC]** Michelle Bolsonaro declara apoio a Rogério Marinho para presidência do Senado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/michelle-bolsonaro-declara-apoio-a-rogerio-marinho-para-presidencia-do-senado/)_
 
+- **[2026-12-22 19:00 UTC]** Michelle Bolsonaro apoia Rogério Marinho na disputa pela liderança do Senado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/michelle-bolsonaro-apoia-rogerio-marinho-na-disputa-pela-lideranca-do-senado/)_
+
