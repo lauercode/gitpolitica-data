@@ -47,3 +47,6 @@
 - **[2026-10-31 20:28 UTC]** Malafaia sinaliza divórcio entre líderes gospel e bolsonarismo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/juliano-spyer/2026/10/malafaia-sinaliza-divorcio-entre-lideres-gospel-e-bolsonarismo.shtml)_
 
+- **[2026-12-22 22:31 UTC]** Malafaia defende Nikolas e diz que filhos de Bolsonaro “não seriam nada” sem o pai
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/malafaia-defende-nikolas-e-diz-que-filhos-de-bolsonaro-nao-seriam-nada-sem-o-pai/)_
+
