@@ -356,3 +356,6 @@
 - **[2026-12-19 23:00 UTC]** Congressistas enviam R$ 8,1 mihões em emendas Pix para festas de Natal e Ano-Novo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/congressistas-enviam-r-81-mihoes-em-emendas-pix-para-festas-de-natal-e-ano-novo.shtml)_
 
+- **[2026-12-22 13:54 UTC]** Novo deslizamento no Peru mata ao menos 23, cinco dias após tragédia semelhante
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/novo-deslizamento-no-peru-mata-ao-menos-23-cinco-dias-apos-tragedia-semelhante.shtml)_
+
