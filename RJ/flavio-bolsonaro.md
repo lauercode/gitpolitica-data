@@ -11434,3 +11434,6 @@
 - **[2026-12-22 12:14 UTC]** Quem é Willer Tomaz, advogado ligado a empresas alvo da PF em operação que também atinge escritório de Flávio Bolsonaro
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/22/quem-e-willer-tomaz-advogado-alvo-operacao-pf.ghtml)_
 
+- **[2026-12-22 11:32 UTC]** Flávio Bolsonaro quase indicou novo presidente da Cedae
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/flavio-bolsonaro-quase-indicou-novo-presidente-da-cedae.shtml)_
+
