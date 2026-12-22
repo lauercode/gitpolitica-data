@@ -377,3 +377,6 @@
 - **[2026-12-22 18:36 UTC]** MPAM investiga secretário de Saúde do Amazonas por suspeita de irregularidades de R$ 9 milhões
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/22/mpam-investiga-secretario-de-saude-do-amazonas-por-suspeita-de-irregularidades-de-r-9-milhoes.ghtml)_
 
+- **[2026-12-22 19:43 UTC]** Brasil tem quase 3.380 casos de mpox e Saúde reforça alerta
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/saude/audio/2026-12/brasil-tem-quase-3380-casos-de-mpox-e-saude-reforca-alerta)_
+
