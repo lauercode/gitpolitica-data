@@ -374,3 +374,6 @@
 - **[2026-12-22 18:09 UTC]** Acre recebe 50 doses de imunizantes contra mpox do Ministério da Saúde
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/22/acre-recebe-50-doses-de-imunizantes-contra-mpox-do-ministerio-da-saude.ghtml)_
 
+- **[2026-12-22 18:36 UTC]** MPAM investiga secretário de Saúde do Amazonas por suspeita de irregularidades de R$ 9 milhões
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/22/mpam-investiga-secretario-de-saude-do-amazonas-por-suspeita-de-irregularidades-de-r-9-milhoes.ghtml)_
+
