@@ -11422,3 +11422,6 @@
 - **[2026-12-22 08:28 UTC]** PF mira Flávio Bolsonaro e Willer Tomaz em operação contra lavagem de dinheiro
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/pf-mira-flavio-bolsonaro-e-willer-tomaz-em-operacao-contra-lavagem-de-dinheiro/)_
 
+- **[2026-12-22 13:04 UTC]** PF mira Flávio, Willer e Loterj em operação contra lavagem de dinheiro
+  _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/pf-mira-flavio-willer-e-loterj-em-operacao-contra-lavagem-de-dinheiro)_
+
