@@ -3020,3 +3020,6 @@
 - **[2026-12-22 10:30 UTC]** Lula convida vice-presidente da Argentina para a posse em vez de Milei
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-convida-vice-presidente-da-argentina-para-a-posse-em-vez-de-milei.shtml)_
 
+- **[2026-12-22 18:03 UTC]** Após crítica de Tarcísio, presidente do Republicanos nega convite para ministério de Lula
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/apos-critica-tarcisio-republicanos-nega-convite-ministerio-lula/)_
+
