@@ -206,3 +206,6 @@
 - **[2026-12-21 16:37 UTC]** Hugo Motta deixa regulamentação da IA para fevereiro
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/hugo-motta-deixa-regulamentacao-da-ia-para-fevereiro/)_
 
+- **[2026-12-22 07:43 UTC]** Mendonça autoriza inquérito contra Hugo Motta por relação com Vorcaro
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-12/mendonca-autoriza-inquerito-contra-hugo-motta-por-relacao-com-vorcaro)_
+
