@@ -53,3 +53,6 @@
 - **[2026-12-22 08:52 UTC]** Papa nomeia cardeal Sérgio da Rocha arcebispo metropolitano de São Paulo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/papa-nomeia-cardeal-sergio-da-rocha-arcebispo-metropolitano-de-sao-paulo.shtml)_
 
+- **[2026-12-22 12:19 UTC]** Papa nomeia cardeal Sergio da Rocha como arcebispo de São Paulo
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/papa-nomeia-cardeal-sergio-da-rocha-como-arcebispo-de-sao-paulo)_
+
