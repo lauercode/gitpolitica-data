@@ -65,3 +65,6 @@
 - **[2026-12-23 16:17 UTC]** PF indicia Paulo Guedes por suspeita de captar clientes para suposto esquema de pirâmide com criptoativos
   _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/23/pf-indicia-paulo-guedes-por-suposto-esquema-de-pirmide-financeira-com-criptoativos.ghtml)_
 
+- **[2026-12-23 13:27 UTC]** PF indicia Paulo Guedes por crimes contra o sistema financeiro
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/sociedade/pf-indicia-paulo-guedes-por-crimes-contra-o-sistema-financeiro/)_
+
