@@ -377,3 +377,6 @@
 - **[2026-12-22 19:02 UTC]** Vai preparar bacalhau para o Ano-Novo? Veja 5 cuidados para uma ceia mais saudável
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/bem-estar/vai-preparar-bacalhau-para-o-ano-novo-veja-5-cuidados-para-uma-ceia-mais-saudavel/)_
 
+- **[2026-12-23 04:00 UTC]** Bancos terão horário especial no Natal e no Ano-Novo; veja como ficam os pagamentos
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bancos-terao-horario-especial-no-natal-e-no-ano-novo-veja-como-ficam-os-pagamentos.shtml)_
+
