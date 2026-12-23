@@ -407,3 +407,6 @@
 - **[2026-12-23 11:57 UTC]** Gilmar Mendes acusa Dallagnol de “discurso farsesco” de perseguição
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-mendes-acusa-dallagnol-discurso-farsesco-perseguicao/)_
 
+- **[2026-12-23 20:42 UTC]** Gilmar Mendes ataca Operação Lava Jato e revela perseguição a Deltan Dallagnol
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-mendes-ataca-operacao-lava-jato-e-revela-perseguicao-a-deltan-dallagnol/)_
+
