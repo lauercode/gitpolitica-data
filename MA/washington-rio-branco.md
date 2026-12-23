@@ -413,3 +413,6 @@
 - **[2026-12-21 22:55 UTC]** Com premiação que soma R$ 64 mil, concurso vai premiar fotos natalinas em Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/21/concurso-de-ornamentacao-natalina-em-rio-branco-tera-premios-de-ate-r-64-mil-entenda.ghtml)_
 
+- **[2026-12-23 00:30 UTC]** Mortes no 2º Distrito de Rio Branco estão ligadas a rixa entre facções, reconhece diretor da Sejusp
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/22/mortes-no-2o-distrito-de-rio-branco-estao-ligadas-a-rixas-entre-faccoes-reconhece-diretor-da-sejusp.ghtml)_
+
