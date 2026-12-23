@@ -68,3 +68,6 @@
 - **[2026-12-22 04:21 UTC]** Previsão do tempo hoje para Espírito Santo (RN): Dia de sol, com muitas nuvens à tarde; à noite a nebulosidade diminui
   _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-espirito-santo-rn-dia-de-sol-com-muitas-nuvens-a-tarde-a-noite-a-nebulosidade-diminui.ghtml)_
 
+- **[2026-12-23 15:56 UTC]** Show de Shakira no Espírito Santo é cancelado após Santa Catarina
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/show-de-shakira-no-espirito-santo-e-cancelado-apos-santa-catarina.shtml)_
+
