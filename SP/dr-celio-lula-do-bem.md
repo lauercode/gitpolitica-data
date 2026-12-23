@@ -212,3 +212,6 @@
 - **[2026-12-19 01:15 UTC]** Lula anuncia Alencar Santana (PT-SP) como líder do governo na Câmara
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/18/lula-anuncia-alencar-santana-pt-sp-como-lder-do-governo-da-cmara.ghtml)_
 
+- **[2026-12-23 04:00 UTC]** Luna Zarattini diz que Lula definirá candidato em SP e acusa vice-prefeito de omissão
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/luna-zarattini-diz-que-lula-definira-candidato-em-sp-e-acusa-vice-prefeito-de-omissao.shtml)_
+
