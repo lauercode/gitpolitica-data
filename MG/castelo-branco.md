@@ -71,3 +71,6 @@
 - **[2026-12-21 05:16 UTC]** Previsão do tempo hoje para Presidente Castelo Branco (SC): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-presidente-castelo-branco-sc-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
 
+- **[2026-12-23 05:16 UTC]** Previsão do tempo hoje para Presidente Castelo Branco (SC): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
+  _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-presidente-castelo-branco-sc-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
+
