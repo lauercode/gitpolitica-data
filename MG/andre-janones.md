@@ -440,3 +440,6 @@
 - **[2026-12-20 16:01 UTC]** Em live de Lula com Janones, Janja anuncia novas atrações da posse presidencial
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/20/em-live-de-lula-com-janones-janja-anuncia-novas-atraes-da-posse-presidencial.ghtml)_
 
+- **[2026-12-23 20:11 UTC]** Lula anuncia Reginaldo Lopes, aliado de Janones, para Secom em 2027
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/23/lula-anuncia-reginaldo-lopes-aliado-de-janones-para-secom-em-2027.ghtml)_
+
