@@ -383,3 +383,6 @@
 - **[2026-12-23 12:35 UTC]** Perfumes árabes esquentam as vendas da Raia Conceito, farmácia de beleza da RD Saúde
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/perfumes-arabes-esquentam-as-vendas-da-raia-conceito-farmacia-de-beleza-da-rd-saude.shtml)_
 
+- **[2026-12-23 12:46 UTC]** Governador Fábio Mitidieri faz balanço da gestão, anuncia secretariado e autoriza convocação de 405 aprovados na Saúde
+  _fonte: [G1 - Regiões: Sergipe](https://g1.globo.com/se/sergipe/noticia/2026/12/23/governador-fabio-mitidieri-faz-balanco-da-gestao.ghtml)_
+
