@@ -11464,3 +11464,6 @@
 - **[2026-12-22 17:07 UTC]** Carlos Bolsonaro defende a fuga de Flávio para os EUA após operação da PF
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/cartaexpressa/carlos-bolsonaro-defende-a-fuga-de-flavio-para-os-eua-apos-operacao-da-pf/)_
 
+- **[2026-12-23 00:39 UTC]** Flávio Bolsonaro se diz vítima de ‘perseguição’ após operação da PF
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/22/flavio-bolsonaro-se-diz-vitima-de-perseguicao-apos-operacao-da-pf.ghtml)_
+
