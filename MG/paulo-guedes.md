@@ -56,3 +56,6 @@
 - **[2026-12-02 12:03 UTC]** Entenda diferenças entre pirâmide financeira e 'esquema ponzi', usado em fraude bilionária com criptomoedas que investiga Paulo Guedes
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/02/diferencas-piramide-financeira-esquema-ponzi-fraude-bilionaria-criptomoedas-paulo-guedes.ghtml)_
 
+- **[2026-12-23 12:51 UTC]** Paulo Guedes é indiciado pela PF em investigação sobre fraudes em criptomoedas
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/paulo-guedes-e-indiciado-pela-pf-em-investigacao-sobre-fraudes-em-criptomoedas.shtml)_
+
