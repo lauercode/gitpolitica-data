@@ -68,3 +68,6 @@
 - **[2026-12-23 13:27 UTC]** PF indicia Paulo Guedes por crimes contra o sistema financeiro
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/sociedade/pf-indicia-paulo-guedes-por-crimes-contra-o-sistema-financeiro/)_
 
+- **[2026-12-23 19:35 UTC]** Por que PF indiciou Paulo Guedes por elo com fraude de criptoativos
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cqrmmzwl4pv0o?at_medium=RSS&at_campaign=rss)_
+
