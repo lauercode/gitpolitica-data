@@ -41,3 +41,6 @@
 - **[2026-12-23 16:32 UTC]** Lula confirma Camilo, Gleisi e mais 8 e deve ter recorde de ministérios no 4º mandato
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-camilo-santana-na-casa-civil-gleisi-no-desenvolvimento-social-e-mais-8-ministros.shtml)_
 
+- **[2026-12-23 19:52 UTC]** Lula anuncia dez novos ministros para o quarto mandato; lista inclui Gleisi, Boulos e Camilo Santana
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-anuncia-dez-novos-ministros-para-o-quarto-mandato-lista-inclui-gleisi-boulos-e-camilo-santana/)_
+
