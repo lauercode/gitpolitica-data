@@ -80,3 +80,6 @@
 - **[2026-12-23 19:21 UTC]** Lula anuncia Camilo Santana como novo chefe da Casa Civil e outros oito ministros do governo
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-senador-camilo-santana-como-novo-ministro-da-casa-civil-e-outros-ministros.ghtml)_
 
+- **[2026-12-23 17:43 UTC]** Camilo Santana conquistou Lula com vitórias eleitorais e desagradou PT com pragmatismo
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/camilo-santana-conquistou-lula-com-vitorias-eleitorais-e-desagradou-pt-com-pragmatismo.shtml)_
+
