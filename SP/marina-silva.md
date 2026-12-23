@@ -125,3 +125,6 @@
 - **[2026-12-21 12:35 UTC]** Marina Silva propõe criar marco legal para antecipar ações contra desastres climáticos
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/marina-silva-propoe-criar-marco-legal-para-antecipar-acoes-contra-desastres-climaticos/)_
 
+- **[2026-12-23 03:00 UTC]** Entre avanços nos números e desafios ambientais, Lula é pressionado a reconduzir Marina Silva ao ministério
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/23/entre-avancos-nos-numeros-e-desafios-ambientais-lula-e-pressionado-a-reconduzir-marina-silva-ao-ministerio.ghtml)_
+
