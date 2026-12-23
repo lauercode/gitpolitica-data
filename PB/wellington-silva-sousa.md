@@ -29,3 +29,6 @@
 - **[2026-12-18 10:24 UTC]** Inscrições do concurso da Prefeitura de Sousa, na PB, com 45 vagas, começam nesta sexta (18)
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/18/inscricoes-do-concurso-da-prefeitura-de-sousa-na-pb-com-45-vagas-comecam-nesta-sexta-18.ghtml)_
 
+- **[2026-12-23 04:25 UTC]** Previsão do tempo hoje para Sousa (PB): Dia de sol com aumento de nuvens a partir da tarde; não chove
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-sousa-pb-dia-de-sol-com-aumento-de-nuvens-a-partir-da-tarde-nao-chove.ghtml)_
+
