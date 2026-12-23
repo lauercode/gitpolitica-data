@@ -77,3 +77,6 @@
 - **[2026-12-23 19:23 UTC]** Saiba quem é Camilo Santana, senador e ex-governador do Ceará que será ministro da Casa Civil de Lula
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/23/saiba-quem-e-camilo-santana-senador-e-ex-governador-do-ceara-que-sera-ministro-da-casa-civil-de-lula.ghtml)_
 
+- **[2026-12-23 19:21 UTC]** Lula anuncia Camilo Santana como novo chefe da Casa Civil e outros oito ministros do governo
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-senador-camilo-santana-como-novo-ministro-da-casa-civil-e-outros-ministros.ghtml)_
+
