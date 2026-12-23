@@ -1211,3 +1211,6 @@
 - **[2026-12-22 21:35 UTC]** Sine oferece 562 vagas de emprego em nove cidades do Tocantins; veja como se candidatar
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/22/sine-oferece-562-vagas-de-emprego-em-nove-cidades-do-tocantins-veja-como-se-candidatar.ghtml)_
 
+- **[2026-12-22 20:38 UTC]** Família oferece recompensa por informações sobre cabeças de gado nelore furtadas no Tocantins
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/22/familia-oferece-recompensa-por-informacoes-sobre-cabecas-de-gado-nelore-furtadas-no-tocantins.ghtml)_
+
