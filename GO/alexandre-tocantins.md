@@ -1214,3 +1214,6 @@
 - **[2026-12-22 20:38 UTC]** Família oferece recompensa por informações sobre cabeças de gado nelore furtadas no Tocantins
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/22/familia-oferece-recompensa-por-informacoes-sobre-cabecas-de-gado-nelore-furtadas-no-tocantins.ghtml)_
 
+- **[2026-12-23 04:09 UTC]** Previsão do tempo hoje para São Sebastião do Tocantins (TO): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-sao-sebastiao-do-tocantins-to-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml)_
+
