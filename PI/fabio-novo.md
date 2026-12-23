@@ -386,3 +386,6 @@
 - **[2026-12-23 15:28 UTC]** Bebê do Acre que retirou milho do pulmão vai passar Natal e Ano-Novo em Florianópolis
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/23/bebe-acre-retirou-milho-pulmao-vai-passar-natal-ano-novo-florianopolis.ghtml)_
 
+- **[2026-12-23 13:25 UTC]** Natal e Ano-Novo: veja o que abre e fecha nos serviços de saúde e assistência em Palmas
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/23/natal-e-ano-novo-veja-o-que-abre-e-fecha-nos-servicos-de-saude-e-assistencia-em-palmas.ghtml)_
+
