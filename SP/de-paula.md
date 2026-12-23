@@ -41,3 +41,6 @@
 - **[2026-11-26 21:04 UTC]** Com guitarrada, brega e beats eletrônicos, ex-The Voice Amanda de Paula lança primeiro álbum, 'Dengosa'
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/11/26/com-guitarrada-brega-e-beats-eletronicos-ex-the-voice-amanda-de-paula-lanca-primeiro-album-dengosa.ghtml)_
 
+- **[2026-12-22 17:50 UTC]** Ex-Corinthians, Kauan de Paula se destaca em goleada e ajuda Floriana a avançar na Copa de Malta
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/ex-corinthians-kauan-de-paula-se-destaca-em-goleada-e-ajuda-floriana-a-avancar-na-copa-de-malta/)_
+
