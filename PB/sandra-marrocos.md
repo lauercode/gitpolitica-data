@@ -17,3 +17,6 @@
 - **[2026-12-17 09:29 UTC]** Tribunal rejeita recurso do Marrocos que contestava decisão sobre Copa Africana
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/tribunal-rejeita-recurso-do-marrocos-que-contestava-decisao-sobre-copa-africana.shtml)_
 
+- **[2026-12-23 11:50 UTC]** Últimas vagas para Copa feminina serão definidas em rodada tripla no Marrocos
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/ultimas-vagas-para-copa-feminina-serao-definidas-em-rodada-tripla-no-marrocos.shtml)_
+
