@@ -35,3 +35,6 @@
 - **[2026-12-17 20:49 UTC]** ‘Sabia que não podia e concorreu mesmo assim’, diz Gleisi sobre Dallagnol após decisão do TSE
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/sabia-que-nao-podia-e-concorreu-mesmo-assim-diz-gleisi-sobre-dallagnol-apos-decisao-do-tse/)_
 
+- **[2026-12-23 19:40 UTC]** Lula nomeia Gleisi para ministério do Desenvolvimento e Assistência Social; veja perfil da ministra
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/23/lula-nomeia-gleisi-para-ministerio-do-desenvolvimento-e-assistencia-social.ghtml)_
+
