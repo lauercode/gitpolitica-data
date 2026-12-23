@@ -29,3 +29,6 @@
 - **[2026-12-14 18:25 UTC]** Fernanda Torres negocia papel em filme de Todd Haynes com Cate Blanchett e Penélope Cruz
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/fernanda-torres-negocia-papel-em-filme-de-todd-haynes-com-cate-blanchett-e-penelope-cruz.shtml)_
 
+- **[2026-12-23 09:07 UTC]** 'A onça virou instrumento de ascensão social no Pantanal', diz diretor de filme da Netflix narrado por Fernanda Torres
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cqdeenzgrk8wo?at_medium=RSS&at_campaign=rss)_
+
