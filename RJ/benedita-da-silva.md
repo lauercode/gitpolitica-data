@@ -38,3 +38,6 @@
 - **[2026-12-23 19:22 UTC]** Quem é Benedita da Silva, que vai chefiar o Ministério dos Direitos e Proteção à Pessoa Idosa de Lula
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-que-benedita-da-silva-vai-chefiar-o-ministerio-dos-idosos.ghtml)_
 
+- **[2026-12-23 21:02 UTC]** Benedita da Silva comandará novo Ministério dos Direitos e Proteção à Pessoa Idosa
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/23/benedita-da-silva-comandar-novo-ministrio-dos-direitos-e-proteo-pessoa-idosa.ghtml)_
+
