@@ -209,3 +209,6 @@
 - **[2026-12-22 07:43 UTC]** Mendonça autoriza inquérito contra Hugo Motta por relação com Vorcaro
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-12/mendonca-autoriza-inquerito-contra-hugo-motta-por-relacao-com-vorcaro)_
 
+- **[2026-12-23 15:22 UTC]** PF investiga conversas de aliado de Hugo Motta com ex-presidente do INSS acusado de desvios
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pf-investiga-conversas-de-aliado-de-hugo-motta-com-ex-presidente-do-inss-acusado-de-desvios.shtml)_
+
