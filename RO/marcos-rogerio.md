@@ -172,3 +172,6 @@
 - **[2026-12-22 15:30 UTC]** Marcos Rogério, PL, anuncia nomes que vão compor secretariado em Rondônia a partir de 2027
   _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/22/marcos-rogerio-anuncia-secretariado.ghtml)_
 
+- **[2026-12-22 20:21 UTC]** Conheça os primeiros nomes do secretariado de Marcos Rogério (PL)
+  _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/22/conheca-os-primeiros-nomes-do-secretariado-de-marcos-rogerio-pl.ghtml)_
+
