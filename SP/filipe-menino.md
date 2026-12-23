@@ -173,3 +173,6 @@
 - **[2026-12-21 19:55 UTC]** Menino de 9 anos morre após carro bater de frente com caminhão na BR-010, no TO
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/21/menino-de-9-anos-morre-apos-carro-bater-de-frente-com-caminhao-na-br-010-no-to.ghtml)_
 
+- **[2026-12-23 01:28 UTC]** Menino de 6 anos atropelado na porta de casa em Capanema recebe alta, no PA
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/22/menino-de-6-anos-atropelado-na-porta-de-casa-em-capanema-recebe-alta-no-pa.ghtml)_
+
