@@ -416,3 +416,6 @@
 - **[2026-12-23 00:30 UTC]** Mortes no 2º Distrito de Rio Branco estão ligadas a rixa entre facções, reconhece diretor da Sejusp
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/22/mortes-no-2o-distrito-de-rio-branco-estao-ligadas-a-rixas-entre-faccoes-reconhece-diretor-da-sejusp.ghtml)_
 
+- **[2026-12-23 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Sul (PR): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-rio-branco-do-sul-pr-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
+
