@@ -59,3 +59,6 @@
 - **[2026-12-23 12:51 UTC]** Paulo Guedes é indiciado pela PF em investigação sobre fraudes em criptomoedas
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/paulo-guedes-e-indiciado-pela-pf-em-investigacao-sobre-fraudes-em-criptomoedas.shtml)_
 
+- **[2026-12-23 14:25 UTC]** Polícia Federal indicia Paulo Guedes por esquema de fraude em investimentos
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/23/paulo-guedes-pf-indiciamento.ghtml)_
+
