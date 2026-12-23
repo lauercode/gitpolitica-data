@@ -1241,3 +1241,6 @@
 - **[2026-12-23 14:26 UTC]** Justiça suspende licença de instalação da hidrovia Araguaia-Tocantins no Pará
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/justica-suspende-licenca-de-instalacao-da-hidrovia-araguaia-tocantins-no-para.shtml)_
 
+- **[2026-12-23 15:22 UTC]** Tocantins tem calor intenso e risco de temporais na véspera e no dia de Natal
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/23/tocantins-tem-calor-intenso-e-risco-de-temporais-na-vespera-e-no-dia-de-natal.ghtml)_
+
