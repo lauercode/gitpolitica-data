@@ -1238,3 +1238,6 @@
 - **[2026-12-23 04:07 UTC]** Previsão do tempo hoje para Maurilândia do Tocantins (TO): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-maurilandia-do-tocantins-to-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-23 14:26 UTC]** Justiça suspende licença de instalação da hidrovia Araguaia-Tocantins no Pará
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/justica-suspende-licenca-de-instalacao-da-hidrovia-araguaia-tocantins-no-para.shtml)_
+
