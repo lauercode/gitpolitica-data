@@ -485,3 +485,6 @@
 - **[2026-12-21 22:11 UTC]** Renan pede cassação de Lira por uso de cota para negros, e ex-presidente da Câmara diz que tentativa é ridícula
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/renan-pede-cassacao-de-lira-por-uso-de-cota-para-negros-e-ex-presidente-da-camara-diz-que-tentativa-e-ridicula.shtml)_
 
+- **[2026-12-23 15:34 UTC]** Lula convida Pomini, diretor-presidente do Porto de Santos, para assumir Portos e Aeroportos, dizem fontes
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/23/lula-convida-pomini-diretor-presidente-do-porto-de-santos-para-assumir-portos-e-aeroportos-dizem-fontes.ghtml)_
+
