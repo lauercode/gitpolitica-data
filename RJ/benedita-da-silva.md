@@ -35,3 +35,6 @@
 - **[2026-12-09 18:41 UTC]** Lula convida Benedita da Silva para chefiar futuro Ministério dos Idosos, afirmam aliados
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-convida-benedita-para-futuro-ministerio-dos-idosos-afirmam-aliados.shtml)_
 
+- **[2026-12-23 19:22 UTC]** Quem é Benedita da Silva, que vai chefiar o Ministério dos Direitos e Proteção à Pessoa Idosa de Lula
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-que-benedita-da-silva-vai-chefiar-o-ministerio-dos-idosos.ghtml)_
+
