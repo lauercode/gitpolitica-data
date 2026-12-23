@@ -89,3 +89,6 @@
 - **[2026-12-22 19:24 UTC]** Tribunal Regional Federal libera obras de condomínio que bloqueou acesso à praia em Milagres
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/22/tribunal-regional-federal-libera-obras-de-condominio-que-bloqueou-acesso-a-praia-em-milagres.ghtml)_
 
+- **[2026-12-23 04:10 UTC]** Previsão do tempo hoje para Milagres do Maranhão (MA): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-milagres-do-maranhao-ma-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
+
