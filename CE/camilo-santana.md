@@ -71,3 +71,6 @@
 - **[2026-12-12 19:17 UTC]** Presidente inaugura estilo 'Lulinha sem freio' e expõe Camilo Santana na live
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/12/presidente-inaugura-estilo-lulinha-sem-freio-e-expoe-camilo-santana-na-live.ghtml)_
 
+- **[2026-12-23 17:19 UTC]** Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros
+  _fonte: [Agência Brasil - Política](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros)_
+
