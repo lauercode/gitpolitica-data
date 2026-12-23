@@ -14,3 +14,6 @@
 - **[2026-12-22 20:18 UTC]** Criança de quatro anos morre afogada durante passeio em família em Aurora do Pará
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/22/crianca-de-4-anos-morre-afogada-durante-passeio-em-familia-em-aurora-do-para.ghtml)_
 
+- **[2026-12-23 04:04 UTC]** Previsão do tempo hoje para Aurora do Pará (PA): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-aurora-do-para-pa-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
