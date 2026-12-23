@@ -83,3 +83,6 @@
 - **[2026-12-23 17:43 UTC]** Camilo Santana conquistou Lula com vitórias eleitorais e desagradou PT com pragmatismo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/camilo-santana-conquistou-lula-com-vitorias-eleitorais-e-desagradou-pt-com-pragmatismo.shtml)_
 
+- **[2026-12-23 19:52 UTC]** Lula anuncia dez novos ministros para o quarto mandato; lista inclui Gleisi, Boulos e Camilo Santana
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-anuncia-dez-novos-ministros-para-o-quarto-mandato-lista-inclui-gleisi-boulos-e-camilo-santana/)_
+
