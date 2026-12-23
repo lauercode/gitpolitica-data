@@ -380,3 +380,6 @@
 - **[2026-12-22 19:43 UTC]** Brasil tem quase 3.380 casos de mpox e Saúde reforça alerta
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/saude/audio/2026-12/brasil-tem-quase-3380-casos-de-mpox-e-saude-reforca-alerta)_
 
+- **[2026-12-23 12:35 UTC]** Perfumes árabes esquentam as vendas da Raia Conceito, farmácia de beleza da RD Saúde
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/perfumes-arabes-esquentam-as-vendas-da-raia-conceito-farmacia-de-beleza-da-rd-saude.shtml)_
+
