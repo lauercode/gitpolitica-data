@@ -422,3 +422,6 @@
 - **[2026-12-23 15:26 UTC]** Feriado de aniversário de Rio Branco deve ser mantido na segunda-feira (28), diz governo
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/23/feriado-de-aniversario-de-rio-branco-sera-mantido-na-segunda-feira-28-diz-governo.ghtml)_
 
+- **[2026-12-23 18:03 UTC]** Implosão da Passarela Joaquim Macedo tem data alterada em Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/23/implosao-da-passarela-joaquim-macedo-tem-data-alterada-em-rio-branco.ghtml)_
+
