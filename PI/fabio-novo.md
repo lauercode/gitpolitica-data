@@ -371,3 +371,6 @@
 - **[2026-12-22 22:48 UTC]** Feriado de Natal e Ano-Novo: veja o que abre e o que fecha em Belém
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/22/feriado-de-natal-e-ano-novo-veja-o-que-abre-e-o-que-fecha-em-belem.ghtml)_
 
+- **[2026-12-22 19:56 UTC]** Novo desvio no pontilhão de Cidade Nova começa a funcionar nesta terça-feira em Natal; veja rotas
+  _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/22/novo-desvio-no-pontilhao-de-cidade-nova-comeca-a-funcionar-nesta-terca-feira-em-natal-veja-rotas.ghtml)_
+
