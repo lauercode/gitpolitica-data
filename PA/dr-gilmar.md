@@ -338,3 +338,6 @@
 - **[2026-12-22 14:30 UTC]** Voto de Gilmar contra Fux ignora decisões anteriores
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/voto-gilmar-fux-stf/)_
 
+- **[2026-12-23 01:10 UTC]** Zanin acompanha Gilmar e vota para restringir decisões monocráticas no STF
+  _fonte: [Gazeta do Povo - Governo Federal](https://www.gazetadopovo.com.br/cafe-com-a-gazeta/zanin-acompanha-gilmar-e-vota-para-restringir-decisoes-monocraticas-no-stf/)_
+
