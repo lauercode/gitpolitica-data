@@ -74,3 +74,6 @@
 - **[2026-12-23 17:19 UTC]** Camilo Santana assume Casa Civil; Lula anuncia mais nove ministros
   _fonte: [Agência Brasil - Política](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros)_
 
+- **[2026-12-23 19:23 UTC]** Saiba quem é Camilo Santana, senador e ex-governador do Ceará que será ministro da Casa Civil de Lula
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/23/saiba-quem-e-camilo-santana-senador-e-ex-governador-do-ceara-que-sera-ministro-da-casa-civil-de-lula.ghtml)_
+
