@@ -560,3 +560,6 @@
 - **[2026-12-22 17:02 UTC]** Quase 4.000 menores desacompanhados permanecem em Ceuta, diz governo da Espanha
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/quase-4000-menores-desacompanhados-permanecem-em-ceuta-diz-governo-da-espanha.shtml)_
 
+- **[2026-12-23 07:00 UTC]** Fé evangélica ajuda ciganos a defender direitos humanos na Espanha
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/fe-evangelica-ajuda-ciganos-a-defender-direitos-humanos-na-espanha.shtml)_
+
