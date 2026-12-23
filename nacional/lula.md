@@ -3038,3 +3038,6 @@
 - **[2026-12-23 15:34 UTC]** Lula convida Pomini, diretor-presidente do Porto de Santos, para assumir Portos e Aeroportos, dizem fontes
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/23/lula-convida-pomini-diretor-presidente-do-porto-de-santos-para-assumir-portos-e-aeroportos-dizem-fontes.ghtml)_
 
+- **[2026-12-23 16:15 UTC]** GloboNews lança documentário sobre segundo turno entre Lula e Flávio Bolsonaro
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/globonews-lanca-documentario-sobre-segundo-turno-entre-lula-e-flavio-bolsonaro.shtml)_
+
