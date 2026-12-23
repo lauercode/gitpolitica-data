@@ -44,3 +44,6 @@
 - **[2026-12-23 19:52 UTC]** Lula anuncia dez novos ministros para o quarto mandato; lista inclui Gleisi, Boulos e Camilo Santana
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-anuncia-dez-novos-ministros-para-o-quarto-mandato-lista-inclui-gleisi-boulos-e-camilo-santana/)_
 
+- **[2026-12-23 19:39 UTC]** Lula anuncia Camilo, Gleisi, Messias e mais seis para novo ministério; veja a lista completa
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/23/lula-anuncia-camilo-gleisi-messias-e-mais-cinco-para-novo-ministerio.ghtml)_
+
