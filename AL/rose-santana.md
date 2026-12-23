@@ -44,3 +44,6 @@
 - **[2026-12-20 04:30 UTC]** Previsão do tempo hoje para Santana do Mundaú (AL): Muitas nuvens o dia todo, com aberturas de sol
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-santana-do-mundau-al-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml)_
 
+- **[2026-12-23 04:30 UTC]** Previsão do tempo hoje para Santana do Ipanema (AL): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-santana-do-ipanema-al-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml)_
+
