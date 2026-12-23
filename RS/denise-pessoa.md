@@ -14,3 +14,6 @@
 - **[2026-12-23 08:00 UTC]** Trabuco avança na definição da equipe, que deverá ter Pessôa, Santoro, Laura Carvalho e Borges
   _fonte: [Valor Econômico](https://valor.globo.com/impresso/noticia/2026/12/23/trabuco-avanca-na-definicao-da-equipe-que-devera-ter-pessoa-santoro-laura-carvalho-e-borges.ghtml)_
 
+- **[2026-12-23 08:00 UTC]** Juros têm queda firme e Ibovespa reduz perdas com Pessôa na Fazenda
+  _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/23/juros-desabam-e-ibovespa-reduz-perdas-com-pessoa-na-fazenda.ghtml)_
+
