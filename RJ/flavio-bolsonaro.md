@@ -11461,3 +11461,6 @@
 - **[2026-12-22 21:28 UTC]** Entenda a investigação contra Flávio e advogado Willer Tomaz
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/crgqq830yglqo?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-22 17:07 UTC]** Carlos Bolsonaro defende a fuga de Flávio para os EUA após operação da PF
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/cartaexpressa/carlos-bolsonaro-defende-a-fuga-de-flavio-para-os-eua-apos-operacao-da-pf/)_
+
