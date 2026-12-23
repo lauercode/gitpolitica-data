@@ -65,3 +65,6 @@
 - **[2026-12-18 22:21 UTC]** Jorginho Mello, Carol de Toni, Carlos Bolsonaro e deputados eleitos por SC são diplomados
   _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/18/governador-senador-deputados-diplomados-tre-sc.ghtml)_
 
+- **[2026-12-22 17:07 UTC]** Carlos Bolsonaro defende a fuga de Flávio para os EUA após operação da PF
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/cartaexpressa/carlos-bolsonaro-defende-a-fuga-de-flavio-para-os-eua-apos-operacao-da-pf/)_
+
