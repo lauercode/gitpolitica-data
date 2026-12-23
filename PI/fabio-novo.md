@@ -383,3 +383,6 @@
 - **[2026-12-23 11:24 UTC]** Novo embaixador dos EUA se diz ansioso para conhecer o Brasil após governos Lula e Trump resolverem impasse
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/mundo/novo-embaixador-eua-diz-ansioso-conhecer-brasil-apos-governos-lula-trump-resolverem-impasse/)_
 
+- **[2026-12-23 15:28 UTC]** Bebê do Acre que retirou milho do pulmão vai passar Natal e Ano-Novo em Florianópolis
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/23/bebe-acre-retirou-milho-pulmao-vai-passar-natal-ano-novo-florianopolis.ghtml)_
+
