@@ -47,3 +47,6 @@
 - **[2026-12-23 19:39 UTC]** Lula anuncia Camilo, Gleisi, Messias e mais seis para novo ministério; veja a lista completa
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/23/lula-anuncia-camilo-gleisi-messias-e-mais-cinco-para-novo-ministerio.ghtml)_
 
+- **[2026-12-23 16:53 UTC]** Lula anuncia Camilo na Casa Civil; Gleisi e Benedita também ganham ministérios
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/lula-anuncia-camilo-na-casa-civil-gleisi-e-benedita-tambem-ganham-ministerios/)_
+
