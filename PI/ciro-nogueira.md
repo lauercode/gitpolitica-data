@@ -95,3 +95,6 @@
 - **[2026-12-22 11:54 UTC]** Ciro Nogueira deixa Secretaria de Articulação Institucional de Teresina após 11 dias no cargo
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/22/ciro-nogueira-deixa-secretaria-em-teresina.ghtml)_
 
+- **[2026-12-23 02:33 UTC]** Ciro Nogueira deixa secretaria na prefeitura de Teresina após 11 dias no cargo
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/ciro-nogueira-deixa-secretaria-na-prefeitura-de-teresina-apos-11-dias-no-cargo/)_
+
