@@ -71,3 +71,6 @@
 - **[2026-12-23 19:35 UTC]** Por que PF indiciou Paulo Guedes por elo com fraude de criptoativos
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cqrmmzwl4pv0o?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-23 14:25 UTC]** Polícia Federal indicia Paulo Guedes e dono do Grupo Onil por esquema de fraude em investimentos
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/23/paulo-guedes-pf-indiciamento.ghtml)_
+
