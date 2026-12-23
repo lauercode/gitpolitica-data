@@ -62,3 +62,6 @@
 - **[2026-12-23 14:25 UTC]** Polícia Federal indicia Paulo Guedes por esquema de fraude em investimentos
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/23/paulo-guedes-pf-indiciamento.ghtml)_
 
+- **[2026-12-23 16:17 UTC]** PF indicia Paulo Guedes por suspeita de captar clientes para suposto esquema de pirâmide com criptoativos
+  _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/23/pf-indicia-paulo-guedes-por-suposto-esquema-de-pirmide-financeira-com-criptoativos.ghtml)_
+
