@@ -110,3 +110,6 @@
 - **[2026-12-23 04:30 UTC]** Previsão do tempo hoje para Olho D'Água Grande (AL): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-olho-d-agua-grande-al-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-23 04:29 UTC]** Previsão do tempo hoje para Olho D'Água do Casado (AL): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-olho-d-agua-do-casado-al-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml)_
+
