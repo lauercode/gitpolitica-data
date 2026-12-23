@@ -95,3 +95,6 @@
 - **[2026-12-19 13:02 UTC]** A persistente apreensão na Faria Lima com as indicações ao BC
   _fonte: [Valor Econômico](https://valor.globo.com/financas/intraday/post/2026/12/a-persistente-apreensao-na-faria-lima-com-as-indicacoes-ao-bc.ghtml)_
 
+- **[2026-12-22 22:18 UTC]** Às vésperas do Natal, Samuel Pessôa dá algum alento à Faria Lima
+  _fonte: [Valor Econômico](https://valor.globo.com/financas/intraday/noticia/2026/12/22/as-vesperas-do-natal-samuel-pessoa-da-algum-alento-a-faria-lima.ghtml)_
+
