@@ -38,3 +38,6 @@
 - **[2026-12-23 19:40 UTC]** Lula nomeia Gleisi para ministério do Desenvolvimento e Assistência Social; veja perfil da ministra
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/23/lula-nomeia-gleisi-para-ministerio-do-desenvolvimento-e-assistencia-social.ghtml)_
 
+- **[2026-12-23 16:32 UTC]** Lula confirma Camilo, Gleisi e mais 8 e deve ter recorde de ministérios no 4º mandato
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-camilo-santana-na-casa-civil-gleisi-no-desenvolvimento-social-e-mais-8-ministros.shtml)_
+
