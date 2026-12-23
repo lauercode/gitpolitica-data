@@ -386,3 +386,6 @@
 - **[2026-12-23 12:46 UTC]** Governador Fábio Mitidieri faz balanço da gestão, anuncia secretariado e autoriza convocação de 405 aprovados na Saúde
   _fonte: [G1 - Regiões: Sergipe](https://g1.globo.com/se/sergipe/noticia/2026/12/23/governador-fabio-mitidieri-faz-balanco-da-gestao.ghtml)_
 
+- **[2026-12-23 22:24 UTC]** Saúde estreia novo mecanismo de sigilo de preços em negociação para medicamento contra câncer
+  _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/23/sade-estreia-novo-mecanismo-de-sigilo-de-preos-em-negociao-para-medicamento-contra-cncer.ghtml)_
+
