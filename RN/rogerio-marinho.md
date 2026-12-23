@@ -184,3 +184,6 @@
 - **[2026-12-22 19:00 UTC]** Michelle Bolsonaro apoia Rogério Marinho na disputa pela liderança do Senado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/michelle-bolsonaro-apoia-rogerio-marinho-na-disputa-pela-lideranca-do-senado/)_
 
+- **[2026-12-23 03:55 UTC]** Acordo ministerial de Lula amplia chances de Rogério Marinho no Senado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/acordo-ministerial-de-lula-amplia-chances-de-rogerio-marinho-no-senado/)_
+
