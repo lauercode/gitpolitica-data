@@ -188,3 +188,6 @@
 - **[2026-11-13 14:20 UTC]** Quem é Raphael Augusto, ex-assessor de Mauro Frias alvo da PF em investigação sobre desvio de emendas
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/cartaexpressa/quem-e-raphael-augusto-ex-assessor-de-mauro-frias-alvo-da-pf-em-investigacao-sobre-desvio-de-emendas/)_
 
+- **[2026-12-23 00:41 UTC]** Ida de Mosquini para o governo pode levar Márcio Freitas à Câmara dos Deputados
+  _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/22/ida-de-mosquini-para-o-governo-pode-levar-marcio-freitas-a-camara-dos-deputados.ghtml)_
+
