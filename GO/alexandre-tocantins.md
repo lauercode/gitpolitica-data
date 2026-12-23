@@ -1217,3 +1217,6 @@
 - **[2026-12-23 04:09 UTC]** Previsão do tempo hoje para São Sebastião do Tocantins (TO): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-sao-sebastiao-do-tocantins-to-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml)_
 
+- **[2026-12-23 04:08 UTC]** Previsão do tempo hoje para São Bento do Tocantins (TO): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-sao-bento-do-tocantins-to-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml)_
+
