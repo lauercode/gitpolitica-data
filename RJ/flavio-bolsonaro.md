@@ -11473,3 +11473,6 @@
 - **[2026-12-23 16:15 UTC]** GloboNews lança documentário sobre segundo turno entre Lula e Flávio Bolsonaro
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/globonews-lanca-documentario-sobre-segundo-turno-entre-lula-e-flavio-bolsonaro.shtml)_
 
+- **[2026-12-23 20:30 UTC]** Flávio elogia Nikolas, defende Eduardo e pede união da direita
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/flavio-elogia-nikolas-defende-eduardo-e-pede-uniao-da-direita/)_
+
