@@ -11,3 +11,6 @@
 - **[2026-12-22 16:02 UTC]** Trabuco levará a Lula nomes de Santoro e Pessôa para equipe na Fazenda
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trabuco-levara-a-lula-nomes-de-santoro-e-pessoa-para-equipe-na-fazenda.shtml)_
 
+- **[2026-12-23 08:00 UTC]** Trabuco avança na definição da equipe, que deverá ter Pessôa, Santoro, Laura Carvalho e Borges
+  _fonte: [Valor Econômico](https://valor.globo.com/impresso/noticia/2026/12/23/trabuco-avanca-na-definicao-da-equipe-que-devera-ter-pessoa-santoro-laura-carvalho-e-borges.ghtml)_
+
