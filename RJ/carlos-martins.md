@@ -23,3 +23,6 @@
 - **[2026-10-29 16:45 UTC]** Escola de 1º Grau Carlos Martins, 132ª zona eleitoral: resultado da votação em Seberi (RS) no 1º turno
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/eleicoes/2026/noticia/2026/10/29/escola-de-1o-grau-carlos-martins-132a-zona-eleitoral-resultado-da-votacao-em-seberi-rs-no-1o-turno.ghtml)_
 
+- **[2026-12-23 18:00 UTC]** João Carlos Martins e Gabriel Sater vão lançar disco juntos
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/joao-carlos-martins-e-gabriel-sater-vao-lancar-disco-juntos.shtml)_
+
