@@ -23,3 +23,6 @@
 - **[2026-12-20 16:06 UTC]** 'Tem café?': Simone Mendes e Gusttavo Lima protagonizam cena divertida e conversam pelas paredes de festival no RS
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/20/simone-mendes-gusttavo-lima-conversam-camarins-festival-universo-alegria-porto-alegre.ghtml)_
 
+- **[2026-12-22 22:10 UTC]** Simone Mendes e família têm entrada negada nos Estados Unidos e voltam ao Brasil
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/simone-mendes-e-familia-tem-entrada-negada-nos-estados-unidos-e-voltam-ao-brasil.shtml)_
+
