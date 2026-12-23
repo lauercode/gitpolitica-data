@@ -374,3 +374,6 @@
 - **[2026-12-22 19:56 UTC]** Novo desvio no pontilhão de Cidade Nova começa a funcionar nesta terça-feira em Natal; veja rotas
   _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/22/novo-desvio-no-pontilhao-de-cidade-nova-comeca-a-funcionar-nesta-terca-feira-em-natal-veja-rotas.ghtml)_
 
+- **[2026-12-22 19:02 UTC]** Vai preparar bacalhau para o Ano-Novo? Veja 5 cuidados para uma ceia mais saudável
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/bem-estar/vai-preparar-bacalhau-para-o-ano-novo-veja-5-cuidados-para-uma-ceia-mais-saudavel/)_
+
