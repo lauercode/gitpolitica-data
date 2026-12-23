@@ -419,3 +419,6 @@
 - **[2026-12-23 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Sul (PR): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-rio-branco-do-sul-pr-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-23 15:26 UTC]** Feriado de aniversário de Rio Branco deve ser mantido na segunda-feira (28), diz governo
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/23/feriado-de-aniversario-de-rio-branco-sera-mantido-na-segunda-feira-28-diz-governo.ghtml)_
+
