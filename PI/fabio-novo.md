@@ -380,3 +380,6 @@
 - **[2026-12-23 04:00 UTC]** Bancos terão horário especial no Natal e no Ano-Novo; veja como ficam os pagamentos
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/bancos-terao-horario-especial-no-natal-e-no-ano-novo-veja-como-ficam-os-pagamentos.shtml)_
 
+- **[2026-12-23 11:24 UTC]** Novo embaixador dos EUA se diz ansioso para conhecer o Brasil após governos Lula e Trump resolverem impasse
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/mundo/novo-embaixador-eua-diz-ansioso-conhecer-brasil-apos-governos-lula-trump-resolverem-impasse/)_
+
