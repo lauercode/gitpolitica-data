@@ -92,3 +92,6 @@
 - **[2026-12-23 14:22 UTC]** Lula anuncia Rui Costa como ministro de Minas e Energia
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/lula-anuncia-rui-costa-como-ministro-de-minas-e-energia/)_
 
+- **[2026-12-23 15:36 UTC]** Lula anuncia Rui Costa no Ministério de Minas e Energia
+  _fonte: [Agência Brasil - Política](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-rui-costa-no-ministerio-de-minas-e-energia)_
+
