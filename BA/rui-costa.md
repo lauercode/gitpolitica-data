@@ -86,3 +86,6 @@
 - **[2026-12-23 17:55 UTC]** Lula cede ao PT da Bahia e confirma Rui Costa em Minas e Energia no quarto mandato
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-cede-pt-bahia-confirma-rui-costa-minas-e-energia-quarto-mandato/)_
 
+- **[2026-12-23 17:06 UTC]** Lula anuncia Rui Costa para Ministério de Minas e Energia
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/23/lula-anuncia-rui-costa-para-ministerio-de-minas-e-energia.ghtml)_
+
