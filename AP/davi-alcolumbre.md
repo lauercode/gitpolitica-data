@@ -1112,3 +1112,6 @@
 - **[2026-12-23 03:52 UTC]** Lula apoia Davi Alcolumbre para conter danos na presidência do Senado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-apoia-davi-alcolumbre-para-conter-danos-na-presidencia-do-senado/)_
 
+- **[2026-12-23 16:22 UTC]** PSB declara apoio à reeleição de Alcolumbre para a presidência do Senado
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/23/psb-declara-apoio-reeleio-de-alcolumbre-para-a-presidncia-do-senado.ghtml)_
+
