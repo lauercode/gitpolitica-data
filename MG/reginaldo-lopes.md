@@ -17,3 +17,6 @@
 - **[2026-12-23 19:22 UTC]** Lula anuncia Reginaldo Lopes como ministro da Secretaria de Comunicação da Presidência; saiba quem é
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-reginaldo-lopes-como-ministro-da-secretaria-de-comunicacao-da-presidencia.ghtml)_
 
+- **[2026-12-23 20:11 UTC]** Lula anuncia Reginaldo Lopes, aliado de Janones, para Secom em 2027
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/23/lula-anuncia-reginaldo-lopes-aliado-de-janones-para-secom-em-2027.ghtml)_
+
