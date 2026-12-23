@@ -132,6 +132,17 @@
     "senado_id": "5973"
   },
   {
+    "slug": "ciro-nogueira",
+    "name": "Ciro Nogueira",
+    "role": "Senador(a) (PI)",
+    "party": "PP",
+    "aliases": [
+      "Ciro Nogueira",
+      "Nogueira"
+    ],
+    "senado_id": "739"
+  },
+  {
     "slug": "cleitinho",
     "name": "Cleitinho",
     "role": "Senador(a) (MG)",
@@ -316,17 +327,6 @@
       "Bolsonaro"
     ],
     "senado_id": "5894"
-  },
-  {
-    "slug": "gil-paraibano",
-    "name": "Gil Paraibano",
-    "role": "Senador(a) (PI)",
-    "party": "PP",
-    "aliases": [
-      "Gil Paraibano",
-      "Paraibano"
-    ],
-    "senado_id": "5900"
   },
   {
     "slug": "giordano",
