@@ -89,3 +89,6 @@
 - **[2026-12-23 20:08 UTC]** Quem é Camilo Santana, um dos líderes da virada de Lula que comandará a Casa Civil no novo governo
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cr8680z96w7eo?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-23 20:14 UTC]** Lula escolhe Camilo Santana para Casa Civil e fortalece nome para sucessão em 2030
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/23/lula-escolhe-camilo-santana-para-casa-civil-e-fortalece-nome-para-sucessao-em-2030.ghtml)_
+
