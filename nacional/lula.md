@@ -3035,3 +3035,6 @@
 - **[2026-12-22 23:52 UTC]** TSE admite ação de Flávio contra Lula e Alckmin por uso eleitoral de benefícios sociais
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/tse-admite-acao-de-flavio-contra-lula-e-alckmin-por-uso-eleitoral-de-beneficios-sociais/)_
 
+- **[2026-12-23 15:34 UTC]** Lula convida Pomini, diretor-presidente do Porto de Santos, para assumir Portos e Aeroportos, dizem fontes
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/23/lula-convida-pomini-diretor-presidente-do-porto-de-santos-para-assumir-portos-e-aeroportos-dizem-fontes.ghtml)_
+
