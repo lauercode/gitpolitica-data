@@ -80,3 +80,6 @@
 - **[2026-12-23 17:02 UTC]** Planalto anuncia Rui Costa como ministro de Minas e Energia no próximo mandato
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/23/planalto-anuncia-rui-costa-como-futuro-ministro-de-minas-e-energia.ghtml)_
 
+- **[2026-12-23 14:08 UTC]** Lula anuncia Rui Costa como novo ministro de Minas e Energia
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-anuncia-rui-costa-como-novo-ministro-de-minas-e-energia.shtml)_
+
