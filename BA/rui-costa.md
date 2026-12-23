@@ -83,3 +83,6 @@
 - **[2026-12-23 14:08 UTC]** Lula anuncia Rui Costa como novo ministro de Minas e Energia
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-anuncia-rui-costa-como-novo-ministro-de-minas-e-energia.shtml)_
 
+- **[2026-12-23 17:55 UTC]** Lula cede ao PT da Bahia e confirma Rui Costa em Minas e Energia no quarto mandato
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-cede-pt-bahia-confirma-rui-costa-minas-e-energia-quarto-mandato/)_
+
