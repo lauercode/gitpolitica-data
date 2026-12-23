@@ -164,3 +164,6 @@
 - **[2026-12-22 14:40 UTC]** Botafogo encaminha contratação de Paulo Pezzolano para a temporada 2027
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/botafogo-encaminha-contratacao-de-paulo-pezzolano-para-a-temporada-2027/)_
 
+- **[2026-12-23 11:42 UTC]** Botafogo confirma técnico para 2027
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/botafogo-confirma-tecnico-para-2027/)_
+
