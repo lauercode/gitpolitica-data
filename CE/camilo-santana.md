@@ -86,3 +86,6 @@
 - **[2026-12-23 19:52 UTC]** Lula anuncia dez novos ministros para o quarto mandato; lista inclui Gleisi, Boulos e Camilo Santana
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-anuncia-dez-novos-ministros-para-o-quarto-mandato-lista-inclui-gleisi-boulos-e-camilo-santana/)_
 
+- **[2026-12-23 20:08 UTC]** Quem é Camilo Santana, um dos líderes da virada de Lula que comandará a Casa Civil no novo governo
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cr8680z96w7eo?at_medium=RSS&at_campaign=rss)_
+
