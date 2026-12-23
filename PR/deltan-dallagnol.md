@@ -404,3 +404,6 @@
 - **[2026-12-22 20:32 UTC]** Gilmar Mendes critica Dallagnol e diz que pessoas que distorceram a lei para punir desafetos agora dizem ser perseguidas
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/gilmar-mendes-critica-dellagnol-e-diz-que-pessoas-que-distorceram-a-lei-para-punir-desafetos-agora-dizem-ser-perseguidas.shtml)_
 
+- **[2026-12-23 11:57 UTC]** Gilmar Mendes acusa Dallagnol de “discurso farsesco” de perseguição
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-mendes-acusa-dallagnol-discurso-farsesco-perseguicao/)_
+
