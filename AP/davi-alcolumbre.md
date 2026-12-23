@@ -1109,3 +1109,6 @@
 - **[2026-12-22 23:50 UTC]** O que Lula ganha e perde se Alcolumbre continuar no comando do Senado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/o-que-lula-ganha-e-perde-se-alcolumbre-continuar-no-comando-do-senado/)_
 
+- **[2026-12-23 03:52 UTC]** Lula apoia Davi Alcolumbre para conter danos na presidência do Senado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-apoia-davi-alcolumbre-para-conter-danos-na-presidencia-do-senado/)_
+
