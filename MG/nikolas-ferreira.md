@@ -155,3 +155,6 @@
 - **[2026-12-18 18:28 UTC]** Esquerda e centrão pedem cassação de Nikolas Ferreira por suposto abuso de poder político
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/esquerda-e-centrao-pedem-cassacao-de-nikolas-ferreira-por-suposto-abuso-nas-redes-sociais/)_
 
+- **[2026-12-23 19:16 UTC]** Nikolas Ferreira amplia influência e confronta herdeiros de Bolsonaro no PL
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/nikolas-ferreira-amplia-influencia-e-confronta-herdeiros-de-bolsonaro-no-pl/)_
+
