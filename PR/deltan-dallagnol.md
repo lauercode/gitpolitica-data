@@ -401,3 +401,6 @@
 - **[2026-12-20 08:00 UTC]** Diplomado, mas com maioria no TSE para ser cassado: como fica o mandato de Deltan Dallagnol no Paraná?
   _fonte: [G1 - Política:](https://g1.globo.com/pr/parana/noticia/2026/12/20/diplomado-mas-com-maioria-no-tse-para-ser-cassado-como-fica-o-mandato-de-deltan-dallagnol-no-parana.ghtml)_
 
+- **[2026-12-22 20:32 UTC]** Gilmar Mendes critica Dallagnol e diz que pessoas que distorceram a lei para punir desafetos agora dizem ser perseguidas
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/gilmar-mendes-critica-dellagnol-e-diz-que-pessoas-que-distorceram-a-lei-para-punir-desafetos-agora-dizem-ser-perseguidas.shtml)_
+
