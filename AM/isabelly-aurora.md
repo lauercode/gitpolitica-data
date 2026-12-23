@@ -17,3 +17,6 @@
 - **[2026-12-23 04:04 UTC]** Previsão do tempo hoje para Aurora do Pará (PA): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-aurora-do-para-pa-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-23 11:29 UTC]** Aurora renova parceria com a Azul para brindes em voos no Natal e no Ano Novo
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/aurora-renova-parceria-com-a-azul-para-brindes-em-voos-no-natal-e-no-ano-novo.shtml)_
+
