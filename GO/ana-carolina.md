@@ -11,3 +11,6 @@
 - **[2026-10-24 10:00 UTC]** Ana Carolina retrata Di Cavalcanti e enfatiza percalços e fragilidade
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/10/ana-carolina-retrata-di-cavalcanti-e-enfatiza-percalcos-e-fragilidade.shtml)_
 
+- **[2026-12-22 20:31 UTC]** Ana Carolina Borges Torrealba Affonso: voluntariado chega a 60% dos brasileiros e atrai profissionais e empresas
+  _fonte: [Valor Econômico](https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/22/ana-carolina-borges-torrealba-affonso-voluntariado-chega-a-60-dos-brasileiros-e-atrai-profissionais-e-empresas-1.ghtml)_
+
