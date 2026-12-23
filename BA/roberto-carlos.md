@@ -71,3 +71,6 @@
 - **[2026-12-18 15:10 UTC]** Roberto Carlos está resfriado e adia show em São Paulo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/roberto-carlos-esta-resfriado.shtml)_
 
+- **[2026-12-23 07:00 UTC]** Fã do Rei, padre interpreta Roberto Carlos em shows em Roraima e sonha conhecê-lo: 'que a música nos edifique'
+  _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2026/12/23/fa-do-rei-padre-interpreta-roberto-carlos-em-shows-em-roraima-e-sonha-conhece-lo-que-a-musica-nos-edifique.ghtml)_
+
