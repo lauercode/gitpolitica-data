@@ -389,3 +389,6 @@
 - **[2026-12-23 13:25 UTC]** Natal e Ano-Novo: veja o que abre e fecha nos serviços de saúde e assistência em Palmas
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/23/natal-e-ano-novo-veja-o-que-abre-e-fecha-nos-servicos-de-saude-e-assistencia-em-palmas.ghtml)_
 
+- **[2026-12-23 18:43 UTC]** Veja os melhores horários para pegar a estrada no Natal e no Ano-Novo em SP
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/veja-os-melhores-horarios-para-pegar-a-estrada-no-natal-e-no-ano-novo-em-sp.shtml)_
+
