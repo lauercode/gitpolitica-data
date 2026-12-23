@@ -14,3 +14,6 @@
 - **[2026-12-10 20:06 UTC]** Reginaldo Lopes é cotado para assumir a Secom no Lula 4
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/reginaldo-lopes-e-cotado-para-assumir-a-secom-no-lula-4/)_
 
+- **[2026-12-23 19:22 UTC]** Lula anuncia Reginaldo Lopes como ministro da Secretaria de Comunicação da Presidência; saiba quem é
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-reginaldo-lopes-como-ministro-da-secretaria-de-comunicacao-da-presidencia.ghtml)_
+
