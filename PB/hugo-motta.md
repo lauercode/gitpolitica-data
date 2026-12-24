@@ -212,3 +212,6 @@
 - **[2026-12-23 15:22 UTC]** PF investiga conversas de aliado de Hugo Motta com ex-presidente do INSS acusado de desvios
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pf-investiga-conversas-de-aliado-de-hugo-motta-com-ex-presidente-do-inss-acusado-de-desvios.shtml)_
 
+- **[2026-12-24 02:58 UTC]** Hugo Motta mantém apoio do Centrão para presidência da Câmara após investigação
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/hugo-motta-mantem-apoio-do-centrao-para-presidencia-da-camara-apos-investigacao/)_
+
