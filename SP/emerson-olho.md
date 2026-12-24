@@ -119,3 +119,6 @@
 - **[2026-12-23 04:20 UTC]** Previsão do tempo hoje para Olho D'Água do Borges (RN): Sol com aumento de nuvens à tarde e pancadas de chuva à noite
   _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-olho-d-agua-do-borges-rn-sol-com-aumento-de-nuvens-a-tarde-e-pancadas-de-chuva-a-noite.ghtml)_
 
+- **[2026-12-24 04:29 UTC]** Previsão do tempo hoje para Olho D'Água Grande (AL): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-olho-d-agua-grande-al-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml)_
+
