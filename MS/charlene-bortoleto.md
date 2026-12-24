@@ -38,3 +38,6 @@
 - **[2026-12-06 22:45 UTC]** Verstappen passa Piastri na penúltima volta e vence GP de Abu Dhabi; Bortoleto abandona e Câmara é 15º
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/verstappen-passa-piastri-na-penultima-volta-e-vence-gp-de-abu-dhabi-bortoleto-abandona-e-camara-e-15o/)_
 
+- **[2026-12-23 23:00 UTC]** Câmara faz 'estágio' na F1 antes de temporada completa, e Bortoleto sofre em ano de afirmação
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/camara-faz-estagio-na-f1-antes-de-temporada-completa-e-bortoleto-sofre-em-ano-de-afirmacao.shtml)_
+
