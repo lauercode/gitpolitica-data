@@ -1262,3 +1262,6 @@
 - **[2026-12-24 04:06 UTC]** Previsão do tempo hoje para Cariri do Tocantins (TO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-cariri-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-24 12:57 UTC]** Trabalhadores da cultura cobram pagamento de R$ 2 milhões em editais no Tocantins
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/24/trabalhadores-da-cultura-cobram-pagamento-de-r-2-milhoes-em-editais-no-tocantins.ghtml)_
+
