@@ -95,3 +95,6 @@
 - **[2026-12-23 04:15 UTC]** Previsão do tempo hoje para Santo Antônio dos Milagres (PI): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com muita nebulosidade
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-santo-antonio-dos-milagres-pi-sol-com-chuva-de-manha-e-diminuicao-de-nuvens-a-tarde-noite-com-muita-nebulosidade.ghtml)_
 
+- **[2026-12-24 04:15 UTC]** Previsão do tempo hoje para Santo Antônio dos Milagres (PI): Sol com algumas nuvens; chove rápido durante o dia e à noite
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-santo-antonio-dos-milagres-pi-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
