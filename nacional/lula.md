@@ -3041,3 +3041,6 @@
 - **[2026-12-23 16:15 UTC]** GloboNews lança documentário sobre segundo turno entre Lula e Flávio Bolsonaro
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/globonews-lanca-documentario-sobre-segundo-turno-entre-lula-e-flavio-bolsonaro.shtml)_
 
+- **[2026-12-23 21:03 UTC]** Presidente Lula assina decreto de indulto natalino
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/direitos-humanos/audio/2026-12/presidente-lula-assina-decreto-de-indulto-natalino)_
+
