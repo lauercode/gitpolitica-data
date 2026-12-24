@@ -1265,3 +1265,6 @@
 - **[2026-12-24 12:57 UTC]** Trabalhadores da cultura cobram pagamento de R$ 2 milhões em editais no Tocantins
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/24/trabalhadores-da-cultura-cobram-pagamento-de-r-2-milhoes-em-editais-no-tocantins.ghtml)_
 
+- **[2026-12-24 20:41 UTC]** Homem é preso suspeito de agredir a própria mãe e quebrar o braço dela no interior do Tocantins
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/24/homem-e-preso-suspeito-de-agredir-a-propria-mae-e-quebrar-o-braco-dela-diz-policia.ghtml)_
+
