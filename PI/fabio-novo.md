@@ -395,3 +395,6 @@
 - **[2026-12-24 10:00 UTC]** Ceias de Natal e Ano-Novo exigem cuidado extra de quem tem diabetes
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/ceias-de-natal-e-ano-novo-exigem-cuidado-extra-de-quem-tem-diabetes.shtml)_
 
+- **[2026-12-24 14:42 UTC]** Igrejas de Manaus têm programação especial de missas para o Natal e Ano-Novo; veja horários
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/utilidade-publica/noticia/2026/12/24/igrejas-de-manaus-tem-programacao-especial-de-missas-para-o-natal-e-ano-novo-veja-horarios.ghtml)_
+
