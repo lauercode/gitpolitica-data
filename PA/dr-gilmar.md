@@ -341,3 +341,6 @@
 - **[2026-12-23 01:10 UTC]** Zanin acompanha Gilmar e vota para restringir decisões monocráticas no STF
   _fonte: [Gazeta do Povo - Governo Federal](https://www.gazetadopovo.com.br/cafe-com-a-gazeta/zanin-acompanha-gilmar-e-vota-para-restringir-decisoes-monocraticas-no-stf/)_
 
+- **[2026-12-23 22:43 UTC]** Gilmar associa suposto plano de atentados às vésperas da posse de Lula ao 8 de janeiro
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-associa-suposto-plano-de-atentados-as-vesperas-da-posse-de-lula-ao-8-de-janeiro/)_
+
