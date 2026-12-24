@@ -26,3 +26,6 @@
 - **[2026-12-24 16:05 UTC]** Natal 2026 têm eventos gratuitos e shows de Sâmya Maia, Pablo e Tarcísio do Acordeon na Paraíba; veja lista
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/24/natal-2026-tem-eventos-gratuitos-e-shows-na-paraiba-veja-lista.ghtml)_
 
+- **[2026-12-24 16:05 UTC]** Natal 2026 tem eventos gratuitos e shows de Sâmya Maia, Pablo e Tarcísio do Acordeon na Paraíba; veja lista
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/24/natal-2026-tem-eventos-gratuitos-e-shows-na-paraiba-veja-lista.ghtml)_
+
