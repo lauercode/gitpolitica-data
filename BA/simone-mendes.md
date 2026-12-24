@@ -26,3 +26,6 @@
 - **[2026-12-22 22:10 UTC]** Simone Mendes e família têm entrada negada nos Estados Unidos e voltam ao Brasil
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/simone-mendes-e-familia-tem-entrada-negada-nos-estados-unidos-e-voltam-ao-brasil.shtml)_
 
+- **[2026-12-24 16:47 UTC]** Governo Trump cita 'deportação acelerada' sem explicar por que barrou Simone Mendes
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/governo-trump-cita-deportacao-acelerada-sem-explicar-por-que-barrou-simone-mendes.shtml)_
+
