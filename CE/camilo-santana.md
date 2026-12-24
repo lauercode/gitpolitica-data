@@ -95,3 +95,6 @@
 - **[2026-12-24 02:11 UTC]** Quem é Camilo Santana, ex-governador do Ceará que comandará a Casa Civil de Lula
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/quem-e-camilo-santana-ex-governador-do-ceara-que-comandara-a-casa-civil-de-lula/)_
 
+- **[2026-12-24 06:12 UTC]** Lula nomeia o senador Camilo Santana para assumir o comando da Casa Civil
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-nomeia-o-senador-camilo-santana-para-assumir-o-comando-da-casa-civil/)_
+
