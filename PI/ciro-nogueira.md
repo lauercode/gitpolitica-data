@@ -98,3 +98,6 @@
 - **[2026-12-23 02:33 UTC]** Ciro Nogueira deixa secretaria na prefeitura de Teresina após 11 dias no cargo
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/ciro-nogueira-deixa-secretaria-na-prefeitura-de-teresina-apos-11-dias-no-cargo/)_
 
+- **[2026-12-24 18:50 UTC]** Sílvio Mendes nomeia James Guerra para substituir Ciro Nogueira na Secretaria de Articulação Institucional
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/24/silvio-mendes-nomeia-james-guerra-secretaria.ghtml)_
+
