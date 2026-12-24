@@ -131,3 +131,6 @@
 - **[2026-12-23 18:56 UTC]** Homem suspeito de matar companheira em Mossoró é preso em Pernambuco
   _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/23/homem-suspeito-de-matar-companheira-em-mossoro-e-preso-em-pernambuco.ghtml)_
 
+- **[2026-12-24 13:26 UTC]** Suspeito de perseguir adolescente de Belém e divulgar fotos íntimas é preso em Pernambuco
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/24/suspeito-de-perseguir-adolescente-e-divulgar-fotos-intimas-e-preso-em-belem.ghtml)_
+
