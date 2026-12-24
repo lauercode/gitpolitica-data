@@ -425,3 +425,6 @@
 - **[2026-12-23 18:03 UTC]** Implosão da Passarela Joaquim Macedo tem data alterada em Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/23/implosao-da-passarela-joaquim-macedo-tem-data-alterada-em-rio-branco.ghtml)_
 
+- **[2026-12-24 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Sul (PR): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-rio-branco-do-sul-pr-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml)_
+
