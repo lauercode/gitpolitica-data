@@ -1268,3 +1268,6 @@
 - **[2026-12-24 20:41 UTC]** Homem é preso suspeito de agredir a própria mãe e quebrar o braço dela no interior do Tocantins
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/24/homem-e-preso-suspeito-de-agredir-a-propria-mae-e-quebrar-o-braco-dela-diz-policia.ghtml)_
 
+- **[2026-12-24 17:45 UTC]** Onda de calor coloca cidades do Tocantins sob alerta de grande perigo
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/24/onda-de-calor-coloca-cidades-do-sudeste-do-tocantins-sob-alerta-de-grande-perigo.ghtml)_
+
