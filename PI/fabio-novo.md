@@ -392,3 +392,6 @@
 - **[2026-12-23 18:43 UTC]** Veja os melhores horários para pegar a estrada no Natal e no Ano-Novo em SP
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/veja-os-melhores-horarios-para-pegar-a-estrada-no-natal-e-no-ano-novo-em-sp.shtml)_
 
+- **[2026-12-24 10:00 UTC]** Ceias de Natal e Ano-Novo exigem cuidado extra de quem tem diabetes
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/ceias-de-natal-e-ano-novo-exigem-cuidado-extra-de-quem-tem-diabetes.shtml)_
+
