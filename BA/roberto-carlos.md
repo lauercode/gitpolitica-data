@@ -74,3 +74,6 @@
 - **[2026-12-23 07:00 UTC]** Fã do Rei, padre interpreta Roberto Carlos em shows em Roraima e sonha conhecê-lo: 'que a música nos edifique'
   _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2026/12/23/fa-do-rei-padre-interpreta-roberto-carlos-em-shows-em-roraima-e-sonha-conhece-lo-que-a-musica-nos-edifique.ghtml)_
 
+- **[2026-12-24 13:11 UTC]** Roberto Carlos supera especial sertanejo e crava maior audiência de fim de ano da Globo
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/roberto-carlos-supera-especial-sertanejo-e-crava-maior-audiencia-de-fim-de-ano-da-globo.shtml)_
+
