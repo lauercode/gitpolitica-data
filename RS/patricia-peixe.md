@@ -116,3 +116,6 @@
 - **[2026-12-23 04:05 UTC]** Previsão do tempo hoje para Peixe-Boi (PA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite nublada com possibilidade de garoa
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-peixe-boi-pa-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-nublada-com-possibilidade-de-garoa.ghtml)_
 
+- **[2026-12-24 04:15 UTC]** Previsão do tempo hoje para São José do Peixe (PI): Sol com algumas nuvens; chove rápido durante o dia e à noite
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-sao-jose-do-peixe-pi-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
