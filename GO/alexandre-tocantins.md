@@ -1244,3 +1244,6 @@
 - **[2026-12-23 15:22 UTC]** Tocantins tem calor intenso e risco de temporais na véspera e no dia de Natal
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/23/tocantins-tem-calor-intenso-e-risco-de-temporais-na-vespera-e-no-dia-de-natal.ghtml)_
 
+- **[2026-12-24 04:08 UTC]** Previsão do tempo hoje para Santa Terezinha do Tocantins (TO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-santa-terezinha-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
