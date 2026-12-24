@@ -20,3 +20,6 @@
 - **[2026-12-20 16:03 UTC]** Série 'Pablo e Luisão' transforma escassez familiar em retrato de resiliência
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/morte-sem-tabu/2026/12/serie-pablo-e-luisao-transforma-escassez-familiar-em-retrato-de-resiliencia.shtml)_
 
+- **[2026-12-24 11:01 UTC]** Pablo, Grafith e Tony Salles: veja programação do Réveillon de Natal
+  _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/24/pablo-grafith-e-tony-salles-veja-programacao-do-reveillon-de-natal.ghtml)_
+
