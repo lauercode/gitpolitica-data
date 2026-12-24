@@ -443,3 +443,6 @@
 - **[2026-12-24 15:35 UTC]** Primos são baleados em frente de casa no 2º Distrito de Rio Branco; suspeito é preso horas depois
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/24/primos-sao-baleados-em-frente-de-casa-no-2o-distrito-de-rio-branco-suspeito-e-preso-horas-depois.ghtml)_
 
+- **[2026-12-24 17:40 UTC]** Quase 40% dos consumidores não pretendem comprar presentes de Natal em Rio Branco, diz pesquisa
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/24/quase-40percent-dos-consumidores-nao-pretendem-comprar-presentes-de-natal-em-rio-branco-diz-pesquisa.ghtml)_
+
