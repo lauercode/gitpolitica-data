@@ -431,3 +431,6 @@
 - **[2026-12-24 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Ivaí (PR): Dia de sol, com nevoeiro ao amanhecer; as nuvens aumentam à tarde, muitas nuvens à noite
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-rio-branco-do-ivai-pr-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-a-tarde-muitas-nuvens-a-noite.ghtml)_
 
+- **[2026-12-24 04:03 UTC]** Previsão do tempo hoje para Rio Branco (AC): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-rio-branco-ac-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
