@@ -11,3 +11,6 @@
 - **[2026-11-02 06:10 UTC]** Sandra de Sá e Teresa Cristina aportam no 3º Festival Sesc Culturas Negras
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/blogs/augusto-diniz/sandra-de-sa-e-teresa-cristina-aportam-no-3o-festival-sesc-culturas-negras/)_
 
+- **[2026-12-24 09:30 UTC]** TV Brasil e Rádio Nacional exibem especial de Natal de Teresa Cristina
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-e-radio-nacional-exibem-especial-de-natal-de-teresa-cristina)_
+
