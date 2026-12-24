@@ -14,3 +14,6 @@
 - **[2026-10-04 16:26 UTC]** Candidato ao Senado pelo Acre, Jorge Viana (PT) vota neste domingo (4) em Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/eleicoes/2026/noticia/2026/10/04/candidato-ao-senado-pelo-acre-jorge-viana-pt-vota-neste-domingo-4-em-rio-branco.ghtml)_
 
+- **[2026-12-23 21:38 UTC]** Jorge Viana deve assumir Meio Ambiente de Lula 4 após reação de artistas pró-Marina
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/jorge-viana-deve-assumir-meio-ambiente-de-lula-4-apos-reacao-de-artistas-pro-marina.shtml)_
+
