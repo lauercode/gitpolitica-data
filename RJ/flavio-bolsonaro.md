@@ -11476,3 +11476,6 @@
 - **[2026-12-23 20:30 UTC]** Flávio elogia Nikolas, defende Eduardo e pede união da direita
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/flavio-elogia-nikolas-defende-eduardo-e-pede-uniao-da-direita/)_
 
+- **[2026-12-24 08:00 UTC]** Deputada ligada à Igreja Católica e aliada de Flávio assume PP Mulher em SP
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/deputada-ligada-a-igreja-catolica-e-aliada-de-flavio-assume-pp-mulher-em-sp.shtml)_
+
