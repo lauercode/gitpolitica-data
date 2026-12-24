@@ -125,3 +125,6 @@
 - **[2026-12-24 04:23 UTC]** Previsão do tempo hoje para Olho D' Água (PB): Sol com aumento de nuvens à tarde; muitas nuvens à noite, mas não chove
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-olho-d-agua-pb-sol-com-aumento-de-nuvens-a-tarde-muitas-nuvens-a-noite-mas-nao-chove.ghtml)_
 
+- **[2026-12-24 04:29 UTC]** Previsão do tempo hoje para Olho D'Água Grande (AL): Dia de sol, com muitas nuvens à tarde; à noite a nebulosidade diminui
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-olho-d-agua-grande-al-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml)_
+
