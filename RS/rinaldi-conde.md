@@ -11,3 +11,6 @@
 - **[2026-12-23 20:45 UTC]** Caseiro é encontrado morto em granja no Conde, na Paraíba
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/23/caseiro-e-encontrado-morto-em-granja-no-conde-na-paraiba.ghtml)_
 
+- **[2026-12-24 09:59 UTC]** Motociclista morre após colisão com carreta na BR-101, no Conde, na Paraíba
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/24/motociclista-morre-apos-colisao-com-carreta-na-br-101-no-conde-na-paraiba.ghtml)_
+
