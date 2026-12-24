@@ -116,3 +116,6 @@
 - **[2026-12-17 12:14 UTC]** Pais de criança de 8 anos resgatada após ser encontrada sozinha em rua de Teresina são presos
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/17/pais-crianca-resgatada-presos-teresina.ghtml)_
 
+- **[2026-12-24 00:06 UTC]** Pais de menina de 8 anos resgatada na rua são indiciados por abandono e estupro em Teresina
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/23/pais-indiciados-abandono.ghtml)_
+
