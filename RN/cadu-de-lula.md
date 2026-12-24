@@ -233,3 +233,6 @@
 - **[2026-12-18 20:55 UTC]** Em entrega de casas em São Paulo e sem citar Tarcísio, Lula chama governador de ‘plagiador de projetos’
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/18/em-entrega-de-casas-em-sao-paulo-e-sem-citar-tarcisio-lula-chama-governador-de-plagiador-de-projetos.ghtml)_
 
+- **[2026-12-24 02:11 UTC]** Quem é Camilo Santana, ex-governador do Ceará que comandará a Casa Civil de Lula
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/quem-e-camilo-santana-ex-governador-do-ceara-que-comandara-a-casa-civil-de-lula/)_
+
