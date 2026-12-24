@@ -71,3 +71,6 @@
 - **[2026-12-18 21:47 UTC]** Luiz Carlos Trabuco renuncia ao cargo de presidente do conselho de administração do Bradesco
   _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/18/luiz-carlos-trabuco-renuncia-ao-cargo-de-presidente-do-conselho-de-administracao-do-bradesco.ghtml)_
 
+- **[2026-12-24 09:49 UTC]** Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cmzee3306ryyo?at_medium=RSS&at_campaign=rss)_
+
