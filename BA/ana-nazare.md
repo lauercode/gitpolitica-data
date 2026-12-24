@@ -98,3 +98,6 @@
 - **[2026-12-23 20:18 UTC]** Natal e Ano Novo: Basílica de Nazaré divulga horários de missas
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/23/natal-e-ano-novo-basilica-de-nazare-divulga-horarios-de-missas-veja-programacao.ghtml)_
 
+- **[2026-12-24 04:14 UTC]** Previsão do tempo hoje para Nazaré do Piauí (PI): Sol com algumas nuvens; chove rápido durante o dia e à noite
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-nazare-do-piaui-pi-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
