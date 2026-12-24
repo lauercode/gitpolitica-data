@@ -176,3 +176,6 @@
 - **[2026-12-23 01:28 UTC]** Menino de 6 anos atropelado na porta de casa em Capanema recebe alta, no PA
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/22/menino-de-6-anos-atropelado-na-porta-de-casa-em-capanema-recebe-alta-no-pa.ghtml)_
 
+- **[2026-12-24 14:06 UTC]** Menino que assistia ao mesmo vídeo do Natal Luz todos os dias viaja 16 horas para ver desfile em Gramado
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/24/menino-video-natal-luz-desfile-gramado.ghtml)_
+
