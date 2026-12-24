@@ -83,3 +83,6 @@
 - **[2026-12-21 04:11 UTC]** Previsão do tempo hoje para São João Batista (MA): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens, mas com tempo firme
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-sao-joao-batista-ma-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
 
+- **[2026-12-24 05:16 UTC]** Previsão do tempo hoje para São João Batista (SC): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove
+  _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-sao-joao-batista-sc-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml)_
+
