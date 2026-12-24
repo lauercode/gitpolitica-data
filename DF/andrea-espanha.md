@@ -563,3 +563,6 @@
 - **[2026-12-23 07:00 UTC]** Fé evangélica ajuda ciganos a defender direitos humanos na Espanha
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/fe-evangelica-ajuda-ciganos-a-defender-direitos-humanos-na-espanha.shtml)_
 
+- **[2026-12-24 13:42 UTC]** Aristocrata conservadora assume Congresso da Espanha e quer restringir uso de línguas regionais
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/aristocrata-conservadora-assume-congresso-da-espanha-e-quer-restringir-uso-de-linguas-regionais.shtml)_
+
