@@ -1247,3 +1247,6 @@
 - **[2026-12-24 04:08 UTC]** Previsão do tempo hoje para Santa Terezinha do Tocantins (TO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-santa-terezinha-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-24 04:07 UTC]** Previsão do tempo hoje para Palmeiras do Tocantins (TO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-palmeiras-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
