@@ -50,3 +50,6 @@
 - **[2026-12-22 11:15 UTC]** SBT terá Carlos Alberto de Nóbrega como conselheiro após fim de 'A Praça É Nossa'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/sbt-tera-carlos-alberto-de-nobrega-como-conselheiro-apos-fim-de-a-praca-e-nossa.shtml)_
 
+- **[2026-12-24 04:00 UTC]** De contrato vitalício, Carlos Alberto vai escolher reprises de 'A Praça É Nossa' no SBT
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/de-contrato-vitalicio-carlos-alberto-vai-escolher-reprises-de-a-praca-e-nossa-no-sbt.shtml)_
+
