@@ -53,3 +53,6 @@
 - **[2026-11-10 19:44 UTC]** Presidente Lula se reúne com líder da Turquia, Tayyip Erdogan
   _fonte: [Radioagência Nacional - Política](https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-11/presidente-lula-se-reune-com-lider-da-turquia-tayyip-erdogan)_
 
+- **[2026-12-23 21:03 UTC]** Presidente Lula assina decreto de indulto natalino
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/direitos-humanos/audio/2026-12/presidente-lula-assina-decreto-de-indulto-natalino)_
+
