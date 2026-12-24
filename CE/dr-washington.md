@@ -41,3 +41,6 @@
 - **[2026-12-18 11:49 UTC]** Aliados de Trump se voltam uns contra os outros enquanto presidente perde controle sobre Washington
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/aliados-de-trump-se-voltam-uns-contra-os-outros-enquanto-presidente-perde-controle-sobre-washington.shtml)_
 
+- **[2026-12-23 23:00 UTC]** Com vitória democrata, a Washington de 2027 será uma cidade dividida
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/lucia-guimaraes/2026/12/com-vitoria-democrata-a-washington-de-2027-sera-uma-cidade-dividida.shtml)_
+
