@@ -26,3 +26,6 @@
 - **[2026-12-24 04:14 UTC]** Previsão do tempo hoje para Pedro Laurentino (PI): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-pedro-laurentino-pi-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-24 04:14 UTC]** Previsão do tempo hoje para Pedro Laurentino (PI): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-pedro-laurentino-pi-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
