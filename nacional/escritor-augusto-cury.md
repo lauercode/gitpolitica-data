@@ -20,3 +20,6 @@
 - **[2026-11-11 15:34 UTC]** Patamar de distratos não deve voltar ao que era antes, diz copresidente da Cury
   _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/11/11/patamar-de-distratos-no-deve-voltar-ao-que-era-antes-diz-copresidente-da-cury.ghtml)_
 
+- **[2026-12-24 23:00 UTC]** Lula ganhou Alcorão, amostras da Lua, obra de Augusto Cury e mais de 70 camisas de futebol
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-ganhou-alcorao-amostras-da-lua-obra-de-augusto-cury-e-mais-de-70-camisas-de-futebol.shtml)_
+
