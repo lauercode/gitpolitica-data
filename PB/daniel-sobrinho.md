@@ -32,3 +32,6 @@
 - **[2026-11-29 16:13 UTC]** Sobrinho que assumiu banca de milho após tio perder parte da visão no PI também pode ter problemas de vista sem óculos de proteção: 'tá quebrado'
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/11/29/sobrinho-banca-de-milho-tio-teresina.ghtml)_
 
+- **[2026-12-25 11:00 UTC]** Sobrinho de Alan Turing defende papel de poloneses para quebra de códigos da Enigma
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/sobrinho-de-alan-turing-defende-papel-de-poloneses-para-quebra-de-codigos-da-enigma.shtml)_
+
