@@ -38,3 +38,6 @@
 - **[2026-12-17 08:01 UTC]** De Leila Diniz a Glauber Rocha, Ana Maria Magalhães relembra a história cultural e política do Brasil
   _fonte: [Valor Econômico](https://valor.globo.com/eu-e/noticia/2026/12/17/de-leila-diniz-a-glauber-rocha-ana-maria-magalhaes-relembra-a-historia-cultural-e-politica-do-brasil.ghtml)_
 
+- **[2026-12-25 19:25 UTC]** Quem era Geraldinho Rezende, vencedor de reality de Ana Maria Braga e ex-vereador de Uberlândia
+  _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/25/quem-era-geraldinho-rezende-vencedor-de-reality-de-ana-maria-braga-e-ex-vereador-de-uberlandia.ghtml)_
+
