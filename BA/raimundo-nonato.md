@@ -53,3 +53,6 @@
 - **[2026-12-22 04:15 UTC]** Previsão do tempo hoje para São Raimundo Nonato (PI): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-sao-raimundo-nonato-pi-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml)_
 
+- **[2026-12-25 04:16 UTC]** Previsão do tempo hoje para São Raimundo Nonato (PI): Dia de sol, com muitas nuvens à tarde; à noite a nebulosidade diminui
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-sao-raimundo-nonato-pi-dia-de-sol-com-muitas-nuvens-a-tarde-a-noite-a-nebulosidade-diminui.ghtml)_
+
