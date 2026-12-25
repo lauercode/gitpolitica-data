@@ -29,3 +29,6 @@
 - **[2026-12-24 04:11 UTC]** Previsão do tempo hoje para Santo Antônio dos Lopes (MA): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/24/previsao-do-tempo-hoje-para-santo-antonio-dos-lopes-ma-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-25 04:11 UTC]** Previsão do tempo hoje para Santo Antônio dos Lopes (MA): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-santo-antonio-dos-lopes-ma-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml)_
+
