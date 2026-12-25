@@ -1271,3 +1271,6 @@
 - **[2026-12-24 17:45 UTC]** Onda de calor coloca cidades do Tocantins sob alerta de grande perigo
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/24/onda-de-calor-coloca-cidades-do-sudeste-do-tocantins-sob-alerta-de-grande-perigo.ghtml)_
 
+- **[2026-12-25 04:08 UTC]** Previsão do tempo hoje para Taipas do Tocantins (TO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-taipas-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
