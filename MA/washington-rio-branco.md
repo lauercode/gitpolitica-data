@@ -446,3 +446,6 @@
 - **[2026-12-24 17:40 UTC]** Quase 40% dos consumidores não pretendem comprar presentes de Natal em Rio Branco, diz pesquisa
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/24/quase-40percent-dos-consumidores-nao-pretendem-comprar-presentes-de-natal-em-rio-branco-diz-pesquisa.ghtml)_
 
+- **[2026-12-24 22:39 UTC]** Lar Vicentino tem despensa invadida e alimentos furtados na véspera de Natal em Rio Branco: 'Levaram tudo'
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/24/lar-vicentino-tem-despensa-invadida-e-alimentos-furtados-na-vespera-de-natal-em-rio-branco-levaram-tudo.ghtml)_
+
