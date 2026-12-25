@@ -92,3 +92,6 @@
 - **[2026-12-25 04:01 UTC]** Previsão do tempo hoje para Rolim de Moura (RO): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva
   _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-rolim-de-moura-ro-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-25 04:01 UTC]** Previsão do tempo hoje para Rolim de Moura (RO): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva
+  _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-rolim-de-moura-ro-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
+
