@@ -404,3 +404,6 @@
 - **[2026-12-24 23:00 UTC]** Chefs ensinam a fazer em casa uma ceia de Ano-Novo para poucos convidados
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/comida/2026/11/chefs-ensinam-a-fazer-em-casa-uma-ceia-de-ano-novo-para-poucos-convidados.shtml)_
 
+- **[2026-12-25 06:00 UTC]** Novo presidente da Câmara Municipal quer ampliar atuação no planejamento de SP
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/novo-presidente-da-camara-municipal-quer-ampliar-atuacao-no-planejamento-de-sp.shtml)_
+
