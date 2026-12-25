@@ -20,3 +20,6 @@
 - **[2026-12-23 11:29 UTC]** Aurora renova parceria com a Azul para brindes em voos no Natal e no Ano Novo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/aurora-renova-parceria-com-a-azul-para-brindes-em-voos-no-natal-e-no-ano-novo.shtml)_
 
+- **[2026-12-25 04:04 UTC]** Previsão do tempo hoje para Aurora do Pará (PA): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-aurora-do-para-pa-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml)_
+
