@@ -56,3 +56,6 @@
 - **[2026-12-22 12:19 UTC]** Papa nomeia cardeal Sergio da Rocha como arcebispo de São Paulo
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/papa-nomeia-cardeal-sergio-da-rocha-como-arcebispo-de-sao-paulo)_
 
+- **[2026-12-25 10:27 UTC]** Papa pede paz em Gaza, na Ucrânia e no Sudão durante bênção de Natal
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/mundo/papa-pede-paz-em-gaza-na-ucrania-e-no-sudao-durante-bencao-de-natal/)_
+
