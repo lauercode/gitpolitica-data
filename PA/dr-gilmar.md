@@ -344,3 +344,6 @@
 - **[2026-12-23 22:43 UTC]** Gilmar associa suposto plano de atentados às vésperas da posse de Lula ao 8 de janeiro
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-associa-suposto-plano-de-atentados-as-vesperas-da-posse-de-lula-ao-8-de-janeiro/)_
 
+- **[2026-12-25 14:03 UTC]** Minas pede que Gilmar relate ação sobre dívida que ministro usou para acusar Zema de “ingratidão”
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/minas-pede-que-gilmar-relate-acao-sobre-divida-que-o-decano-usou-para-acusar-zema-de-ingratidao/)_
+
