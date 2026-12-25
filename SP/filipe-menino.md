@@ -179,3 +179,6 @@
 - **[2026-12-24 14:06 UTC]** Menino que assistia ao mesmo vídeo do Natal Luz todos os dias viaja 16 horas para ver desfile em Gramado
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/24/menino-video-natal-luz-desfile-gramado.ghtml)_
 
+- **[2026-12-25 19:09 UTC]** Menino de 7 anos com autismo desaparece na véspera de Natal e é encontrado a 1,5 km de casa no AM
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/25/menino-de-7-anos-com-autismo-desaparece-na-vespera-de-natal-e-e-encontrado-a-15-km-de-casa-no-am.ghtml)_
+
