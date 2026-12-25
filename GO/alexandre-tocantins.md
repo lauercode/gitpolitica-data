@@ -1280,3 +1280,6 @@
 - **[2026-12-25 04:08 UTC]** Previsão do tempo hoje para São Sebastião do Tocantins (TO): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-sao-sebastiao-do-tocantins-to-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-25 04:08 UTC]** Previsão do tempo hoje para Santa Maria do Tocantins (TO): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-santa-maria-do-tocantins-to-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
