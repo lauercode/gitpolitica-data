@@ -26,3 +26,6 @@
 - **[2026-12-17 20:06 UTC]** Réveillon da Paulista terá shows de Joelma, Alcione, Péricles e Jão
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-da-paulista-tera-shows-de-joelma-alcione-pericles-e-jao)_
 
+- **[2026-12-24 23:00 UTC]** Réveillon na Paulista tem shows grátis de Jão, Joelma e Alcione e fogos de artifício
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://guia.folha.uol.com.br/passeios/2026/12/reveillon-na-paulista-tem-shows-gratis-de-jao-joelma-e-alcione-e-fogos-de-artificio.shtml)_
+
