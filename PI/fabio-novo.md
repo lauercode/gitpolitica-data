@@ -401,3 +401,6 @@
 - **[2026-12-24 22:36 UTC]** Missas de Natal e Ano-Novo: veja os horários das celebrações em Palmas
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/24/missas-de-natal-e-ano-novo-veja-os-horarios-das-celebracoes-em-palmas.ghtml)_
 
+- **[2026-12-24 23:00 UTC]** Chefs ensinam a fazer em casa uma ceia de Ano-Novo para poucos convidados
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/comida/2026/11/chefs-ensinam-a-fazer-em-casa-uma-ceia-de-ano-novo-para-poucos-convidados.shtml)_
+
