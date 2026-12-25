@@ -398,3 +398,6 @@
 - **[2026-12-24 14:42 UTC]** Igrejas de Manaus têm programação especial de missas para o Natal e Ano-Novo; veja horários
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/utilidade-publica/noticia/2026/12/24/igrejas-de-manaus-tem-programacao-especial-de-missas-para-o-natal-e-ano-novo-veja-horarios.ghtml)_
 
+- **[2026-12-24 22:36 UTC]** Missas de Natal e Ano-Novo: veja os horários das celebrações em Palmas
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/24/missas-de-natal-e-ano-novo-veja-os-horarios-das-celebracoes-em-palmas.ghtml)_
+
