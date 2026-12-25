@@ -50,3 +50,6 @@
 - **[2026-12-22 22:31 UTC]** Malafaia defende Nikolas e diz que filhos de Bolsonaro “não seriam nada” sem o pai
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/malafaia-defende-nikolas-e-diz-que-filhos-de-bolsonaro-nao-seriam-nada-sem-o-pai/)_
 
+- **[2026-12-24 22:18 UTC]** Bolsonaro pede autorização a Moraes para receber visitas de Malafaia e padre
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/bolsonaro-autorizacao-moraes-receber-visitas-malafaia-padre/)_
+
