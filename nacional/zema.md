@@ -26,3 +26,6 @@
 - **[2026-12-04 15:42 UTC]** Ex-secretário de Zema é escolhido por Douglas Ruas para comandar Fazenda do Rio, dizem fontes
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/04/ex-secretrio-de-zema-escolhido-por-douglas-ruas-para-comandar-fazenda-do-rio-dizem-fontes.ghtml)_
 
+- **[2026-12-25 14:03 UTC]** Minas pede que Gilmar relate ação sobre dívida que ministro usou para acusar Zema de “ingratidão”
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/minas-pede-que-gilmar-relate-acao-sobre-divida-que-o-decano-usou-para-acusar-zema-de-ingratidao/)_
+
