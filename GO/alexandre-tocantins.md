@@ -1385,3 +1385,6 @@
 - **[2026-12-26 17:06 UTC]** Motorista perde o controle da direção, bate em carro e invade restaurante no Tocantins
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/26/motorista-perde-o-controle-da-direcao-bate-em-carro-e-invade-restaurante-no-tocantins.ghtml)_
 
+- **[2026-12-26 18:32 UTC]** Idoso pioneiro do Tocantins morre aos 110 anos
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/26/idoso-pioneiro-de-distrito-de-palmas-morre-aos-110-anos.ghtml)_
+
