@@ -149,3 +149,6 @@
 - **[2026-12-22 13:04 UTC]** Quaest: Rafael Fonteles lidera ranking de aprovação de governadores
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/22/quaest-rafael-fonteles-lidera-ranking-de-aprovacao-de-governadores.ghtml)_
 
+- **[2026-12-26 13:33 UTC]** Rafael Fonteles anuncia nomeação de mais de 2 mil aprovados em concursos da Saúde e Educação
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/26/rafael-fonteles-nomeacao.ghtml)_
+
