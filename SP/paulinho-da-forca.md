@@ -221,3 +221,6 @@
 - **[2026-12-09 01:22 UTC]** Força-tarefa busca indígena de 80 anos desaparecido em área de mata no sul do Pará
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/08/forca-tarefa-busca-indigena-de-80-anos-desaparecido-em-area-de-mata-no-sul-do-para.ghtml)_
 
+- **[2026-12-25 21:53 UTC]** Cabeça d'água em cachoeira impressiona guia e turista no Tocantins: 'Força da natureza'
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/25/cabeca-dagua-em-cachoeira-impressiona-guia-e-turista-no-tocantins-forca-da-natureza.ghtml)_
+
