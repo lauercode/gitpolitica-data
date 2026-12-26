@@ -455,3 +455,6 @@
 - **[2026-12-25 15:52 UTC]** Com estimativa de 25 mm de chuva, Rio Branco entra na lista de capitais com risco de temporais no Natal
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/25/com-estimativa-de-25-mm-de-chuva-rio-branco-entra-na-lista-de-capitais-com-risco-de-temporais-no-natal.ghtml)_
 
+- **[2026-12-26 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Ivaí (PR): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-rio-branco-do-ivai-pr-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
+
