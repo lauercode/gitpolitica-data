@@ -1304,3 +1304,6 @@
 - **[2026-12-25 04:07 UTC]** Previsão do tempo hoje para Itaporã do Tocantins (TO): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-itapora-do-tocantins-to-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-25 21:53 UTC]** Cabeça d'água em cachoeira impressiona guia e turista no Tocantins: 'Força da natureza'
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/25/cabeca-dagua-em-cachoeira-impressiona-guia-e-turista-no-tocantins-forca-da-natureza.ghtml)_
+
