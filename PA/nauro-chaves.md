@@ -17,3 +17,6 @@
 - **[2026-12-26 04:04 UTC]** Previsão do tempo hoje para Chaves (PA): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-chaves-pa-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml)_
 
+- **[2026-12-26 04:04 UTC]** Previsão do tempo hoje para Chaves (PA): Sol e aumento de nuvens; pancadas de chuva à tarde, à noite, muitas nuvens, mas sem chuva
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-chaves-pa-sol-e-muitas-nuvens-a-tarde-a-noite-o-ceu-ainda-fica-com-muita-nebulosidade-mas-nao-chove.ghtml)_
+
