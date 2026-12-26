@@ -32,3 +32,6 @@
 - **[2026-12-25 04:02 UTC]** Previsão do tempo hoje para Santa Rosa do Purus (AC): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-santa-rosa-do-purus-ac-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml)_
 
+- **[2026-12-26 04:02 UTC]** Previsão do tempo hoje para Santa Rosa do Purus (AC): Céu nublado com possibilidade de garoa de manhã; à tarde o sol aparece, pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-santa-rosa-do-purus-ac-ceu-nublado-com-possibilidade-de-garoa-de-manha-a-tarde-o-sol-aparece-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
