@@ -389,3 +389,6 @@
 - **[2026-12-23 22:24 UTC]** Saúde estreia novo mecanismo de sigilo de preços em negociação para medicamento contra câncer
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/23/sade-estreia-novo-mecanismo-de-sigilo-de-preos-em-negociao-para-medicamento-contra-cncer.ghtml)_
 
+- **[2026-12-25 19:25 UTC]** Ministério da Saúde reforça medidas de prevenção à mpox
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/saude/audio/2026-12/ministerio-da-saude-reforca-medidas-de-prevencao-mpox)_
+
