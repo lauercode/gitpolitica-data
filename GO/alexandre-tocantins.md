@@ -1310,3 +1310,6 @@
 - **[2026-12-26 04:08 UTC]** Previsão do tempo hoje para São Félix do Tocantins (TO): Sol com aumento de nuvens e pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-sao-felix-do-tocantins-to-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
 
+- **[2026-12-26 04:08 UTC]** Previsão do tempo hoje para Santa Tereza do Tocantins (TO): Sol com aumento de nuvens à tarde e pancadas de chuva à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-santa-tereza-do-tocantins-to-sol-com-aumento-de-nuvens-a-tarde-e-pancadas-de-chuva-a-noite.ghtml)_
+
