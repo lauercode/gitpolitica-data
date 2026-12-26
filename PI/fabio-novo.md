@@ -407,3 +407,6 @@
 - **[2026-12-25 06:00 UTC]** Novo presidente da Câmara Municipal quer ampliar atuação no planejamento de SP
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/novo-presidente-da-camara-municipal-quer-ampliar-atuacao-no-planejamento-de-sp.shtml)_
 
+- **[2026-12-25 23:00 UTC]** Veja restaurantes e lanchonetes de SP que ficam abertos entre o Natal e o Ano-Novo
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://guia.folha.uol.com.br/restaurantes/2026/12/veja-restaurantes-e-lanchonetes-de-sp-que-ficam-abertos-entre-o-natal-e-o-ano-novo.shtml)_
+
