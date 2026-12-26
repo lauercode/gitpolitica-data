@@ -236,3 +236,6 @@
 - **[2026-12-24 02:11 UTC]** Quem é Camilo Santana, ex-governador do Ceará que comandará a Casa Civil de Lula
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/quem-e-camilo-santana-ex-governador-do-ceara-que-comandara-a-casa-civil-de-lula/)_
 
+- **[2026-12-26 16:11 UTC]** Lula anuncia a governadora do RN, Fátima Bezerra, como ministra das Mulheres
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres.ghtml)_
+
