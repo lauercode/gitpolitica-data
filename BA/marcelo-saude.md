@@ -392,3 +392,6 @@
 - **[2026-12-25 19:25 UTC]** Ministério da Saúde reforça medidas de prevenção à mpox
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/saude/audio/2026-12/ministerio-da-saude-reforca-medidas-de-prevencao-mpox)_
 
+- **[2026-12-26 13:33 UTC]** Rafael Fonteles anuncia nomeação de mais de 2 mil aprovados em concursos da Saúde e Educação
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/26/rafael-fonteles-nomeacao.ghtml)_
+
