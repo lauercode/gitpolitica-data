@@ -20,3 +20,6 @@
 - **[2026-12-26 16:11 UTC]** Lula anuncia a governadora do RN, Fátima Bezerra, como ministra das Mulheres
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres.ghtml)_
 
+- **[2026-12-26 12:25 UTC]** Lula adia anúncio de equipe ministerial completa, mas confirma Kassab e Fátima Bezerra
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-deixara-anuncio-de-novos-ministros-para-o-ano-novo.shtml)_
+
