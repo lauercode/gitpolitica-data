@@ -23,3 +23,6 @@
 - **[2026-12-26 12:25 UTC]** Lula adia anúncio de equipe ministerial completa, mas confirma Kassab e Fátima Bezerra
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-deixara-anuncio-de-novos-ministros-para-o-ano-novo.shtml)_
 
+- **[2026-12-26 15:04 UTC]** Lula confirma Kassab e Fátima Bezerra, e diz que está com 'quase todos os ministros escolhidos'
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/26/lula-diz-que-ja-escolheu-quase-todos-os-ministros-mas-anuncio-ficara-para-o-ano-novo.ghtml)_
+
