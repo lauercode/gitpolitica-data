@@ -26,3 +26,6 @@
 - **[2026-12-26 15:04 UTC]** Lula confirma Kassab e Fátima Bezerra, e diz que está com 'quase todos os ministros escolhidos'
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/26/lula-diz-que-ja-escolheu-quase-todos-os-ministros-mas-anuncio-ficara-para-o-ano-novo.ghtml)_
 
+- **[2026-12-26 13:17 UTC]** Lula confirma Kassab e Fátima Bezerra como ministros
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/lula-confirma-kassab-e-fatima-bezerra-como-ministros/)_
+
