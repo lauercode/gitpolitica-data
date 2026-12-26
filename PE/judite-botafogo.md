@@ -170,3 +170,6 @@
 - **[2026-12-25 12:56 UTC]** Botafogo anuncia Pezzolano e Amuzu, do Grêmio, é alvo de cinco clubes
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/esportes/audio/2026-12/botafogo-anuncia-pezzolano-e-amuzu-esta-mira-de-cinco-clubes)_
 
+- **[2026-12-25 20:17 UTC]** Jovem jogador uruguaio desembarca no Rio nesta sexta para assinar com o Botafogo
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/jovem-jogador-uruguaio-desembarca-no-rio-nesta-sexta-para-assinar-com-o-botafogo/)_
+
