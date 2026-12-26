@@ -17,3 +17,6 @@
 - **[2026-12-26 14:51 UTC]** Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres
   _fonte: [Agência Brasil - Política](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres)_
 
+- **[2026-12-26 16:11 UTC]** Lula anuncia a governadora do RN, Fátima Bezerra, como ministra das Mulheres
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres.ghtml)_
+
