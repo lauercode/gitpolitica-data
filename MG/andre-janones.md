@@ -443,3 +443,6 @@
 - **[2026-12-23 20:11 UTC]** Lula anuncia Reginaldo Lopes, aliado de Janones, para Secom em 2027
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/23/lula-anuncia-reginaldo-lopes-aliado-de-janones-para-secom-em-2027.ghtml)_
 
+- **[2026-12-26 04:00 UTC]** Janones pede para arquivar caso de 'rachadinha' após acordo, e Fux vai decidir
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/janones-pede-para-arquivar-caso-de-rachadinha-apos-acordo-e-fux-vai-decidir.shtml)_
+
