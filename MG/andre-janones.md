@@ -446,3 +446,6 @@
 - **[2026-12-26 04:00 UTC]** Janones pede para arquivar caso de 'rachadinha' após acordo, e Fux vai decidir
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/janones-pede-para-arquivar-caso-de-rachadinha-apos-acordo-e-fux-vai-decidir.shtml)_
 
+- **[2026-12-26 14:17 UTC]** Lula diz que jornalista que criticou canal de Janones deve ser 'miliciano da comunicação'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-jornalista-que-criticou-canal-de-janones-deve-ser-miliciano-da-comunicacao.shtml)_
+
