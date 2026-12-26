@@ -458,3 +458,6 @@
 - **[2026-12-26 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Ivaí (PR): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-rio-branco-do-ivai-pr-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-26 16:24 UTC]** Jovem de 22 anos é morto a tiros durante confraternização no Segundo Distrito de Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/26/jovem-de-22-anos-e-morto-a-tiros-durante-confraternizacao-no-segundo-distrito-de-rio-branco.ghtml)_
+
