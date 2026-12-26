@@ -47,3 +47,6 @@
 - **[2026-12-22 14:21 UTC]** Globo cancela programa de Ana Paula Renault, que deixa de ter contrato com emissora
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/globo-cancela-programa-de-ana-paula-renault-que-deixa-de-ter-contrato-com-emissora.shtml)_
 
+- **[2026-12-26 17:30 UTC]** Fora da Globo, Ana Paula Renault vai aparecer em comerciais da estreia do BBB 27
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/fora-da-globo-ana-paula-renault-vai-aparecer-em-comerciais-da-estreia-do-bbb-27.shtml)_
+
