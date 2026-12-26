@@ -1349,3 +1349,6 @@
 - **[2026-12-26 04:07 UTC]** Previsão do tempo hoje para Bom Jesus do Tocantins (TO): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-bom-jesus-do-tocantins-to-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-26 11:59 UTC]** 'Nunca tinha visto', diz guia que registrou cabeça d’água em cachoeira de 100 metros no Tocantins
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/26/nunca-tinha-visto-diz-guia-que-registrou-cabeca-dagua-em-cachoeira-de-100-metros-no-tocantins.ghtml)_
+
