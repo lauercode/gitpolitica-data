@@ -17,3 +17,6 @@
 - **[2026-12-13 18:06 UTC]** Possível dupla de ataque do Cruzeiro em 2027, Kaio Jorge e Gabigol empatam em gols na temporada
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/possivel-dupla-de-ataque-do-cruzeiro-em-2027-kaio-jorge-e-gabigol-empatam-em-gols-na-temporada/)_
 
+- **[2026-12-26 15:07 UTC]** Especialista afirma que Kaio Jorge, do Cruzeiro, foi oferecido a gigante europeu
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/especialista-afirma-que-kaio-jorge-do-cruzeiro-foi-oferecido-a-gigante-europeu/)_
+
