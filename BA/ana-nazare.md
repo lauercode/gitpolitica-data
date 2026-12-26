@@ -116,3 +116,6 @@
 - **[2026-12-25 04:14 UTC]** Previsão do tempo hoje para Nazaré do Piauí (PI): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com pouca nebulosidade
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-nazare-do-piaui-pi-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml)_
 
+- **[2026-12-26 04:14 UTC]** Previsão do tempo hoje para Nazaré do Piauí (PI): Sol com muitas nuvens de manhã e pancadas de chuva à tarde; à noite, a chuva para
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-nazare-do-piaui-pi-sol-com-muitas-nuvens-de-manha-e-pancadas-de-chuva-a-tarde-a-noite-a-chuva-para.ghtml)_
+
