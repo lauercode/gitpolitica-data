@@ -410,3 +410,6 @@
 - **[2026-12-25 23:00 UTC]** Veja restaurantes e lanchonetes de SP que ficam abertos entre o Natal e o Ano-Novo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://guia.folha.uol.com.br/restaurantes/2026/12/veja-restaurantes-e-lanchonetes-de-sp-que-ficam-abertos-entre-o-natal-e-o-ano-novo.shtml)_
 
+- **[2026-12-26 18:54 UTC]** Novo ministro de Lula, Kassab atuou nas gestões Dilma, Temer e Tarcísio
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/26/kassab-atuou-nas-gestoes-dilma-temer-e-tarcisio.ghtml)_
+
