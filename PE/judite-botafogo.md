@@ -173,3 +173,6 @@
 - **[2026-12-25 20:17 UTC]** Jovem jogador uruguaio desembarca no Rio nesta sexta para assinar com o Botafogo
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/jovem-jogador-uruguaio-desembarca-no-rio-nesta-sexta-para-assinar-com-o-botafogo/)_
 
+- **[2026-12-26 11:05 UTC]** Torcida do Botafogo aponta mudanças no elenco e votação movimenta os bastidores do clube
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/torcida-do-botafogo-aponta-mudancas-no-elenco-e-votacao-movimenta-os-bastidores-do-clube/)_
+
