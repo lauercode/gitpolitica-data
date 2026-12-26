@@ -1319,3 +1319,6 @@
 - **[2026-12-26 04:08 UTC]** Previsão do tempo hoje para Santa Rita do Tocantins (TO): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-santa-rita-do-tocantins-to-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-26 04:08 UTC]** Previsão do tempo hoje para Ponte Alta do Tocantins (TO): Sol com aumento de nuvens à tarde e pancadas de chuva à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-ponte-alta-do-tocantins-to-sol-com-aumento-de-nuvens-a-tarde-e-pancadas-de-chuva-a-noite.ghtml)_
+
