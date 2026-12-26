@@ -14,3 +14,6 @@
 - **[2026-12-22 13:24 UTC]** Governadora Fátima Bezerra tem aprovação de 54%, aponta Quaest
   _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/22/governadora-fatima-bezerra-aprovacao-quaest.ghtml)_
 
+- **[2026-12-26 14:51 UTC]** Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres
+  _fonte: [Agência Brasil - Política](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres)_
+
