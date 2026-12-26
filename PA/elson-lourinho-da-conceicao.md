@@ -29,3 +29,6 @@
 - **[2026-12-20 04:04 UTC]** Previsão do tempo hoje para Conceição do Araguaia (PA): Sol o dia todo, com muitas nuvens; pancadas de chuva de manhã, à noite, chuva forte
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/20/previsao-do-tempo-hoje-para-conceicao-do-araguaia-pa-sol-o-dia-todo-com-muitas-nuvens-pancadas-de-chuva-de-manha-a-noite-chuva-forte.ghtml)_
 
+- **[2026-12-26 04:04 UTC]** Previsão do tempo hoje para Conceição do Araguaia (PA): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-conceicao-do-araguaia-pa-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml)_
+
