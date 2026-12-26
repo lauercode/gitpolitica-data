@@ -185,3 +185,6 @@
 - **[2026-12-26 17:34 UTC]** Menino com autismo aprendeu a descer escada de casa no dia em que desapareceu em Manacapuru, diz avó
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/26/menino-com-autismo-aprendeu-a-descer-escada-de-casa-no-dia-em-que-desapareceu-em-manacapuru-diz-avo.ghtml)_
 
+- **[2026-12-25 19:09 UTC]** Menino de 7 anos desaparece na véspera de Natal e é encontrado a 1,5 km de casa no AM
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/25/menino-de-7-anos-com-autismo-desaparece-na-vespera-de-natal-e-e-encontrado-a-15-km-de-casa-no-am.ghtml)_
+
