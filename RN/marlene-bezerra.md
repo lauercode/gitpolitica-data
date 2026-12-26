@@ -29,3 +29,6 @@
 - **[2026-12-26 13:17 UTC]** Lula confirma Kassab e Fátima Bezerra como ministros
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/lula-confirma-kassab-e-fatima-bezerra-como-ministros/)_
 
+- **[2026-12-26 21:01 UTC]** Lula anuncia Kassab no Ministério das Cidades e Fátima Bezerra no das Mulheres: quem são os nomes que vão compor novo mandato do presidente
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss)_
+
