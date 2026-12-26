@@ -41,3 +41,6 @@
 - **[2026-12-25 04:16 UTC]** Previsão do tempo hoje para São Miguel do Fidalgo (PI): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-sao-miguel-do-fidalgo-pi-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml)_
 
+- **[2026-12-26 04:16 UTC]** Previsão do tempo hoje para São Miguel do Fidalgo (PI): Sol com algumas nuvens; não chove
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-sao-miguel-do-fidalgo-pi-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml)_
+
