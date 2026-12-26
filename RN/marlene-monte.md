@@ -29,3 +29,6 @@
 - **[2026-12-22 04:20 UTC]** Previsão do tempo hoje para Monte das Gameleiras (RN): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva
   _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-monte-das-gameleiras-rn-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml)_
 
+- **[2026-12-26 04:20 UTC]** Previsão do tempo hoje para Monte das Gameleiras (RN): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
+  _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-monte-das-gameleiras-rn-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml)_
+
