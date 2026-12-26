@@ -1307,3 +1307,6 @@
 - **[2026-12-25 21:53 UTC]** Cabeça d'água em cachoeira impressiona guia e turista no Tocantins: 'Força da natureza'
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/25/cabeca-dagua-em-cachoeira-impressiona-guia-e-turista-no-tocantins-forca-da-natureza.ghtml)_
 
+- **[2026-12-26 04:08 UTC]** Previsão do tempo hoje para São Félix do Tocantins (TO): Sol com aumento de nuvens e pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-sao-felix-do-tocantins-to-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
