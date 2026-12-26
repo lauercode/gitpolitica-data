@@ -1370,3 +1370,6 @@
 - **[2026-12-26 04:08 UTC]** Previsão do tempo hoje para Ponte Alta do Tocantins (TO): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-ponte-alta-do-tocantins-to-sol-com-aumento-de-nuvens-a-tarde-e-pancadas-de-chuva-a-noite.ghtml)_
 
+- **[2026-12-26 04:08 UTC]** Previsão do tempo hoje para Miracema do Tocantins (TO): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-miracema-do-tocantins-to-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
+
