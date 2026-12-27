@@ -71,3 +71,6 @@
 - **[2026-12-27 04:15 UTC]** Previsão do tempo hoje para Oeiras (PI): Sol com algumas nuvens; não chove
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-oeiras-pi-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml)_
 
+- **[2026-12-27 15:55 UTC]** Homem condenado por estupro de adolescente de 13 anos é preso em Oeiras do Pará
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/27/homem-condenado-por-estupro-de-adolescente-de-13-anos-e-preso-em-oeiras-do-para.ghtml)_
+
