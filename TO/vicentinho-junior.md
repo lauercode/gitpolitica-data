@@ -113,3 +113,6 @@
 - **[2026-12-19 13:36 UTC]** Equipe do governador eleito Vicentinho Júnior se envolve em acidente com boi na TO-458; carro fica destruído
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/19/equipe-do-governador-eleito-vicentinho-junior-se-envolve-em-acidente-com-boi-na-to-458-carro-fica-destruido.ghtml)_
 
+- **[2026-12-27 12:06 UTC]** Cantores regionais são confirmados na posse de Vicentinho Júnior no governo do TO; veja nomes
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/27/cantores-regionais-sao-confirmados-na-posse-de-vicentinho-junior-no-governo-do-to-veja-nomes.ghtml)_
+
