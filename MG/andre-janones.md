@@ -449,3 +449,6 @@
 - **[2026-12-26 14:17 UTC]** Lula diz que jornalista que criticou canal de Janones deve ser 'miliciano da comunicação'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-jornalista-que-criticou-canal-de-janones-deve-ser-miliciano-da-comunicacao.shtml)_
 
+- **[2026-12-26 23:56 UTC]** Lula volta a atacar jornalista que questionou “Exército” de Janones
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-ataca-jornalista-questionou-exercito-janones/)_
+
