@@ -179,3 +179,6 @@
 - **[2026-11-14 04:00 UTC]** Raquel Lyra exonera comissionados do PL e se aproxima de aliados de Lula após eleições
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/raquel-lyra-exonera-comissionados-do-pl-e-se-aproxima-de-aliados-de-lula-apos-eleicoes.shtml)_
 
+- **[2026-12-27 04:00 UTC]** Raquel Lyra terá de conciliar governabilidade e cobrança por entregas em segundo mandato
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/raquel-lyra-tera-de-conciliar-governabilidade-e-cobranca-por-entregas-em-segundo-mandato.shtml)_
+
