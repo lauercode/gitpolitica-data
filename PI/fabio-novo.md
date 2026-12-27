@@ -413,3 +413,6 @@
 - **[2026-12-26 18:54 UTC]** Novo ministro de Lula, Kassab atuou nas gestões Dilma, Temer e Tarcísio
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/26/kassab-atuou-nas-gestoes-dilma-temer-e-tarcisio.ghtml)_
 
+- **[2026-12-27 15:00 UTC]** Novo emprego em 2027 é plano de 57%, e mais gente pensa em mudar de carreira
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/do-micro-ao-macro/novo-emprego-2027-mudanca-carreira/)_
+
