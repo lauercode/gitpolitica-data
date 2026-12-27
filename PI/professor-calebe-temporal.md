@@ -89,3 +89,6 @@
 - **[2026-12-21 11:34 UTC]** Temporal deixa um morto, derruba árvores e imóveis ficam sem luz no RJ
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/temporal-deixa-um-morto-derruba-arvores-e-imoveis-ficam-sem-luz-no-rj.shtml)_
 
+- **[2026-12-27 15:21 UTC]** Temporal causa danos à rede elétrica e moradores relatam falta de energia em Teresina
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/27/teresina-falta-energia-chuva.ghtml)_
+
