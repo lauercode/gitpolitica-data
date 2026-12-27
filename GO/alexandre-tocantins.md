@@ -1433,3 +1433,6 @@
 - **[2026-12-27 04:07 UTC]** Previsão do tempo hoje para Buriti do Tocantins (TO): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-buriti-do-tocantins-to-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml)_
 
+- **[2026-12-27 13:35 UTC]** Estudantes indígenas desenvolvem tradutor bilíngue para facilitar consultas médicas no Tocantins
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/27/estudantes-indigenas-desenvolvem-tradutor-bilingue-para-facilitar-consultas-medicas-no-tocantins.ghtml)_
+
