@@ -131,3 +131,6 @@
 - **[2026-12-26 04:16 UTC]** Previsão do tempo hoje para São José do Peixe (PI): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde, à noite o tempo fica aberto
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-sao-jose-do-peixe-pi-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
 
+- **[2026-12-27 04:08 UTC]** Previsão do tempo hoje para Peixe (TO): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-peixe-to-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml)_
+
