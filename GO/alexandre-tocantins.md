@@ -1418,3 +1418,6 @@
 - **[2026-12-27 04:08 UTC]** Previsão do tempo hoje para Porto Alegre do Tocantins (TO): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-porto-alegre-do-tocantins-to-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-27 04:07 UTC]** Previsão do tempo hoje para Palmeiras do Tocantins (TO): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-palmeiras-do-tocantins-to-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml)_
+
