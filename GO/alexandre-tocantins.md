@@ -1454,3 +1454,6 @@
 - **[2026-12-27 04:07 UTC]** Previsão do tempo hoje para Lagoa do Tocantins (TO): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-lagoa-do-tocantins-to-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
 
+- **[2026-12-27 15:01 UTC]** Veja os 10 nomes de bebês mais registrados no Tocantins em 2026
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/27/veja-os-10-nomes-de-bebes-mais-registrados-no-tocantins-em-2026.ghtml)_
+
