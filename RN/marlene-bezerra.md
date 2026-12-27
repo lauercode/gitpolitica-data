@@ -32,3 +32,6 @@
 - **[2026-12-26 21:01 UTC]** Lula anuncia Kassab no Ministério das Cidades e Fátima Bezerra no das Mulheres: quem são os nomes que vão compor novo mandato do presidente
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-27 12:50 UTC]** Quem é Fátima Bezerra, futura ministra das Mulheres no governo Lula
+  _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/27/quem-e-fatima-bezerra-futura-ministra-das-mulheres-no-governo-lula.ghtml)_
+
