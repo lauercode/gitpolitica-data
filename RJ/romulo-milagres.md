@@ -128,3 +128,6 @@
 - **[2026-12-27 04:10 UTC]** Previsão do tempo hoje para Milagres do Maranhão (MA): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-milagres-do-maranhao-ma-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml)_
 
+- **[2026-12-27 04:15 UTC]** Previsão do tempo hoje para Santo Antônio dos Milagres (PI): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-santo-antonio-dos-milagres-pi-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
