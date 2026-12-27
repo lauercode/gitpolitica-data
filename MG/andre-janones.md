@@ -452,3 +452,6 @@
 - **[2026-12-26 23:56 UTC]** Lula volta a atacar jornalista que questionou “Exército” de Janones
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-ataca-jornalista-questionou-exercito-janones/)_
 
+- **[2026-12-27 12:54 UTC]** Janones obtém liminar contra jornalista da Band e cita indenização de R$ 50 mil
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/janones-obtem-liminar-contra-jornalista-da-band-e-cita-indenizacao-de-r-50-mil/)_
+
