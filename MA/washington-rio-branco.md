@@ -464,3 +464,6 @@
 - **[2026-12-27 04:02 UTC]** Previsão do tempo hoje para Rio Branco (AC): Tempo severo,com chuva forte e trovoada de manhã, à tarde e à noite
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-rio-branco-ac-tempo-severo-com-chuva-forte-e-trovoada-de-manha-a-tarde-e-a-noite.ghtml)_
 
+- **[2026-12-27 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Ivaí (PR): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-rio-branco-do-ivai-pr-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml)_
+
