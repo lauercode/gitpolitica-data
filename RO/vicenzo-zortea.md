@@ -32,3 +32,6 @@
 - **[2026-12-22 05:18 UTC]** Previsão do tempo hoje para Zortéa (SC): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
   _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-zortea-sc-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-27 05:18 UTC]** Previsão do tempo hoje para Zortéa (SC): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal
+  _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-zortea-sc-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml)_
+
