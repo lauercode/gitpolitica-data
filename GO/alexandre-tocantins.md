@@ -1448,3 +1448,6 @@
 - **[2026-12-27 04:07 UTC]** Previsão do tempo hoje para Paraíso do Tocantins (TO): Muitas nuvens o dia todo, com aberturas de sol
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-paraiso-do-tocantins-to-sol-com-aumento-de-nuvens-ao-longo-do-dia-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-27 04:07 UTC]** Previsão do tempo hoje para Miracema do Tocantins (TO): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com pouca nebulosidade
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-miracema-do-tocantins-to-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml)_
+
