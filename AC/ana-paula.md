@@ -50,3 +50,6 @@
 - **[2026-12-26 17:30 UTC]** Fora da Globo, Ana Paula Renault vai aparecer em comerciais da estreia do BBB 27
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/fora-da-globo-ana-paula-renault-vai-aparecer-em-comerciais-da-estreia-do-bbb-27.shtml)_
 
+- **[2026-12-27 17:05 UTC]** Thiago Lacerda lembra planos de voltar a atuar com Ana Paula Arósio: 'Nunca consegui falar com ela'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/thiago-lacerda-lembra-planos-de-voltar-a-atuar-com-ana-paula-arosio-nunca-consegui-falar-com-ela.shtml)_
+
