@@ -35,3 +35,6 @@
 - **[2026-12-27 04:25 UTC]** Previsão do tempo hoje para São João do Tigre (PB): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-sao-joao-do-tigre-pb-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
 
+- **[2026-12-27 04:25 UTC]** Previsão do tempo hoje para São João do Tigre (PB): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-sao-joao-do-tigre-pb-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
