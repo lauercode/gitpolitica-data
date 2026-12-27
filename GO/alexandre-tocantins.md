@@ -1439,3 +1439,6 @@
 - **[2026-12-27 04:08 UTC]** Previsão do tempo hoje para Taipas do Tocantins (TO): Sol com muitas nuvens de manhã e pancadas de chuva à tarde; à noite, a chuva para
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-taipas-do-tocantins-to-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml)_
 
+- **[2026-12-27 04:08 UTC]** Previsão do tempo hoje para Santa Tereza do Tocantins (TO): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-santa-tereza-do-tocantins-to-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
