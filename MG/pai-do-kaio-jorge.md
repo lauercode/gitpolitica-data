@@ -20,3 +20,6 @@
 - **[2026-12-26 15:07 UTC]** Especialista afirma que Kaio Jorge, do Cruzeiro, foi oferecido a gigante europeu
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/especialista-afirma-que-kaio-jorge-do-cruzeiro-foi-oferecido-a-gigante-europeu/)_
 
+- **[2026-12-26 22:39 UTC]** Chuva alaga rua, invade casas e expõe problemas enfrentados há 30 anos no Jorge Teixeira, em Manaus
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/26/chuva-alaga-rua-invade-casas-e-expoe-problemas-enfrentados-ha-30-anos-no-jorge-teixeira-em-manaus.ghtml)_
+
