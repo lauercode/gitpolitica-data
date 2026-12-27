@@ -137,3 +137,6 @@
 - **[2026-12-27 04:08 UTC]** Previsão do tempo hoje para Peixe (TO): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-peixe-to-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml)_
 
+- **[2026-12-27 17:46 UTC]** VÍDEO: Peixe-boi Astro é visto na Praia do Saco, em Sergipe
+  _fonte: [G1 - Regiões: Sergipe](https://g1.globo.com/se/sergipe/noticia/2026/12/27/video-peixe-boi-astro-e-visto-na-praia-do-saco-em-sergipe.ghtml)_
+
