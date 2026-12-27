@@ -59,3 +59,6 @@
 - **[2026-12-25 10:27 UTC]** Papa pede paz em Gaza, na Ucrânia e no Sudão durante bênção de Natal
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/mundo/papa-pede-paz-em-gaza-na-ucrania-e-no-sudao-durante-bencao-de-natal/)_
 
+- **[2026-12-27 06:57 UTC]** Recém-contratado pelo Fla, Papa compete com Abel Ferreira por prêmio de melhor técnico da América
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/recem-contratado-pelo-fla-papa-compete-com-abel-ferreira-por-premio-de-melhor-tecnico-da-america/)_
+
