@@ -3044,3 +3044,6 @@
 - **[2026-12-23 21:03 UTC]** Presidente Lula assina decreto de indulto natalino
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/direitos-humanos/audio/2026-12/presidente-lula-assina-decreto-de-indulto-natalino)_
 
+- **[2026-12-27 18:26 UTC]** Presidente do PT critica editorial da Folha sobre política econômica do governo Lula
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/presidente-do-pt-critica-editorial-da-folha-sobre-politica-economica-do-governo-lula.shtml)_
+
