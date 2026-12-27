@@ -1451,3 +1451,6 @@
 - **[2026-12-27 04:07 UTC]** Previsão do tempo hoje para Miracema do Tocantins (TO): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com pouca nebulosidade
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-miracema-do-tocantins-to-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-27 04:07 UTC]** Previsão do tempo hoje para Lagoa do Tocantins (TO): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-lagoa-do-tocantins-to-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
