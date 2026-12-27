@@ -41,3 +41,6 @@
 - **[2026-12-25 19:25 UTC]** Quem era Geraldinho Rezende, vencedor de reality de Ana Maria Braga e ex-vereador de Uberlândia
   _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/25/quem-era-geraldinho-rezende-vencedor-de-reality-de-ana-maria-braga-e-ex-vereador-de-uberlandia.ghtml)_
 
+- **[2026-12-27 15:30 UTC]** Prêmio F5 2026: Ana Maria Braga, Renata Vasconcellos e Neto são os campeões
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/premio-f5/2026/12/premio-f5-2026-ana-maria-braga-renata-vasconcellos-e-neto-sao-os-campeoes.shtml)_
+
