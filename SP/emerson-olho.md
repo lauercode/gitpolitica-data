@@ -155,3 +155,6 @@
 - **[2026-12-26 04:14 UTC]** Previsão do tempo hoje para Olho D'Água do Piauí (PI): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-olho-d-agua-do-piaui-pi-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-27 04:29 UTC]** Previsão do tempo hoje para Olho D'Água Grande (AL): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-olho-d-agua-grande-al-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
