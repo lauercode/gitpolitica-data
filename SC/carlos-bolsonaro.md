@@ -68,3 +68,6 @@
 - **[2026-12-22 17:07 UTC]** Carlos Bolsonaro defende a fuga de Flávio para os EUA após operação da PF
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/cartaexpressa/carlos-bolsonaro-defende-a-fuga-de-flavio-para-os-eua-apos-operacao-da-pf/)_
 
+- **[2026-12-27 10:51 UTC]** Carlos Bolsonaro e Silas Malafaia trocam críticas por visita a Jair depois de racha na direita
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/carlos-bolsonaro-e-silas-malafaia-trocam-criticas-por-visita-a-jair-depois-de-racha-na-direita.shtml)_
+
