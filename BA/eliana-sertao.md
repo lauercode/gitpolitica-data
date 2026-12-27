@@ -200,3 +200,6 @@
 - **[2026-12-25 13:31 UTC]** Homem é detido suspeito de agredir irmã e destruir casa da mãe no Sertão da PB
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/25/homem-e-conduzido-a-delegacia-suspeito-de-ameacar-irma-e-danificar-casa-da-mae-no-sertao-da-pb.ghtml)_
 
+- **[2026-12-27 05:25 UTC]** Previsão do tempo hoje para Sertão (RS): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-sertao-rs-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml)_
+
