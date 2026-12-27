@@ -176,3 +176,6 @@
 - **[2026-12-26 11:05 UTC]** Torcida do Botafogo aponta mudanças no elenco e votação movimenta os bastidores do clube
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/torcida-do-botafogo-aponta-mudancas-no-elenco-e-votacao-movimenta-os-bastidores-do-clube/)_
 
+- **[2026-12-26 20:55 UTC]** Botafogo tira jogador do Vasco após intervenção de Rodrigo Caetano
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/botafogo-tira-jogador-do-vasco-apos-intervencao-de-rodrigo-caetano/)_
+
