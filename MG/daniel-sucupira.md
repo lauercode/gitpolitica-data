@@ -101,3 +101,6 @@
 - **[2026-12-26 04:12 UTC]** Previsão do tempo hoje para Sucupira do Norte (MA): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-sucupira-do-norte-ma-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
 
+- **[2026-12-27 04:12 UTC]** Previsão do tempo hoje para Sucupira do Norte (MA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-sucupira-do-norte-ma-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml)_
+
