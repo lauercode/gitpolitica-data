@@ -1115,3 +1115,6 @@
 - **[2026-12-23 16:22 UTC]** PSB declara apoio à reeleição de Alcolumbre para a presidência do Senado
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/23/psb-declara-apoio-reeleio-de-alcolumbre-para-a-presidncia-do-senado.ghtml)_
 
+- **[2026-12-27 12:00 UTC]** Campanha de Marinho diz que recesso reduz poder de pressão de Alcolumbre
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/campanha-de-marinho-diz-que-recesso-reduz-poder-de-pressao-de-alcolumbre.shtml)_
+
