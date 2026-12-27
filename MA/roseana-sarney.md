@@ -41,3 +41,6 @@
 - **[2026-12-22 23:51 UTC]** Internado em São Paulo, José Sarney está 'bem melhor', diz Roseana Sarney
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/22/internado-em-sao-paulo-jose-sarney-esta-bem-melhor-diz-roseana-sarney.ghtml)_
 
+- **[2026-12-27 18:02 UTC]** Sarney segue internado na UTI e apresenta melhora clínica, diz boletim médico
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/sarney-segue-internado-na-uti-e-apresenta-melhora-clinica-diz-boletim-medico/)_
+
