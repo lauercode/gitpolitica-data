@@ -203,3 +203,6 @@
 - **[2026-12-27 05:25 UTC]** Previsão do tempo hoje para Sertão (RS): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-sertao-rs-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml)_
 
+- **[2026-12-27 17:41 UTC]** Homem é preso suspeito de agredir esposa com socos, no Sertão da Paraíba
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/27/homem-e-preso-suspeito-de-agredir-esposa-com-socos-no-sertao-da-paraiba.ghtml)_
+
