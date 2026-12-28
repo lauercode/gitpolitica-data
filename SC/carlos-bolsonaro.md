@@ -74,3 +74,6 @@
 - **[2026-12-27 11:37 UTC]** Carlos Bolsonaro e Silas Malafaia protagonizam troca de indiretas nas redes sociais
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/carlos-bolsonaro-e-silas-malafaia-troca-de-indiretas/)_
 
+- **[2026-12-28 16:22 UTC]** Carlos Bolsonaro perde gabinete de Flávio no Senado e herda o de Marinho
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/carlos-bolsonaro-perde-o-gabinete-de-flavio-no-senado-e-herda-o-de-marinho.shtml)_
+
