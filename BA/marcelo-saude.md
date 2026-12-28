@@ -395,3 +395,6 @@
 - **[2026-12-26 13:33 UTC]** Rafael Fonteles anuncia nomeação de mais de 2 mil aprovados em concursos da Saúde e Educação
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/26/rafael-fonteles-nomeacao.ghtml)_
 
+- **[2026-12-28 15:21 UTC]** Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais
+  _fonte: [G1 - Política:](https://g1.globo.com/saude/noticia/2026/12/28/calor-extremo-no-pais-ministerio-da-saude-reforca-orientacoes-para-populacao-se-proteger-veja-quais.ghtml)_
+
