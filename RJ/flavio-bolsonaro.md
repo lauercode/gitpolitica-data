@@ -11482,3 +11482,6 @@
 - **[2026-12-28 04:00 UTC]** Governo Trump pode ter algo a esconder sobre fuga de Flávio, diz deputada dos EUA
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/governo-trump-pode-ter-algo-a-esconder-sobre-fuga-de-flavio-diz-deputada-dos-eua.shtml)_
 
+- **[2026-12-28 15:06 UTC]** Aliados de Bolsonaro celebram ataque a Cuba; ministros de Lula e lideranças da esquerda criticam: veja reações
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/28/aliados-de-bolsonaro-celebram-ataque-a-cuba-ministros-de-lula-e-liderancas-da-esquerda-criticam-veja-reacoes.ghtml)_
+
