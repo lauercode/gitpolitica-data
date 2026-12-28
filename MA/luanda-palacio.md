@@ -71,3 +71,6 @@
 - **[2026-12-13 11:26 UTC]** Palácio da Alvorada recebe visitantes para o Natal pela 1ª vez
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/palacio-da-alvorada-recebe-visitantes-para-o-natal-pela-1a-vez)_
 
+- **[2026-12-28 13:19 UTC]** Reformas do Palácio da Alvorada no Lula 3 somam R$ 3,6 mi, com comitê para jornalistas e usina solar
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/reformas-do-palacio-da-alvorada-no-lula-3-somam-r-36-mi-com-comite-para-jornalistas-e-usina-solar.shtml)_
+
