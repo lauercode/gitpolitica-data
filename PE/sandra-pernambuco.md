@@ -137,3 +137,6 @@
 - **[2026-12-27 14:15 UTC]** Nova lei em Pernambuco multa em até R$ 20 mil quem usar bebê reborn para pegar fila ou assento preferencial
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/nova-lei-em-pernambuco-multa-em-ate-r-20-mil-quem-usar-bebe-reborn-para-pegar-fila-ou-assento-preferencial.shtml)_
 
+- **[2026-12-28 08:18 UTC]** Bianca Andrade e Giovana Cordeiro trocam beijo em festa de Réveillon em Pernambuco
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/bianca-andrade-e-giovana-cordeiro-trocam-beijo-em-festa-de-reveillon-em-pernambuco.shtml)_
+
