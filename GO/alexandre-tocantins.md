@@ -1490,3 +1490,6 @@
 - **[2026-12-28 04:07 UTC]** Previsão do tempo hoje para Maurilândia do Tocantins (TO): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-maurilandia-do-tocantins-to-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml)_
 
+- **[2026-12-28 04:07 UTC]** Previsão do tempo hoje para Marianópolis do Tocantins (TO): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-marianopolis-do-tocantins-to-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml)_
+
