@@ -1460,3 +1460,6 @@
 - **[2026-12-28 09:00 UTC]** Nove vezes em que os animais roubaram a cena no Tocantins em 2026; relembre
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/28/nove-vezes-em-que-os-animais-roubaram-a-cena-no-tocantins-em-2026-relembre.ghtml)_
 
+- **[2026-12-28 04:08 UTC]** Previsão do tempo hoje para Sítio Novo do Tocantins (TO): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-sitio-novo-do-tocantins-to-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
