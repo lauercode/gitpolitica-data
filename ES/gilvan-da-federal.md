@@ -395,3 +395,6 @@
 - **[2026-11-04 17:36 UTC]** Dívida Pública Federal segue acima de R$ 9 trilhões
   _fonte: [Valor Econômico](https://valor.globo.com/patrocinado/dino/noticia/2026/11/04/divida-publica-federal-segue-acima-de-r-9-trilhoes-1.ghtml)_
 
+- **[2026-12-28 14:33 UTC]** Federal do Amazonas abre curso para formar professores indígenas
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/educacao/audio/2026-12/federal-do-amazonas-abre-curso-para-formar-professores-indigenas)_
+
