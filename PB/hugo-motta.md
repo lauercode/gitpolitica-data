@@ -218,3 +218,6 @@
 - **[2026-12-28 17:28 UTC]** Hugo Motta condena ataques dos Estados Unidos contra Cuba e defende solução pacífica
   _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1332856-hugo-motta-condena-ataques-dos-estados-unidos-contra-cuba-e-defende-solucao-pacifica)_
 
+- **[2026-12-28 18:20 UTC]** Ataque dos EUA a Cuba é injustificado e condenável, afirma Hugo Motta
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/28/ataque-dos-eua-a-cuba-injustificado-e-condenvel-afirma-hugo-motta.ghtml)_
+
