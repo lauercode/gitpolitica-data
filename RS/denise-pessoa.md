@@ -20,3 +20,6 @@
 - **[2026-12-23 11:58 UTC]** Trabuco anuncia nova equipe da Fazenda com Santoro, Pessôa e Salto
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trabuco-se-reune-com-lula-para-fechar-equipe-do-ministerio-da-fazenda.shtml)_
 
+- **[2026-12-27 23:00 UTC]** Pessôa chamou Lula de populista e foi acusado por petistas de ser bolsonarista envergonhado
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/pessoa-chamou-lula-de-populista-e-foi-acusado-por-petistas-de-ser-bolsonarista-envergonhado.shtml)_
+
