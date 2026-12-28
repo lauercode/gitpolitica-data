@@ -41,3 +41,6 @@
 - **[2026-12-20 21:56 UTC]** Daniel Santos anuncia Katiane Cunha para secretaria de Articulação da Cidadania
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/20/daniel-santos-anuncia-katiane-cunha-para-secretaria-de-articulacao-da-cidadania.ghtml)_
 
+- **[2026-12-28 15:13 UTC]** Rafael Silveira vai comandar a Secretaria de Turismo no novo governo de Dr. Daniel Santos, no Pará
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/28/rafael-silveira-vai-comandar-a-secretaria-de-turismo-no-novo-governo-de-dr-daniel-santos-no-para.ghtml)_
+
