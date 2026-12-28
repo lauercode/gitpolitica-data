@@ -473,3 +473,6 @@
 - **[2026-12-28 21:00 UTC]** Festa com desfile em comemoração ao aniversário de Rio Branco é suspensa após morte de ex-procurador-geral
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/28/festa-com-desfile-em-comemoracao-ao-aniversario-de-rio-branco-e-suspensa-apos-morte-de-ex-procurador-geral.ghtml)_
 
+- **[2026-12-28 19:24 UTC]** Ex-procurador-geral de Rio Branco e professor universitário morre aos 51 anos
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/28/ex-procurador-geral-de-rio-branco-e-professor-universitario-morre-aos-51-anos.ghtml)_
+
