@@ -173,3 +173,6 @@
 - **[2026-12-28 04:29 UTC]** Previsão do tempo hoje para Olho D'Água das Flores (AL): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-olho-d-agua-das-flores-al-sol-com-algumas-nuvens-nao-chove.ghtml)_
 
+- **[2026-12-28 04:29 UTC]** Previsão do tempo hoje para Olho D'Água do Casado (AL): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-olho-d-agua-do-casado-al-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml)_
+
