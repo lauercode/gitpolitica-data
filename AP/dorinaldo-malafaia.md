@@ -59,3 +59,6 @@
 - **[2026-12-28 18:15 UTC]** Moraes veta visita de Malafaia a Bolsonaro e aponta “finalidade política” no encontro
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/moraes-veta-visita-de-malafaia-a-bolsonaro-e-aponta-finalidade-politica-no-encontro/)_
 
+- **[2026-12-28 20:14 UTC]** Moraes veta visita de Malafaia a Jair Bolsonaro: 'Finalidade política'
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/28/moraes-veta-visita-de-malafaia-a-jair-bolsonaro-finalidade-politica.ghtml)_
+
