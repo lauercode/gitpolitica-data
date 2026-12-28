@@ -44,3 +44,6 @@
 - **[2026-12-23 23:00 UTC]** Com vitória democrata, a Washington de 2027 será uma cidade dividida
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/lucia-guimaraes/2026/12/com-vitoria-democrata-a-washington-de-2027-sera-uma-cidade-dividida.shtml)_
 
+- **[2026-12-28 17:40 UTC]** Da Revolução Cubana à escalada da pressão de  Washington: a linha do tempo da rivalidade
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cqm223rk5574o?at_medium=RSS&at_campaign=rss)_
+
