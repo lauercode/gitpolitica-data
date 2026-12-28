@@ -479,3 +479,6 @@
 - **[2026-12-28 15:22 UTC]** Rio Branco comemora 144 anos com desfile, plantio de mudas e passagem de ônibus grátis; veja programação
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/28/rio-branco-comemora-144-anos-com-desfile-plantio-de-mudas-e-passagem-de-onibus-gratis-veja-programacao.ghtml)_
 
+- **[2026-12-28 14:00 UTC]** Réveillon 2027: Queima de fogos deve durar 12 minutos em Rio Branco; confira programação
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/28/reveillon-2027-queima-de-fogos-deve-durar-12-minutos-em-rio-branco-confira-programacao.ghtml)_
+
