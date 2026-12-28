@@ -17,3 +17,6 @@
 - **[2026-12-22 03:00 UTC]** Celso Amorim diz que troca no MRE é 'renovação normal', muda estilo e ênfase, mas não deve alterar política externa
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/22/celso-amorim-diz-que-troca-no-mre-e-renovacao-normal-muda-estilo-e-enfase-mas-nao-deve-alterar-politica-externa.ghtml)_
 
+- **[2026-12-28 17:24 UTC]** Lula planeja carta a membros do Conselho de Segurança da ONU após ataque dos EUA a Cuba, diz Celso Amorim
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/28/lula-carta-conselho-seguranca-onu-ataque-eua-cuba-celso-amorim.ghtml)_
+
