@@ -20,3 +20,6 @@
 - **[2026-12-17 08:01 UTC]** De Leila Diniz a Glauber Rocha, Ana Maria Magalhães relembra a história cultural e política do Brasil
   _fonte: [Valor Econômico](https://valor.globo.com/eu-e/noticia/2026/12/17/de-leila-diniz-a-glauber-rocha-ana-maria-magalhaes-relembra-a-historia-cultural-e-politica-do-brasil.ghtml)_
 
+- **[2026-12-27 22:00 UTC]** Bem Moura, filho de Wagner Moura, interpretará amigo de Glauber Rocha em cinebiografia
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/bem-moura-filho-de-wagner-moura-interpretara-amigo-de-glauber-rocha-em-cinebiografia.shtml)_
+
