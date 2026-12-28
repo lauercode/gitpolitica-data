@@ -11479,3 +11479,6 @@
 - **[2026-12-24 08:00 UTC]** Deputada ligada à Igreja Católica e aliada de Flávio assume PP Mulher em SP
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/deputada-ligada-a-igreja-catolica-e-aliada-de-flavio-assume-pp-mulher-em-sp.shtml)_
 
+- **[2026-12-28 04:00 UTC]** Governo Trump pode ter algo a esconder sobre fuga de Flávio, diz deputada dos EUA
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/governo-trump-pode-ter-algo-a-esconder-sobre-fuga-de-flavio-diz-deputada-dos-eua.shtml)_
+
