@@ -56,3 +56,6 @@
 - **[2026-12-28 16:38 UTC]** Moraes rejeita visita de Malafaia a Bolsonaro após pastor criticar filhos do ex-presidente
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-rejeita-visita-de-malafaia-a-bolsonaro-apos-pastor-criticar-filhos-do-ex-presidente.shtml)_
 
+- **[2026-12-28 18:15 UTC]** Moraes veta visita de Malafaia a Bolsonaro e aponta “finalidade política” no encontro
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/moraes-veta-visita-de-malafaia-a-bolsonaro-e-aponta-finalidade-politica-no-encontro/)_
+
