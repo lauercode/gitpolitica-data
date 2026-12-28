@@ -14,3 +14,6 @@
 - **[2026-12-24 09:59 UTC]** Motociclista morre após colisão com carreta na BR-101, no Conde, na Paraíba
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/24/motociclista-morre-apos-colisao-com-carreta-na-br-101-no-conde-na-paraiba.ghtml)_
 
+- **[2026-12-28 13:32 UTC]** Réveillon 2027 do Conde, na PB, tem programação confirmada; confira
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/28/reveillon-2027-do-conde-na-pb-tem-programacao-confirmada-confira.ghtml)_
+
