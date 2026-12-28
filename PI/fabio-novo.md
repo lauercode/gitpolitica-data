@@ -422,3 +422,6 @@
 - **[2026-12-28 08:00 UTC]** Novo presidente estreia com alta de juros à frente do BCE
   _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/28/novo-presidente-estreia-com-alta-de-juros-a-frente-do-bce.ghtml)_
 
+- **[2026-12-28 21:01 UTC]** Vai viajar no Ano-Novo? Veja os melhores horários para pegar a estrada no Pará
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/28/vai-viajar-no-ano-novo-veja-os-melhores-horarios-para-pegar-a-estrada-no-para.ghtml)_
+
