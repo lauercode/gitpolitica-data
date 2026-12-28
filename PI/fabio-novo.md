@@ -419,3 +419,6 @@
 - **[2026-12-28 06:00 UTC]** Novo presidente do BCE terá 'batismo de fogo' com aumento de dívida pública e inflação persistente
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/novo-presidente-do-bce-tera-batismo-de-fogo-com-aumento-de-divida-publica-e-inflacao-persistente.shtml)_
 
+- **[2026-12-28 08:00 UTC]** Novo presidente estreia com alta de juros à frente do BCE
+  _fonte: [Valor Econômico](https://valor.globo.com/financas/noticia/2026/12/28/novo-presidente-estreia-com-alta-de-juros-a-frente-do-bce.ghtml)_
+
