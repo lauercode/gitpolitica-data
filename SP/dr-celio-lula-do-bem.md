@@ -215,3 +215,6 @@
 - **[2026-12-23 04:00 UTC]** Luna Zarattini diz que Lula definirá candidato em SP e acusa vice-prefeito de omissão
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/luna-zarattini-diz-que-lula-definira-candidato-em-sp-e-acusa-vice-prefeito-de-omissao.shtml)_
 
+- **[2026-12-28 06:00 UTC]** Lula busca equilíbrar alas rivais do PT de SP e do Nordeste em novo governo
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-mantem-equilibrio-entre-alas-rivais-do-pt-e-do-nordeste-em-novo-governo.shtml)_
+
