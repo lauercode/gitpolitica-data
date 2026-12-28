@@ -1463,3 +1463,6 @@
 - **[2026-12-28 04:08 UTC]** Previsão do tempo hoje para Sítio Novo do Tocantins (TO): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-sitio-novo-do-tocantins-to-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
 
+- **[2026-12-28 04:08 UTC]** Previsão do tempo hoje para São Félix do Tocantins (TO): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-sao-felix-do-tocantins-to-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml)_
+
