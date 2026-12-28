@@ -1499,3 +1499,6 @@
 - **[2026-12-28 04:06 UTC]** Previsão do tempo hoje para Brasilândia do Tocantins (TO): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-brasilandia-do-tocantins-to-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml)_
 
+- **[2026-12-28 12:38 UTC]** Propriedade rural é autuada em R$ 1 milhão por desmatar área de reserva legal no Tocantins
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/28/propriedade-rural-e-autuada-em-r-1-milhao-por-desmatar-area-de-reserva-legal-no-tocantins.ghtml)_
+
