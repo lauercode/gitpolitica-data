@@ -44,3 +44,6 @@
 - **[2026-12-16 22:55 UTC]** Cabo da PM suspeito de exigir dinheiro de organizações criminosas em troca de proteção é preso no Paraná
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/16/cabo-da-pm-suspeito-de-exigir-dinheiro-de-organizacoes-criminosas-em-troca-de-protecao-e-preso-no-parana.ghtml)_
 
+- **[2026-12-28 13:55 UTC]** Cabo se rompe e faz roda-gigante girar sem controle em parque no Amazonas; VÍDEO
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/28/cabo-se-rompe-e-faz-roda-gigante-girar-sem-controle-em-parque-no-amazonas-panico-e-correria-marcam-incidente.ghtml)_
+
