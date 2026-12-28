@@ -401,3 +401,6 @@
 - **[2026-12-28 18:19 UTC]** Ministério da Saúde prevê calor extremo em 10 municípios e situação severa em mais de 720
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/28/ministerio-da-saude-preve-calor-extremo-em-10-municipios-e-situacao-severa-em-mais-de-720.ghtml)_
 
+- **[2026-12-28 17:33 UTC]** PM do Distrito Federal descarta suspeita de bomba próxima ao Ministério da Saúde
+  _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/28/pm-do-distrito-federal-apura-suspeita-de-bomba-proxima-ao-ministerio-da-saude.ghtml)_
+
