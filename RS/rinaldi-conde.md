@@ -17,3 +17,6 @@
 - **[2026-12-28 13:32 UTC]** Réveillon 2027 do Conde, na PB, tem programação confirmada; confira
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/28/reveillon-2027-do-conde-na-pb-tem-programacao-confirmada-confira.ghtml)_
 
+- **[2026-12-28 12:51 UTC]** Homem é preso suspeito de estuprar sobrinha de 6 anos no Conde, na PB
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/28/homem-e-preso-suspeito-de-estuprar-sobrinha-de-6-anos-no-conde-na-pb.ghtml)_
+
