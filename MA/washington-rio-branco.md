@@ -476,3 +476,6 @@
 - **[2026-12-28 19:24 UTC]** Ex-procurador-geral de Rio Branco e professor universitário morre aos 51 anos
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/28/ex-procurador-geral-de-rio-branco-e-professor-universitario-morre-aos-51-anos.ghtml)_
 
+- **[2026-12-28 15:22 UTC]** Rio Branco comemora 144 anos com desfile, plantio de mudas e passagem de ônibus grátis; veja programação
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/28/rio-branco-comemora-144-anos-com-desfile-plantio-de-mudas-e-passagem-de-onibus-gratis-veja-programacao.ghtml)_
+
