@@ -1496,3 +1496,6 @@
 - **[2026-12-28 04:07 UTC]** Previsão do tempo hoje para Bandeirantes do Tocantins (TO): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-bandeirantes-do-tocantins-to-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-a-noite-o-tempo-fica-aberto.ghtml)_
 
+- **[2026-12-28 04:06 UTC]** Previsão do tempo hoje para Brasilândia do Tocantins (TO): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-brasilandia-do-tocantins-to-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml)_
+
