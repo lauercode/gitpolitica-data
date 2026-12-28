@@ -65,3 +65,6 @@
 - **[2026-11-25 08:00 UTC]** Inspirado em Paulo Freire, projeto de escola pública da Maré, no RJ, vence prêmio internacional
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/educacao/2026/11/inspirado-em-paulo-freire-projeto-de-escola-publica-da-mare-no-rj-vence-premio-internacional.shtml)_
 
+- **[2026-12-28 10:00 UTC]** Escola deixou de ser espaço de construção e passou apenas a reproduzir conhecimento, diz filha de Paulo Freire
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/educacao/2026/12/escola-deixou-de-ser-espaco-de-construcao-e-passou-apenas-a-reproduzir-conhecimento-diz-filha-de-paulo-freire.shtml)_
+
