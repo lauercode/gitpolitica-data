@@ -3047,3 +3047,6 @@
 - **[2026-12-27 18:26 UTC]** Presidente do PT critica editorial da Folha sobre política econômica do governo Lula
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/presidente-do-pt-critica-editorial-da-folha-sobre-politica-economica-do-governo-lula.shtml)_
 
+- **[2026-12-28 15:06 UTC]** Aliados de Bolsonaro celebram ataque a Cuba; ministros de Lula e lideranças da esquerda criticam: veja reações
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/28/aliados-de-bolsonaro-celebram-ataque-a-cuba-ministros-de-lula-e-liderancas-da-esquerda-criticam-veja-reacoes.ghtml)_
+
