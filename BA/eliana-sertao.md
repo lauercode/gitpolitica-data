@@ -206,3 +206,6 @@
 - **[2026-12-27 17:41 UTC]** Homem é preso suspeito de agredir esposa com socos, no Sertão da Paraíba
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/27/homem-e-preso-suspeito-de-agredir-esposa-com-socos-no-sertao-da-paraiba.ghtml)_
 
+- **[2026-12-28 05:24 UTC]** Previsão do tempo hoje para Sertão (RS): Sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-sertao-rs-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-ocorre-temporal.ghtml)_
+
