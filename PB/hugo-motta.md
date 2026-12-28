@@ -215,3 +215,6 @@
 - **[2026-12-24 02:58 UTC]** Hugo Motta mantém apoio do Centrão para presidência da Câmara após investigação
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/hugo-motta-mantem-apoio-do-centrao-para-presidencia-da-camara-apos-investigacao/)_
 
+- **[2026-12-28 17:28 UTC]** Hugo Motta condena ataques dos Estados Unidos contra Cuba e defende solução pacífica
+  _fonte: [Agência Câmara - Últimas Notícias](https://www.camara.leg.br/noticias/1332856-hugo-motta-condena-ataques-dos-estados-unidos-contra-cuba-e-defende-solucao-pacifica)_
+
