@@ -131,3 +131,6 @@
 - **[2026-12-27 04:15 UTC]** Previsão do tempo hoje para Santo Antônio dos Milagres (PI): Sol e muitas nuvens à tarde; à noite o céu ainda fica com muita nebulosidade, mas não chove
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-santo-antonio-dos-milagres-pi-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-28 04:30 UTC]** Previsão do tempo hoje para São Miguel dos Milagres (AL): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-sao-miguel-dos-milagres-al-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml)_
+
