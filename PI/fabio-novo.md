@@ -416,3 +416,6 @@
 - **[2026-12-27 15:00 UTC]** Novo emprego em 2027 é plano de 57%, e mais gente pensa em mudar de carreira
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/do-micro-ao-macro/novo-emprego-2027-mudanca-carreira/)_
 
+- **[2026-12-28 06:00 UTC]** Novo presidente do BCE terá 'batismo de fogo' com aumento de dívida pública e inflação persistente
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/novo-presidente-do-bce-tera-batismo-de-fogo-com-aumento-de-divida-publica-e-inflacao-persistente.shtml)_
+
