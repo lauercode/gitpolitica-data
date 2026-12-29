@@ -404,3 +404,6 @@
 - **[2026-12-28 17:33 UTC]** PM do Distrito Federal descarta suspeita de bomba próxima ao Ministério da Saúde
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/28/pm-do-distrito-federal-apura-suspeita-de-bomba-proxima-ao-ministerio-da-saude.ghtml)_
 
+- **[2026-12-28 22:27 UTC]** Paciente diagnosticado com mpox após chegar ao Acre segue em isolamento domiciliar, diz Saúde
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/28/paciente-diagnosticado-com-mpox-apos-chegar-ao-acre-segue-em-isolamento-domiciliar-diz-saude.ghtml)_
+
