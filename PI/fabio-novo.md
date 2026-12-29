@@ -425,3 +425,6 @@
 - **[2026-12-28 21:01 UTC]** Vai viajar no Ano-Novo? Veja os melhores horários para pegar a estrada no Pará
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/28/vai-viajar-no-ano-novo-veja-os-melhores-horarios-para-pegar-a-estrada-no-para.ghtml)_
 
+- **[2026-12-29 04:00 UTC]** Talvez seja melhor você abandonar a lista com metas de Ano-Novo
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/12/talvez-seja-melhor-voce-abandonar-a-lista-com-metas-de-ano-novo.shtml)_
+
