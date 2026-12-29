@@ -98,3 +98,6 @@
 - **[2026-12-24 06:12 UTC]** Lula nomeia o senador Camilo Santana para assumir o comando da Casa Civil
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-nomeia-o-senador-camilo-santana-para-assumir-o-comando-da-casa-civil/)_
 
+- **[2026-12-29 17:30 UTC]** Camilo Santana anuncia Gilberto Carvalho e Chagas Vieira para equipe na Casa Civil
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/29/camilo-santana-anuncia-gilberto-carvalho-e-chagas-vieira-para-equipe-na-casa-civil.ghtml)_
+
