@@ -101,3 +101,6 @@
 - **[2026-12-29 17:30 UTC]** Camilo Santana anuncia Gilberto Carvalho e Chagas Vieira para equipe na Casa Civil
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/29/camilo-santana-anuncia-gilberto-carvalho-e-chagas-vieira-para-equipe-na-casa-civil.ghtml)_
 
+- **[2026-12-29 16:04 UTC]** Camilo Santana escolhe aliado e ex-ministro de Lula para equipe da Casa Civil
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/camilo-santana-escolhe-aliado-e-ex-ministro-de-lula-para-equipe-da-casa-civil/)_
+
