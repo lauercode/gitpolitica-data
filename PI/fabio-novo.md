@@ -431,3 +431,6 @@
 - **[2026-12-29 15:34 UTC]** Veja o que abre e o que fecha em Palmas no feriado de Ano-Novo
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/29/veja-o-que-abre-e-o-que-fecha-em-palmas-no-feriado-de-ano-novo.ghtml)_
 
+- **[2026-12-29 13:03 UTC]** Lombo assado com bacon: aprenda a preparar essa receita suculenta para a ceia de Ano-Novo
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/receitas/lombo-assado-com-bacon-aprenda-a-preparar-essa-receita-suculenta-para-a-ceia-de-ano-novo/)_
+
