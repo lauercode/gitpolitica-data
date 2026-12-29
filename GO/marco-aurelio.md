@@ -38,3 +38,7 @@
 - **[2026-12-21 23:41 UTC]** Marco Aurélio de Carvalho concentra 93,7% das menções sobre disputa pelo Ministério da Justiça
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/marco-aurelio-de-carvalho-concentra-937-das-mencoes-sobre-disputa-pelo-ministerio-da-justica.shtml)_
 
+- **[2026-12-29 16:18 UTC]** Cotado para o Ministério da Justiça, Marco Aurélio Carvalho terá desafio de 
+articular reforma do Judiciário se assumir pasta
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/cotado-para-o-ministerio-da-justica-marco-aurelio-carvalho-tera-desafio-de-articular-reforma-do-judiciario-se-assumir-pasta.ghtml)_
+
