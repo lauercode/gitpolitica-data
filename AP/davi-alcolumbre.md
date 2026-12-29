@@ -1121,3 +1121,6 @@
 - **[2026-12-29 14:35 UTC]** Alcolumbre aumenta auxílio-moradia do Senado em 90%, reajusta cota e permite gasto com IA
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/alcolumbre-aumenta-auxilio-moradia-do-senado-em-90-reajusta-cota-e-permite-gasto-com-ia.shtml)_
 
+- **[2026-12-29 19:09 UTC]** Alcolumbre aumenta auxílio-moradia do Senado em 90% e reajusta cota parlamentar
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/alcolumbre-aumenta-auxilio-moradia-do-senado-em-90-e-reajusta-cota-parlamentar/)_
+
