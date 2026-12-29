@@ -428,3 +428,6 @@
 - **[2026-12-29 04:00 UTC]** Talvez seja melhor você abandonar a lista com metas de Ano-Novo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrio/2026/12/talvez-seja-melhor-voce-abandonar-a-lista-com-metas-de-ano-novo.shtml)_
 
+- **[2026-12-29 15:34 UTC]** Veja o que abre e o que fecha em Palmas no feriado de Ano-Novo
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/29/veja-o-que-abre-e-o-que-fecha-em-palmas-no-feriado-de-ano-novo.ghtml)_
+
