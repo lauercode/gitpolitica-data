@@ -44,3 +44,6 @@
 - **[2026-12-04 19:02 UTC]** Café em jejum faz mal? Entenda o que acontece no organismo
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/bem-estar/cafe-em-jejum-faz-mal-entenda-o-que-acontece-no-organismo/)_
 
+- **[2026-12-29 07:00 UTC]** Café da amazônia coroa mulheres e combate desmatamento no Amazonas
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/folha-social-mais/2026/12/cafe-da-amazonia-coroa-mulheres-e-combate-desmatamento-no-amazonas.shtml)_
+
