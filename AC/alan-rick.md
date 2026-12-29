@@ -599,3 +599,6 @@
 - **[2026-12-06 03:38 UTC]** Renner se emociona e reforça legado em primeira apresentação sem Rick
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/renner-se-emociona-e-reforca-legado-em-primeira-apresentacao-sem-rick.shtml)_
 
+- **[2026-12-29 03:01 UTC]** Retrospectiva 2026: a tragédia aérea na Serra de SC que levou à perda de Rick, da dupla com Renner, e que comoveu o Brasil
+  _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/29/retrospectiva-2026-a-tragedia-aerea-que-levou-a-perda-de-rick.ghtml)_
+
