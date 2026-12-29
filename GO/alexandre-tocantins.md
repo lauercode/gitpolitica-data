@@ -1514,3 +1514,6 @@
 - **[2026-12-29 04:08 UTC]** Previsão do tempo hoje para Ponte Alta do Tocantins (TO): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-ponte-alta-do-tocantins-to-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml)_
 
+- **[2026-12-29 04:07 UTC]** Previsão do tempo hoje para Divinópolis do Tocantins (TO): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-divinopolis-do-tocantins-to-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
