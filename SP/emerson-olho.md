@@ -179,3 +179,6 @@
 - **[2026-12-29 04:30 UTC]** Previsão do tempo hoje para Olho D'Água Grande (AL): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-olho-d-agua-grande-al-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
 
+- **[2026-12-29 04:29 UTC]** Previsão do tempo hoje para Olho D'Água das Flores (AL): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-olho-d-agua-das-flores-al-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
+
