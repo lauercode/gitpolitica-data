@@ -56,3 +56,6 @@
 - **[2026-12-27 11:15 UTC]** Filho de Carlos Alberto lamenta demissão do SBT: 'Não estou preparado financeiramente'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/filho-de-carlos-alberto-lamenta-demissao-do-sbt-nao-estou-preparado-financeiramente.shtml)_
 
+- **[2026-12-28 21:23 UTC]** Mulher de Carlos Alberto de Nóbrega rebate acusações de interesseira
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/mulher-de-carlos-alberto-de-nobrega-rebate-acusacoes-de-interesseira.shtml)_
+
