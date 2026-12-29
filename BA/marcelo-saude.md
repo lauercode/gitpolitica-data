@@ -413,3 +413,6 @@
 - **[2026-12-29 08:00 UTC]** Saúde prevê calor extremo em dez municípios e severo em mais de 720
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/29/saude-preve-calor-extremo-em-dez-municipios-e-severo-em-mais-de-720.ghtml)_
 
+- **[2026-12-29 11:15 UTC]** Ministério da Saúde alerta para calor intenso em 50 municípios do RN até o fim do ano
+  _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/29/ministerio-da-saude-alerta-para-calor-intenso-em-50-municipios-do-rn-ate-o-fim-do-ano.ghtml)_
+
