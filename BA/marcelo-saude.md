@@ -416,3 +416,6 @@
 - **[2026-12-29 11:15 UTC]** Ministério da Saúde alerta para calor intenso em 50 municípios do RN até o fim do ano
   _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/29/ministerio-da-saude-alerta-para-calor-intenso-em-50-municipios-do-rn-ate-o-fim-do-ano.ghtml)_
 
+- **[2026-12-29 14:10 UTC]** Secretário de Saúde é exonerado após confusão em praça de cidade do Acre
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/29/secretario-de-saude-e-exonerado-apos-confusao-em-praca-de-cidade-do-acre.ghtml)_
+
