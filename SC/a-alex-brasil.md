@@ -29,3 +29,6 @@
 - **[2026-12-19 19:05 UTC]** Única Ferrari F80 do Brasil puxa lista de IPVAs mais caros de SC com imposto de R$ 1 milhão; veja ranking
   _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/19/ferrari-f80-puxa-lista-ipvas-mais-caros-sc-r-1-milhao-veja-ranking.ghtml)_
 
+- **[2026-12-29 03:01 UTC]** Retrospectiva 2026: a tragédia aérea na Serra de SC que levou à perda de Rick, da dupla com Renner, e que comoveu o Brasil
+  _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/12/29/retrospectiva-2026-a-tragedia-aerea-que-levou-a-perda-de-rick.ghtml)_
+
