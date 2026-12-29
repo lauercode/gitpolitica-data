@@ -209,3 +209,6 @@
 - **[2026-12-28 05:24 UTC]** Previsão do tempo hoje para Sertão (RS): Sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-sertao-rs-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-ocorre-temporal.ghtml)_
 
+- **[2026-12-29 11:44 UTC]** Cinco suspeitos por crimes de tráfico e tortura são presos no Sertão da Paraíba
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/29/cinco-suspeitos-por-crimes-de-trafico-e-tortura-sao-presos-no-sertao-da-paraiba.ghtml)_
+
