@@ -410,3 +410,6 @@
 - **[2026-12-29 09:00 UTC]** AgSUS abre seletivo para Saúde nas Fronteiras em Roraima com salários de até R$ 17,3 mil
   _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2026/12/29/agsus-abre-seletivo-para-saude-nas-fronteiras-em-roraima-com-salarios-de-ate-r-173-mil.ghtml)_
 
+- **[2026-12-29 08:00 UTC]** Saúde prevê calor extremo em dez municípios e severo em mais de 720
+  _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/29/saude-preve-calor-extremo-em-dez-municipios-e-severo-em-mais-de-720.ghtml)_
+
