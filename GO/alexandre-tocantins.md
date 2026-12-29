@@ -1502,3 +1502,6 @@
 - **[2026-12-28 12:38 UTC]** Propriedade rural é autuada em R$ 1 milhão por desmatar área de reserva legal no Tocantins
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/28/propriedade-rural-e-autuada-em-r-1-milhao-por-desmatar-area-de-reserva-legal-no-tocantins.ghtml)_
 
+- **[2026-12-29 08:00 UTC]** Retrospectiva 2026: veja os fatos que marcaram o ano no Tocantins
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/29/retrospectiva-2026-veja-os-fatos-que-marcaram-o-ano-no-tocantins.ghtml)_
+
