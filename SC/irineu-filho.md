@@ -14,3 +14,6 @@
 - **[2026-09-03 13:14 UTC]** Miss morre aos 42 anos em SC e filho revela um dos últimos pedidos dela: 'Toquei no piano do hospital'
   _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/noticia/2026/09/03/miss-morre-42-anos-sc-filho-revela-um-dos-ultimos-pedidos.ghtml)_
 
+- **[2026-12-29 05:01 UTC]** Filho de idosa salva por vizinho em incêndio em SC se emociona: 'Não existe palavra para agradecer'
+  _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/fantastico/noticia/2026/12/29/filho-de-idosa-salva-por-vizinho-em-incendio-em-sc-se-emociona-nao-existe-palavra-para-agradecer.ghtml)_
+
