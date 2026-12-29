@@ -482,3 +482,6 @@
 - **[2026-12-28 14:00 UTC]** Réveillon 2027: Queima de fogos deve durar 12 minutos em Rio Branco; confira programação
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/28/reveillon-2027-queima-de-fogos-deve-durar-12-minutos-em-rio-branco-confira-programacao.ghtml)_
 
+- **[2026-12-28 23:30 UTC]** Instituições e autoridades do Acre homenageiam 144 anos de Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/28/instituicoes-e-autoridades-do-acre-homenageiam-144-anos-de-rio-branco.ghtml)_
+
