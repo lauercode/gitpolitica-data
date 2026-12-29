@@ -14,3 +14,6 @@
 - **[2026-12-29 18:35 UTC]** Lula entrega a Luciana Santos, do PCdoB, ministério que ofereceu ao Podemos
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-entrega-a-luciana-santos-do-pcdob-ministerio-que-ofereceu-ao-podemos/)_
 
+- **[2026-12-29 18:13 UTC]** Lula escolhe Luciana Santos (PCdoB) para o Ministério do Empreendedorismo, dizem fontes
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/29/lula-escolhe-luciana-santos-pcdob-para-o-ministrio-do-empreendedorismo-dizem-fontes.ghtml)_
+
