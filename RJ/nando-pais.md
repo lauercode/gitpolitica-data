@@ -119,3 +119,6 @@
 - **[2026-12-24 00:06 UTC]** Pais de menina de 8 anos resgatada na rua são indiciados por abandono e estupro em Teresina
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/23/pais-indiciados-abandono.ghtml)_
 
+- **[2026-12-29 18:44 UTC]** Pais conseguem valor para construção de parque em aldeia no lugar de festa de 1 ano do filho no Acre
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/29/pais-conseguem-valor-para-construcao-de-parque-em-aldeia-no-lugar-de-festa-de-1-ano-do-filho-no-acre.ghtml)_
+
