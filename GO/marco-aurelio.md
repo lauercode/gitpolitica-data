@@ -42,3 +42,6 @@
 articular reforma do Judiciário se assumir pasta
   _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/cotado-para-o-ministerio-da-justica-marco-aurelio-carvalho-tera-desafio-de-articular-reforma-do-judiciario-se-assumir-pasta.ghtml)_
 
+- **[2026-12-29 14:23 UTC]** Lula bate o martelo, escolhe Marco Aurélio para Justiça e comunica decisão a atual ministro
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-bate-o-martelo-escolhe-marco-aurelio-para-justica-e-comunica-decisao-a-atual-ministro.shtml)_
+
