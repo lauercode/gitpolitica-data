@@ -566,3 +566,6 @@
 - **[2026-12-24 13:42 UTC]** Aristocrata conservadora assume Congresso da Espanha e quer restringir uso de línguas regionais
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/aristocrata-conservadora-assume-congresso-da-espanha-e-quer-restringir-uso-de-linguas-regionais.shtml)_
 
+- **[2026-12-29 14:47 UTC]** Rei da Espanha indica conservador Alberto Feijóo para tentar formar governo
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/rei-da-espanha-indica-conservador-alberto-feijoo-para-tentar-formar-governo.shtml)_
+
