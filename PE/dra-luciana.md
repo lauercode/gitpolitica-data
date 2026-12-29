@@ -11,3 +11,6 @@
 - **[2026-12-29 17:55 UTC]** Lula convida Luciana Santos, atual ministra da Ciência e Tecnologia, para assumir Ministério do Empreendedorismo
   _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/lula-convida-luciana-santos-atual-ministra-da-ciencia-e-tecnologia-para-assumir-ministerio-do-empreendedorismo.ghtml)_
 
+- **[2026-12-29 18:35 UTC]** Lula entrega a Luciana Santos, do PCdoB, ministério que ofereceu ao Podemos
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-entrega-a-luciana-santos-do-pcdob-ministerio-que-ofereceu-ao-podemos/)_
+
