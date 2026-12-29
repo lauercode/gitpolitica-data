@@ -47,3 +47,6 @@
 - **[2026-12-28 17:40 UTC]** Da Revolução Cubana à escalada da pressão de  Washington: a linha do tempo da rivalidade
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cqm223rk5574o?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-28 17:40 UTC]** Da Revolução Cubana à escalada da pressão de Trump: a linha do tempo da rivalidade entre Havana e Washington
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cqm223rk5574o?at_medium=RSS&at_campaign=rss)_
+
