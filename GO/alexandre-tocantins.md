@@ -1511,3 +1511,6 @@
 - **[2026-12-29 04:08 UTC]** Previsão do tempo hoje para São Miguel do Tocantins (TO): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-sao-miguel-do-tocantins-to-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml)_
 
+- **[2026-12-29 04:08 UTC]** Previsão do tempo hoje para Ponte Alta do Tocantins (TO): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-ponte-alta-do-tocantins-to-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml)_
+
