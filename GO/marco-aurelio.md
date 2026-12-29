@@ -45,3 +45,6 @@ articular reforma do Judiciário se assumir pasta
 - **[2026-12-29 14:23 UTC]** Lula bate o martelo, escolhe Marco Aurélio para Justiça e comunica decisão a atual ministro
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-bate-o-martelo-escolhe-marco-aurelio-para-justica-e-comunica-decisao-a-atual-ministro.shtml)_
 
+- **[2026-12-29 18:44 UTC]** Lula define Marco Aurélio Carvalho para o Ministério da Justiça
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/29/lula-define-marco-aurlio-carvalho-para-o-ministrio-da-justia.ghtml)_
+
