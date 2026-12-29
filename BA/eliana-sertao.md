@@ -212,3 +212,6 @@
 - **[2026-12-29 11:44 UTC]** Cinco suspeitos por crimes de tráfico e tortura são presos no Sertão da Paraíba
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/29/cinco-suspeitos-por-crimes-de-trafico-e-tortura-sao-presos-no-sertao-da-paraiba.ghtml)_
 
+- **[2026-12-29 14:45 UTC]** Gari morre após passar mal durante coleta de lixo em meio a onda de calor no Sertão da PB
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/29/gari-morre-apos-passar-mal-durante-coleta-de-lixo-em-meio-a-onda-de-calor-no-sertao-da-pb.ghtml)_
+
