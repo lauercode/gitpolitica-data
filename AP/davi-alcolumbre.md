@@ -1118,3 +1118,6 @@
 - **[2026-12-27 12:00 UTC]** Campanha de Marinho diz que recesso reduz poder de pressão de Alcolumbre
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/campanha-de-marinho-diz-que-recesso-reduz-poder-de-pressao-de-alcolumbre.shtml)_
 
+- **[2026-12-29 14:35 UTC]** Alcolumbre aumenta auxílio-moradia do Senado em 90%, reajusta cota e permite gasto com IA
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/alcolumbre-aumenta-auxilio-moradia-do-senado-em-90-reajusta-cota-e-permite-gasto-com-ia.shtml)_
+
