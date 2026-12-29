@@ -485,3 +485,6 @@
 - **[2026-12-28 23:30 UTC]** Instituições e autoridades do Acre homenageiam 144 anos de Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/28/instituicoes-e-autoridades-do-acre-homenageiam-144-anos-de-rio-branco.ghtml)_
 
+- **[2026-12-29 04:02 UTC]** Previsão do tempo hoje para Rio Branco (AC): Céu nublado com possibilidade de garoa de manhã; à tarde o sol aparece, pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-rio-branco-ac-ceu-nublado-com-possibilidade-de-garoa-de-manha-a-tarde-o-sol-aparece-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
