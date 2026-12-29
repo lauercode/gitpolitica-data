@@ -347,3 +347,6 @@
 - **[2026-12-25 14:03 UTC]** Minas pede que Gilmar relate ação sobre dívida que ministro usou para acusar Zema de “ingratidão”
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/minas-pede-que-gilmar-relate-acao-sobre-divida-que-o-decano-usou-para-acusar-zema-de-ingratidao/)_
 
+- **[2026-12-29 14:43 UTC]** Gilmar dá 15 dias para Tribunal de Contas do Distrito Federal explicar pagamento de penduricalhos
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/gilmar-da-15-dias-para-tribunal-de-contas-do-distrito-federal-explicar-pagamento-de-penduricalhos.shtml)_
+
