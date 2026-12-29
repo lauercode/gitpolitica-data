@@ -191,3 +191,6 @@
 - **[2026-12-29 06:02 UTC]** Menino de 3 anos morre após passar por atendimentos em hospital e polícia investiga possível falha médica no RS
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/29/menino-3-anos-morte-possivel-falha-medica-rs.ghtml)_
 
+- **[2026-12-29 09:15 UTC]** Menino de 11 anos assume como líder budista na Mongólia e desafia influência chinesa
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/menino-de-11-anos-assume-como-lider-budista-na-mongolia-e-desafia-influencia-chinesa.shtml)_
+
