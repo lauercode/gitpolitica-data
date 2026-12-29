@@ -407,3 +407,6 @@
 - **[2026-12-28 22:27 UTC]** Paciente diagnosticado com mpox após chegar ao Acre segue em isolamento domiciliar, diz Saúde
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/28/paciente-diagnosticado-com-mpox-apos-chegar-ao-acre-segue-em-isolamento-domiciliar-diz-saude.ghtml)_
 
+- **[2026-12-29 09:00 UTC]** AgSUS abre seletivo para Saúde nas Fronteiras em Roraima com salários de até R$ 17,3 mil
+  _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2026/12/29/agsus-abre-seletivo-para-saude-nas-fronteiras-em-roraima-com-salarios-de-ate-r-173-mil.ghtml)_
+
