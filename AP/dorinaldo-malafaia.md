@@ -62,3 +62,6 @@
 - **[2026-12-28 20:14 UTC]** Moraes veta visita de Malafaia a Jair Bolsonaro: 'Finalidade política'
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/28/moraes-veta-visita-de-malafaia-a-jair-bolsonaro-finalidade-politica.ghtml)_
 
+- **[2026-12-29 02:50 UTC]** Malafaia critica Moraes após veto a visita a Bolsonaro e rebate filhos do ex-presidente
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/malafaia-critica-moraes-apos-veto-a-visita-a-bolsonaro-e-rebate-filhos-do-ex-presidente/)_
+
