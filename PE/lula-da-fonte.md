@@ -56,3 +56,6 @@
 - **[2026-12-23 21:03 UTC]** Presidente Lula assina decreto de indulto natalino
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/direitos-humanos/audio/2026-12/presidente-lula-assina-decreto-de-indulto-natalino)_
 
+- **[2026-12-29 05:23 UTC]** Previsão do tempo hoje para Presidente Lucena (RS): Sol com algumas nuvens; chove rápido durante o dia e à noite
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-presidente-lucena-rs-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
