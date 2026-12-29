@@ -353,3 +353,6 @@
 - **[2026-12-29 13:25 UTC]** Gilmar dá 15 dias para Tribunal de Contas do DF esclarecer pagamento de penduricalhos
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gilmar-da-15-dias-para-tribunal-de-contas-do-df-esclarecer-pagamento-de-penduricalhos/)_
 
+- **[2026-12-29 16:13 UTC]** Gilmar pede explicações ao DF sobre pagamento de penduricalhos
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/gilmar-pede-explicacoes-ao-df-sobre-pagamento-de-penduricalhos/)_
+
