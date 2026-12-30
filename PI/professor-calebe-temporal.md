@@ -95,3 +95,6 @@
 - **[2026-12-29 22:43 UTC]** Temporal danifica pelo menos 15 casas e deixa centenas de moradores sem água e energia em Ananindeua
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/29/temporal-danifica-pelo-menos-15-casas-e-deixa-centenas-de-moradores-sem-agua-e-energia-em-ananindeua.ghtml)_
 
+- **[2026-12-30 00:35 UTC]** Temporal derruba postes, árvores e destrói feira gastronômica de cidade do Paraná
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/29/temporal-derruba-postes-arvores-e-destroi-feira-gastronomica-de-cidade-do-parana.ghtml)_
+
