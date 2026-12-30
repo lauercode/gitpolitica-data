@@ -11491,3 +11491,6 @@
 - **[2026-12-30 18:04 UTC]** Dosimetria de Bolsonaro e ministério de Lula
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/dosimetria-de-bolsonaro-e-ministerio-de-lula.shtml)_
 
+- **[2026-12-30 17:21 UTC]** Flávio e aliados pressionam por impeachment de Moraes após pena de Bolsonaro não ser reduzida
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/flavio-e-aliados-pressionam-por-impeachment-de-moraes-apos-pena-de-bolsonaro-nao-ser-reduzida.shtml)_
+
