@@ -11,3 +11,6 @@
 - **[2026-12-10 19:56 UTC]** 'Quem Ama Cuida': Adriana tenta tirar informações de Laura sobre Zeni
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://aovivo.folha.uol.com.br/f5/2026/05/14/6448-quem-ama-cuida-acompanhe-aqui-todos-os-resumos-da-novela.shtml#post468101)_
 
+- **[2026-12-30 14:15 UTC]** 'Quem Ama Cuida': Corpo de Zeni é encontrado emparedado no galpão de Arthur
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://aovivo.folha.uol.com.br/f5/2026/05/14/6448-quem-ama-cuida-acompanhe-aqui-todos-os-resumos-da-novela.shtml#post468110)_
+
