@@ -569,3 +569,6 @@
 - **[2026-12-29 14:47 UTC]** Rei da Espanha indica conservador Alberto Feijóo para tentar formar governo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/rei-da-espanha-indica-conservador-alberto-feijoo-para-tentar-formar-governo.shtml)_
 
+- **[2026-12-29 19:17 UTC]** Lulinha sofre derrota na Justiça da Espanha em ação contra Oswaldo Eustáquio
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lulinha-sofre-derrota-na-justica-da-espanha-em-acao-contra-oswaldo-eustaquio/)_
+
