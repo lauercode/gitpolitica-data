@@ -1550,3 +1550,6 @@
 - **[2026-12-30 13:35 UTC]** Hochschild Mining adia decisão final de investimento em projeto de ouro no Tocantins para 2027
   _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/12/30/hochschild-mining-adia-deciso-final-de-investimento-em-projeto-de-ouro-no-tocantins-para-2027.ghtml)_
 
+- **[2026-12-30 04:08 UTC]** Previsão do tempo hoje para São Bento do Tocantins (TO): Sol com muitas nuvens durante o dia e períodos de céu nublado; à noite chove forte
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-sao-bento-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
