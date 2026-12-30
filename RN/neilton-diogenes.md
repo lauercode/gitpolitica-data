@@ -47,3 +47,6 @@
 - **[2026-12-30 09:58 UTC]** Diógenes (2001–2026), dos pênaltis defendidos na Copinha à titularidade no Santos
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/diogenes-2001-2026-dos-penaltis-defendidos-na-copinha-a-titularidade-no-santos/)_
 
+- **[2026-12-30 17:15 UTC]** Na Vila, santistas lamentam morte de Diógenes: 'Torcemos para que não fosse verdade'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/na-vila-santistas-lamentam-morte-de-diogenes-torcemos-para-que-nao-fosse-verdade.shtml)_
+
