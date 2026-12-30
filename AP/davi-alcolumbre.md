@@ -1130,3 +1130,6 @@
 - **[2026-12-29 23:06 UTC]** Alcolumbre autoriza aumento do auxílio-moradia e da cota parlamentar dos senadores
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/29/alcolumbre-autoriza-aumento-do-auxilio-moradia-e-da-cota-parlamentar-dos-senadores.ghtml)_
 
+- **[2026-12-30 08:00 UTC]** Alcolumbre aumenta auxílio-moradia e cota parlamentar
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/30/alcolumbre-aumenta-auxilio-moradia-e-cota-parlamentar.ghtml)_
+
