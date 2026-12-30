@@ -32,3 +32,6 @@
 - **[2026-12-30 10:23 UTC]** Clubes e CBF lamentam morte do goleiro Diógenes
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/clubes-e-cbf-lamentam-morte-do-goleiro-diogenes.shtml)_
 
+- **[2026-12-30 09:37 UTC]** Corpo de Diógenes, goleiro do Santos, é encontrado em Búzios
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/corpo-de-diogenes-goleiro-do-santos-e-encontrado-em-buzios.shtml)_
+
