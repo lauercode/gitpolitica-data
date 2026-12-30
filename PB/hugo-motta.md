@@ -221,3 +221,6 @@
 - **[2026-12-28 18:20 UTC]** Ataque dos EUA a Cuba é injustificado e condenável, afirma Hugo Motta
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/28/ataque-dos-eua-a-cuba-injustificado-e-condenvel-afirma-hugo-motta.ghtml)_
 
+- **[2026-12-30 17:33 UTC]** Hugo Motta participa de ação em apoio à Cuba organizada por intelectuais
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/hugo-motta-participa-de-acao-em-apoio-a-cuba-organizada-por-intelectuais/)_
+
