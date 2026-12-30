@@ -497,3 +497,6 @@
 - **[2026-12-30 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Ivaí (PR): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-rio-branco-do-ivai-pr-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml)_
 
+- **[2026-12-30 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Sul (PR): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com pouca nebulosidade
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-rio-branco-do-sul-pr-sol-com-chuva-de-manha-e-diminuicao-de-nuvens-a-tarde-noite-com-pouca-nebulosidade.ghtml)_
+
