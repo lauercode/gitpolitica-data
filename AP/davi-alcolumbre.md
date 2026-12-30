@@ -1127,3 +1127,6 @@
 - **[2026-12-30 00:21 UTC]** Davi Alcolumbre estuda manobra regimental para vencer eleição no Senado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/davi-alcolumbre-estuda-manobra-regimental-para-vencer-eleicao-no-senado/)_
 
+- **[2026-12-29 23:06 UTC]** Alcolumbre autoriza aumento do auxílio-moradia e da cota parlamentar dos senadores
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/29/alcolumbre-autoriza-aumento-do-auxilio-moradia-e-da-cota-parlamentar-dos-senadores.ghtml)_
+
