@@ -3050,3 +3050,6 @@
 - **[2026-12-28 15:06 UTC]** Aliados de Bolsonaro celebram ataque a Cuba; ministros de Lula e lideranças da esquerda criticam: veja reações
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/28/aliados-de-bolsonaro-celebram-ataque-a-cuba-ministros-de-lula-e-liderancas-da-esquerda-criticam-veja-reacoes.ghtml)_
 
+- **[2026-12-29 23:42 UTC]** Lula liga para o presidente de Cuba para tratar do ataque militar dos EUA
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/29/lula-liga-para-o-presidente-de-cuba-para-tratar-do-ataque-militar-dos-eua.ghtml)_
+
