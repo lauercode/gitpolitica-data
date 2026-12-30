@@ -38,3 +38,6 @@
 - **[2026-12-30 10:39 UTC]** Herói nos pênaltis e segurança no gol: a trajetória de Diógenes na Copinha de 2022
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/heroi-nos-penaltis-e-seguranca-no-gol-a-trajetoria-de-diogenes-na-copinha-de-2022/)_
 
+- **[2026-12-30 10:25 UTC]** Santos FC lamenta morte de goleiro Diógenes e decreta luto de três dias
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/sociedade/santos-fc-lamenta-morte-de-goleiro-diogenes-e-decreta-luto-de-tres-dias/)_
+
