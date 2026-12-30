@@ -500,3 +500,6 @@
 - **[2026-12-30 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Sul (PR): Sol, com chuva de manhã e diminuição de nuvens à tarde; noite com pouca nebulosidade
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-rio-branco-do-sul-pr-sol-com-chuva-de-manha-e-diminuicao-de-nuvens-a-tarde-noite-com-pouca-nebulosidade.ghtml)_
 
+- **[2026-12-30 14:29 UTC]** Eletricista é baleado no tórax e braço ao sair para fazer orçamento em Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/30/eletricista-e-baleado-no-torax-e-braco-ao-sair-para-fazer-orcamento-em-rio-branco.ghtml)_
+
