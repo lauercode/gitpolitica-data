@@ -3056,3 +3056,6 @@
 - **[2026-12-30 00:09 UTC]** Em telefonema a presidente cubano, Lula critica ‘omissão’ da ONU e uso da força 'contra soberania de países'
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/29/em-telefonema-a-presidente-cubano-lula-critica-omisso-da-onu-e-uso-da-fora-contra-soberania-de-pases.ghtml)_
 
+- **[2026-12-29 21:36 UTC]** Lula telefona para o presidente de Cuba, presta solidariedade e critica omissão da ONU
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/lula-telefona-para-o-presidente-de-cuba-presta-solidariedade-e-critica-omissao-da-onu/)_
+
