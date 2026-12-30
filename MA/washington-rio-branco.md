@@ -488,3 +488,6 @@
 - **[2026-12-29 04:02 UTC]** Previsão do tempo hoje para Rio Branco (AC): Céu nublado com possibilidade de garoa de manhã; à tarde o sol aparece, pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-rio-branco-ac-ceu-nublado-com-possibilidade-de-garoa-de-manha-a-tarde-o-sol-aparece-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
 
+- **[2026-12-29 23:41 UTC]** Trânsito no Centro de Rio Branco tem alterações para o Réveillon; veja trechos afetados
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/29/transito-no-centro-de-rio-branco-tem-alteracoes-para-o-reveillon-veja-trechos-afetados.ghtml)_
+
