@@ -44,3 +44,6 @@
 - **[2026-12-05 14:52 UTC]** Pintor de 64 anos que viralizou ao cantar Elton John agradece apoio: 'Não sei inglês, mas faço pessoas sorrirem'
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/05/pintor-que-viralizou-ao-cantar-elton-john-agradece-apoio.ghtml)_
 
+- **[2026-12-30 08:00 UTC]** Shakira, Elton John, Bad Bunny: o palco brilhou em 2026
+  _fonte: [Valor Econômico](https://valor.globo.com/eu-e/noticia/2026/12/30/shakira-elton-john-bad-bunny-o-palco-brilhou-em-2026.ghtml)_
+
