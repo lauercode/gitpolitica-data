@@ -491,3 +491,6 @@
 - **[2026-12-29 23:41 UTC]** Trânsito no Centro de Rio Branco tem alterações para o Réveillon; veja trechos afetados
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/29/transito-no-centro-de-rio-branco-tem-alteracoes-para-o-reveillon-veja-trechos-afetados.ghtml)_
 
+- **[2026-12-29 19:42 UTC]** Concurso de decoração natalina abre votação em Rio Branco; saiba mais
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/29/concurso-de-decoracao-natalina-abre-votacao-em-rio-branco-saiba-mais.ghtml)_
+
