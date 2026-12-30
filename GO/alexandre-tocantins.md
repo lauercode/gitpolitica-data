@@ -1520,3 +1520,6 @@
 - **[2026-12-29 04:07 UTC]** Previsão do tempo hoje para Colinas do Tocantins (TO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-colinas-do-tocantins-to-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
 
+- **[2026-12-29 20:51 UTC]** Polícia indicia dois suspeitos de roubar 44 cabeças de gado no interior do Tocantins
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/29/policia-indicia-dois-suspeitos-de-roubar-44-cabecas-de-gado-no-interior-do-to.ghtml)_
+
