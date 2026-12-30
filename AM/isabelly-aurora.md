@@ -23,3 +23,6 @@
 - **[2026-12-25 04:04 UTC]** Previsão do tempo hoje para Aurora do Pará (PA): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/25/previsao-do-tempo-hoje-para-aurora-do-para-pa-sol-com-algumas-nuvens-durante-o-dia-a-noite-o-ceu-fica-com-muitas-nuvens-mas-nao-chove.ghtml)_
 
+- **[2026-12-30 05:13 UTC]** Previsão do tempo hoje para Aurora (SC): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite
+  _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-aurora-sc-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml)_
+
