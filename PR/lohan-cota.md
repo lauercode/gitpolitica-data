@@ -14,3 +14,6 @@
 - **[2026-12-28 12:01 UTC]** Nova regra da Cota de Tela exclui exibições nacionais em sessões antes das 13h
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/nova-regra-da-cota-de-tela-exclui-exibicoes-nacionais-em-sessoes-antes-das-13h.shtml)_
 
+- **[2026-12-29 19:40 UTC]** Cota de Tela terá novas regras para cinemas em 2027
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/cultura/audio/2026-12/cota-de-tela-tera-novas-regras-para-cinemas-em-2027)_
+
