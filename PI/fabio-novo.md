@@ -449,3 +449,6 @@
 - **[2026-12-30 17:20 UTC]** PRF reforça fiscalização nas rodovias do Amapá durante feriado de Ano-Novo
   _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/noticia/2026/12/30/prf-reforca-fiscalizacao-nas-rodovias-do-amapa-durante-feriado-de-ano-novo.ghtml)_
 
+- **[2026-12-30 13:03 UTC]** Pernil suíno assado: aprenda a deixar a carne macia e suculenta para o Ano-Novo
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/receitas/pernil-suino-assado-aprenda-a-deixar-a-carne-macia-e-suculenta-para-o-ano-novo/)_
+
