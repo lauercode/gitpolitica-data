@@ -14,3 +14,6 @@
 - **[2026-12-09 19:27 UTC]** Não estou no Congresso para representar minoria ou defender bandido, diz Pedro Rousseff
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/entrevistas/nao-estou-no-congresso-para-representar-minoria-ou-defender-bandido-diz-pedro-rousseff/)_
 
+- **[2026-12-29 19:32 UTC]** 'Que levem junto o presidente', diz Pedro Rousseff sobre processo disciplinar aberto pelo PT
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/que-levem-junto-o-presidente-diz-pedro-rousseff-sobre-processo-disciplinar-aberto-pelo-pt.shtml)_
+
