@@ -11,3 +11,6 @@
 - **[2026-12-11 09:42 UTC]** 'Hacker do bem' diz ter invadido sistemas de seis países e acessado documentos de Bill Gates e príncipe Harry
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/tec/2026/12/hacker-do-bem-diz-ter-invadido-sistemas-de-seis-paises-e-acessado-documentos-de-bill-gates-e-principe-harry.shtml)_
 
+- **[2026-12-29 18:50 UTC]** Hacker copia código de modelos de IA de ponta do Google em ataque cibernético
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/hacker-copia-codigo-de-modelos-de-ia-de-ponta-do-google-em-ataque-cibernetico.shtml)_
+
