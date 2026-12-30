@@ -32,3 +32,6 @@
 - **[2026-12-16 01:05 UTC]** Lulinha apresenta queixa-crime contra Oswaldo Eustáquio na Espanha
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lulinha-apresenta-queixa-crime-contra-oswaldo-eustaquio-na-espanha/)_
 
+- **[2026-12-29 19:17 UTC]** Lulinha sofre derrota na Justiça da Espanha em ação contra Oswaldo Eustáquio
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lulinha-sofre-derrota-na-justica-da-espanha-em-acao-contra-oswaldo-eustaquio/)_
+
