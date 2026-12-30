@@ -50,3 +50,6 @@
 - **[2026-12-30 17:15 UTC]** Na Vila, santistas lamentam morte de Diógenes: 'Torcemos para que não fosse verdade'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/na-vila-santistas-lamentam-morte-de-diogenes-torcemos-para-que-nao-fosse-verdade.shtml)_
 
+- **[2026-12-30 13:42 UTC]** Imprensa mundial repercute morte do goleiro Diógenes e tragédia em Búzios
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/imprensa-mundial-repercute-morte-do-goleiro-diogenes-e-tragedia-em-buzios.shtml)_
+
