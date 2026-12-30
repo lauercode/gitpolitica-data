@@ -218,3 +218,6 @@
 - **[2026-12-29 22:51 UTC]** Homem é preso por descumprir medidas protetivas contra ex-mulher e por esfaquear ex-sogra, no Sertão da PB
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/29/homem-e-preso-por-descumprir-medidas-protetivas-contra-ex-mulher-e-por-esfaquear-ex-sogra-no-sertao-da-pb.ghtml)_
 
+- **[2026-12-30 15:19 UTC]** Paraibano suspeito de envolvimento em duplo homicídio na Bolívia é preso no Sertão da Paraíba
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/30/paraibano-suspeito-de-envolvimento-em-duplo-homicidio-na-bolivia-e-preso-no-sertao-da-paraiba.ghtml)_
+
