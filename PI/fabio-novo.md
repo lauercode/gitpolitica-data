@@ -437,3 +437,6 @@
 - **[2026-12-29 19:57 UTC]** Réveillon: o que abre e o que fecha em Maceió no Ano-Novo
   _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/29/reveillon-o-que-abre-e-o-que-fecha-em-maceio-no-ano-novo.ghtml)_
 
+- **[2026-12-29 19:49 UTC]** Ônibus para Mosqueiro têm reforço no feriado de Ano-Novo em Belém, veja horários
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/29/onibus-para-mosqueiro-tem-reforco-no-feriado-de-ano-novo-em-belem-veja-horarios.ghtml)_
+
