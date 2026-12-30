@@ -92,3 +92,6 @@
 - **[2026-12-27 15:21 UTC]** Temporal causa danos à rede elétrica e moradores relatam falta de energia em Teresina
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/27/teresina-falta-energia-chuva.ghtml)_
 
+- **[2026-12-29 22:43 UTC]** Temporal danifica pelo menos 15 casas e deixa centenas de moradores sem água e energia em Ananindeua
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/29/temporal-danifica-pelo-menos-15-casas-e-deixa-centenas-de-moradores-sem-agua-e-energia-em-ananindeua.ghtml)_
+
