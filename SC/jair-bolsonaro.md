@@ -248,3 +248,6 @@
 - **[2026-12-30 20:34 UTC]** Os argumentos de Alexandre de Moraes para negar redução da pena de Jair Bolsonaro sob nova lei da dosimetria
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cq700z8yxg2jo?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-30 18:08 UTC]** Moraes rejeita pedido de Jair Bolsonaro e mantém pena do ex-presidente em 27 anos e 3 meses
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/30/stf-moraes-mantm-pena-de-jair-bolsonaro.ghtml)_
+
