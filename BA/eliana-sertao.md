@@ -215,3 +215,6 @@
 - **[2026-12-29 14:45 UTC]** Gari morre após passar mal durante coleta de lixo em meio a onda de calor no Sertão da PB
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/29/gari-morre-apos-passar-mal-durante-coleta-de-lixo-em-meio-a-onda-de-calor-no-sertao-da-pb.ghtml)_
 
+- **[2026-12-29 22:51 UTC]** Homem é preso por descumprir medidas protetivas contra ex-mulher e por esfaquear ex-sogra, no Sertão da PB
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/29/homem-e-preso-por-descumprir-medidas-protetivas-contra-ex-mulher-e-por-esfaquear-ex-sogra-no-sertao-da-pb.ghtml)_
+
