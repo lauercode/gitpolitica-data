@@ -62,3 +62,6 @@
 - **[2026-12-30 13:43 UTC]** O que se sabe sobre o acidente de lancha que matou o goleiro Diógenes e outras três pessoas
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/o-que-se-sabe-sobre-o-acidente-de-lancha-que-matou-o-goleiro-diogenes-e-outras-tres-pessoas/)_
 
+- **[2026-12-30 13:19 UTC]** Comoção global: tragédia com Diógenes mobiliza homenagens do Santos, rivais e CBF
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/comocao-global-tragedia-com-diogenes-mobiliza-homenagens-do-santos-rivais-e-cbf/)_
+
