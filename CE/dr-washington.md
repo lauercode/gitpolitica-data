@@ -53,3 +53,6 @@
 - **[2026-12-29 16:03 UTC]** China condena ataque dos EUA a Cuba, mas elogia relações estáveis ​​com Washington
   _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2026/12/29/china-condena-ataque-dos-eua-a-cuba-mas-elogia-relaes-estveis-com-washington.ghtml)_
 
+- **[2026-12-30 00:52 UTC]** Ataque a Cuba: Brasil, Rússia, China e França se unem para criticar EUA na ONU; Washington defende ofensiva
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.co.uk/portuguese/live/cmq55z4wwz06t?at_medium=RSS&at_campaign=rss)_
+
