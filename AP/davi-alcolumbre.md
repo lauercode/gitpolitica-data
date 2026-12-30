@@ -1124,3 +1124,6 @@
 - **[2026-12-29 19:09 UTC]** Alcolumbre aumenta auxílio-moradia do Senado em 90% e reajusta cota parlamentar
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/alcolumbre-aumenta-auxilio-moradia-do-senado-em-90-e-reajusta-cota-parlamentar/)_
 
+- **[2026-12-30 00:21 UTC]** Davi Alcolumbre estuda manobra regimental para vencer eleição no Senado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/davi-alcolumbre-estuda-manobra-regimental-para-vencer-eleicao-no-senado/)_
+
