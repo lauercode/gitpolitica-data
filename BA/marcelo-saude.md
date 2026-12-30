@@ -419,3 +419,6 @@
 - **[2026-12-29 14:10 UTC]** Secretário de Saúde é exonerado após confusão em praça de cidade do Acre
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/29/secretario-de-saude-e-exonerado-apos-confusao-em-praca-de-cidade-do-acre.ghtml)_
 
+- **[2026-12-29 22:27 UTC]** Mpox: crianças internadas no Amapá recebem alta, diz Secretaria Municipal de Saúde
+  _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/noticia/2026/12/29/mpox-criancas-internadas-no-amapa-recebem-alta-diz-secretaria-municipal-de-saude.ghtml)_
+
