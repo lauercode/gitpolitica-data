@@ -14,3 +14,6 @@
 - **[2026-12-29 23:57 UTC]** Condutor de lancha é preso após acidente que deixou Diógenes desaparecido e familiares do goleiro mortos
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/condutor-de-lancha-e-preso-apos-acidente-que-deixou-diogenes-desaparecido-e-familiares-do-goleiro-mortos/)_
 
+- **[2026-12-29 23:44 UTC]** Neymar se manifesta nas redes e disponibiliza helicóptero para ajudar nas buscas por Diógenes
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/neymar-se-manifesta-nas-redes-e-disponibiliza-helicoptero-para-ajudar-nas-buscas-por-diogenes/)_
+
