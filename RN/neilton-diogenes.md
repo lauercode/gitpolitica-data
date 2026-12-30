@@ -44,3 +44,6 @@
 - **[2026-12-30 09:59 UTC]** Corpo de Diógenes, goleiro do Santos, é encontrado em Buzios, afirma delegado
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/sociedade/corpo-de-diogenes-goleiro-do-santos-e-encontrado-em-buzios-afirma-delegado/)_
 
+- **[2026-12-30 09:58 UTC]** Diógenes (2001–2026), dos pênaltis defendidos na Copinha à titularidade no Santos
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/diogenes-2001-2026-dos-penaltis-defendidos-na-copinha-a-titularidade-no-santos/)_
+
