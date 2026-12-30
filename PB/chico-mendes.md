@@ -38,3 +38,6 @@
 - **[2026-12-15 22:40 UTC]** ‘Território vivo, povo em luta’: Semana Chico Mendes debate sobre o futuro da Amazônia no Acre
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/15/territorio-vivo-povo-em-luta-semana-chico-mendes-debate-sobre-o-futuro-da-amazonia-no-acre.ghtml)_
 
+- **[2026-12-30 19:27 UTC]** Líder ambientalista e primo de Chico Mendes é convidado para posse de Lula
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/30/lider-ambientalista-e-primo-de-chico-mendes-e-convidado-para-posse-de-lula.ghtml)_
+
