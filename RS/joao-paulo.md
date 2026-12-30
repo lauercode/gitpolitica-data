@@ -41,3 +41,6 @@
 - **[2026-12-10 17:01 UTC]** Presidente do Garantido anuncia entendimento com João Paulo Faria após impasse sobre contrato para 2027: 'É o nosso amo'
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/10/presidente-do-garantido-anuncia-entendimento-com-joao-paulo-faria-apos-impasse-sobre-contrato-para-2027-e-o-nosso-amo.ghtml)_
 
+- **[2026-12-29 18:30 UTC]** João Paulo Cunha herdará gabinete de Aécio Neves em ala de ex-presidentes da Câmara
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/joao-paulo-cunha-herdara-gabinete-de-aecio-neves-em-ala-de-ex-presidentes-da-camara.shtml)_
+
