@@ -425,3 +425,6 @@
 - **[2026-12-30 10:48 UTC]** Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-aciona-forca-nacional-do-sus-para-enfrentar-calor-extremo-no-rio)_
 
+- **[2026-12-30 11:14 UTC]** Ministério da Saúde mobiliza Força Nacional do SUS contra calor extremo no Rio
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/sociedade/ministerio-da-saude-mobiliza-forca-nacional-do-sus-contra-calor-extremo-no-r/)_
+
