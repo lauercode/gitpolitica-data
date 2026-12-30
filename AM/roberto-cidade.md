@@ -275,3 +275,6 @@
 - **[2026-12-22 10:30 UTC]** Quaest: Roberto Cidade tem o pior índice de aprovação entre governadores do Brasil
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/22/quaest-roberto-cidade-tem-o-pior-indice-de-aprovacao-entre-governadores-do-brasil.ghtml)_
 
+- **[2026-12-29 20:34 UTC]** Após prometer pagamento, Roberto Cidade anuncia que não dará abono do Fundeb no AM e afirma que recebeu 'governo sem dinheiro'
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/29/roberto-cidade-abono-fundeb-amazonas.ghtml)_
+
