@@ -11,3 +11,6 @@
 - **[2026-10-30 17:26 UTC]** Irani diz que cenário macroeconômico e taxa de juros influenciarão ritmo de investimentos
   _fonte: [Valor Econômico](https://valor.globo.com/empresas/noticia/2026/10/30/irani-diz-que-cenrio-macroeconmico-e-taxa-de-juros-influenciaro-ritmo-de-investimentos.ghtml)_
 
+- **[2026-12-30 05:15 UTC]** Previsão do tempo hoje para Irani (SC): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
+  _fonte: [G1 - Regiões: Santa Catarina](https://g1.globo.com/sc/santa-catarina/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-irani-sc-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
