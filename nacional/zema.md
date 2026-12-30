@@ -32,3 +32,6 @@
 - **[2026-12-30 18:41 UTC]** STJ nega recurso de Zema em caso de suposta calúnia contra Gilmar Mendes
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/stj-nega-recurso-de-zema-em-caso-de-suposta-calunia-contra-gilmar-mendes/)_
 
+- **[2026-12-30 19:41 UTC]** STJ nega pedido de Zema em caso de suposta calúnia contra Gilmar Mendes
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/30/stj-nega-pedido-de-zema-em-caso-de-suposta-calnia-contra-gilmar-mendes.ghtml)_
+
