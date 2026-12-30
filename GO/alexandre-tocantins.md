@@ -1556,3 +1556,6 @@
 - **[2026-12-30 04:08 UTC]** Previsão do tempo hoje para Marianópolis do Tocantins (TO): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-marianopolis-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-30 04:08 UTC]** Previsão do tempo hoje para Monte Santo do Tocantins (TO): Sol e aumento de nuvens; pancadas de chuva à tarde, à noite, muitas nuvens, mas sem chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-monte-santo-do-tocantins-to-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
+
