@@ -17,3 +17,6 @@
 - **[2026-12-25 15:30 UTC]** TSE suspende decisão que tornou Jean Oliveira inelegível em Rondônia
   _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/25/tse-suspende-decisao-que-tornou-jean-oliveira-inelegivel-em-rondonia.ghtml)_
 
+- **[2026-12-30 16:40 UTC]** Jean Oliveira é diplomado deputado estadual de Rondônia após decisão do TSE
+  _fonte: [G1 - Regiões: Rondônia](https://g1.globo.com/ro/rondonia/noticia/2026/12/30/jean-oliveira-e-diplomado.ghtml)_
+
