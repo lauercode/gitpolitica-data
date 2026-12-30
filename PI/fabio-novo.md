@@ -434,3 +434,6 @@
 - **[2026-12-29 13:03 UTC]** Lombo assado com bacon: aprenda a preparar essa receita suculenta para a ceia de Ano-Novo
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/receitas/lombo-assado-com-bacon-aprenda-a-preparar-essa-receita-suculenta-para-a-ceia-de-ano-novo/)_
 
+- **[2026-12-29 19:57 UTC]** Réveillon: o que abre e o que fecha em Maceió no Ano-Novo
+  _fonte: [G1 - Regiões: Alagoas](https://g1.globo.com/al/alagoas/noticia/2026/12/29/reveillon-o-que-abre-e-o-que-fecha-em-maceio-no-ano-novo.ghtml)_
+
