@@ -503,3 +503,6 @@
 - **[2026-12-30 14:29 UTC]** Eletricista é baleado no tórax e braço ao sair para fazer orçamento em Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/30/eletricista-e-baleado-no-torax-e-braco-ao-sair-para-fazer-orcamento-em-rio-branco.ghtml)_
 
+- **[2026-12-29 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Ivaí (PR): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-rio-branco-do-ivai-pr-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
