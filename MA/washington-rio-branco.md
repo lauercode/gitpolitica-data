@@ -494,3 +494,6 @@
 - **[2026-12-29 19:42 UTC]** Concurso de decoração natalina abre votação em Rio Branco; saiba mais
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/29/concurso-de-decoracao-natalina-abre-votacao-em-rio-branco-saiba-mais.ghtml)_
 
+- **[2026-12-30 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Ivaí (PR): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-rio-branco-do-ivai-pr-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml)_
+
