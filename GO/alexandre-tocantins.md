@@ -1535,3 +1535,6 @@
 - **[2026-12-30 04:07 UTC]** Previsão do tempo hoje para Aurora do Tocantins (TO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-aurora-do-tocantins-to-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
 
+- **[2026-12-30 11:07 UTC]** Calendário de licenciamento de veículos no Tocantins em 2027 é publicado
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/30/calendario-de-licenciamento-de-veiculos-no-tocantins-em-2027-e-publicado.ghtml)_
+
