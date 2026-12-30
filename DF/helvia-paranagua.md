@@ -53,3 +53,6 @@
 - **[2026-12-28 05:10 UTC]** Previsão do tempo hoje para Paranaguá (PR): Sol e muitas nuvens de manhã, com chuva; à tarde, céu nublado com possibilidade de garoa, à noite o tempo abre
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/28/previsao-do-tempo-hoje-para-paranagua-pr-sol-e-muitas-nuvens-de-manha-com-chuva-a-tarde-ceu-nublado-com-possibilidade-de-garoa-a-noite-o-tempo-abre.ghtml)_
 
+- **[2026-12-30 05:11 UTC]** Previsão do tempo hoje para Paranaguá (PR): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite de céu limpo
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-paranagua-pr-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
+
