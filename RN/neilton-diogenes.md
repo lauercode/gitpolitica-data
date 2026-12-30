@@ -35,3 +35,6 @@
 - **[2026-12-30 09:37 UTC]** Corpo de Diógenes, goleiro do Santos, é encontrado em Búzios
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/corpo-de-diogenes-goleiro-do-santos-e-encontrado-em-buzios.shtml)_
 
+- **[2026-12-30 10:39 UTC]** Herói nos pênaltis e segurança no gol: a trajetória de Diógenes na Copinha de 2022
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/heroi-nos-penaltis-e-seguranca-no-gol-a-trajetoria-de-diogenes-na-copinha-de-2022/)_
+
