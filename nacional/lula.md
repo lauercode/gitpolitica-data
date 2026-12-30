@@ -3062,3 +3062,6 @@
 - **[2026-12-29 21:17 UTC]** Lula telefona para presidente de Cuba e presta solidariedade
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade)_
 
+- **[2026-12-30 03:30 UTC]** REPRISE - A virada histórica de Lula: presidente do Brasil pela quarta vez - O Assunto #1875
+  _fonte: [G1 - Política:](https://g1.globo.com/podcast/o-assunto/noticia/2026/12/30/reprise-a-virada-historica-de-lula-presidente-do-brasil-pela-quarta-vez-o-assunto-1875.ghtml)_
+
