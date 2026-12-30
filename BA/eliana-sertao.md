@@ -221,3 +221,6 @@
 - **[2026-12-30 15:19 UTC]** Paraibano suspeito de envolvimento em duplo homicídio na Bolívia é preso no Sertão da Paraíba
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/30/paraibano-suspeito-de-envolvimento-em-duplo-homicidio-na-bolivia-e-preso-no-sertao-da-paraiba.ghtml)_
 
+- **[2026-12-30 15:19 UTC]** Suspeito de envolvimento em duplo homicídio na Bolívia é preso no Sertão da Paraíba
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/30/paraibano-suspeito-de-envolvimento-em-duplo-homicidio-na-bolivia-e-preso-no-sertao-da-paraiba.ghtml)_
+
