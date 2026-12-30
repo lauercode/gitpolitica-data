@@ -23,3 +23,6 @@
 - **[2026-12-29 22:17 UTC]** Empresário de Diógenes confirma morte de mãe, babá e filho do goleiro, que segue desaparecido
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/empresario-de-diogenes-confirma-morte-de-mae-baba-e-filho-do-goleiro-que-segue-desaparecido/)_
 
+- **[2026-12-30 05:29 UTC]** Pai de primeira viagem, Diógenes, goleiro do Santos desaparecido, faz 26 anos na próxima semana
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/pai-de-primeira-viagem-diogenes-goleiro-do-santos-desaparecido-faz-26-anos-na-proxima-semana.shtml)_
+
