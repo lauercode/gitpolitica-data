@@ -14,3 +14,6 @@
 - **[2026-12-22 20:31 UTC]** Ana Carolina Borges Torrealba Affonso: voluntariado chega a 60% dos brasileiros e atrai profissionais e empresas
   _fonte: [Valor Econômico](https://valor.globo.com/patrocinado/pressworks/noticia/2026/12/22/ana-carolina-borges-torrealba-affonso-voluntariado-chega-a-60-dos-brasileiros-e-atrai-profissionais-e-empresas-1.ghtml)_
 
+- **[2026-12-30 09:43 UTC]** Ana Carolina Dias diz que quase morreu eletrocutada em casa: 'Renasci'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/ana-carolina-dias-diz-que-quase-morreu-eletrocutada-em-casa-renasci.shtml)_
+
