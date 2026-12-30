@@ -17,3 +17,6 @@
 - **[2026-12-23 21:38 UTC]** Jorge Viana deve assumir Meio Ambiente de Lula 4 após reação de artistas pró-Marina
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/jorge-viana-deve-assumir-meio-ambiente-de-lula-4-apos-reacao-de-artistas-pro-marina.shtml)_
 
+- **[2026-12-29 19:53 UTC]** Lula define petista Jorge Viana no Meio Ambiente, e PC do B ficará com Empreendedorismo
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-define-petista-jorge-viana-no-meio-ambiente-e-pc-do-b-ficara-com-empreendedorismo.shtml)_
+
