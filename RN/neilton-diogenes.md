@@ -56,3 +56,6 @@
 - **[2026-12-30 13:04 UTC]** Prefeitura de Búzios oferece ajuda para traslado de corpos de Diógenes e família para São Paulo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/mortes-em-buzios-prefeitura-diz-que-ajudara-com-traslado-de-corpos-para-sao-paulo.shtml)_
 
+- **[2026-12-30 14:27 UTC]** Diógenes esperou quatro anos para estrear pelo Santos e viveu melhor fase em 2026
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/diogenes-esperou-quatro-anos-para-estrear-pelo-santos-e-viveu-melhor-fase-em-2026/)_
+
