@@ -11488,3 +11488,6 @@
 - **[2026-12-28 16:22 UTC]** Carlos Bolsonaro perde gabinete de Flávio no Senado e herda o de Marinho
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/carlos-bolsonaro-perde-o-gabinete-de-flavio-no-senado-e-herda-o-de-marinho.shtml)_
 
+- **[2026-12-30 18:04 UTC]** Dosimetria de Bolsonaro e ministério de Lula
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/dosimetria-de-bolsonaro-e-ministerio-de-lula.shtml)_
+
