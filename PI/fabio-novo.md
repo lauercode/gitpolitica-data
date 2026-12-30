@@ -446,3 +446,6 @@
 - **[2026-12-29 22:43 UTC]** Na Tailândia, Anitta diz que vai virar o Ano-Novo sem trabalhar
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/na-tailandia-anitta-diz-que-vai-virar-o-ano-novo-sem-trabalhar.shtml)_
 
+- **[2026-12-30 17:20 UTC]** PRF reforça fiscalização nas rodovias do Amapá durante feriado de Ano-Novo
+  _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/noticia/2026/12/30/prf-reforca-fiscalizacao-nas-rodovias-do-amapa-durante-feriado-de-ano-novo.ghtml)_
+
