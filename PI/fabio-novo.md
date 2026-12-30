@@ -440,3 +440,6 @@
 - **[2026-12-29 19:49 UTC]** Ônibus para Mosqueiro têm reforço no feriado de Ano-Novo em Belém, veja horários
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/29/onibus-para-mosqueiro-tem-reforco-no-feriado-de-ano-novo-em-belem-veja-horarios.ghtml)_
 
+- **[2026-12-30 04:00 UTC]** Veja cuidados ao comer fora de casa no Ano-Novo e nas férias de verão
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/veja-cuidados-ao-comer-fora-de-casa-no-ano-novo-e-nas-ferias-de-verao.shtml)_
+
