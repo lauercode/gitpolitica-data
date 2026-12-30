@@ -53,3 +53,6 @@
 - **[2026-12-30 13:42 UTC]** Imprensa mundial repercute morte do goleiro Diógenes e tragédia em Búzios
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/imprensa-mundial-repercute-morte-do-goleiro-diogenes-e-tragedia-em-buzios.shtml)_
 
+- **[2026-12-30 13:04 UTC]** Prefeitura de Búzios oferece ajuda para traslado de corpos de Diógenes e família para São Paulo
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/mortes-em-buzios-prefeitura-diz-que-ajudara-com-traslado-de-corpos-para-sao-paulo.shtml)_
+
