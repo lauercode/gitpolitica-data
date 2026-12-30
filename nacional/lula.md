@@ -3059,3 +3059,6 @@
 - **[2026-12-29 21:36 UTC]** Lula telefona para o presidente de Cuba, presta solidariedade e critica omissão da ONU
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/lula-telefona-para-o-presidente-de-cuba-presta-solidariedade-e-critica-omissao-da-onu/)_
 
+- **[2026-12-29 21:17 UTC]** Lula telefona para presidente de Cuba e presta solidariedade
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade)_
+
