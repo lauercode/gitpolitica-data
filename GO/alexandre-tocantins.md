@@ -1541,3 +1541,6 @@
 - **[2026-12-30 04:07 UTC]** Previsão do tempo hoje para Maurilândia do Tocantins (TO): Sol com muitas nuvens durante o dia e períodos de céu nublado; à noite chove forte
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-maurilandia-do-tocantins-to-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-a-noite-chove-forte.ghtml)_
 
+- **[2026-12-30 04:07 UTC]** Previsão do tempo hoje para Buriti do Tocantins (TO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-buriti-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
