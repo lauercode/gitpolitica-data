@@ -3065,3 +3065,6 @@
 - **[2026-12-30 03:30 UTC]** REPRISE - A virada histórica de Lula: presidente do Brasil pela quarta vez - O Assunto #1875
   _fonte: [G1 - Política:](https://g1.globo.com/podcast/o-assunto/noticia/2026/12/30/reprise-a-virada-historica-de-lula-presidente-do-brasil-pela-quarta-vez-o-assunto-1875.ghtml)_
 
+- **[2026-12-30 18:04 UTC]** Dosimetria de Bolsonaro e ministério de Lula
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/dosimetria-de-bolsonaro-e-ministerio-de-lula.shtml)_
+
