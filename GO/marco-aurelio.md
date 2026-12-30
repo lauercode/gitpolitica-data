@@ -52,3 +52,6 @@ articular reforma do Judiciário se assumir pasta
 articular reforma do Judiciário se assumir pasta
   _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/cotado-para-o-ministerio-da-justica-marco-aurelio-carvalho-tera-desafio-de-articular-reforma-do-judiciario-se-assumir-pasta.ghtml)_
 
+- **[2026-12-29 21:40 UTC]** Marco Aurélio vence queda de braço no PT, mas deve enfrentar resistência de outros Poderes à frente do MJ
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/29/marco-aurlio-vence-queda-de-brao-no-pt-mas-deve-enfrentar-resistncia-de-outros-poderes-frente-do-mj.ghtml)_
+
