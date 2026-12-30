@@ -512,3 +512,6 @@
 - **[2026-12-30 16:14 UTC]** Corpo de acreana morta a facadas no Natal em SC é velado e sepultado em Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/30/corpo-de-acreana-morta-a-facadas-no-natal-em-sc-e-velado-e-sepultado-em-rio-branco.ghtml)_
 
+- **[2026-12-30 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Ivaí (PR): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-rio-branco-do-ivai-pr-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-poucas-nuvens.ghtml)_
+
