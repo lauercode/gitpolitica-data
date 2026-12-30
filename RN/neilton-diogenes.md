@@ -20,3 +20,6 @@
 - **[2026-12-29 23:37 UTC]** Irmão de Diógenes, goleiro do Palmeiras sobrevive ao acidente de lanchas em Búzios
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/irmao-de-diogenes-goleiro-do-palmeiras-sobrevive-ao-acidente-de-lanchas-em-buzios/)_
 
+- **[2026-12-29 22:17 UTC]** Empresário de Diógenes confirma morte de mãe, babá e filho do goleiro, que segue desaparecido
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/empresario-de-diogenes-confirma-morte-de-mae-baba-e-filho-do-goleiro-que-segue-desaparecido/)_
+
