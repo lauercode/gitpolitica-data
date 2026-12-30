@@ -26,3 +26,6 @@
 - **[2026-12-30 05:29 UTC]** Pai de primeira viagem, Diógenes, goleiro do Santos desaparecido, faz 26 anos na próxima semana
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/pai-de-primeira-viagem-diogenes-goleiro-do-santos-desaparecido-faz-26-anos-na-proxima-semana.shtml)_
 
+- **[2026-12-30 11:16 UTC]** Corpo do goleiro Diógenes, do Santos, é encontrado após acidente
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/corpo-do-goleiro-diogenes-do-santos-e-encontrado-apos-acidente)_
+
