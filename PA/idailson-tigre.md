@@ -38,3 +38,6 @@
 - **[2026-12-27 04:25 UTC]** Previsão do tempo hoje para São João do Tigre (PB): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-sao-joao-do-tigre-pb-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
 
+- **[2026-12-30 05:18 UTC]** Previsão do tempo hoje para Arroio do Tigre (RS): Sol com muitas nuvens a nublado com chuva de manhã; tarde e noite com temporal
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-arroio-do-tigre-rs-sol-com-muitas-nuvens-a-nublado-com-chuva-de-manha-tarde-e-noite-com-temporal.ghtml)_
+
