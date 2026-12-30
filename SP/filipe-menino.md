@@ -194,3 +194,6 @@
 - **[2026-12-29 09:15 UTC]** Menino de 11 anos assume como líder budista na Mongólia e desafia influência chinesa
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/menino-de-11-anos-assume-como-lider-budista-na-mongolia-e-desafia-influencia-chinesa.shtml)_
 
+- **[2026-12-30 15:14 UTC]** Menino morre uma semana após acidente de moto que matou mãe e irmã na véspera de Natal no TO
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/30/menino-morre-uma-semana-apos-acidente-de-moto-que-matou-mae-e-irma-na-vespera-de-natal-no-to.ghtml)_
+
