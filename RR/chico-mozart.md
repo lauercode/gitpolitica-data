@@ -14,3 +14,6 @@
 - **[2026-12-22 21:32 UTC]** Mozart, técnico do Mirassol, sofre grave acidente de carro em rodovia do Paraná
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/mozart-tecnico-do-mirassol-sofre-grave-acidente-de-carro-em-rodovia-do-parana/)_
 
+- **[2026-12-29 19:02 UTC]** Mozart é apresentado e declara: ‘Sabia que era uma história inacabada’
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/mozart-e-apresentado-e-declara-sabia-que-era-uma-historia-inacabada/)_
+
