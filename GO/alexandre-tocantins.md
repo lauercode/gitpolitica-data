@@ -1523,3 +1523,6 @@
 - **[2026-12-29 20:51 UTC]** Polícia indicia dois suspeitos de roubar 44 cabeças de gado no interior do Tocantins
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/29/policia-indicia-dois-suspeitos-de-roubar-44-cabecas-de-gado-no-interior-do-to.ghtml)_
 
+- **[2026-12-30 04:07 UTC]** Previsão do tempo hoje para Bandeirantes do Tocantins (TO): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-bandeirantes-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
