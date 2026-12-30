@@ -11,3 +11,6 @@
 - **[2026-12-30 04:52 UTC]** Mãe, babá e filho do goleiro Diógenes morreram em acidente com lanchas em Búzios
   _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/30/me-bab-e-filho-do-goleiro-digenes-morreram-em-acidente-com-lanchas-em-bzios.ghtml)_
 
+- **[2026-12-29 23:57 UTC]** Condutor de lancha é preso após acidente que deixou Diógenes desaparecido e familiares do goleiro mortos
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/condutor-de-lancha-e-preso-apos-acidente-que-deixou-diogenes-desaparecido-e-familiares-do-goleiro-mortos/)_
+
