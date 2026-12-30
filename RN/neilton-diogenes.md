@@ -41,3 +41,6 @@
 - **[2026-12-30 10:25 UTC]** Santos FC lamenta morte de goleiro Diógenes e decreta luto de três dias
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/sociedade/santos-fc-lamenta-morte-de-goleiro-diogenes-e-decreta-luto-de-tres-dias/)_
 
+- **[2026-12-30 09:59 UTC]** Corpo de Diógenes, goleiro do Santos, é encontrado em Buzios, afirma delegado
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/sociedade/corpo-de-diogenes-goleiro-do-santos-e-encontrado-em-buzios-afirma-delegado/)_
+
