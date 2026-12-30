@@ -3053,3 +3053,6 @@
 - **[2026-12-29 23:42 UTC]** Lula liga para o presidente de Cuba para tratar do ataque militar dos EUA
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/29/lula-liga-para-o-presidente-de-cuba-para-tratar-do-ataque-militar-dos-eua.ghtml)_
 
+- **[2026-12-30 00:09 UTC]** Em telefonema a presidente cubano, Lula critica ‘omissão’ da ONU e uso da força 'contra soberania de países'
+  _fonte: [Valor Econômico](https://valor.globo.com/brasil/noticia/2026/12/29/em-telefonema-a-presidente-cubano-lula-critica-omisso-da-onu-e-uso-da-fora-contra-soberania-de-pases.ghtml)_
+
