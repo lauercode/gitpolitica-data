@@ -422,3 +422,6 @@
 - **[2026-12-29 22:27 UTC]** Mpox: crianças internadas no Amapá recebem alta, diz Secretaria Municipal de Saúde
   _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/noticia/2026/12/29/mpox-criancas-internadas-no-amapa-recebem-alta-diz-secretaria-municipal-de-saude.ghtml)_
 
+- **[2026-12-30 10:48 UTC]** Saúde aciona Força Nacional do SUS para enfrentar calor extremo no Rio
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-aciona-forca-nacional-do-sus-para-enfrentar-calor-extremo-no-rio)_
+
