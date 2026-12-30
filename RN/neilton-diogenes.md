@@ -17,3 +17,6 @@
 - **[2026-12-29 23:44 UTC]** Neymar se manifesta nas redes e disponibiliza helicóptero para ajudar nas buscas por Diógenes
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/neymar-se-manifesta-nas-redes-e-disponibiliza-helicoptero-para-ajudar-nas-buscas-por-diogenes/)_
 
+- **[2026-12-29 23:37 UTC]** Irmão de Diógenes, goleiro do Palmeiras sobrevive ao acidente de lanchas em Búzios
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/irmao-de-diogenes-goleiro-do-palmeiras-sobrevive-ao-acidente-de-lanchas-em-buzios/)_
+
