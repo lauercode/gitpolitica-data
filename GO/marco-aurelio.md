@@ -48,3 +48,7 @@ articular reforma do Judiciário se assumir pasta
 - **[2026-12-29 18:44 UTC]** Lula define Marco Aurélio Carvalho para o Ministério da Justiça
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/29/lula-define-marco-aurlio-carvalho-para-o-ministrio-da-justia.ghtml)_
 
+- **[2026-12-29 16:18 UTC]** Cotado para o Ministério da Justiça, Marco Aurélio Carvalho terá desafio de 
+articular reforma do Judiciário se assumir pasta
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/cotado-para-o-ministerio-da-justica-marco-aurelio-carvalho-tera-desafio-de-articular-reforma-do-judiciario-se-assumir-pasta.ghtml)_
+
