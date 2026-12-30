@@ -509,3 +509,6 @@
 - **[2026-12-30 20:49 UTC]** Ônibus devem ter horário reduzido na véspera de Ano Novo em Rio Branco; confira
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/30/onibus-devem-ter-horario-reduzido-na-vespera-de-ano-novo-em-rio-branco-confira.ghtml)_
 
+- **[2026-12-30 16:14 UTC]** Corpo de acreana morta a facadas no Natal em SC é velado e sepultado em Rio Branco
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/30/corpo-de-acreana-morta-a-facadas-no-natal-em-sc-e-velado-e-sepultado-em-rio-branco.ghtml)_
+
