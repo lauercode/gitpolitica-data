@@ -302,3 +302,6 @@
 - **[2026-12-21 18:06 UTC]** Secretários estaduais de Comunicação pedem manutenção das pastas após Cleitinho sugerir extinção
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/secretarios-estaduais-de-comunicacao-pedem-manutencao-das-pastas-apos-cleitinho-sugerir-extincao.shtml)_
 
+- **[2026-12-30 17:45 UTC]** Cleitinho pede ao TCU para barrar aumento de 90% em auxílio do Senado
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/30/cleitinho-pede-ao-tcu-para-barrar-aumento-de-90-pontos-percentuais-em-auxlio-do-senado.ghtml)_
+
