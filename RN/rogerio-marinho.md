@@ -187,3 +187,6 @@
 - **[2026-12-23 03:55 UTC]** Acordo ministerial de Lula amplia chances de Rogério Marinho no Senado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/acordo-ministerial-de-lula-amplia-chances-de-rogerio-marinho-no-senado/)_
 
+- **[2026-12-30 18:31 UTC]** Centrão avalia apoio a Rogério Marinho para ganhar força contra governo Lula
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/centrao-avalia-apoio-a-rogerio-marinho-para-ganhar-forca-contra-governo-lula/)_
+
