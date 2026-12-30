@@ -224,3 +224,6 @@
 - **[2026-12-30 15:19 UTC]** Suspeito de envolvimento em duplo homicídio na Bolívia é preso no Sertão da Paraíba
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/30/paraibano-suspeito-de-envolvimento-em-duplo-homicidio-na-bolivia-e-preso-no-sertao-da-paraiba.ghtml)_
 
+- **[2026-12-30 05:25 UTC]** Previsão do tempo hoje para Sertão (RS): Sol o dia todo; pancadas de chuva de manhã e à noite
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-sertao-rs-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
