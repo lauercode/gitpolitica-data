@@ -59,3 +59,6 @@
 - **[2026-12-30 14:27 UTC]** Diógenes esperou quatro anos para estrear pelo Santos e viveu melhor fase em 2026
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/diogenes-esperou-quatro-anos-para-estrear-pelo-santos-e-viveu-melhor-fase-em-2026/)_
 
+- **[2026-12-30 13:43 UTC]** O que se sabe sobre o acidente de lancha que matou o goleiro Diógenes e outras três pessoas
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/o-que-se-sabe-sobre-o-acidente-de-lancha-que-matou-o-goleiro-diogenes-e-outras-tres-pessoas/)_
+
