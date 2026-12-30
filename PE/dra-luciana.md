@@ -17,3 +17,6 @@
 - **[2026-12-29 18:13 UTC]** Lula escolhe Luciana Santos (PCdoB) para o Ministério do Empreendedorismo, dizem fontes
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/29/lula-escolhe-luciana-santos-pcdob-para-o-ministrio-do-empreendedorismo-dizem-fontes.ghtml)_
 
+- **[2026-12-29 21:43 UTC]** ‘Comunista’, ex-prefeita e ex-líder estudantil: quem é Luciana Santos, futura ministra do Empreendedorismo
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/29/comunista-ex-prefeita-e-ex-lder-estudantil-quem-luciana-santos-futura-ministra-do-empreendedorismo.ghtml)_
+
