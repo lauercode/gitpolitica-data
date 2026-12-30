@@ -29,3 +29,6 @@
 - **[2026-12-25 14:03 UTC]** Minas pede que Gilmar relate ação sobre dívida que ministro usou para acusar Zema de “ingratidão”
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/minas-pede-que-gilmar-relate-acao-sobre-divida-que-o-decano-usou-para-acusar-zema-de-ingratidao/)_
 
+- **[2026-12-30 18:41 UTC]** STJ nega recurso de Zema em caso de suposta calúnia contra Gilmar Mendes
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/stj-nega-recurso-de-zema-em-caso-de-suposta-calunia-contra-gilmar-mendes/)_
+
