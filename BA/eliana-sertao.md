@@ -230,3 +230,6 @@
 - **[2026-12-31 05:25 UTC]** Previsão do tempo hoje para Sertão (RS): Tempo nublado com chuva forte de manhã; aberturas de sol à tarde, pancadas de chuva à noite
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sertao-rs-tempo-nublado-com-chuva-forte-de-manha-aberturas-de-sol-a-tarde-pancadas-de-chuva-a-noite.ghtml)_
 
+- **[2026-12-31 18:10 UTC]** Prefeitura de Itaporanga, no Sertão da PB, abre seleção para professores com quase 50 vagas
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/31/prefeitura-de-itaporanga-na-pb-abre-processo-seletivo-para-professores-com-47-vagas.ghtml)_
+
