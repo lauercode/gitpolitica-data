@@ -190,3 +190,6 @@
 - **[2026-12-30 18:31 UTC]** Centrão avalia apoio a Rogério Marinho para ganhar força contra governo Lula
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/centrao-avalia-apoio-a-rogerio-marinho-para-ganhar-forca-contra-governo-lula/)_
 
+- **[2026-12-30 22:47 UTC]** Rogério Marinho critica decisão de Moraes sobre pena de Bolsonaro e cobra Senado por anistia
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/30/rogerio-marinho-critica-decisao-de-moraes-sobre-pena-de-bolsonaro-e-cobra-senado-por-anistia.ghtml)_
+
