@@ -164,3 +164,6 @@
 - **[2026-12-30 23:30 UTC]** Com João Campos e Rafael Fonteles, Lula completa lista de ministros de seu novo mandato
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-31 00:05 UTC]** Políticos repercutem escolha de Rafael Fonteles para o Ministério da Educação; veja declarações
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/30/rafael-fonteles-para-o-ministerio-da-educacao-declaracoes.ghtml)_
+
