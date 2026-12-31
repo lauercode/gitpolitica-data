@@ -173,3 +173,6 @@
 - **[2026-12-30 22:13 UTC]** Quem é Washington Bandeira: vice-governador eleito que pode assumir o Governo do PI após saída de Fonteles para o MEC
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/30/washington-bandeira-vice-governador-eleito.ghtml)_
 
+- **[2026-12-30 22:09 UTC]** Rafael Fonteles no MEC: como fica a sucessão no Governo do Piauí com a saída do governador eleito?
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/30/rafael-fonteles-governo-do-piaui.ghtml)_
+
