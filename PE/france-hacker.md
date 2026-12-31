@@ -14,3 +14,6 @@
 - **[2026-12-29 18:50 UTC]** Hacker copia código de modelos de IA de ponta do Google em ataque cibernético
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/hacker-copia-codigo-de-modelos-de-ia-de-ponta-do-google-em-ataque-cibernetico.shtml)_
 
+- **[2026-12-30 18:46 UTC]** Hacker invade sistema do Google e copia códigos de IA
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/internacional/audio/2026-12/hacker-invade-sistema-do-google-e-copia-codigos-de-ia)_
+
