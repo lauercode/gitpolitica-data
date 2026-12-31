@@ -128,3 +128,6 @@
 - **[2026-12-23 03:00 UTC]** Entre avanços nos números e desafios ambientais, Lula é pressionado a reconduzir Marina Silva ao ministério
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/23/entre-avancos-nos-numeros-e-desafios-ambientais-lula-e-pressionado-a-reconduzir-marina-silva-ao-ministerio.ghtml)_
 
+- **[2026-12-30 21:45 UTC]** Lula diz que buscará posto para Marina Silva a nível internacional
+  _fonte: [Agência Brasil - Política](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional)_
+
