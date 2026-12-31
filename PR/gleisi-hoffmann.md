@@ -14,3 +14,6 @@
 - **[2026-11-27 04:03 UTC]** Gleisi Hoffmann é cotada para voltar a ter cargo no Planalto após eleição de sacrifício no Paraná
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/11/gleisi-hoffmann-e-cotada-para-voltar-a-ter-cargo-no-planalto-apos-eleicao-de-sacrificio-no-parana.shtml)_
 
+- **[2026-12-31 19:37 UTC]** Por que alguns pacientes precisam de quimioterapia mesmo após retirar o tumor do intestino, como Gleisi Hoffmann
+  _fonte: [G1 - Política:](https://g1.globo.com/saude/noticia/2026/12/31/por-que-alguns-pacientes-precisam-de-quimioterapia-mesmo-apos-retirar-o-tumor-do-intestino-como-gleisi-hoffmann.ghtml)_
+
