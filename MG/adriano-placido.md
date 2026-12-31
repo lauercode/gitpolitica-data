@@ -35,3 +35,6 @@
 - **[2026-12-22 04:02 UTC]** Previsão do tempo hoje para Plácido de Castro (AC): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/previsao-do-tempo/noticia/2026/12/22/previsao-do-tempo-hoje-para-placido-de-castro-ac-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml)_
 
+- **[2026-12-31 04:02 UTC]** Previsão do tempo hoje para Plácido de Castro (AC): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-placido-de-castro-ac-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml)_
+
