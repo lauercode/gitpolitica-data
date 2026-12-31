@@ -131,3 +131,6 @@
 - **[2026-12-30 22:03 UTC]** Lula anuncia João Campos como futuro ministro da Ciência e Tecnologia
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-joao-campos-como-futuro-ministro-da-ciencia-e-tecnologia.ghtml)_
 
+- **[2026-12-30 23:30 UTC]** Com João Campos e Rafael Fonteles, Lula completa lista de ministros de seu novo mandato
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss)_
+
