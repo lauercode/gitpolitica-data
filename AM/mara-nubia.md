@@ -11,3 +11,6 @@
 - **[2026-12-31 10:01 UTC]** “Foi minha melhor São Silvestre”, diz brasileira Núbia de Oliveira
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/foi-minha-melhor-sao-silvestre-diz-brasileira-nubia-de-oliveira)_
 
+- **[2026-12-31 11:20 UTC]** São Silvestre: brasileira Núbia de Oliveira sobe ao pódio pela 3ª vez
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/esportes/audio/2026-12/sao-silvestre-brasileira-nubia-de-oliveira-sobe-ao-podio-pela-3a-vez)_
+
