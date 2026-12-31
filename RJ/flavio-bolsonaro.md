@@ -11497,3 +11497,6 @@
 - **[2026-12-31 00:06 UTC]** Futuro ministro da Integração, Pedro Lucas apoiou Flávio Bolsonaro na eleição
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/30/futuro-ministro-da-integrao-pedro-lucas-apoiou-flvio-bolsonaro-na-eleio.ghtml)_
 
+- **[2026-12-31 18:12 UTC]** Após decisão de Moraes, Flávio pede votos em Rogério Marinho para a presidência do Senado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/apos-decisao-de-moraes-flavio-pede-votos-em-rogerio-marinho-para-a-presidencia-do-senado/)_
+
