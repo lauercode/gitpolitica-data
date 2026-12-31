@@ -140,3 +140,6 @@
 - **[2026-12-27 17:46 UTC]** VÍDEO: Peixe-boi Astro é visto na Praia do Saco, em Sergipe
   _fonte: [G1 - Regiões: Sergipe](https://g1.globo.com/se/sergipe/noticia/2026/12/27/video-peixe-boi-astro-e-visto-na-praia-do-saco-em-sergipe.ghtml)_
 
+- **[2026-12-31 19:40 UTC]** Psicólogo é encontrado morto próximo ao Mercado do Peixe, no Centro de São Luís
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/31/psicologo-e-encontrado-morto-proximo-ao-mercado-do-peixe-no-centro-de-sao-luis.ghtml)_
+
