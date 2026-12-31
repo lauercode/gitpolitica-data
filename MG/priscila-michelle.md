@@ -161,3 +161,6 @@
 - **[2026-12-30 16:27 UTC]** 'Revoltante', diz irmão de Michelle sobre decisão de Moraes que mantém pena de Bolsonaro
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/revoltante-diz-irmao-de-michelle-sobre-decisao-de-moraes-que-mantem-pena-de-bolsonaro.shtml)_
 
+- **[2026-12-31 15:31 UTC]** Moraes libera três irmãos de Michelle para passar o Réveillon com Bolsonaro
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/moraes-libera-tres-irmaos-de-michelle-para-passar-o-reveillon-com-bolsonaro/)_
+
