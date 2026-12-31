@@ -14,3 +14,6 @@
 - **[2026-12-16 13:58 UTC]** Indústria endossa escolha de Aguinaldo Ribeiro como ministro do Mdic
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/industria-endossa-escolha-de-aguinaldo-ribeiro-como-ministro-do-mdic.shtml)_
 
+- **[2026-12-30 22:35 UTC]** Quem é Aguinaldo Ribeiro (PP), paraibano escolhido para assumir o Ministério do Desenvolvimento, Indústria e Comércio
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/30/quem-e-aguinaldo-ribeiro-paraibano-escolhido-para-assumir-o-ministerio-do-desenvolvimento-industria-e-comercio.ghtml)_
+
