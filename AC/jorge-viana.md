@@ -26,3 +26,6 @@
 - **[2026-12-30 22:04 UTC]** Lula escolhe Jorge Viana como futuro ministro do Meio Ambiente; saiba quem é
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/30/lula-escolhe-jorge-viana-como-futuro-ministro-do-meio-ambiente-saiba-quem-e.ghtml)_
 
+- **[2026-12-30 22:37 UTC]** Quem é Jorge Viana, ex-governador do AC nomeado ministro do Meio Ambiente por Lula
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/30/quem-e-jorge-viana-ex-governador-do-ac-nomeado-ministro-do-meio-ambiente-por-lula.ghtml)_
+
