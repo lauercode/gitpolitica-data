@@ -56,3 +56,6 @@
 - **[2026-12-31 19:33 UTC]** Gleisi revela que retirou tumor do intestino e passou por quimioterapia
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gleisi-revela-que-retirou-tumor-do-intestino-e-passou-por-quimioterapia/)_
 
+- **[2026-12-31 20:12 UTC]** Gleisi revela retirada de tumor no intestino e diz estar ‘de volta à ativa’
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/31/gleisi-revela-retirada-de-tumor-no-intestino-e-diz-estar-de-volta-ativa.ghtml)_
+
