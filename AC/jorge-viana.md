@@ -32,3 +32,6 @@
 - **[2026-12-30 23:59 UTC]** Ambientalista de viés pragmático, Jorge Viana estreia no ministério com capital político que faltou a Marina
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/30/ambientalista-de-vis-pragmtico-jorge-viana-estreia-no-ministrio-com-capital-poltico-que-faltou-a-marina.ghtml)_
 
+- **[2026-12-31 05:00 UTC]** Troca de Marina Silva por Jorge Viana ignora ala ambiental e gera temor de piora no desmatamento
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/troca-de-marina-silva-por-jorge-viana-ignora-ala-ambiental-e-gera-temor-de-piora-no-desmatamento.shtml)_
+
