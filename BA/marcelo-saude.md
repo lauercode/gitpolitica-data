@@ -428,3 +428,6 @@
 - **[2026-12-30 11:14 UTC]** Ministério da Saúde mobiliza Força Nacional do SUS contra calor extremo no Rio
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/sociedade/ministerio-da-saude-mobiliza-forca-nacional-do-sus-contra-calor-extremo-no-r/)_
 
+- **[2026-12-31 00:55 UTC]** Concurso da Saúde do TO: resultado definitivo da prova objetiva é adiado
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/30/concurso-da-saude-do-to-resultado-definitivo-da-prova-objetiva-e-adiado.ghtml)_
+
