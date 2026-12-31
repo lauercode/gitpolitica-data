@@ -251,3 +251,6 @@
 - **[2026-12-30 18:08 UTC]** Moraes rejeita pedido de Jair Bolsonaro e mantém pena do ex-presidente em 27 anos e 3 meses
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/30/stf-moraes-mantm-pena-de-jair-bolsonaro.ghtml)_
 
+- **[2026-12-31 02:59 UTC]** Ministro Alexandre de Moraes rejeita diminuição da pena de Jair Bolsonaro
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/ministro-alexandre-de-moraes-rejeita-diminuicao-da-pena-de-jair-bolsonaro/)_
+
