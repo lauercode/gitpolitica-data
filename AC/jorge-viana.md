@@ -35,3 +35,6 @@
 - **[2026-12-31 05:00 UTC]** Troca de Marina Silva por Jorge Viana ignora ala ambiental e gera temor de piora no desmatamento
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/troca-de-marina-silva-por-jorge-viana-ignora-ala-ambiental-e-gera-temor-de-piora-no-desmatamento.shtml)_
 
+- **[2026-12-31 16:37 UTC]** Jorge Viana diz que não vai retroceder política ambiental após críticas a Lula por dispensar Marina
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/jorge-viana-diz-que-nao-vai-retroceder-politica-ambiental-apos-criticas-a-lula-por-dispensar-marina.shtml)_
+
