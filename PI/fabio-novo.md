@@ -470,3 +470,6 @@
 - **[2026-12-31 09:38 UTC]** Novo modelo da CVM para empresas menores movimentou R$ 225 milhões na Bolsa em 2026
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/novo-modelo-da-cvm-para-empresas-menores-movimentou-r-225-milhoes-na-bolsa-em-2026.shtml)_
 
+- **[2026-12-31 16:23 UTC]** Novo ministro da Justiça distribui cargos a integrantes do Prerrogativas
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/novo-ministro-da-justica-distribui-cargos-a-integrantes-do-prerrogativas/)_
+
