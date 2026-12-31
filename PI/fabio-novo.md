@@ -476,3 +476,6 @@
 - **[2026-12-31 15:00 UTC]** Vai beber na festa de Ano-Novo? O que comer antes (e depois) para evitar a ressaca
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/vai-beber-na-festa-de-ano-novo-o-que-comer-antes-e-depois-para-evitar-a-ressaca.shtml)_
 
+- **[2026-12-31 19:02 UTC]** BRT Metropolitano: passageiros denunciam fila e demora na linha para Castanhal na véspera de Ano-Novo
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/31/brt-metropolitano-passageiros-denunciam-fila-e-demora-na-linha-de-castanhal.ghtml)_
+
