@@ -113,3 +113,6 @@
 - **[2026-12-29 04:08 UTC]** Previsão do tempo hoje para Sucupira (TO): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-sucupira-to-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml)_
 
+- **[2026-12-31 04:12 UTC]** Previsão do tempo hoje para Sucupira do Riachão (MA): Sol com muitas nuvens passando a nublado, com possibilidade de garoa, à noite; à noite ocorrem pancadas de chuva
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sucupira-do-riachao-ma-sol-com-muitas-nuvens-passando-a-nublado-com-possibilidade-de-garoa-a-noite-a-noite-ocorrem-pancadas-de-chuva.ghtml)_
+
