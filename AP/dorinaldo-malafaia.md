@@ -65,3 +65,6 @@
 - **[2026-12-29 02:50 UTC]** Malafaia critica Moraes após veto a visita a Bolsonaro e rebate filhos do ex-presidente
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/malafaia-critica-moraes-apos-veto-a-visita-a-bolsonaro-e-rebate-filhos-do-ex-presidente/)_
 
+- **[2026-12-31 16:55 UTC]** Malafaia diz que Gonet quer “livrar cara” de Moraes ao pedir saída de Mendonça do caso Master
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/malafaia-diz-que-gonet-quer-livrar-cara-de-moraes-ao-pedir-saida-de-mendonca-do-caso-master/)_
+
