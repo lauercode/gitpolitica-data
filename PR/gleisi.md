@@ -50,3 +50,6 @@
 - **[2026-12-23 16:53 UTC]** Lula anuncia Camilo na Casa Civil; Gleisi e Benedita também ganham ministérios
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/lula-anuncia-camilo-na-casa-civil-gleisi-e-benedita-tambem-ganham-ministerios/)_
 
+- **[2026-12-31 16:12 UTC]** Gleisi diz que tirou tumor do intestino e que encerrou quimioterapia
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gleisi-diz-que-tirou-tumor-do-intestino-e-que-encerrou-quimioterapia.shtml)_
+
