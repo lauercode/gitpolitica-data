@@ -1133,3 +1133,6 @@
 - **[2026-12-30 08:00 UTC]** Alcolumbre aumenta auxílio-moradia e cota parlamentar
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/30/alcolumbre-aumenta-auxilio-moradia-e-cota-parlamentar.ghtml)_
 
+- **[2026-12-31 13:38 UTC]** Decisão de Moraes dá fôlego a candidaturas de Marinho e Tereza na disputa contra Alcolumbre no Senado
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/31/decisao-de-moraes-da-folego-a-candidaturas-de-marinho-e-tereza-na-disputa-contra-alcolumbre-no-senado.ghtml)_
+
