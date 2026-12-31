@@ -134,3 +134,6 @@
 - **[2026-12-30 23:30 UTC]** Com João Campos e Rafael Fonteles, Lula completa lista de ministros de seu novo mandato
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss)_
 
+- **[2026-12-30 23:08 UTC]** Após primeira derrota eleitoral, João Campos recomeça em ministério que já foi do pai; leia perfil
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/30/apos-primeira-derrota-eleitoral-joao-campos-recomeca-em-ministerio-que-ja-foi-do-pai-leia-perfil.ghtml)_
+
