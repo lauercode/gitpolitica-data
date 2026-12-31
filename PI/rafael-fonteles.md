@@ -158,3 +158,6 @@
 - **[2026-12-30 22:03 UTC]** Lula anuncia governador do Piauí Rafael Fonteles como futuro ministro da Educação
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-governador-do-piaui-rafael-fonteles-como-futuro-ministro-da-educacao.ghtml)_
 
+- **[2026-12-30 19:09 UTC]** Lula confirma escolha de Rafael Fonteles como novo ministro da Educação
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/educacao/2026/12/lula-confirma-escolha-de-rafael-fonteles-como-novo-ministro-da-educacao.shtml)_
+
