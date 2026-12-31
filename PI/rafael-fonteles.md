@@ -176,3 +176,6 @@
 - **[2026-12-30 22:09 UTC]** Rafael Fonteles no MEC: como fica a sucessão no Governo do Piauí com a saída do governador eleito?
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/30/rafael-fonteles-governo-do-piaui.ghtml)_
 
+- **[2026-12-31 16:13 UTC]** 'Sou muito grato', diz Washington Bandeira após anúncio de Fonteles no MEC e possibilidade de assumir o Governo do PI
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/31/washington-bandeira-anuncio.ghtml)_
+
