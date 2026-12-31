@@ -83,3 +83,6 @@
 - **[2026-12-31 11:19 UTC]** Corpos de Diógenes, seus familiares e babá são liberados pelo IML; velório será nesta sexta (1°)
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/corpos-de-diogenes-seus-familiares-e-baba-sao-liberados-pelo-iml-velorio-sera-nesta-sexta-1.shtml)_
 
+- **[2026-12-31 01:10 UTC]** O que se sabe da morte de Diógenes, goleiro do Santos, em acidente de lancha que deixou outras 3 vítimas
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss)_
+
