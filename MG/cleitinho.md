@@ -305,3 +305,6 @@
 - **[2026-12-30 17:45 UTC]** Cleitinho pede ao TCU para barrar aumento de 90% em auxílio do Senado
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/30/cleitinho-pede-ao-tcu-para-barrar-aumento-de-90-pontos-percentuais-em-auxlio-do-senado.ghtml)_
 
+- **[2026-12-31 15:57 UTC]** Cleitinho monta secretariado com aliados, ex-integrantes de gestão Zema e técnicos
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/31/cleitinho-monta-secretariado-com-aliados-ex-integrantes-de-gestao-zema-e-tecnicos.ghtml)_
+
