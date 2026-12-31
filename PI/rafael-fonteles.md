@@ -152,3 +152,6 @@
 - **[2026-12-26 13:33 UTC]** Rafael Fonteles anuncia nomeação de mais de 2 mil aprovados em concursos da Saúde e Educação
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/26/rafael-fonteles-nomeacao.ghtml)_
 
+- **[2026-12-30 22:04 UTC]** Lula anuncia João Campos, Rafael Fonteles, Jorge Viana, Freixo e mais 17 futuros ministros; veja lista
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-joao-campos-rafael-fonteles-jorge-viana-freixo-e-mais-16-futuros-ministros-veja-lista.ghtml)_
+
