@@ -167,3 +167,6 @@
 - **[2026-12-31 00:05 UTC]** Políticos repercutem escolha de Rafael Fonteles para o Ministério da Educação; veja declarações
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/30/rafael-fonteles-para-o-ministerio-da-educacao-declaracoes.ghtml)_
 
+- **[2026-12-30 23:26 UTC]** 'Empresta ele só quatro anos': Lula pede Rafael Fonteles ao povo do PI para assumir MEC
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/30/lula-apos-anunciar-rafael-fonteles-como-ministro-da-educacao.ghtml)_
+
