@@ -87,3 +87,6 @@ articular reforma do Judiciário se assumir pasta
 articular reforma do Judiciário se assumir pasta
   _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/cotado-para-o-ministerio-da-justica-marco-aurelio-carvalho-tera-desafio-de-articular-reforma-do-judiciario-se-assumir-pasta.ghtml)_
 
+- **[2026-12-31 11:18 UTC]** Marco Aurélio de Carvalho escolhe Giuseppe Giamundo para secretário-executivo da Justiça
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/marco-aurelio-de-carvalho-escolhe-giuseppe-giamundo-para-secretario-executivo-da-justica.shtml)_
+
