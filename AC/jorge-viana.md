@@ -29,3 +29,6 @@
 - **[2026-12-30 22:37 UTC]** Quem é Jorge Viana, ex-governador do AC nomeado ministro do Meio Ambiente por Lula
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/30/quem-e-jorge-viana-ex-governador-do-ac-nomeado-ministro-do-meio-ambiente-por-lula.ghtml)_
 
+- **[2026-12-30 23:59 UTC]** Ambientalista de viés pragmático, Jorge Viana estreia no ministério com capital político que faltou a Marina
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/30/ambientalista-de-vis-pragmtico-jorge-viana-estreia-no-ministrio-com-capital-poltico-que-faltou-a-marina.ghtml)_
+
