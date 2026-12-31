@@ -32,3 +32,6 @@
 - **[2026-10-13 20:37 UTC]** Moraes nega pedido de Mauro Cid para viajar ao exterior
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/moraes-nega-pedido-mauro-cid-viajar-ao-exterior/)_
 
+- **[2026-12-30 23:49 UTC]** Daniel Santos anuncia Éder Mauro na Segup e Francy Pereira na Seaster
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/30/daniel-santos-anuncia-francy-pereira-na-seaster-e-eder-mauro-na-segup.ghtml)_
+
