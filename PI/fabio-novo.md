@@ -458,3 +458,6 @@
 - **[2026-12-31 04:00 UTC]** Novo ano traz turnês e festivais ao Brasil, com Sandy e Junior e The Town
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/novo-ano-traz-turnes-e-festivais-ao-brasil-com-sandy-e-junior-e-the-town.shtml)_
 
+- **[2026-12-31 04:00 UTC]** Novo teto, perdão de dívidas e Pix estão entre as mudanças para o MEI em 2027; entenda o que muda
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/novo-teto-perdao-de-dividas-e-pix-estao-entre-as-mudancas-para-o-mei-em-2027-entenda-o-que-muda.shtml)_
+
