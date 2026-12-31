@@ -11494,3 +11494,6 @@
 - **[2026-12-30 17:21 UTC]** Flávio e aliados pressionam por impeachment de Moraes após pena de Bolsonaro não ser reduzida
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/flavio-e-aliados-pressionam-por-impeachment-de-moraes-apos-pena-de-bolsonaro-nao-ser-reduzida.shtml)_
 
+- **[2026-12-31 00:06 UTC]** Futuro ministro da Integração, Pedro Lucas apoiou Flávio Bolsonaro na eleição
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/30/futuro-ministro-da-integrao-pedro-lucas-apoiou-flvio-bolsonaro-na-eleio.ghtml)_
+
