@@ -17,3 +17,6 @@
 - **[2026-12-31 19:37 UTC]** Por que alguns pacientes precisam de quimioterapia mesmo após retirar o tumor do intestino, como Gleisi Hoffmann
   _fonte: [G1 - Política:](https://g1.globo.com/saude/noticia/2026/12/31/por-que-alguns-pacientes-precisam-de-quimioterapia-mesmo-apos-retirar-o-tumor-do-intestino-como-gleisi-hoffmann.ghtml)_
 
+- **[2026-12-31 18:35 UTC]** Gleisi Hoffmann revela retirada de tumor do intestino: 'Agora eu volto à ativa'
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/31/gleisi-hoffmann-revela-retirada-de-tumor-do-intestino-agora-eu-volto-a-ativa.ghtml)_
+
