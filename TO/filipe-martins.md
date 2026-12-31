@@ -62,3 +62,6 @@
 - **[2026-12-30 20:53 UTC]** Moraes nega benefícios da Lei da Dosimetria a Filipe Martins, mas manda rever progressão
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/moraes-nega-beneficios-da-lei-da-dosimetria-a-filipe-martins/)_
 
+- **[2026-12-31 01:12 UTC]** Moraes nega aplicação da Lei da Dosimetria a Filipe Martins; defesa diz que não solicitou benefício
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/moraes-nega-beneficios-da-lei-da-dosimetria-a-filipe-martins/)_
+
