@@ -29,3 +29,6 @@
 - **[2026-12-21 10:41 UTC]** Bolsonaristas pressionam Marinho e Tereza por definição sobre presidência do Senado
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/bolsonaristas-pressionam-marinho-e-tereza-por-definicao-sobre-presidencia-do-senado.shtml)_
 
+- **[2026-12-31 13:38 UTC]** Decisão de Moraes dá fôlego a candidaturas de Marinho e Tereza na disputa contra Alcolumbre no Senado
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/31/decisao-de-moraes-da-folego-a-candidaturas-de-marinho-e-tereza-na-disputa-contra-alcolumbre-no-senado.ghtml)_
+
