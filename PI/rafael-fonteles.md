@@ -155,3 +155,6 @@
 - **[2026-12-30 22:04 UTC]** Lula anuncia João Campos, Rafael Fonteles, Jorge Viana, Freixo e mais 17 futuros ministros; veja lista
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-joao-campos-rafael-fonteles-jorge-viana-freixo-e-mais-16-futuros-ministros-veja-lista.ghtml)_
 
+- **[2026-12-30 22:03 UTC]** Lula anuncia governador do Piauí Rafael Fonteles como futuro ministro da Educação
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-governador-do-piaui-rafael-fonteles-como-futuro-ministro-da-educacao.ghtml)_
+
