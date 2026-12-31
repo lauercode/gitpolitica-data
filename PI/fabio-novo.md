@@ -467,3 +467,6 @@
 - **[2026-12-31 10:38 UTC]** Rússia acusa Ucrânia de violar trégua de Ano-Novo durante troca de 700 prisioneiros de guerra
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/russia-acusa-ucrania-de-violar-tregua-de-ano-novo-durante-troca-de-700-prisioneiros-de-guerra.shtml)_
 
+- **[2026-12-31 09:38 UTC]** Novo modelo da CVM para empresas menores movimentou R$ 225 milhões na Bolsa em 2026
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/novo-modelo-da-cvm-para-empresas-menores-movimentou-r-225-milhoes-na-bolsa-em-2026.shtml)_
+
