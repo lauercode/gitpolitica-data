@@ -74,3 +74,6 @@
 - **[2026-12-27 15:55 UTC]** Homem condenado por estupro de adolescente de 13 anos é preso em Oeiras do Pará
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/27/homem-condenado-por-estupro-de-adolescente-de-13-anos-e-preso-em-oeiras-do-para.ghtml)_
 
+- **[2026-12-31 04:05 UTC]** Previsão do tempo hoje para Oeiras do Pará (PA): Sol com algumas nuvens; chove rápido durante o dia e à noite
+  _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-oeiras-do-para-pa-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
+
