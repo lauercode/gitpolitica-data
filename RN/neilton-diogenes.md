@@ -65,3 +65,6 @@
 - **[2026-12-30 13:19 UTC]** Comoção global: tragédia com Diógenes mobiliza homenagens do Santos, rivais e CBF
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/comocao-global-tragedia-com-diogenes-mobiliza-homenagens-do-santos-rivais-e-cbf/)_
 
+- **[2026-12-30 22:31 UTC]** Bruna Biancardi lamenta morte de goleiro Diógenes: 'Tragédia irreparável'
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/bruna-biancardi-lamenta-morte-de-goleiro-diogenes-tragedia-irreparavel.shtml)_
+
