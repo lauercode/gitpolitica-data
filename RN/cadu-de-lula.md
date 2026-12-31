@@ -239,3 +239,6 @@
 - **[2026-12-26 16:11 UTC]** Lula anuncia a governadora do RN, Fátima Bezerra, como ministra das Mulheres
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres.ghtml)_
 
+- **[2026-12-30 22:03 UTC]** Lula anuncia governador do Piauí Rafael Fonteles como futuro ministro da Educação
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-governador-do-piaui-rafael-fonteles-como-futuro-ministro-da-educacao.ghtml)_
+
