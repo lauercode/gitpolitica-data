@@ -1559,3 +1559,6 @@
 - **[2026-12-30 04:08 UTC]** Previsão do tempo hoje para Monte Santo do Tocantins (TO): Sol e aumento de nuvens; pancadas de chuva à tarde, à noite, muitas nuvens, mas sem chuva
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-monte-santo-do-tocantins-to-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
 
+- **[2026-12-31 04:08 UTC]** Previsão do tempo hoje para São Sebastião do Tocantins (TO): Sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-sebastiao-do-tocantins-to-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-ocorre-temporal.ghtml)_
+
