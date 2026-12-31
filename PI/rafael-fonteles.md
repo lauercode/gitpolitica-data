@@ -179,3 +179,6 @@
 - **[2026-12-31 16:13 UTC]** 'Sou muito grato', diz Washington Bandeira após anúncio de Fonteles no MEC e possibilidade de assumir o Governo do PI
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/31/washington-bandeira-anuncio.ghtml)_
 
+- **[2026-12-31 14:03 UTC]** 'Governaremos o Piauí juntos': Rafael Fonteles diz confiar em Washington Bandeira para assumir o governo em pronunciamento
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/31/fonteles-mec-lula.ghtml)_
+
