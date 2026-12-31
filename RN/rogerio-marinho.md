@@ -193,3 +193,6 @@
 - **[2026-12-30 22:47 UTC]** Rogério Marinho critica decisão de Moraes sobre pena de Bolsonaro e cobra Senado por anistia
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/30/rogerio-marinho-critica-decisao-de-moraes-sobre-pena-de-bolsonaro-e-cobra-senado-por-anistia.ghtml)_
 
+- **[2026-12-31 18:12 UTC]** Após decisão de Moraes, Flávio pede votos em Rogério Marinho para a presidência do Senado
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/apos-decisao-de-moraes-flavio-pede-votos-em-rogerio-marinho-para-a-presidencia-do-senado/)_
+
