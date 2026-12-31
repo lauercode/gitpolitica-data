@@ -74,3 +74,6 @@
 - **[2026-12-30 19:53 UTC]** 'Eu supliquei', diz mulher do goleiro Diógenes sobre pedidos para condutor da lancha resgatar vítimas
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/eu-supliquei-diz-mulher-do-goleiro-diogenes-sobre-pedidos-para-condutor-da-lancha-resgatar-vitimas.shtml)_
 
+- **[2026-12-30 19:13 UTC]** Diógenes será sepultado em Santos no cemitério onde estão Pelé, Zito e Chorão
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/diogenes-sera-sepultado-em-santos-no-cemiterio-onde-estao-pele-zito-e-chorao.shtml)_
+
