@@ -164,3 +164,6 @@
 - **[2026-12-31 15:31 UTC]** Moraes libera três irmãos de Michelle para passar o Réveillon com Bolsonaro
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/moraes-libera-tres-irmaos-de-michelle-para-passar-o-reveillon-com-bolsonaro/)_
 
+- **[2026-12-31 17:02 UTC]** Moraes autoriza Bolsonaro a receber visitas de irmãos de Michelle para o réveillon
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/31/moraes-autoriza-bolsonaro-a-receber-visitas-de-irmos-de-michelle-para-o-rveillon.ghtml)_
+
