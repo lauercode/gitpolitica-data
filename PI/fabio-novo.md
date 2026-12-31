@@ -464,3 +464,6 @@
 - **[2026-12-31 11:02 UTC]** A química que fornece as cores dos fogos de artifício do Ano-Novo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/a-quimica-que-fornece-as-cores-dos-fogos-de-artificio-do-ano-novo.shtml)_
 
+- **[2026-12-31 10:38 UTC]** Rússia acusa Ucrânia de violar trégua de Ano-Novo durante troca de 700 prisioneiros de guerra
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/russia-acusa-ucrania-de-violar-tregua-de-ano-novo-durante-troca-de-700-prisioneiros-de-guerra.shtml)_
+
