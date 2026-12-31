@@ -38,3 +38,6 @@
 - **[2026-12-30 21:33 UTC]** STJ nega pedido de Zema para denúncia por calúnia contra Gilmar ser julgada na primeira instância
   _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/30/stj-nega-pedido-de-zema-para-denuncia-por-calunia-contra-gilmar-ser-julgada-na-primeira-instancia.ghtml)_
 
+- **[2026-12-31 15:57 UTC]** Cleitinho monta secretariado com aliados, ex-integrantes de gestão Zema e técnicos
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/31/cleitinho-monta-secretariado-com-aliados-ex-integrantes-de-gestao-zema-e-tecnicos.ghtml)_
+
