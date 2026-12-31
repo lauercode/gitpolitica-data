@@ -182,3 +182,6 @@
 - **[2026-12-31 14:03 UTC]** 'Governaremos o Piauí juntos': Rafael Fonteles diz confiar em Washington Bandeira para assumir o governo em pronunciamento
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/31/fonteles-mec-lula.ghtml)_
 
+- **[2026-12-31 12:27 UTC]** Após anúncio de Lula para o MEC, Rafael Fonteles relembra discurso do presidente: 'emocionado com as palavras'
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/31/rafael-lula-mec.ghtml)_
+
