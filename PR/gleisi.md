@@ -53,3 +53,6 @@
 - **[2026-12-31 16:12 UTC]** Gleisi diz que tirou tumor do intestino e que encerrou quimioterapia
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gleisi-diz-que-tirou-tumor-do-intestino-e-que-encerrou-quimioterapia.shtml)_
 
+- **[2026-12-31 19:33 UTC]** Gleisi revela que retirou tumor do intestino e passou por quimioterapia
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/gleisi-revela-que-retirou-tumor-do-intestino-e-passou-por-quimioterapia/)_
+
