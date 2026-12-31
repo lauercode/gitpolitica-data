@@ -101,3 +101,6 @@
 - **[2026-12-11 22:48 UTC]** Paulo Pimenta assumirá Ministério da Previdência do Lula 4, segundo aliados
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/paulo-pimenta-assumira-ministerio-da-previdencia-do-lula-4-segundo-aliados.shtml)_
 
+- **[2026-12-30 22:03 UTC]** Lula anuncia deputado Paulo Pimenta como futuro ministro da Previdência Social
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-deputado-paulo-pimenta-como-futuro-ministro-da-previdencia-social.ghtml)_
+
