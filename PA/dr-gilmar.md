@@ -356,3 +356,6 @@
 - **[2026-12-29 16:13 UTC]** Gilmar pede explicações ao DF sobre pagamento de penduricalhos
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/politica/gilmar-pede-explicacoes-ao-df-sobre-pagamento-de-penduricalhos/)_
 
+- **[2026-12-30 21:33 UTC]** STJ nega pedido de Zema para denúncia por calúnia contra Gilmar ser julgada na primeira instância
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/30/stj-nega-pedido-de-zema-para-denuncia-por-calunia-contra-gilmar-ser-julgada-na-primeira-instancia.ghtml)_
+
