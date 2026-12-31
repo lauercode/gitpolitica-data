@@ -29,3 +29,6 @@
 - **[2026-12-30 04:07 UTC]** Previsão do tempo hoje para Aurora do Tocantins (TO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-aurora-do-tocantins-to-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
 
+- **[2026-12-31 17:44 UTC]** Helena e Aurora foram os nomes mais registrados na Bahia em 2026
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/helena-e-aurora-foram-os-nomes-mais-registrados-na-bahia-em-2026)_
+
