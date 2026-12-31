@@ -77,3 +77,6 @@
 - **[2026-12-30 19:13 UTC]** Diógenes será sepultado em Santos no cemitério onde estão Pelé, Zito e Chorão
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/diogenes-sera-sepultado-em-santos-no-cemiterio-onde-estao-pele-zito-e-chorao.shtml)_
 
+- **[2026-12-31 01:10 UTC]** O que sabe da morte de Diógenes, goleiro do Santos, em acidente de lancha que deixou outras 3 vítimas
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss)_
+
