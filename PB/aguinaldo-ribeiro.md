@@ -17,3 +17,6 @@
 - **[2026-12-30 22:35 UTC]** Quem é Aguinaldo Ribeiro (PP), paraibano escolhido para assumir o Ministério do Desenvolvimento, Indústria e Comércio
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/30/quem-e-aguinaldo-ribeiro-paraibano-escolhido-para-assumir-o-ministerio-do-desenvolvimento-industria-e-comercio.ghtml)_
 
+- **[2026-12-30 23:56 UTC]** Indicado ao MDIC, Aguinaldo Ribeiro é próximo à equipe econômica e ao setor produtivo
+  _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/30/indicado-ao-mdic-aguinaldo-ribeiro-prximo-equipe-econmica-e-ao-setor-produtivo.ghtml)_
+
