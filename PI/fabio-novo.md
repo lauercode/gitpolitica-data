@@ -452,3 +452,6 @@
 - **[2026-12-30 13:03 UTC]** Pernil suíno assado: aprenda a deixar a carne macia e suculenta para o Ano-Novo
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/receitas/pernil-suino-assado-aprenda-a-deixar-a-carne-macia-e-suculenta-para-o-ano-novo/)_
 
+- **[2026-12-30 19:03 UTC]** Não sabe como preparar o bacalhau para o Ano-Novo? Aprenda a fazer esta receita prática de bacalhoada
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/receitas/nao-sabe-como-preparar-o-bacalhau-para-o-ano-novo-aprenda-a-fazer-esta-receita-pratica-de-bacalhoada/)_
+
