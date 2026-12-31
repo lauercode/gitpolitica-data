@@ -98,3 +98,6 @@
 - **[2026-12-22 22:18 UTC]** Às vésperas do Natal, Samuel Pessôa dá algum alento à Faria Lima
   _fonte: [Valor Econômico](https://valor.globo.com/financas/intraday/noticia/2026/12/22/as-vesperas-do-natal-samuel-pessoa-da-algum-alento-a-faria-lima.ghtml)_
 
+- **[2026-12-30 18:52 UTC]** O Brasil e o Lula que a Faria Lima subestimou
+  _fonte: [Valor Econômico](https://www.cartacapital.com.br/artigo/o-brasil-e-o-lula-que-a-faria-lima-subestimou/)_
+
