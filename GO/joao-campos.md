@@ -125,3 +125,6 @@
 - **[2026-12-08 08:00 UTC]** PSB espera que Lula anuncie João Campos como ministro nesta semana
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/08/psb-espera-que-campos-seja-anunciado-nesta-semana.ghtml)_
 
+- **[2026-12-30 22:04 UTC]** Lula anuncia João Campos, Rafael Fonteles, Jorge Viana, Freixo e mais 17 futuros ministros; veja lista
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-joao-campos-rafael-fonteles-jorge-viana-freixo-e-mais-16-futuros-ministros-veja-lista.ghtml)_
+
