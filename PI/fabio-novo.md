@@ -473,3 +473,6 @@
 - **[2026-12-31 16:23 UTC]** Novo ministro da Justiça distribui cargos a integrantes do Prerrogativas
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/novo-ministro-da-justica-distribui-cargos-a-integrantes-do-prerrogativas/)_
 
+- **[2026-12-31 15:00 UTC]** Vai beber na festa de Ano-Novo? O que comer antes (e depois) para evitar a ressaca
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/vai-beber-na-festa-de-ano-novo-o-que-comer-antes-e-depois-para-evitar-a-ressaca.shtml)_
+
