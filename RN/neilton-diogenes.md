@@ -71,3 +71,6 @@
 - **[2026-12-30 21:23 UTC]** Lula lamenta morte de goleiro Diógenes e pede uso de colete salva-vidas ao entrar na água
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/lula-lamenta-morte-de-goleiro-diogenes-e-pede-uso-de-colete-salva-vidas-ao-entrar-na-agua.shtml)_
 
+- **[2026-12-30 19:53 UTC]** 'Eu supliquei', diz mulher do goleiro Diógenes sobre pedidos para condutor da lancha resgatar vítimas
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/eu-supliquei-diz-mulher-do-goleiro-diogenes-sobre-pedidos-para-condutor-da-lancha-resgatar-vitimas.shtml)_
+
