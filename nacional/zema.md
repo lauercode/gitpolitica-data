@@ -35,3 +35,6 @@
 - **[2026-12-30 19:41 UTC]** STJ nega pedido de Zema em caso de suposta calúnia contra Gilmar Mendes
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/30/stj-nega-pedido-de-zema-em-caso-de-suposta-calnia-contra-gilmar-mendes.ghtml)_
 
+- **[2026-12-30 21:33 UTC]** STJ nega pedido de Zema para denúncia por calúnia contra Gilmar ser julgada na primeira instância
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/30/stj-nega-pedido-de-zema-para-denuncia-por-calunia-contra-gilmar-ser-julgada-na-primeira-instancia.ghtml)_
+
