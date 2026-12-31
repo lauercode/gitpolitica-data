@@ -242,3 +242,6 @@
 - **[2026-12-21 14:04 UTC]** Déficit de R$ 14 bilhões, fila de 496 mil pacientes e falta de medicamentos: equipe de transição de Omar Aziz aponta 'colapso' em contas do Amazonas
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/21/deficit-de-r-14-bilhoes-fila-de-496-mil-pacientes-e-falta-de-medicamentos-equipe-de-transicao-de-omar-aziz-aponta-colapso-em-contas-do-amazonas.ghtml)_
 
+- **[2026-12-31 17:21 UTC]** Omar Aziz anuncia auditoria em dívida de R$ 14 bilhões, concursos e combate às queimadas antes da posse no Amazonas
+  _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/31/omar-aziz-anuncia-auditoria-em-divida-de-r-14-bilhoes-concursos-e-combate-as-queimadas-antes-da-posse-no-amazonas.ghtml)_
+
