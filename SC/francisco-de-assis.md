@@ -77,3 +77,6 @@
 - **[2026-12-26 05:25 UTC]** Previsão do tempo hoje para São Francisco de Assis (RS): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-sao-francisco-de-assis-rs-sol-e-muitas-nuvens-de-manha-e-chuva-forte-a-tarde-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-31 05:25 UTC]** Previsão do tempo hoje para São Francisco de Assis (RS): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-francisco-de-assis-rs-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
+
