@@ -3068,3 +3068,6 @@
 - **[2026-12-30 18:04 UTC]** Dosimetria de Bolsonaro e ministério de Lula
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/claudio-hebdo/2026/12/dosimetria-de-bolsonaro-e-ministerio-de-lula.shtml)_
 
+- **[2026-12-31 12:27 UTC]** Após anúncio de Lula para o MEC, Rafael Fonteles relembra discurso do presidente: 'emocionado com as palavras'
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/noticia/2026/12/31/rafael-lula-mec.ghtml)_
+
