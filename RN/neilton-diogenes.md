@@ -68,3 +68,6 @@
 - **[2026-12-30 22:31 UTC]** Bruna Biancardi lamenta morte de goleiro Diógenes: 'Tragédia irreparável'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/12/bruna-biancardi-lamenta-morte-de-goleiro-diogenes-tragedia-irreparavel.shtml)_
 
+- **[2026-12-30 21:23 UTC]** Lula lamenta morte de goleiro Diógenes e pede uso de colete salva-vidas ao entrar na água
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/lula-lamenta-morte-de-goleiro-diogenes-e-pede-uso-de-colete-salva-vidas-ao-entrar-na-agua.shtml)_
+
