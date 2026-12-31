@@ -131,3 +131,6 @@
 - **[2026-12-30 21:45 UTC]** Lula diz que buscará posto para Marina Silva a nível internacional
   _fonte: [Agência Brasil - Política](https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-buscara-posto-para-marina-silva-nivel-internacional)_
 
+- **[2026-12-30 23:51 UTC]** Lula deixa Marina Silva de fora do governo, diz que não conversou com ex-ministra e volta a falar em criar Autoridade Climática
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/30/lula-deixa-marina-silva-de-fora-do-governo-diz-que-nao-conversou-com-ex-ministra-e-volta-a-falar-em-criar-autoridade-climatica.ghtml)_
+
