@@ -98,3 +98,6 @@
 - **[2026-12-30 00:35 UTC]** Temporal derruba postes, árvores e destrói feira gastronômica de cidade do Paraná
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/29/temporal-derruba-postes-arvores-e-destroi-feira-gastronomica-de-cidade-do-parana.ghtml)_
 
+- **[2026-12-31 12:39 UTC]** Temporal deixa dois mortos e 1 milhão de unidades sem luz no RS
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/temporal-deixa-dois-mortos-e-1-milhao-de-unidades-sem-luz-no-rs)_
+
