@@ -461,3 +461,6 @@
 - **[2026-12-31 04:00 UTC]** Novo teto, perdão de dívidas e Pix estão entre as mudanças para o MEI em 2027; entenda o que muda
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/novo-teto-perdao-de-dividas-e-pix-estao-entre-as-mudancas-para-o-mei-em-2027-entenda-o-que-muda.shtml)_
 
+- **[2026-12-31 11:02 UTC]** A química que fornece as cores dos fogos de artifício do Ano-Novo
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/a-quimica-que-fornece-as-cores-dos-fogos-de-artificio-do-ano-novo.shtml)_
+
