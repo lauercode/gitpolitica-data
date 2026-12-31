@@ -80,3 +80,6 @@
 - **[2026-12-31 05:25 UTC]** Previsão do tempo hoje para Tenente Portela (RS): Tempo nublado com chuva forte de manhã; aberturas de sol à tarde, pancadas de chuva à noite
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-tenente-portela-rs-tempo-nublado-com-chuva-forte-de-manha-aberturas-de-sol-a-tarde-pancadas-de-chuva-a-noite.ghtml)_
 
+- **[2026-12-31 05:25 UTC]** Previsão do tempo hoje para Tenente Portela (RS): Chuva forte de manhã; sol e diminuição de nuvens à tarde, noite com muitas nuvens
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-tenente-portela-rs-tempo-nublado-com-chuva-forte-de-manha-aberturas-de-sol-a-tarde-pancadas-de-chuva-a-noite.ghtml)_
+
