@@ -137,3 +137,6 @@
 - **[2026-12-31 05:00 UTC]** Troca de Marina Silva por Jorge Viana ignora ala ambiental e gera temor de piora no desmatamento
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ambiente/2026/12/troca-de-marina-silva-por-jorge-viana-ignora-ala-ambiental-e-gera-temor-de-piora-no-desmatamento.shtml)_
 
+- **[2026-12-31 14:17 UTC]** Quanto vale para Lula a cabeça de Marina Silva?
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/quanto-vale-para-lula-a-cabeca-de-marina-silva.shtml)_
+
