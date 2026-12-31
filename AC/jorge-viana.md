@@ -20,3 +20,6 @@
 - **[2026-12-29 19:53 UTC]** Lula define petista Jorge Viana no Meio Ambiente, e PC do B ficará com Empreendedorismo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-define-petista-jorge-viana-no-meio-ambiente-e-pc-do-b-ficara-com-empreendedorismo.shtml)_
 
+- **[2026-12-30 22:04 UTC]** Lula anuncia João Campos, Rafael Fonteles, Jorge Viana, Freixo e mais 17 futuros ministros; veja lista
+  _fonte: [G1 - Política:](https://g1.globo.com/politica/noticia/2026/12/30/lula-anuncia-joao-campos-rafael-fonteles-jorge-viana-freixo-e-mais-16-futuros-ministros-veja-lista.ghtml)_
+
