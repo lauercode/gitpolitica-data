@@ -161,3 +161,6 @@
 - **[2026-12-30 19:09 UTC]** Lula confirma escolha de Rafael Fonteles como novo ministro da Educação
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/educacao/2026/12/lula-confirma-escolha-de-rafael-fonteles-como-novo-ministro-da-educacao.shtml)_
 
+- **[2026-12-30 23:30 UTC]** Com João Campos e Rafael Fonteles, Lula completa lista de ministros de seu novo mandato
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss)_
+
