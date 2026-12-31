@@ -227,3 +227,6 @@
 - **[2026-12-30 05:25 UTC]** Previsão do tempo hoje para Sertão (RS): Sol o dia todo; pancadas de chuva de manhã e à noite
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/30/previsao-do-tempo-hoje-para-sertao-rs-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2026-12-31 05:25 UTC]** Previsão do tempo hoje para Sertão (RS): Tempo nublado com chuva forte de manhã; aberturas de sol à tarde, pancadas de chuva à noite
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sertao-rs-tempo-nublado-com-chuva-forte-de-manha-aberturas-de-sol-a-tarde-pancadas-de-chuva-a-noite.ghtml)_
+
