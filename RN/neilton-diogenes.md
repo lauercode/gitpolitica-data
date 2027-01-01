@@ -89,3 +89,6 @@
 - **[2026-12-31 16:13 UTC]** Santos manterá contrato de Diógenes, morto em acidente, ativo até 2028
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2026/12/santos-mantera-contrato-de-diogenes-morto-em-acidente-ativo-ate-2028.shtml)_
 
+- **[2027-01-01 10:55 UTC]** Diógenes, goleiro do Santos morto em acidente de lancha, é velado por familiares
+  _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss)_
+
