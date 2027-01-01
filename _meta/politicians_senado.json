@@ -208,6 +208,17 @@
     "senado_id": "5793"
   },
   {
+    "slug": "dr-samuel-araujo",
+    "name": "Dr. Samuel Araújo",
+    "role": "Senador(a) (RO)",
+    "party": "PSD",
+    "aliases": [
+      "Dr. Samuel Araújo",
+      "Araújo"
+    ],
+    "senado_id": "6021"
+  },
+  {
     "slug": "dra-eudocia",
     "name": "Dra. Eudócia",
     "role": "Senador(a) (AL)",
@@ -556,17 +567,6 @@
       "Bittar"
     ],
     "senado_id": "285"
-  },
-  {
-    "slug": "marcos-rogerio",
-    "name": "Marcos Rogério",
-    "role": "Senador(a) (RO)",
-    "party": "PL",
-    "aliases": [
-      "Marcos Rogério",
-      "Rogério"
-    ],
-    "senado_id": "5422"
   },
   {
     "slug": "marcos-do-val",
