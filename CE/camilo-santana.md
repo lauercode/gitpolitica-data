@@ -107,3 +107,6 @@
 - **[2026-12-30 16:08 UTC]** Camilo Santana anuncia nomes para secretarias do PAC e de análise governamental da Casa Civil
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/30/camilo-santana-anuncia-nomes-para-secretarias-do-pac-e-de-anlise-governamental-da-casa-civil.ghtml)_
 
+- **[2026-12-31 23:00 UTC]** Elmano de Freitas, no Ceará, enfrenta desafio de se desvincular da imagem de Camilo Santana
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/elmano-de-freitas-no-ceara-enfrenta-desafio-de-se-desvincular-da-imagem-de-camilo-santana.shtml)_
+
