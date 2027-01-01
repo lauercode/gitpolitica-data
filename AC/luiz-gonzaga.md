@@ -41,3 +41,6 @@
 - **[2026-12-30 10:00 UTC]** Exposição sobre Luiz Gonzaga tem Exu, sua cidade natal, como fio narrativo
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/exposicao-sobre-luiz-gonzaga-tem-exu-sua-cidade-natal-como-fio-narrativo.shtml)_
 
+- **[2027-01-01 05:24 UTC]** Previsão do tempo hoje para São Luiz Gonzaga (RS): Muitas nuvens o dia todo, com aberturas de sol
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-sao-luiz-gonzaga-rs-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml)_
+
