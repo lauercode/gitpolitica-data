@@ -101,3 +101,6 @@
 - **[2026-12-31 12:39 UTC]** Temporal deixa dois mortos e 1 milhão de unidades sem luz no RS
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2026-12/temporal-deixa-dois-mortos-e-1-milhao-de-unidades-sem-luz-no-rs)_
 
+- **[2026-12-31 22:49 UTC]** Temporal que deixou estragos em Foz do Iguaçu é classificado como 'downburst', com ventos de cerca de 120 km/h
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/31/temporal-foz-do-iguacu-downburst-ventos-120-kmh.ghtml)_
+
