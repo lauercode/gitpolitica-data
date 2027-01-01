@@ -197,3 +197,6 @@
 - **[2026-12-30 15:14 UTC]** Menino morre uma semana após acidente de moto que matou mãe e irmã na véspera de Natal no TO
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2026/12/30/menino-morre-uma-semana-apos-acidente-de-moto-que-matou-mae-e-irma-na-vespera-de-natal-no-to.ghtml)_
 
+- **[2027-01-01 06:00 UTC]** Menino de 5 anos realiza sonho de conhecer bombeiros e toma banho de mangueira no Acre; VÍDEO
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2027/01/01/menino-de-5-anos-realiza-sonho-de-conhecer-bombeiros-e-toma-banho-de-mangueira-no-acre-video.ghtml)_
+
