@@ -200,3 +200,6 @@
 - **[2027-01-01 06:00 UTC]** Menino de 5 anos realiza sonho de conhecer bombeiros e toma banho de mangueira no Acre; VÍDEO
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2027/01/01/menino-de-5-anos-realiza-sonho-de-conhecer-bombeiros-e-toma-banho-de-mangueira-no-acre-video.ghtml)_
 
+- **[2027-01-01 16:48 UTC]** Menino nasce 15 minutos após a meia-noite e é o primeiro bebê de 2027 em Roraima
+  _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2027/01/01/menino-nasce-e-o-primeiro-bebe-de-2027-em-roraima.ghtml)_
+
