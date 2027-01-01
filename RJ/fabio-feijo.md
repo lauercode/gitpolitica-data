@@ -50,3 +50,6 @@
 - **[2026-12-21 16:44 UTC]** ‘Capital do açaí': Feijó comemora 88 anos com corrida, festa e mais; VEJA programação
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/21/capital-do-acai-feijo-comemora-88-anos-com-corrida-festa-e-mais-veja-programacao.ghtml)_
 
+- **[2027-01-01 04:01 UTC]** Previsão do tempo hoje para Feijó (AC): Sol com muitas nuvens a nublado com chuva de manhã; tarde e noite com temporal
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-feijo-ac-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
