@@ -1598,3 +1598,6 @@
 - **[2027-01-01 04:07 UTC]** Previsão do tempo hoje para Itaporã do Tocantins (TO): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-itapora-do-tocantins-to-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
 
+- **[2027-01-01 04:06 UTC]** Previsão do tempo hoje para Conceição do Tocantins (TO): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-conceicao-do-tocantins-to-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
+
