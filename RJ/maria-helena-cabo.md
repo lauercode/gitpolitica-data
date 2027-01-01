@@ -47,3 +47,6 @@
 - **[2026-12-28 13:55 UTC]** Cabo se rompe e faz roda-gigante girar sem controle em parque no Amazonas; VÍDEO
   _fonte: [G1 - Regiões: Amazonas](https://g1.globo.com/am/amazonas/noticia/2026/12/28/cabo-se-rompe-e-faz-roda-gigante-girar-sem-controle-em-parque-no-amazonas-panico-e-correria-marcam-incidente.ghtml)_
 
+- **[2026-12-31 19:52 UTC]** Barco naufraga em Arraial do Cabo (RJ), e ocupantes são resgatados por transatlântico
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/barco-naufraga-em-arraial-do-cabo-rj-e-ocupantes-sao-resgatados-por-transatlantico.shtml)_
+
