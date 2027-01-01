@@ -479,3 +479,6 @@
 - **[2026-12-31 19:02 UTC]** BRT Metropolitano: passageiros denunciam fila e demora na linha para Castanhal na véspera de Ano-Novo
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/noticia/2026/12/31/brt-metropolitano-passageiros-denunciam-fila-e-demora-na-linha-de-castanhal.ghtml)_
 
+- **[2027-01-01 16:28 UTC]** Papa alerta para ‘culto ao poder’ em sermão do Ano-Novo
+  _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2027/01/01/papa-alerta-para-culto-ao-poder-em-sermo-do-ano-novo.ghtml)_
+
