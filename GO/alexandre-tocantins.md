@@ -1595,3 +1595,6 @@
 - **[2027-01-01 04:07 UTC]** Previsão do tempo hoje para Santa Rita do Tocantins (TO): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-santa-rita-do-tocantins-to-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2027-01-01 04:07 UTC]** Previsão do tempo hoje para Itaporã do Tocantins (TO): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-itapora-do-tocantins-to-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
+
