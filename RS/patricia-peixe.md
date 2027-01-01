@@ -143,3 +143,6 @@
 - **[2026-12-31 19:40 UTC]** Psicólogo é encontrado morto próximo ao Mercado do Peixe, no Centro de São Luís
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2026/12/31/psicologo-e-encontrado-morto-proximo-ao-mercado-do-peixe-no-centro-de-sao-luis.ghtml)_
 
+- **[2027-01-01 12:23 UTC]** Corpo de psicólogo encontrado próximo ao Mercado do Peixe, em São Luís, não tinha lesões aparentes, diz SSP
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/noticia/2027/01/01/corpo-de-psicologo-encontrado-proximo-ao-mercado-do-peixe-em-sao-luis-nao-tinha-lesoes-aparentes-diz-ssp.ghtml)_
+
