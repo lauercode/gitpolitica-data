@@ -35,3 +35,6 @@
 - **[2026-12-29 04:31 UTC]** Previsão do tempo hoje para São Miguel do Aleixo (SE): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
   _fonte: [G1 - Regiões: Sergipe](https://g1.globo.com/se/sergipe/previsao-do-tempo/noticia/2026/12/29/previsao-do-tempo-hoje-para-sao-miguel-do-aleixo-se-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2027-01-01 04:31 UTC]** Previsão do tempo hoje para São Miguel do Aleixo (SE): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva
+  _fonte: [G1 - Regiões: Sergipe](https://g1.globo.com/se/sergipe/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-sao-miguel-do-aleixo-se-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml)_
+
