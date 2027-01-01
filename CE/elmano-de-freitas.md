@@ -53,3 +53,6 @@
 - **[2026-10-16 04:00 UTC]** 'Esquerda precisa renovar quadros', diz Elmano de Freitas, reeleito no Ceará
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/10/esquerda-precisa-renovar-quadros-diz-elmano-de-freitas-reeleito-no-ceara.shtml)_
 
+- **[2026-12-31 23:00 UTC]** Elmano de Freitas, no Ceará, enfrenta desafio de se desvincular da imagem de Camilo Santana
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/poder/2026/12/elmano-de-freitas-no-ceara-enfrenta-desafio-de-se-desvincular-da-imagem-de-camilo-santana.shtml)_
+
