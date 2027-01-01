@@ -95,3 +95,6 @@
 - **[2027-01-01 11:22 UTC]** Velório do goleiro Diógenes e familiares ocorre em Santos
   _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2027-01/velorio-do-goleiro-diogenes-e-familiares-ocorre-em-santos)_
 
+- **[2027-01-01 15:04 UTC]** Santos promete homenagens e ajuda pós-contrato à família de Diógenes
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2027/01/santos-promete-homenagens-e-ajuda-pos-contrato-a-familia-de-diogenes.shtml)_
+
