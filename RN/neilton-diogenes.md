@@ -98,3 +98,6 @@
 - **[2027-01-01 15:04 UTC]** Santos promete homenagens e ajuda pós-contrato à família de Diógenes
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/esporte/2027/01/santos-promete-homenagens-e-ajuda-pos-contrato-a-familia-de-diogenes.shtml)_
 
+- **[2027-01-01 11:56 UTC]** Velório de Diógenes começa em Santos e terá presença de Neymar
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2027/01/velorio-de-diogenes-comeca-em-santos-e-tera-presenca-de-neymar.shtml)_
+
