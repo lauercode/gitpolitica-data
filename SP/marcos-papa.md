@@ -65,3 +65,6 @@
 - **[2026-12-30 15:57 UTC]** Papa pede ‘diálogo construtivo’ e urgente entre EUA e Cuba
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/30/papa-pede-dilogo-construtivo-e-urgente-entre-eua-e-cuba.ghtml)_
 
+- **[2027-01-01 16:28 UTC]** Papa alerta para ‘culto ao poder’ em sermão do Ano-Novo
+  _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2027/01/01/papa-alerta-para-culto-ao-poder-em-sermo-do-ano-novo.ghtml)_
+
