@@ -11500,3 +11500,6 @@
 - **[2026-12-31 18:12 UTC]** Após decisão de Moraes, Flávio pede votos em Rogério Marinho para a presidência do Senado
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/apos-decisao-de-moraes-flavio-pede-votos-em-rogerio-marinho-para-a-presidencia-do-senado/)_
 
+- **[2027-01-01 11:00 UTC]** Celeiro do bolsonarismo, Rio apressa o esquecimento de Flávio
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/alvaro-costa-e-silva/2027/01/celeiro-do-bolsonarismo-rio-apressa-o-esquecimento-de-flavio.shtml)_
+
