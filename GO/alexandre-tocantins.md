@@ -1589,3 +1589,6 @@
 - **[2027-01-01 04:04 UTC]** Previsão do tempo hoje para Bom Jesus do Tocantins (PA): Sol com algumas nuvens; chove rápido durante o dia e à noite
   _fonte: [G1 - Regiões: Pará](https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-bom-jesus-do-tocantins-pa-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
 
+- **[2027-01-01 10:00 UTC]** Entenda por que o Tocantins registra alto número de raios e veja cuidados durante tempestades
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2027/01/01/entenda-por-que-o-tocantins-registra-alto-numero-de-raios-e-veja-cuidados-durante-tempestades.ghtml)_
+
