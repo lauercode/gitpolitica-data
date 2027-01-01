@@ -527,3 +527,6 @@
 - **[2026-12-31 13:50 UTC]** Réveillon 2027: VEJA o que não pode levar para a festa no Centro de Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2026/12/31/reveillon-2027-veja-o-que-nao-pode-levar-para-a-festa-no-centro-de-rio-branco.ghtml)_
 
+- **[2026-12-31 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Ivaí (PR): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-rio-branco-do-ivai-pr-dia-de-sol-com-nevoeiro-ao-amanhecer-as-nuvens-aumentam-no-decorrer-da-tarde.ghtml)_
+
