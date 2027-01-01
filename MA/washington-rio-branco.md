@@ -533,3 +533,6 @@
 - **[2027-01-01 05:00 UTC]** Acreanos celebram chegada de 2027 com festa, música e queima de fogos no Centro de Rio Branco
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2027/01/01/acreanos-celebram-chegada-de-2027-com-festa-musica-e-queima-de-fogos-no-centro-de-rio-branco.ghtml)_
 
+- **[2027-01-01 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Ivaí (PR): Sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-rio-branco-do-ivai-pr-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
+
