@@ -92,3 +92,6 @@
 - **[2027-01-01 10:55 UTC]** Diógenes, goleiro do Santos morto em acidente de lancha, é velado por familiares
   _fonte: [BBC Brasil - Primeira Página](https://www.bbc.com/portuguese/articles/cqpvv4ge2v9yo?at_medium=RSS&at_campaign=rss)_
 
+- **[2027-01-01 11:22 UTC]** Velório do goleiro Diógenes e familiares ocorre em Santos
+  _fonte: [Radioagência Nacional - Últimas Notícias](https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2027-01/velorio-do-goleiro-diogenes-e-familiares-ocorre-em-santos)_
+
