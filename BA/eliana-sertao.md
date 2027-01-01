@@ -233,3 +233,6 @@
 - **[2026-12-31 18:10 UTC]** Prefeitura de Itaporanga, no Sertão da PB, abre seleção para professores com quase 50 vagas
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2026/12/31/prefeitura-de-itaporanga-na-pb-abre-processo-seletivo-para-professores-com-47-vagas.ghtml)_
 
+- **[2027-01-01 13:38 UTC]** Inmet alerta para baixa umidade do ar em 74 cidades do Sertão da PB
+  _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/noticia/2027/01/01/inmet-alerta-para-baixa-umidade-do-ar-em-74-cidades-do-sertao-da-pb.ghtml)_
+
