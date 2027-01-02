@@ -536,3 +536,6 @@
 - **[2027-01-01 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Ivaí (PR): Sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal
   _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-rio-branco-do-ivai-pr-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2027-01-01 22:51 UTC]** Réveillon 2027: Cerca de 7 mil pessoas participaram de festa no Centro de Rio Branco, diz prefeitura
+  _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2027/01/01/reveillon-2027-cerca-de-7-mil-pessoas-participaram-de-festa-no-centro-de-rio-branco-diz-prefeitura.ghtml)_
+
