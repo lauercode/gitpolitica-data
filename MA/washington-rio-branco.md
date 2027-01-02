@@ -539,3 +539,6 @@
 - **[2027-01-01 22:51 UTC]** Réveillon 2027: Cerca de 7 mil pessoas participaram de festa no Centro de Rio Branco, diz prefeitura
   _fonte: [G1 - Regiões: Acre](https://g1.globo.com/ac/acre/noticia/2027/01/01/reveillon-2027-cerca-de-7-mil-pessoas-participaram-de-festa-no-centro-de-rio-branco-diz-prefeitura.ghtml)_
 
+- **[2027-01-02 05:11 UTC]** Previsão do tempo hoje para Rio Branco do Sul (PR): Sol com algumas nuvens; chove rápido durante o dia e à noite
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-rio-branco-do-sul-pr-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml)_
+
