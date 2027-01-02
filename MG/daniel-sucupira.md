@@ -122,3 +122,6 @@
 - **[2027-01-02 04:12 UTC]** Previsão do tempo hoje para Sucupira do Riachão (MA): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite
   _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-sucupira-do-riachao-ma-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml)_
 
+- **[2027-01-02 04:11 UTC]** Previsão do tempo hoje para Sucupira do Norte (MA): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal
+  _fonte: [G1 - Regiões: Maranhão](https://g1.globo.com/ma/maranhao/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-sucupira-do-norte-ma-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml)_
+
