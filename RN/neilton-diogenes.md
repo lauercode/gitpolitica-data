@@ -104,3 +104,6 @@
 - **[2027-01-01 15:18 UTC]** Presidente do Santos afirma que contrato de Diógenes será cumprido
   _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/presidente-do-santos-afirma-que-contrato-de-diogenes-sera-cumprido)_
 
+- **[2027-01-01 16:09 UTC]** 'Sentença de morte', mar agitado e um só colete: o que dizem depoimentos do caso Diógenes
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2027/01/sentenca-de-morte-mar-agitado-e-um-so-colete-o-que-dizem-depoimentos-do-caso-diogenes.shtml)_
+
