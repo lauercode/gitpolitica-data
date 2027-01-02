@@ -191,3 +191,6 @@
 - **[2027-01-02 04:14 UTC]** Previsão do tempo hoje para Olho D'Água do Piauí (PI): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
   _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-olho-d-agua-do-piaui-pi-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
 
+- **[2027-01-02 04:21 UTC]** Previsão do tempo hoje para Olho D'Água do Borges (RN): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite
+  _fonte: [G1 - Regiões: Rio Grande do Norte](https://g1.globo.com/rn/rio-grande-do-norte/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-olho-d-agua-do-borges-rn-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml)_
+
