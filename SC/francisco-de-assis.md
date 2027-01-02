@@ -80,3 +80,6 @@
 - **[2026-12-31 05:25 UTC]** Previsão do tempo hoje para São Francisco de Assis (RS): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/31/previsao-do-tempo-hoje-para-sao-francisco-de-assis-rs-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml)_
 
+- **[2027-01-02 04:15 UTC]** Previsão do tempo hoje para São Francisco de Assis do Piauí (PI): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-sao-francisco-de-assis-do-piaui-pi-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml)_
+
