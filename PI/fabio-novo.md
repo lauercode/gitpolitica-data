@@ -485,3 +485,6 @@
 - **[2027-01-01 20:00 UTC]** Igreja celebra missa de Ano-Novo no escuro durante falta de luz em Porto Alegre e pede que devotos levem velas para a iluminação
   _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2027/01/01/igreja-celebra-missa-ano-novo-no-escuro-falta-de-luz-porto-alegre.ghtml)_
 
+- **[2027-01-01 23:51 UTC]** Novo presidente da Assembleia assume governo de Roraima por seis dias até posse do governador eleito
+  _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2027/01/01/recem-eleito-presidente-da-assembleia-jorge-everton-assume-governo-de-roraima.ghtml)_
+
