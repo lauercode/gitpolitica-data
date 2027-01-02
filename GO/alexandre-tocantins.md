@@ -1604,3 +1604,6 @@
 - **[2027-01-01 12:10 UTC]** Concursos no Tocantins: veja editais publicados e previstos para 2027
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2027/01/01/concursos-no-tocantins-veja-editais-publicados-e-previstos-para-2027.ghtml)_
 
+- **[2027-01-01 23:22 UTC]** Órgãos cobram na Justiça que governo do Tocantins pague repasses obrigatórios; entenda
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2027/01/01/orgaos-cobram-na-justica-que-governo-do-tocantins-pague-repasses-obrigatorios-entenda.ghtml)_
+
