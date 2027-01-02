@@ -143,3 +143,6 @@
 - **[2027-01-01 18:56 UTC]** Lula ignora apelo de artistas por Marina Silva e vira alvo de críticas
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-ignora-apelo-de-artistas-por-marina-silva-e-vira-alvo-de-criticas/)_
 
+- **[2027-01-01 21:44 UTC]** 'Lula é um grosso incorrigível', diz leitora ao comentar caso Marina Silva
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/paineldoleitor/2027/01/lula-e-um-grosso-incorrigivel-diz-leitora-ao-comentar-caso-marina-silva.shtml)_
+
