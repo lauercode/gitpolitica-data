@@ -107,3 +107,6 @@
 - **[2027-01-01 16:09 UTC]** 'Sentença de morte', mar agitado e um só colete: o que dizem depoimentos do caso Diógenes
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2027/01/sentenca-de-morte-mar-agitado-e-um-so-colete-o-que-dizem-depoimentos-do-caso-diogenes.shtml)_
 
+- **[2027-01-01 11:56 UTC]** Diógenes é enterrado em Santos após velório com presença de Neymar e outros jogadores
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2027/01/velorio-de-diogenes-comeca-em-santos-e-tera-presenca-de-neymar.shtml)_
+
