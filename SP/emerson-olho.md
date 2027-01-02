@@ -188,3 +188,6 @@
 - **[2027-01-02 04:24 UTC]** Previsão do tempo hoje para Olho D' Água (PB): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva
   _fonte: [G1 - Regiões: Paraíba](https://g1.globo.com/pb/paraiba/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-olho-d-agua-pb-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml)_
 
+- **[2027-01-02 04:14 UTC]** Previsão do tempo hoje para Olho D'Água do Piauí (PI): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Piauí](https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-olho-d-agua-do-piaui-pi-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
