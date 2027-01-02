@@ -71,3 +71,6 @@
 - **[2026-12-20 23:00 UTC]** Nova plataforma reúne casos de abusos sexuais cometidos por membros da Igreja
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/nova-plataforma-reune-casos-de-abusos-sexuais-cometidos-por-membros-da-igreja.shtml)_
 
+- **[2027-01-01 20:00 UTC]** Igreja celebra missa de Ano-Novo no escuro durante falta de luz em Porto Alegre e pede que devotos levem velas para a iluminação
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2027/01/01/igreja-celebra-missa-ano-novo-no-escuro-falta-de-luz-porto-alegre.ghtml)_
+
