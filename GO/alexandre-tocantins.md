@@ -1607,3 +1607,6 @@
 - **[2027-01-01 23:22 UTC]** Órgãos cobram na Justiça que governo do Tocantins pague repasses obrigatórios; entenda
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/noticia/2027/01/01/orgaos-cobram-na-justica-que-governo-do-tocantins-pague-repasses-obrigatorios-entenda.ghtml)_
 
+- **[2027-01-02 04:08 UTC]** Previsão do tempo hoje para Taipas do Tocantins (TO): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-taipas-do-tocantins-to-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml)_
+
