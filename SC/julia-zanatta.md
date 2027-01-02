@@ -29,3 +29,6 @@
 - **[2026-11-17 11:27 UTC]** Júlia Zanatta propõe reconhecer a ‘Festa dos Atiradores’ como manifestação da cultura nacional
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/cartaexpressa/julia-zanatta-propoe-reconhecer-a-festa-dos-atiradores-como-manifestacao-da-cultura-nacional/)_
 
+- **[2027-01-02 06:00 UTC]** Júlia Zanatta quer derrubar portaria do MEC sobre composição de Fórum de Educação
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/julia-zanatta-quer-derrubar-portaria-do-mec-sobre-composicao-de-forum-de-educacao.shtml)_
+
