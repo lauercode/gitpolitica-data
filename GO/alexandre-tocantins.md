@@ -1613,3 +1613,6 @@
 - **[2027-01-02 04:08 UTC]** Previsão do tempo hoje para São Salvador do Tocantins (TO): Muitas nuvens o dia todo, com aberturas de sol
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-sao-salvador-do-tocantins-to-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml)_
 
+- **[2027-01-02 04:08 UTC]** Previsão do tempo hoje para Paraíso do Tocantins (TO): Sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-paraiso-do-tocantins-to-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml)_
+
