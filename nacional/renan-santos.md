@@ -488,3 +488,6 @@
 - **[2026-12-23 15:34 UTC]** Lula convida Pomini, diretor-presidente do Porto de Santos, para assumir Portos e Aeroportos, dizem fontes
   _fonte: [Valor Econômico](https://valor.globo.com/politica/noticia/2026/12/23/lula-convida-pomini-diretor-presidente-do-porto-de-santos-para-assumir-portos-e-aeroportos-dizem-fontes.ghtml)_
 
+- **[2027-01-01 15:18 UTC]** Presidente do Santos afirma que contrato de Diógenes será cumprido
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/presidente-do-santos-afirma-que-contrato-de-diogenes-sera-cumprido)_
+
