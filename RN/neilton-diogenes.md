@@ -101,3 +101,6 @@
 - **[2027-01-01 11:56 UTC]** Velório de Diógenes começa em Santos e terá presença de Neymar
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2027/01/velorio-de-diogenes-comeca-em-santos-e-tera-presenca-de-neymar.shtml)_
 
+- **[2027-01-01 15:18 UTC]** Presidente do Santos afirma que contrato de Diógenes será cumprido
+  _fonte: [Agência Brasil - Últimas Notícias](https://agenciabrasil.ebc.com.br/esportes/noticia/2027-01/presidente-do-santos-afirma-que-contrato-de-diogenes-sera-cumprido)_
+
