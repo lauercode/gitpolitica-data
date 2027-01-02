@@ -1625,3 +1625,6 @@
 - **[2027-01-02 04:07 UTC]** Previsão do tempo hoje para Divinópolis do Tocantins (TO): Sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-divinopolis-do-tocantins-to-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-a-noite-ocorre-temporal.ghtml)_
 
+- **[2027-01-02 04:07 UTC]** Previsão do tempo hoje para Jaú do Tocantins (TO): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-jau-do-tocantins-to-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml)_
+
