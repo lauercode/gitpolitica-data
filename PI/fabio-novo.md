@@ -482,3 +482,6 @@
 - **[2027-01-01 16:28 UTC]** Papa alerta para ‘culto ao poder’ em sermão do Ano-Novo
   _fonte: [Valor Econômico](https://valor.globo.com/mundo/noticia/2027/01/01/papa-alerta-para-culto-ao-poder-em-sermo-do-ano-novo.ghtml)_
 
+- **[2027-01-01 20:00 UTC]** Igreja celebra missa de Ano-Novo no escuro durante falta de luz em Porto Alegre e pede que devotos levem velas para a iluminação
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/noticia/2027/01/01/igreja-celebra-missa-ano-novo-no-escuro-falta-de-luz-porto-alegre.ghtml)_
+
