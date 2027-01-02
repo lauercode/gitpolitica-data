@@ -17,3 +17,6 @@
 - **[2026-11-19 11:20 UTC]** Fernanda Lima questiona pressão para se manter jovem: 'Por que não podemos viver cada fase?'
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2026/11/fernanda-lima-questiona-pressao-para-envelhecer-por-que-nao-podemos-viver-cada-fase.shtml)_
 
+- **[2027-01-01 17:59 UTC]** Fernanda Lima compara fotos com e sem IA em passeio na praia
+  _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/celebridades/2027/01/fernanda-lima-compara-fotos-com-e-sem-ia-em-passeio-na-praia.shtml)_
+
