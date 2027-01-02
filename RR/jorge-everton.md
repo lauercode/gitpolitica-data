@@ -14,3 +14,6 @@
 - **[2027-01-01 23:51 UTC]** Eleito presidente da Assembleia, Jorge Everton assume governo e se torna o 5º governador de Roraima em menos de um ano
   _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2027/01/01/recem-eleito-presidente-da-assembleia-jorge-everton-assume-governo-de-roraima.ghtml)_
 
+- **[2027-01-01 23:33 UTC]** Jorge Everton é eleito presidente da Assembleia Legislativa de Roraima
+  _fonte: [G1 - Regiões: Roraima](https://g1.globo.com/rr/roraima/noticia/2027/01/01/jorge-everton-e-eleito-presidente-da-assembleia-legislativa-de-roraima.ghtml)_
+
