@@ -230,3 +230,6 @@
 - **[2026-12-19 12:30 UTC]** Resumo da semana: Sérgio Moro enfrenta nova ofensiva no caso envolvendo Gilmar Mendes
   _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/resumo-da-semana-sergio-moro-enfrenta-nova-ofensiva-no-caso-envolvendo-gilmar-mendes/)_
 
+- **[2027-01-01 23:21 UTC]** CNJ pede esclarecimentos ao TJ do Paraná por reunião com Sergio Moro e apura se houve recomendação sobre prisões no Litoral
+  _fonte: [G1 - Regiões: Paraná](https://g1.globo.com/pr/parana/noticia/2027/01/01/cnj-esclarecimentos-tjpr-sergio-moro-prisoes-litoral.ghtml)_
+
