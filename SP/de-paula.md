@@ -44,3 +44,6 @@
 - **[2026-12-22 17:50 UTC]** Ex-Corinthians, Kauan de Paula se destaca em goleada e ajuda Floriana a avançar na Copa de Malta
   _fonte: [Valor Econômico](https://www.cartacapital.com.br/esporte/ex-corinthians-kauan-de-paula-se-destaca-em-goleada-e-ajuda-floriana-a-avancar-na-copa-de-malta/)_
 
+- **[2027-01-02 05:24 UTC]** Previsão do tempo hoje para São Francisco de Paula (RS): Sol com muitas nuvens; pancadas de chuva à tarde e à noite
+  _fonte: [G1 - Regiões: Rio Grande do Sul](https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-sao-francisco-de-paula-rs-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml)_
+
