@@ -140,3 +140,6 @@
 - **[2026-12-31 14:17 UTC]** Quanto vale para Lula a cabeça de Marina Silva?
   _fonte: [Folha de S.Paulo - Em cima da hora](https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/quanto-vale-para-lula-a-cabeca-de-marina-silva.shtml)_
 
+- **[2027-01-01 18:56 UTC]** Lula ignora apelo de artistas por Marina Silva e vira alvo de críticas
+  _fonte: [Gazeta do Povo - República](https://www.gazetadopovo.com.br/republica/lula-ignora-apelo-de-artistas-por-marina-silva-e-vira-alvo-de-criticas/)_
+
