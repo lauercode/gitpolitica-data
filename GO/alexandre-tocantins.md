@@ -1610,3 +1610,6 @@
 - **[2027-01-02 04:08 UTC]** Previsão do tempo hoje para Taipas do Tocantins (TO): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva
   _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-taipas-do-tocantins-to-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml)_
 
+- **[2027-01-02 04:08 UTC]** Previsão do tempo hoje para São Salvador do Tocantins (TO): Muitas nuvens o dia todo, com aberturas de sol
+  _fonte: [G1 - Regiões: Tocantins](https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2027/01/02/previsao-do-tempo-hoje-para-sao-salvador-do-tocantins-to-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml)_
+
