@@ -161,3 +161,6 @@
 - **[2026-12-11 22:37 UTC]** Governador eleito do Amapá, Dr. Furlan abre calendário nacional e é o primeiro diplomado no país
   _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/eleicoes/2026/noticia/2026/12/11/dr-furlan-se-torna-o-primeiro-governador-diplomado-no-brasil-apos-as-eleicoes-de-outubro.ghtml)_
 
+- **[2027-01-01 21:08 UTC]** Dr. Furlan afirma que Amapá 'está na UTI' e anuncia ação judicial por relatórios da transição
+  _fonte: [G1 - Regiões: Amapá](https://g1.globo.com/ap/amapa/noticia/2027/01/01/dr-furlan-afirma-que-amapa-esta-na-uti-e-anuncia-acao-judicial-por-relatorios-da-transicao.ghtml)_
+
